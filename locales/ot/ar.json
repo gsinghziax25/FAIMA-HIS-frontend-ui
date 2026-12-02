@@ -1,0 +1,754 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "positiveNumber": "??? ?? ???? ???? {{field}} ???? ?? ???.",
+    "fieldRequired": "حقل {{field}} مطلوب.",
+    "optional": "اختياري"
+  },
+  "otCase": {
+    "title": "حالة جراحية",
+    "exit": "خروج",
+    "now": "الآن",
+    "sectionsNav": "أقسام الحالة الجراحية",
+    "sections": {
+      "summary": "ملخص الحالة",
+      "preop": "التشخيص قبل العملية",
+      "consent": "الموافقات",
+      "checklist": "قائمة السلامة الجراحية (WHO)",
+      "timing": "توقيت الإجراء",
+      "anesthesia": "سجل التخدير",
+      "operative": "تقرير العملية",
+      "intraopvitals": "العلامات الحيوية أثناء العملية",
+      "implants": "الغرسات والمستهلكات",
+      "bloodfluid": "إدارة الدم والسوائل",
+      "complications": "المضاعفات",
+      "pacu": "وحدة الإفاقة (PACU)",
+      "admission": "طلب تنويم"
+    },
+    "summary": {
+      "title": "ملخص الحالة",
+      "caseNumber": "رقم الحالة",
+      "status": "الحالة",
+      "priority": "الأولوية",
+      "patient": "المريض",
+      "mrn": "رقم الملف الطبي",
+      "ageGender": "العمر / الجنس",
+      "ageYears_zero": "{{count}} سنة",
+      "ageYears_one": "سنة واحدة",
+      "ageYears_two": "سنتان",
+      "ageYears_few": "{{count}} سنوات",
+      "ageYears_many": "{{count}} سنة",
+      "ageYears_other": "{{count}} سنة",
+      "careType": "منوَّم / رعاية نهارية",
+      "inpatient": "منوَّم",
+      "dayCare": "رعاية نهارية",
+      "admissionNumber": "رقم التنويم",
+      "wardRoomBed": "الجناح / الغرفة / السرير",
+      "procedure": "الإجراء",
+      "theatre": "غرفة العمليات",
+      "scheduled": "الموعد المجدول",
+      "surgeon": "الجرّاح",
+      "assistantSurgeon": "مساعد الجرّاح",
+      "anesthetist": "طبيب التخدير",
+      "scrubNurse": "ممرض التعقيم",
+      "circulatingNurse": "ممرض الدوران"
+    },
+    "preop": {
+      "indicationPlaceholder": "أدخل دواعي الجراحة...",
+      "clinicalFindingsPlaceholder": "أدخل النتائج السريرية...",
+      "investigationFindingsPlaceholder": "أدخل نتائج الفحوصات...",
+      "previousTreatmentPlaceholder": "أدخل العلاج السابق...",
+      "previousSurgeryPlaceholder": "أدخل الجراحة السابقة إن وجدت...",
+      "title": "التشخيص قبل العملية",
+      "icdDiagnosis": "تشخيص ICD (ربط ترميزي اختياري)",
+      "icdSearchPlaceholder": "ابحث في تشخيصات ICD...",
+      "noneSelected": "-- لم يتم الاختيار --",
+      "freeText": "التشخيص قبل العملية (نص حر)",
+      "freeTextPlaceholder": "مثال: التهاب الزائدة الدودية الحاد",
+      "indication": "دواعي الجراحة",
+      "clinicalFindings": "الموجودات السريرية ذات الصلة",
+      "investigationFindings": "نتائج الفحوصات ذات الصلة",
+      "previousTreatment": "العلاج السابق",
+      "previousSurgery": "الجراحة السابقة (إن وُجدت)",
+      "save": "حفظ التشخيص قبل العملية",
+      "saved": "تم حفظ التشخيص قبل العملية."
+    },
+    "consent": {
+      "title": "الموافقات",
+      "types": {
+        "procedure": "موافقة على الإجراء",
+        "anesthesia": "موافقة على التخدير",
+        "bloodtransfusion": "موافقة على نقل الدم",
+        "highrisk": "موافقة على الإجراء عالي الخطورة"
+      },
+      "statuses": {
+        "pending": "قيد الانتظار",
+        "obtained": "تم الحصول عليها",
+        "refused": "مرفوضة"
+      },
+      "status": "الحالة",
+      "patientOrAttendant": "اسم المريض / المرافق",
+      "witnessedBy": "الشاهد",
+      "refusalReason": "سبب الرفض",
+      "refusalReasonRequired": "لازم تكتب سبب الرفض.",
+      "obtainedBy": "تم الحصول عليها بواسطة {{name}}",
+      "saved": "تم حفظ {{type}}."
+    },
+    "checklist": {
+      "description": "تأكد من إكمال جميع فحوصات السلامة قبل الجراحة وأثناءها وبعدها.",
+      "descriptions": {
+        "signIn": "تأكيد هوية المريض والتفاصيل الأساسية",
+        "timeOut": "التوقف قبل الإجراء لتأكيد التفاصيل المهمة",
+        "signOut": "تأكيد اكتمال الإجراء وخطة ما بعد الجراحة"
+      },
+      "title": "قائمة السلامة الجراحية (WHO)",
+      "na": "لا ينطبق",
+      "completed": "اكتملت <bdi>{{date}}</bdi>",
+      "completedBy": "اكتملت <bdi>{{date}}</bdi> بواسطة {{name}}",
+      "markComplete": "تأكيد اكتمال مرحلة: {{phase}}",
+      "saved": "تم حفظ القائمة.",
+      "allergyDetails": "تفاصيل الحساسية",
+      "equipmentDetails": "تفاصيل مشكلة المعدات",
+      "phases": {
+        "signIn": "الدخول",
+        "timeOut": "التوقف للتحقق",
+        "signOut": "الخروج"
+      },
+      "items": {
+        "identity": "تم التأكد من هوية المريض وموقع العملية والإجراء والموافقة",
+        "siteMarked": "تم تعليم موقع الجراحة",
+        "anesthesiaCheck": "اكتمل فحص سلامة التخدير",
+        "pulseOximeter": "جهاز قياس تشبع الأكسجين موصول بالمريض ويعمل",
+        "knownAllergy": "حساسية معروفة",
+        "difficultAirway": "صعوبة في مجرى الهواء أو خطر الاستنشاق",
+        "bloodLoss": "خطر فقدان دم يزيد على 500 مل",
+        "teamIntroduced": "تعريف جميع أعضاء الفريق بالاسم والدور",
+        "verbalConfirm": "تأكيد شفهي من الجرّاح والتخدير والتمريض لهوية المريض وموقع العملية والإجراء",
+        "criticalEvents": "مراجعة الأحداث الحرجة المتوقعة",
+        "antibiotic": "إعطاء المضاد الحيوي الوقائي خلال آخر 60 دقيقة",
+        "imaging": "عرض صور الأشعة الأساسية",
+        "procedureNameRecorded": "تسجيل اسم الإجراء",
+        "countsCorrect": "صحة عدّ الأدوات والشاش والإبر",
+        "specimenLabeled": "تم وضع بطاقة على العينة (شاملة اسم المريض)",
+        "equipmentProblems": "وجود مشاكل في المعدات تحتاج معالجة",
+        "recoveryConcerns": "مناقشة أبرز النقاط المهمة للإفاقة والمتابعة"
+      }
+    },
+    "timing": {
+      "title": "توقيت الإجراء",
+      "fields": {
+        "patientEnteredOTTime": "دخول المريض غرفة العمليات",
+        "anesthesiaStartTime": "بداية التخدير",
+        "actualStartTime": "بداية الإجراء",
+        "actualEndTime": "نهاية الإجراء",
+        "anesthesiaEndTime": "نهاية التخدير",
+        "patientTransferredToRecoveryTime": "نقل المريض إلى الإفاقة",
+        "otExitTime": "خروج المريض من غرفة العمليات"
+      },
+      "notes": {
+        "actualStartTime": "يُسجَّل تلقائياً عند بدء الحالة",
+        "actualEndTime": "يُسجَّل تلقائياً عند إكمال الحالة"
+      },
+      "save": "حفظ التوقيت",
+      "saved": "تم حفظ التوقيت."
+    }
+  },
+  "otVitals": {
+    "title": "ملاحظات ممرضة أثناء العملية",
+    "recordedOn": "وقت التسجيل",
+    "now": "الآن",
+    "record": "تسجيل",
+    "recorded": "تم تسجيل العلامات الحيوية.",
+    "empty": "ما فيه علامات حيوية مسجلة للحين",
+    "fields": {
+      "heartRate": "معدل النبض",
+      "systolicBP": "ضغط الدم الانقباضي",
+      "diastolicBP": "ضغط الدم الانبساطي",
+      "spO2": "تشبع الأكسجين (SpO₂)",
+      "etCO2": "ثاني أكسيد الكربون الزفيري (EtCO₂)",
+      "temperatureCelsius": "درجة الحرارة (°C)",
+      "respiratoryRate": "معدل التنفس"
+    },
+    "table": {
+      "time": "الوقت",
+      "hr": "HR",
+      "bp": "BP",
+      "spo2": "SpO₂",
+      "etco2": "EtCO₂",
+      "temp": "الحرارة",
+      "rr": "RR",
+      "recordedBy": "سُجّل بواسطة"
+    }
+  },
+  "otComplications": {
+    "title": "المضاعفات",
+    "type": "نوع المضاعفة",
+    "typePlaceholder": "مثال: نزيف، تفاعل تخديري",
+    "grade": "درجة كلافيان-ديندو",
+    "gradeLabel": "كلافيان-ديندو",
+    "notGraded": "غير مصنّفة",
+    "notGradedOption": "-- غير مصنّفة --",
+    "description": "الوصف",
+    "actionTaken": "الإجراء المتخذ",
+    "outcome": "النتيجة",
+    "detectedAt": "وقت الاكتشاف",
+    "detected": "الاكتشاف",
+    "reportedBy": "أبلغ عنها",
+    "log": "تسجيل مضاعفة",
+    "logged": "تم تسجيل المضاعفة.",
+    "empty": "ما فيه مضاعفات مسجلة.",
+    "typeRequired": "نوع المضاعفة مطلوب.",
+    "descriptionRequired": "الوصف مطلوب."
+  },
+  "otImplants": {
+    "title": "الغرسات والمستهلكات",
+    "searchItemPlaceholder": "ابحث عن صنف...",
+    "implants": {
+      "title": "الغرسات",
+      "searchItemMaster": "البحث في بيانات الأصناف (اختياري)",
+      "noneSelected": "-- لم يتم الاختيار --",
+      "deviceName": "اسم الجهاز",
+      "deviceNamePlaceholder": "مثال: ساق مفصل الورك من التيتانيوم",
+      "manufacturer": "الشركة المصنّعة",
+      "lotNumber": "رقم التشغيلة",
+      "serialNumber": "الرقم التسلسلي",
+      "udi": "UDI",
+      "implantSite": "موضع الغرسة",
+      "quantity": "الكمية",
+      "implantedOn": "تاريخ الزرع",
+      "add": "إضافة غرسة",
+      "empty": "ما فيه غرسات مسجّلة",
+      "deviceNameRequired": "اسم الجهاز مطلوب.",
+      "recorded": "تم تسجيل الغرسة.",
+      "cols": {
+        "device": "الجهاز",
+        "manufacturer": "الشركة المصنّعة",
+        "lot": "رقم التشغيلة",
+        "serial": "الرقم التسلسلي",
+        "udi": "UDI",
+        "site": "الموضع",
+        "qty": "الكمية",
+        "implantedOn": "تاريخ الزرع"
+      }
+    },
+    "consumables": {
+      "title": "المستهلكات",
+      "itemMaster": "الصنف (بيانات الأصناف)",
+      "selectItem": "-- اختر الصنف --",
+      "quantityUsed": "الكمية المستخدمة",
+      "add": "إضافة مستهلك",
+      "empty": "ما فيه مستهلكات مسجّلة",
+      "itemRequired": "اختر صنفاً من بيانات الأصناف.",
+      "quantityInvalid": "الكمية المستخدمة لازم تكون أكبر من 0.",
+      "recorded": "تم تسجيل المستهلك.",
+      "cols": {
+        "item": "الصنف",
+        "code": "الرمز",
+        "qtyUsed": "الكمية المستخدمة"
+      }
+    }
+  },
+  "otBlood": {
+    "productTypes": {
+      "prbc": "كريات الدم الحمراء المركزة (PRBC)",
+      "ffp": "البلازما الطازجة المجمدة (FFP)",
+      "platelets": "الصفائح الدموية",
+      "cryoprecipitate": "الراسب البارد",
+      "wholeblood": "الدم الكامل"
+    },
+    "transfusion": {
+      "title": "سجل نقل منتجات الدم",
+      "productType": "نوع المنتج",
+      "unitNumber": "رقم الوحدة",
+      "volume": "الحجم",
+      "startTime": "وقت البداية",
+      "invalidDateTime": "أدخل تاريخًا ووقتًا صالحين.",
+      "endBeforeStart": "لا يمكن أن يسبق تاريخ ووقت الانتهاء تاريخ ووقت البدء.",
+      "endTime": "وقت النهاية",
+      "reactionObservedLabel": "ملاحظة تفاعل",
+      "reactionObserved": "تمت ملاحظة تفاعل",
+      "reactionDetails": "تفاصيل التفاعل",
+      "reactionDetailsRequired": "تفاصيل التفاعل مطلوبة عند ملاحظة تفاعل.",
+      "log": "تسجيل نقل الدم",
+      "logged": "تم تسجيل نقل الدم.",
+      "empty": "ما فيه عمليات نقل دم مسجّلة",
+      "cols": {
+        "product": "المنتج",
+        "unit": "رقم الوحدة",
+        "volume": "الحجم",
+        "start": "البداية",
+        "end": "النهاية",
+        "reaction": "هل حدث تفاعل؟",
+        "administeredBy": "تم الإعطاء بواسطة"
+      }
+    },
+    "fluid": {
+      "title": "توازن السوائل",
+      "fields": {
+        "crystalloidVolumeMl": "السوائل البلورية",
+        "colloidVolumeMl": "السوائل الغروية",
+        "urineOutputMl": "كمية البول",
+        "otherLossesMl": "فواقد أخرى"
+      },
+      "save": "حفظ توازن السوائل",
+      "saved": "تم حفظ توازن السوائل."
+    }
+  },
+  "otPacu": {
+    "title": "وحدة الإفاقة (PACU)",
+    "admissionTime": "وقت دخول وحدة الإفاقة",
+    "dischargeTime": "وقت الخروج من وحدة الإفاقة",
+    "now": "الحين",
+    "aldrete": {
+      "title": "مقياس ألدريت المعدّل",
+      "activity": "النشاط",
+      "respiration": "التنفس",
+      "circulation": "الدورة الدموية",
+      "consciousness": "الوعي",
+      "o2Saturation": "تشبع الأكسجين",
+      "total": "الإجمالي:",
+      "notCalculated": "لم يُحسب بعد",
+      "readyForDischarge": "جاهز للخروج"
+    },
+    "painScore": "درجة الألم",
+    "dischargeDestination": "وجهة الخروج",
+    "destinations": {
+      "ward": "الجناح",
+      "icu": "العناية المركزة (ICU)",
+      "home": "المنزل",
+      "hdu": "العناية المتوسطة (HDU)"
+    },
+    "complicationsLabel": "المضاعفات في وحدة الإفاقة",
+    "complicationsOccurred": "حدثت مضاعفات",
+    "complicationDetails": "تفاصيل المضاعفات",
+    "save": "حفظ سجل الإفاقة",
+    "saved": "تم حفظ سجل الإفاقة."
+  },
+  "otConstants": {
+    "priority": {
+      "elective": "اختياري",
+      "urgent": "عاجل",
+      "emergency": "طارئ"
+    },
+    "status": {
+      "scheduled": "مجدولة",
+      "inprogress": "قيد التنفيذ",
+      "in_progress": "قيد التنفيذ",
+      "in_theatre": "في غرفة العمليات",
+      "in_recovery": "في الإفاقة",
+      "completed": "مكتملة",
+      "cancelled": "ملغاة"
+    },
+    "columns": {
+      "caseNumber": "رقم الحالة",
+      "patient": "المريض",
+      "mrn": "رقم الملف الطبي",
+      "procedure": "الإجراء",
+      "theatre": "غرفة العمليات",
+      "surgeon": "الجرّاح",
+      "scheduled": "الموعد",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "actions": {
+      "view": "عرض",
+      "start": "بدء",
+      "cancel": "إلغاء",
+      "complete": "إنهاء"
+    },
+    "form": {
+      "patient": "المريض",
+      "procedure": "العملية الجراحية",
+      "theatre": "غرفة العمليات",
+      "priority": "الأولوية",
+      "scheduledDate": "تاريخ ووقت الموعد",
+      "duration": "المدة المقدّرة (بالدقائق)",
+      "surgeon": "الجرّاح",
+      "assistantSurgeon": "مساعد الجرّاح",
+      "anesthesiologist": "طبيب التخدير",
+      "scrubNurse": "ممرض التعقيم",
+      "circulatingNurse": "ممرض الدوران",
+      "notes": "ملاحظات"
+    }
+  },
+  "otList": {
+    "title": "الحالات الجراحية",
+    "tableName": "الحالات الجراحية",
+    "bookCase": "حجز حالة",
+    "exit": "خروج",
+    "cancelDialog": {
+      "title": "إلغاء الحالة الجراحية",
+      "reasonPlaceholder": "يرجى إدخال سبب الإلغاء...",
+      "confirm": "تأكيد الإلغاء",
+      "requestBadge": "طلب إلغاء",
+      "reasonLabel": "سبب الإلغاء",
+      "characterCount": "{{count}} / {{max}} حرف",
+      "notice": "سيؤدي هذا الإجراء إلى إلغاء الحالة الجراحية المجدولة.",
+      "keepCase": "الإبقاء على الحالة",
+      "cancelCase": "إلغاء الحالة الجراحية"
+    },
+    "toast": {
+      "started": "تم بدء الحالة.",
+      "completed": "تم إنهاء الحالة.",
+      "cancelled": "تم إلغاء الحالة."
+    }
+  },
+  "otCreate": {
+    "title": "حجز حالة جراحية",
+    "subtitle": "جدولة حالة جراحية",
+    "bookCase": "حجز الحالة",
+    "toast": {
+      "booked": "تم حجز الحالة الجراحية بنجاح"
+    }
+  },
+  "otAnesthesia": {
+    "placeholders": {
+      "asaPhysicalStatus": "اختر تصنيف الحالة البدنية ASA",
+      "anesthesiaTypeActual": "اختر نوع التخدير الفعلي",
+      "airwayManagement": "اختر طريقة إدارة مجرى الهواء",
+      "mallampatiScore": "اختر درجة مالامباتي",
+      "patientPosition": "اختر وضعية المريض",
+      "inductionTechnique": "اختر تقنية بدء التخدير",
+      "ventilationMode": "اختر نمط التهوية",
+      "airwayDeviceSize": "مثال: أنبوب رغامي 7.0 مم",
+      "inductionTime": "اختر تاريخ ووقت بدء التخدير",
+      "emergenceTime": "اختر تاريخ ووقت الإفاقة",
+      "temperatureManagementMethod": "أدخل طريقة تنظيم درجة الحرارة",
+      "complicationsNoted": "اختر نعم أو لا",
+      "agentsAdministered": "أدخل الأدوية المعطاة والجرعات وطرق الإعطاء...",
+      "complicationsDetails": "صف المضاعفات والإجراءات المتخذة...",
+      "anesthesiologistNotes": "أدخل ملاحظات التخدير والملاحظات الإضافية..."
+    },
+    "title": "سجل التخدير",
+    "selectPlaceholder": "-- اختر --",
+    "saved": "تم حفظ سجل التخدير.",
+    "save": "حفظ سجل التخدير",
+    "complicationsNotedCheckbox": "تم رصد مضاعفات أثناء التخدير",
+    "fields": {
+      "asaPhysicalStatus": "الحالة البدنية حسب ASA",
+      "anesthesiaTypeActual": "نوع التخدير (الفعلي)",
+      "airwayManagement": "إدارة مجرى الهواء",
+      "airwayDeviceSize": "حجم أداة مجرى الهواء",
+      "mallampatiScore": "تصنيف مالامباتي",
+      "patientPosition": "وضعية المريض",
+      "inductionTechnique": "أسلوب بدء التخدير (Induction)",
+      "ventilationMode": "نمط التهوية",
+      "inductionTime": "وقت بدء التخدير",
+      "emergenceTime": "وقت الإفاقة",
+      "temperatureManagementMethod": "طريقة التحكم بالحرارة",
+      "complicationsNoted": "رصد مضاعفات",
+      "agentsAdministered": "المواد المُعطاة",
+      "complicationsDetails": "تفاصيل المضاعفات",
+      "anesthesiologistNotes": "ملاحظات طبيب التخدير"
+    },
+    "options": {
+      "anesthesiaType": {
+        "general": "عام",
+        "regional": "ناحي",
+        "spinal": "نخاعي",
+        "epidural": "فوق الجافية",
+        "local": "موضعي",
+        "mac": "رعاية تخديرية مراقَبة (MAC)",
+        "combined": "مشترك"
+      },
+      "airway": {
+        "mask": "قناع",
+        "lma": "قناع حنجري (LMA)",
+        "ett": "أنبوب رغامي (ETT)",
+        "nasal": "أنفي",
+        "tracheostomy": "فغر القصبة الهوائية",
+        "none": "لا شيء"
+      },
+      "position": {
+        "supine": "استلقاء على الظهر",
+        "prone": "استلقاء على البطن",
+        "lateral": "جانبي",
+        "lithotomy": "وضعية الحجر (Lithotomy)",
+        "trendelenburg": "وضعية ترندلنبرغ",
+        "sitting": "جلوس",
+        "other": "أخرى"
+      },
+      "induction": {
+        "iv": "وريدي",
+        "inhalational": "استنشاقي",
+        "combined": "مشترك"
+      },
+      "ventilation": {
+        "spontaneous": "تلقائي",
+        "assisted": "مساعَد",
+        "controlled": "متحكَّم به"
+      }
+    }
+  },
+  "otOpNote": {
+    "title": "تقرير العملية",
+    "selectPlaceholder": "-- اختر --",
+    "saved": "تم حفظ تقرير العملية.",
+    "save": "حفظ تقرير العملية",
+    "drainsPlacedCheckbox": "تم وضع مصارف",
+    "specimensSentCheckbox": "تم إرسال عينات",
+    "fields": {
+      "postOperativeDiagnosis": "التشخيص بعد العملية",
+      "woundClassification": "تصنيف الجرح",
+      "operativeFindings": "الموجودات أثناء العملية",
+      "proceduretitle": "عنوان الإجراء",
+      "procedurePerformedNarrative": "الإجراء المنفّذ (وصف سردي)",
+      "closureTechnique": "أسلوب الإغلاق",
+      "estimatedBloodLossMl": "كمية الدم المفقودة المقدّرة (mL)",
+      "drainsPlaced": "وضع المصارف",
+      "drainsDetails": "تفاصيل المصارف",
+      "specimensSent": "إرسال العينات",
+      "specimensDetails": "تفاصيل العينات"
+    },
+    "options": {
+      "woundClassification": {
+        "clean": "نظيف",
+        "clean_contaminated": "نظيف-ملوّث",
+        "contaminated": "ملوّث",
+        "dirty_infected": "متسخ-ملتهب"
+      }
+    }
+  },
+  "otAdmit": {
+    "title": "طلب تنويم بعد العملية",
+    "pendingNotice": "يوجد طلب تنويم لهذه الحالة قيد المراجعة — ما تحتاج ترسل طلب ثاني.",
+    "selectType": "اختر النوع...",
+    "noPreference": "بدون تفضيل...",
+    "submitting": "جارٍ الإرسال...",
+    "requestAdmission": "طلب تنويم",
+    "fields": {
+      "admissionType": "نوع التنويم",
+      "priority": "الأولوية",
+      "preferredWard": "الجناح المفضّل (اختياري)",
+      "admittingDiagnosis": "تشخيص التنويم",
+      "clinicalReason": "السبب السريري / ملاحظات (اختياري)"
+    },
+    "placeholders": {
+      "admittingDiagnosis": "سبب حاجة المريض للتنويم بعد العملية",
+      "clinicalReason": "مضاعفات بعد العملية، إفاقة ممتدة، إلخ."
+    },
+    "columns": {
+      "diagnosis": "التشخيص",
+      "type": "النوع",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "reviewedBy": "تمت المراجعة بواسطة"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "approved": "تمت الموافقة",
+      "declined": "مرفوض",
+      "cancelled": "ملغي"
+    },
+    "toast": {
+      "requested": "تم طلب التنويم — بانتظار موافقة إدارة الأسرّة",
+      "cancelled": "تم إلغاء طلب التنويم"
+    },
+    "errors": {
+      "noSurgeon": "ما قدرنا نحدد الجرّاح المنفّذ لهذه الحالة",
+      "selectType": "الرجاء اختيار نوع التنويم",
+      "enterDiagnosis": "الرجاء إدخال تشخيص التنويم",
+      "requestFailed": "ما قدرنا نرسل طلب التنويم",
+      "cancelFailed": "ما قدرنا نلغي طلب التنويم"
+    }
+  },
+  "procedureMaster": {
+    "list": {
+      "title": "بيانات الإجراءات الجراحية الرئيسية",
+      "add": "إضافة إجراء",
+      "exit": "خروج",
+      "tableName": "الإجراءات"
+    },
+    "columns": {
+      "serviceCode": "رمز الخدمة",
+      "serviceName": "اسم الخدمة",
+      "speciality": "التخصص",
+      "estDuration": "المدة المقدّرة",
+      "anesthesia": "التخدير",
+      "grade": "الدرجة",
+      "implant": "الغرسة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "minutesShort": "دقيقة",
+    "implant": {
+      "required": "مطلوبة",
+      "notRequired": "غير مطلوبة"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "anesthesiaType": {
+      "general": "عام",
+      "regional": "ناحي",
+      "local": "موضعي",
+      "sedation": "تهدئة"
+    },
+    "grade": {
+      "minor": "صغرى",
+      "intermediate": "متوسطة",
+      "major": "كبرى",
+      "complex": "معقّدة"
+    },
+    "form": {
+      "service": "الخدمة (قائمة الأسعار)",
+      "anesthesiaType": "نوع التخدير",
+      "grade": "الدرجة / التعقيد",
+      "requiresImplant": "تتطلب غرسة",
+      "otNotes": "ملاحظات غرفة العمليات",
+      "otNotesPlaceholder": "أي شيء خاص بغرف العمليات — متطلبات الغرفة، احتياطات خاصة، إلخ.",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إضافة بيانات إجراء جراحي",
+      "updateTitle": "تعديل بيانات الإجراء الجراحي",
+      "description": "اختر خدمة موجودة في قائمة الأسعار وأضف بياناتها الخاصة بغرف العمليات",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء الإجراء بنجاح",
+      "updated": "تم تحديث الإجراء بنجاح"
+    }
+  },
+  "theatreMaster": {
+    "list": {
+      "title": "بيانات غرف العمليات الرئيسية",
+      "add": "إضافة غرفة عمليات",
+      "exit": "خروج",
+      "tableName": "غرف العمليات"
+    },
+    "columns": {
+      "theatreCode": "رمز الغرفة",
+      "theatreName": "اسم الغرفة",
+      "type": "النوع",
+      "buildingFloor": "المبنى / الطابق",
+      "status": "الحالة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "theatreType": {
+      "major": "عمليات كبرى",
+      "minor": "عمليات صغرى",
+      "day_care": "اليوم الواحد",
+      "emergency": "طوارئ"
+    },
+    "theatreStatus": {
+      "available": "متاحة",
+      "in_use": "قيد الاستخدام",
+      "under_maintenance": "قيد الصيانة",
+      "closed": "مغلقة"
+    },
+    "form": {
+      "theatreCode": "رمز الغرفة",
+      "theatreName": "اسم الغرفة",
+      "theatreType": "نوع الغرفة",
+      "status": "الحالة",
+      "floor": "الطابق",
+      "building": "المبنى",
+      "description": "الوصف",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء غرفة عمليات",
+      "updateTitle": "تعديل غرفة العمليات",
+      "description": "إعداد بيانات غرفة العمليات",
+      "saveButton": "حفظ الغرفة",
+      "updateButton": "تحديث الغرفة"
+    },
+    "messages": {
+      "created": "تم إنشاء غرفة العمليات بنجاح",
+      "updated": "تم تحديث غرفة العمليات بنجاح"
+    }
+  },
+  "otFormPlaceholders": {
+    "consentStatus": "اختر حالة الموافقة",
+    "patientOrAttendantName": "أدخل اسم المريض أو المرافق",
+    "witnessedBy": "أدخل اسم الشاهد",
+    "refusalReason": "اذكر سبب رفض الموافقة...",
+    "complicationType": "أدخل نوع المضاعفة",
+    "clavienDindoGrade": "اختر درجة كلافين ديندو (اختياري)",
+    "description": "صف المضاعفة...",
+    "actionTaken": "صف العلاج أو الإجراء المتخذ...",
+    "outcome": "أدخل نتيجة المضاعفة",
+    "detectedAt": "اختر تاريخ ووقت اكتشاف المضاعفة",
+    "pacuAdmissionTime": "اختر تاريخ ووقت الدخول إلى الإفاقة",
+    "pacuDischargeTime": "اختر تاريخ ووقت الخروج من الإفاقة",
+    "aldreteScore": "اختر الدرجة (0 أو 1 أو 2)",
+    "painScore": "أدخل درجة الألم (0–10)",
+    "complicationsInPACU": "اختر نعم أو لا",
+    "complicationsDetails": "صف المضاعفات في الإفاقة...",
+    "dischargeDestination": "اختر وجهة الخروج",
+    "admissionType": "اختر نوع التنويم",
+    "priority": "اختر الأولوية",
+    "preferredWardId": "اختر الجناح المفضل (اختياري)",
+    "admittingDiagnosis": "أدخل التشخيص الذي يستدعي التنويم",
+    "clinicalReason": "صف السبب السريري للتنويم...",
+    "postOperativeDiagnosis": "???? ??????? ??? ???????...",
+    "woundClassification": "???? ????? ?????",
+    "operativeFindings": "?? ??????? ????????...",
+    "proceduretitle": "أدخل عنوان الإجراء...",
+    "procedurePerformedNarrative": "?? ??????? ??????? ???????? ????????...",
+    "closureTechnique": "???? ????? ????? ?????...",
+    "estimatedBloodLossMl": "???? ????? ???? ?????? ?????",
+    "drainsPlaced": "???? ??? ?? ??",
+    "drainsDetails": "???? ??? ?????? ????? ??????...",
+    "specimensSent": "???? ??? ?? ??",
+    "specimensDetails": "???? ??? ?????? ?????? ??????? ?????...",
+    "heartRate": "???? ???? ????? ?????",
+    "systolicBP": "???? ??? ???? ?????????",
+    "diastolicBP": "???? ??? ???? ?????????",
+    "spO2": "???? ???? ???????? (%)",
+    "etCO2": "???? ???? ????? ??????? ?????? ??????",
+    "temperatureCelsius": "???? ???? ??????? (?C)",
+    "respiratoryRate": "???? ???? ??????",
+    "deviceName": "???? ??? ??????...",
+    "manufacturer": "???? ?????? ???????...",
+    "lotNumber": "???? ??? ????????...",
+    "serialNumber": "???? ????? ????????...",
+    "udi": "???? ???? ?????? ??????...",
+    "implantSite": "???? ???? ?????...",
+    "quantity": "???? ??? ???????",
+    "implantedOn": "???? ????? ???? ?????",
+    "quantityUsed": "???? ?????? ?????????",
+    "notes": "???? ??????? ??????...",
+    "productType": "???? ??? ???? ????",
+    "unitNumber": "???? ??? ???? ????...",
+    "volumeMl": "???? ????? ?????",
+    "startTime": "???? ????? ???? ?????",
+    "endTime": "???? ????? ???? ????????",
+    "reactionObserved": "???? ??? ?? ??",
+    "reactionDetails": "?? ??????? ?????????? ???????...",
+    "fluidVolume": "???? ????? ?????"
+  }
+}

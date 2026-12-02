@@ -1,0 +1,645 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "allergenType": {
+    "list": {
+      "title": "Allergen Type Master List",
+      "add": "Add Allergen Type",
+      "exit": "Exit",
+      "tableName": "Allergen Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Allergen Type Creation",
+      "updateTitle": "Update Allergen Type",
+      "description": "Set up allergen type information",
+      "saveButton": "Save Allergen Type",
+      "updateButton": "Update Allergen Type"
+    },
+    "messages": {
+      "created": "Allergen Type created successfully",
+      "updated": "Allergen Type updated successfully"
+    }
+  },
+  "allergenServerity": {
+    "list": {
+      "title": "Allergen Severity Master List",
+      "add": "Add Allergen Severity",
+      "exit": "Exit",
+      "tableName": "Allergen Severity"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "severityLevel": "Severity Level",
+      "colorCode": "Color Code",
+      "requiresAlert": "Requires Alert",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "severityLevel": "Severity Level",
+      "colorCode": "Color Code",
+      "requiresAlert": "Requires Alert",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Allergen Severity Creation",
+      "updateTitle": "Update Allergen Severity",
+      "description": "Set up allergen severity information",
+      "saveButton": "Save Allergen Severity",
+      "updateButton": "Update Allergen Severity"
+    },
+    "messages": {
+      "created": "Allergen Severity created successfully",
+      "updated": "Allergen Severity updated successfully"
+    }
+  },
+  "diagnosisCreation": {
+    "list": {
+      "title": "Diagnosis List",
+      "add": "Add Diagnosis",
+      "exit": "Exit",
+      "tableName": "Diagnosis"
+    },
+    "columns": {
+      "icdCode": "ICD Code",
+      "name": "Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "icdCode": "ICD Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Diagnosis Creation",
+      "updateTitle": "Update Diagnosis",
+      "description": "Set up diagnosis information",
+      "saveButton": "Save Diagnosis",
+      "updateButton": "Update Diagnosis"
+    },
+    "messages": {
+      "created": "Diagnosis created successfully",
+      "updated": "Diagnosis updated successfully"
+    }
+  },
+  "diagnosisMapperCreation": {
+    "list": {
+      "title": "Diagnosis Mapper List",
+      "add": "Create Diagnosis",
+      "tableName": "Diagnosis"
+    },
+    "columns": {
+      "visitName": "Visitor Name",
+      "diagnosisName": "Diagnosis Name",
+      "diagnosisType": "Diagnosis Type",
+      "isPrimary": "Is Primary",
+      "action": "Action"
+    },
+    "form": {
+      "visit": "Visit",
+      "diagnosis": "Diagnosis",
+      "diagnosisType": "Diagnosis Type",
+      "isPrimary": "Is Primary",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Diagnosis Mapper Creation",
+      "updateTitle": "Update Mapper Diagnosis",
+      "description": "Set up diagnosis mapper information",
+      "saveButton": "Save Diagnosis",
+      "updateButton": "Update Diagnosis",
+      "saving": "Saving...",
+      "updating": "Updating..."
+    },
+    "messages": {
+      "created": "Diagnosis created successfully",
+      "updated": "Diagnosis updated successfully"
+    }
+  },
+  "dosageMasterCreation": {
+    "list": {
+      "title": "Dosage Master",
+      "add": "Add Dosage Master",
+      "exit": "Exit",
+      "tableName": "Dosage Master"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "routeCode": "Route Code",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "routeCode": "Route Code",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Dosage Creation",
+      "updateTitle": "Update Dosage",
+      "description": "Set up dosage information",
+      "saveButton": "Save Dosage",
+      "updateButton": "Update Dosage"
+    },
+    "messages": {
+      "created": "Dosage created successfully",
+      "updated": "Dosage updated successfully"
+    }
+  },
+  "assessmentCreation": {
+    "list": {
+      "title": "Assessment Master",
+      "add": "Add Assessment Creation",
+      "exit": "Exit",
+      "tableName": "Assessment"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "displayOrder": "Display Order",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Assessment Code",
+      "name": "Assessment Name",
+      "category": "Category",
+      "displayOrder": "Display Order",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "normalFindings": "Normal Findings",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Assessment Creation",
+      "updateTitle": "Update Assessment",
+      "description": "Set up assessment information",
+      "saveButton": "Save Assessment",
+      "updateButton": "Update Assessment"
+    },
+    "messages": {
+      "created": "Assessment created successfully",
+      "updated": "Assessment updated successfully"
+    }
+  },
+  "medicineCreation": {
+    "list": {
+      "title": "Medicine Creation",
+      "add": "Add Medicine",
+      "exit": "Exit",
+      "tableName": "Medicine"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "strength": "Strength",
+      "formulary": "Formulary",
+      "therapeuticClass": "Therapeutic Class",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "strength": "Strength",
+      "genericName": "Generic Name",
+      "therapeuticClass": "Therapeutic Class",
+      "formularyStatus": "Formulary Status",
+      "formularyStatusEdit": "Formulary Status (change via Formulary Management)",
+      "restrictedTo": "Restricted To (specialty/role)",
+      "recommendedDose": "Recommended Dose",
+      "maximumDose": "Maximum Dose",
+      "contraindications": "Contraindications",
+      "safetyWarnings": "Safety Warnings",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Medicine Creation",
+      "updateTitle": "Update Medicine",
+      "description": "Set up medicine information",
+      "saveButton": "Save Medicine",
+      "updateButton": "Update Medicine"
+    },
+    "messages": {
+      "created": "Medicine created successfully",
+      "updated": "Medicine updated successfully"
+    },
+    "formularyStatus": {
+      "formulary": "Formulary",
+      "restricted": "Restricted",
+      "nonformulary": "Non-Formulary"
+    }
+  },
+  "procedureCreation": {
+    "list": {
+      "title": "Procedure Creation",
+      "add": "Add Procedure",
+      "exit": "Exit",
+      "tableName": "Procedure"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "duration": "Duration",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "duration": "Duration",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Procedure Creation",
+      "updateTitle": "Update Procedure",
+      "description": "Set up procedure information",
+      "saveButton": "Save Procedure",
+      "updateButton": "Update Procedure"
+    },
+    "messages": {
+      "created": "Procedure created successfully",
+      "updated": "Procedure updated successfully"
+    }
+  },
+  "reactionType": {
+    "list": {
+      "title": "Reaction Type Master",
+      "add": "Add Reaction Type",
+      "exit": "Exit",
+      "tableName": "Reaction Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "isEmergency": "Is Emergency",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "isEmergency": "Is Emergency",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Reaction Type Creation",
+      "updateTitle": "Update Reaction Type",
+      "description": "Set up reaction type information",
+      "saveButton": "Save Reaction Type",
+      "updateButton": "Update Reaction Type"
+    },
+    "messages": {
+      "created": "Reaction Type created successfully",
+      "updated": "Reaction Type updated successfully"
+    }
+  },
+  "routeOfAdministration": {
+    "list": {
+      "title": "Route Of Administration Master",
+      "add": "Add Route Of Administration",
+      "exit": "Exit",
+      "tableName": "Route Of Administration"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "abbreviation": "Abbreviation",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "abbreviation": "Abbreviation",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Route Of Administration Creation",
+      "updateTitle": "Update Route Of Administration",
+      "description": "Set up route of administration information",
+      "saveButton": "Save Route Of Administration",
+      "updateButton": "Update Route Of Administration"
+    },
+    "messages": {
+      "created": "Route Of Administration created successfully",
+      "updated": "Route Of Administration updated successfully"
+    }
+  },
+  "durationMaster": {
+    "list": {
+      "title": "Duration Master",
+      "add": "Add Duration Master",
+      "exit": "Exit",
+      "tableName": "Duration Master"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "days": "Days",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "days": "Days",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Duration Creation",
+      "updateTitle": "Update Duration",
+      "description": "Set up duration information",
+      "saveButton": "Save Duration",
+      "updateButton": "Update Duration"
+    },
+    "messages": {
+      "created": "Duration created successfully",
+      "updated": "Duration updated successfully"
+    }
+  },
+  "complaintCreation": {
+    "list": {
+      "title": "Complaint Master",
+      "add": "Add Complaint Master",
+      "exit": "Exit",
+      "tableName": "Complaint"
+    },
+    "columns": {
+      "code": "Code",
+      "complaintText": "Complaint Text",
+      "category": "Category",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "complaint": "Complaint",
+      "category": "Category",
+      "snomedCode": "SNOMED Code",
+      "isEmergency": "Is Emergency",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Complaint Creation",
+      "updateTitle": "Update Complaint",
+      "description": "Set up complaint information",
+      "saveButton": "Save Complaint",
+      "updateButton": "Update Complaint"
+    },
+    "messages": {
+      "created": "Complaint created successfully",
+      "updated": "Complaint updated successfully"
+    }
+  },
+  "frequencyCreation": {
+    "list": {
+      "title": "Frequency Master",
+      "add": "Add Frequency Master",
+      "exit": "Exit",
+      "tableName": "Frequency"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "abbreviation": "Abbreviation",
+      "timesPerDay": "Times Per Day",
+      "hourInterval": "Hour Interval",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "abbreviation": "Abbreviation",
+      "timesPerDay": "Times Per Day",
+      "hourInterval": "Hour Interval",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Frequency Creation",
+      "updateTitle": "Update Frequency",
+      "description": "Set up frequency information",
+      "saveButton": "Save Frequency",
+      "updateButton": "Update Frequency"
+    },
+    "messages": {
+      "created": "Frequency created successfully",
+      "updated": "Frequency updated successfully"
+    }
+  },
+  "vitalTypeCreation": {
+    "list": {
+      "title": "Vital Types",
+      "add": "Add Vital Type",
+      "exit": "Exit",
+      "tableName": "Vital Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "unit": "Unit",
+      "range": "Range",
+      "isRequired": "Is Required",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "unit": "Unit",
+      "referenceRangeMin": "Reference Min Range",
+      "referenceRangeMax": "Reference Max Range",
+      "isRequired": "Is Required",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Vital Type Creation",
+      "updateTitle": "Update Vital Type",
+      "description": "Set up vital type information",
+      "saveButton": "Save Vital Type",
+      "updateButton": "Update Vital Type"
+    },
+    "messages": {
+      "created": "Vital Type created successfully",
+      "updated": "Vital Type updated successfully"
+    }
+  },
+  "formularyManagement": {
+    "title": "Drug Formulary Management",
+    "status": {
+      "formulary": "Formulary",
+      "restricted": "Restricted",
+      "nonformulary": "Non-Formulary"
+    },
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "pending": {
+      "title": "Pending Formulary Reviews",
+      "subtitle": "Status changes awaiting approval before they take effect",
+      "empty": "No pending reviews.",
+      "columns": {
+        "medicine": "Medicine",
+        "change": "Change",
+        "reason": "Reason",
+        "requestedBy": "Requested By",
+        "actions": "Actions"
+      }
+    },
+    "medicines": {
+      "title": "Medicine Formulary Status",
+      "subtitle": "Request a status change instead of editing directly — changes are gated behind review",
+      "columns": {
+        "medicine": "Medicine",
+        "therapeuticClass": "Therapeutic Class",
+        "status": "Status",
+        "restrictedTo": "Restricted To",
+        "action": "Action"
+      },
+      "requestChange": "Request Change"
+    },
+    "substitutions": {
+      "title": "Drug Substitution Rules",
+      "subtitle": "Curated alternatives suggested at prescribe time when a Non-Formulary drug is selected",
+      "originalPlaceholder": "Original medicine...",
+      "substitutePlaceholder": "Substitute medicine...",
+      "addRule": "Add Rule",
+      "empty": "No substitution rules configured.",
+      "columns": {
+        "original": "Original",
+        "substitute": "Substitute",
+        "type": "Type"
+      }
+    },
+    "requestDialog": {
+      "title": "Request Formulary Change — {{name}}",
+      "currentStatusLabel": "Current status:",
+      "reviewNotice": "This request needs review before it takes effect.",
+      "statusLabel": "Requested status",
+      "specialtyPlaceholder": "Restricted to specialty (if Restricted)",
+      "reasonPlaceholder": "Reason for this change",
+      "submit": "Submit for Review",
+      "reasonRequired": "Reason is required"
+    },
+    "reviewDialog": {
+      "approveTitle": "Approve Formulary Change",
+      "rejectTitle": "Reject Formulary Change",
+      "comments": "Comments (optional)"
+    },
+    "messages": {
+      "requested": "Formulary change requested — awaiting review",
+      "requestFailed": "Failed to request formulary change",
+      "approved": "Formulary change approved and applied",
+      "rejected": "Formulary change rejected",
+      "reviewFailed": "Failed to record review decision",
+      "selectBoth": "Select both the original and substitute medicine",
+      "sameMedicine": "A medicine cannot be a substitute for itself",
+      "ruleAdded": "Substitution rule added",
+      "ruleAddFailed": "Failed to add substitution rule",
+      "ruleRemoved": "Substitution rule removed",
+      "ruleRemoveFailed": "Failed to remove substitution rule"
+    }
+  }
+}

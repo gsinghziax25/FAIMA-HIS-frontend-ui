@@ -1,0 +1,645 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "allergenType": {
+    "list": {
+      "title": "بيانات أنواع مسببات الحساسية الرئيسية",
+      "add": "إضافة نوع مسبب حساسية",
+      "exit": "خروج",
+      "tableName": "أنواع مسببات الحساسية"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع مسبب حساسية",
+      "updateTitle": "تعديل نوع مسبب الحساسية",
+      "description": "إعداد بيانات نوع مسبب الحساسية",
+      "saveButton": "حفظ نوع مسبب الحساسية",
+      "updateButton": "تحديث نوع مسبب الحساسية"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع مسبب الحساسية بنجاح",
+      "updated": "تم تحديث نوع مسبب الحساسية بنجاح"
+    }
+  },
+  "allergenServerity": {
+    "list": {
+      "title": "بيانات شدة الحساسية الرئيسية",
+      "add": "إضافة شدة حساسية",
+      "exit": "خروج",
+      "tableName": "شدة الحساسية"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "severityLevel": "مستوى الشدة",
+      "colorCode": "رمز اللون",
+      "requiresAlert": "يتطلب تنبيهاً",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "severityLevel": "مستوى الشدة",
+      "colorCode": "رمز اللون",
+      "requiresAlert": "يتطلب تنبيهاً",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء شدة حساسية",
+      "updateTitle": "تعديل شدة الحساسية",
+      "description": "إعداد بيانات شدة الحساسية",
+      "saveButton": "حفظ شدة الحساسية",
+      "updateButton": "تحديث شدة الحساسية"
+    },
+    "messages": {
+      "created": "تم إنشاء شدة الحساسية بنجاح",
+      "updated": "تم تحديث شدة الحساسية بنجاح"
+    }
+  },
+  "diagnosisCreation": {
+    "list": {
+      "title": "قائمة التشخيصات",
+      "add": "إضافة تشخيص",
+      "exit": "خروج",
+      "tableName": "التشخيصات"
+    },
+    "columns": {
+      "icdCode": "رمز ICD",
+      "name": "الاسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "icdCode": "رمز ICD",
+      "name": "الاسم",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء تشخيص",
+      "updateTitle": "تعديل التشخيص",
+      "description": "إعداد بيانات التشخيص",
+      "saveButton": "حفظ التشخيص",
+      "updateButton": "تحديث التشخيص"
+    },
+    "messages": {
+      "created": "تم إنشاء التشخيص بنجاح",
+      "updated": "تم تحديث التشخيص بنجاح"
+    }
+  },
+  "diagnosisMapperCreation": {
+    "list": {
+      "title": "قائمة ربط التشخيصات",
+      "add": "إنشاء تشخيص",
+      "tableName": "التشخيصات"
+    },
+    "columns": {
+      "visitName": "اسم المراجع",
+      "diagnosisName": "اسم التشخيص",
+      "diagnosisType": "نوع التشخيص",
+      "isPrimary": "تشخيص رئيسي",
+      "action": "الإجراء"
+    },
+    "form": {
+      "visit": "الزيارة",
+      "diagnosis": "التشخيص",
+      "diagnosisType": "نوع التشخيص",
+      "isPrimary": "تشخيص رئيسي",
+      "isActive": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء ربط التشخيص",
+      "updateTitle": "تعديل ربط التشخيص",
+      "description": "إعداد بيانات ربط التشخيص",
+      "saveButton": "حفظ التشخيص",
+      "updateButton": "تحديث التشخيص",
+      "saving": "جارِ الحفظ...",
+      "updating": "جارِ التحديث..."
+    },
+    "messages": {
+      "created": "تم إنشاء التشخيص بنجاح",
+      "updated": "تم تحديث التشخيص بنجاح"
+    }
+  },
+  "dosageMasterCreation": {
+    "list": {
+      "title": "بيانات الجرعات الرئيسية",
+      "add": "إضافة جرعة",
+      "exit": "خروج",
+      "tableName": "الجرعات"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "routeCode": "رمز طريقة الإعطاء",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "routeCode": "رمز طريقة الإعطاء",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء جرعة",
+      "updateTitle": "تعديل الجرعة",
+      "description": "إعداد بيانات الجرعة",
+      "saveButton": "حفظ الجرعة",
+      "updateButton": "تحديث الجرعة"
+    },
+    "messages": {
+      "created": "تم إنشاء الجرعة بنجاح",
+      "updated": "تم تحديث الجرعة بنجاح"
+    }
+  },
+  "assessmentCreation": {
+    "list": {
+      "title": "بيانات التقييمات الرئيسية",
+      "add": "إضافة تقييم",
+      "exit": "خروج",
+      "tableName": "التقييمات"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "displayOrder": "ترتيب العرض",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "رمز التقييم",
+      "name": "اسم التقييم",
+      "category": "الفئة",
+      "displayOrder": "ترتيب العرض",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يتراوح طول الوصف بين 10 و500 حرف.",
+      "normalFindings": "الموجودات الطبيعية",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء تقييم",
+      "updateTitle": "تعديل التقييم",
+      "description": "إعداد بيانات التقييم",
+      "saveButton": "حفظ التقييم",
+      "updateButton": "تحديث التقييم"
+    },
+    "messages": {
+      "created": "تم إنشاء التقييم بنجاح",
+      "updated": "تم تحديث التقييم بنجاح"
+    }
+  },
+  "medicineCreation": {
+    "list": {
+      "title": "إنشاء الأدوية",
+      "add": "إضافة دواء",
+      "exit": "خروج",
+      "tableName": "الأدوية"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "strength": "التركيز",
+      "formulary": "القائمة المعتمدة",
+      "therapeuticClass": "الفئة العلاجية",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "strength": "التركيز",
+      "genericName": "الاسم العلمي",
+      "therapeuticClass": "الفئة العلاجية",
+      "formularyStatus": "حالة القائمة المعتمدة",
+      "formularyStatusEdit": "حالة القائمة المعتمدة (تُغيَّر عبر إدارة قائمة الأدوية المعتمدة)",
+      "restrictedTo": "مقيّد لـ (التخصص/الدور)",
+      "recommendedDose": "الجرعة الموصى بها",
+      "maximumDose": "الجرعة القصوى",
+      "contraindications": "موانع الاستعمال",
+      "safetyWarnings": "تحذيرات السلامة",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء دواء",
+      "updateTitle": "تعديل الدواء",
+      "description": "إعداد بيانات الدواء",
+      "saveButton": "حفظ الدواء",
+      "updateButton": "تحديث الدواء"
+    },
+    "messages": {
+      "created": "تم إنشاء الدواء بنجاح",
+      "updated": "تم تحديث الدواء بنجاح"
+    },
+    "formularyStatus": {
+      "formulary": "معتمد",
+      "restricted": "مقيّد",
+      "nonformulary": "غير معتمد"
+    }
+  },
+  "procedureCreation": {
+    "list": {
+      "title": "إنشاء الإجراءات",
+      "add": "إضافة إجراء",
+      "exit": "خروج",
+      "tableName": "الإجراءات"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "duration": "المدة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "duration": "المدة",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء إجراء",
+      "updateTitle": "تعديل الإجراء",
+      "description": "إعداد بيانات الإجراء",
+      "saveButton": "حفظ الإجراء",
+      "updateButton": "تحديث الإجراء"
+    },
+    "messages": {
+      "created": "تم إنشاء الإجراء بنجاح",
+      "updated": "تم تحديث الإجراء بنجاح"
+    }
+  },
+  "reactionType": {
+    "list": {
+      "title": "بيانات أنواع التفاعل الرئيسية",
+      "add": "إضافة نوع تفاعل",
+      "exit": "خروج",
+      "tableName": "أنواع التفاعل"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "isEmergency": "حالة طارئة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "isEmergency": "حالة طارئة",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع تفاعل",
+      "updateTitle": "تعديل نوع التفاعل",
+      "description": "إعداد بيانات نوع التفاعل",
+      "saveButton": "حفظ نوع التفاعل",
+      "updateButton": "تحديث نوع التفاعل"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع التفاعل بنجاح",
+      "updated": "تم تحديث نوع التفاعل بنجاح"
+    }
+  },
+  "routeOfAdministration": {
+    "list": {
+      "title": "بيانات طرق الإعطاء الرئيسية",
+      "add": "إضافة طريقة إعطاء",
+      "exit": "خروج",
+      "tableName": "طرق الإعطاء"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "abbreviation": "الاختصار",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "abbreviation": "الاختصار",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء طريقة إعطاء",
+      "updateTitle": "تعديل طريقة الإعطاء",
+      "description": "إعداد بيانات طريقة الإعطاء",
+      "saveButton": "حفظ طريقة الإعطاء",
+      "updateButton": "تحديث طريقة الإعطاء"
+    },
+    "messages": {
+      "created": "تم إنشاء طريقة الإعطاء بنجاح",
+      "updated": "تم تحديث طريقة الإعطاء بنجاح"
+    }
+  },
+  "durationMaster": {
+    "list": {
+      "title": "بيانات المدد الرئيسية",
+      "add": "إضافة مدة",
+      "exit": "خروج",
+      "tableName": "المدد"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "days": "الأيام",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "days": "الأيام",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء مدة",
+      "updateTitle": "تعديل المدة",
+      "description": "إعداد بيانات المدة",
+      "saveButton": "حفظ المدة",
+      "updateButton": "تحديث المدة"
+    },
+    "messages": {
+      "created": "تم إنشاء المدة بنجاح",
+      "updated": "تم تحديث المدة بنجاح"
+    }
+  },
+  "complaintCreation": {
+    "list": {
+      "title": "بيانات الشكاوى الرئيسية",
+      "add": "إضافة شكوى",
+      "exit": "خروج",
+      "tableName": "الشكاوى"
+    },
+    "columns": {
+      "code": "الرمز",
+      "complaintText": "نص الشكوى",
+      "category": "الفئة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "complaint": "الشكوى",
+      "category": "الفئة",
+      "snomedCode": "رمز SNOMED",
+      "isEmergency": "حالة طارئة",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء شكوى",
+      "updateTitle": "تعديل الشكوى",
+      "description": "إعداد بيانات الشكوى",
+      "saveButton": "حفظ الشكوى",
+      "updateButton": "تحديث الشكوى"
+    },
+    "messages": {
+      "created": "تم إنشاء الشكوى بنجاح",
+      "updated": "تم تحديث الشكوى بنجاح"
+    }
+  },
+  "frequencyCreation": {
+    "list": {
+      "title": "بيانات التكرار الرئيسية",
+      "add": "إضافة تكرار",
+      "exit": "خروج",
+      "tableName": "التكرار"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "abbreviation": "الاختصار",
+      "timesPerDay": "عدد المرات يومياً",
+      "hourInterval": "الفاصل بالساعات",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "abbreviation": "الاختصار",
+      "timesPerDay": "عدد المرات يومياً",
+      "hourInterval": "الفاصل بالساعات",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء تكرار",
+      "updateTitle": "تحديث التكرار",
+      "description": "إعداد بيانات التكرار",
+      "saveButton": "حفظ التكرار",
+      "updateButton": "تحديث التكرار"
+    },
+    "messages": {
+      "created": "تم إنشاء التكرار بنجاح",
+      "updated": "تم تحديث التكرار بنجاح"
+    }
+  },
+  "vitalTypeCreation": {
+    "list": {
+      "title": "أنواع العلامات الحيوية",
+      "add": "إضافة نوع علامة حيوية",
+      "exit": "خروج",
+      "tableName": "نوع العلامة الحيوية"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "unit": "الوحدة",
+      "range": "المدى",
+      "isRequired": "إلزامي",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "unit": "الوحدة",
+      "referenceRangeMin": "الحد الأدنى للمدى المرجعي",
+      "referenceRangeMax": "الحد الأقصى للمدى المرجعي",
+      "isRequired": "إلزامي",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع علامة حيوية",
+      "updateTitle": "تحديث نوع العلامة الحيوية",
+      "description": "إعداد بيانات نوع العلامة الحيوية",
+      "saveButton": "حفظ نوع العلامة الحيوية",
+      "updateButton": "تحديث نوع العلامة الحيوية"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع العلامة الحيوية بنجاح",
+      "updated": "تم تحديث نوع العلامة الحيوية بنجاح"
+    }
+  },
+  "formularyManagement": {
+    "title": "إدارة قائمة الأدوية المعتمدة",
+    "status": {
+      "formulary": "معتمد",
+      "restricted": "مقيّد",
+      "nonformulary": "غير معتمد"
+    },
+    "actions": {
+      "approve": "موافقة",
+      "reject": "رفض"
+    },
+    "pending": {
+      "title": "طلبات المراجعة المعلّقة",
+      "subtitle": "تغييرات الحالة بانتظار الموافقة قبل أن تسري",
+      "empty": "لا توجد طلبات مراجعة معلّقة.",
+      "columns": {
+        "medicine": "الدواء",
+        "change": "التغيير",
+        "reason": "السبب",
+        "requestedBy": "مقدّم الطلب",
+        "actions": "الإجراءات"
+      }
+    },
+    "medicines": {
+      "title": "حالة الأدوية في القائمة المعتمدة",
+      "subtitle": "اطلب تغيير الحالة بدل التعديل المباشر — التغييرات تمر بمراجعة قبل اعتمادها",
+      "columns": {
+        "medicine": "الدواء",
+        "therapeuticClass": "الفئة العلاجية",
+        "status": "الحالة",
+        "restrictedTo": "مقيّد على",
+        "action": "الإجراء"
+      },
+      "requestChange": "طلب تغيير"
+    },
+    "substitutions": {
+      "title": "قواعد استبدال الأدوية",
+      "subtitle": "بدائل مقترحة وقت وصف الدواء عند اختيار دواء غير معتمد",
+      "originalPlaceholder": "الدواء الأصلي...",
+      "substitutePlaceholder": "الدواء البديل...",
+      "addRule": "إضافة قاعدة",
+      "empty": "ما فيه قواعد استبدال مضافة.",
+      "columns": {
+        "original": "الأصلي",
+        "substitute": "البديل",
+        "type": "النوع"
+      }
+    },
+    "requestDialog": {
+      "title": "طلب تغيير حالة الدواء في القائمة — {{name}}",
+      "currentStatusLabel": "الحالة الحالية:",
+      "reviewNotice": "هذا الطلب يحتاج مراجعة قبل أن يسري.",
+      "statusLabel": "الحالة المطلوبة",
+      "specialtyPlaceholder": "مقيّد على تخصص (في حال الحالة مقيّد)",
+      "reasonPlaceholder": "سبب هذا التغيير",
+      "submit": "إرسال للمراجعة",
+      "reasonRequired": "السبب مطلوب"
+    },
+    "reviewDialog": {
+      "approveTitle": "الموافقة على تغيير القائمة",
+      "rejectTitle": "رفض تغيير القائمة",
+      "comments": "تعليقات (اختياري)"
+    },
+    "messages": {
+      "requested": "تم إرسال طلب التغيير — بانتظار المراجعة",
+      "requestFailed": "ما قدرنا نرسل طلب التغيير",
+      "approved": "تمت الموافقة على التغيير وتطبيقه",
+      "rejected": "تم رفض التغيير",
+      "reviewFailed": "ما قدرنا نسجّل قرار المراجعة",
+      "selectBoth": "اختر الدواء الأصلي والدواء البديل",
+      "sameMedicine": "ما يمكن أن يكون الدواء بديلاً لنفسه",
+      "ruleAdded": "تمت إضافة قاعدة الاستبدال",
+      "ruleAddFailed": "ما قدرنا نضيف قاعدة الاستبدال",
+      "ruleRemoved": "تمت إزالة قاعدة الاستبدال",
+      "ruleRemoveFailed": "ما قدرنا نزيل قاعدة الاستبدال"
+    }
+  }
+}

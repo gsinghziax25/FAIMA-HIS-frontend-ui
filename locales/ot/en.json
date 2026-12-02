@@ -1,0 +1,750 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "positiveNumber": "{{field}} must be greater than zero.",
+    "fieldRequired": "{{field}} is required.",
+    "optional": "Optional"
+  },
+  "otCase": {
+    "title": "OT Case",
+    "exit": "Exit",
+    "now": "Now",
+    "sectionsNav": "OT case sections",
+    "sections": {
+      "summary": "Case Summary",
+      "preop": "Pre-Op Diagnosis",
+      "consent": "Consent",
+      "checklist": "WHO Safety Checklist",
+      "timing": "Procedure Timing",
+      "anesthesia": "Anesthesia Record",
+      "operative": "Operative Note",
+      "intraopvitals": "Intra-Op Vitals",
+      "implants": "Implants & Consumables",
+      "bloodfluid": "Blood & Fluid Management",
+      "complications": "Complications",
+      "pacu": "PACU / Recovery",
+      "admission": "Request Admission"
+    },
+    "summary": {
+      "title": "Case Summary",
+      "caseNumber": "Case Number",
+      "status": "Status",
+      "priority": "Priority",
+      "patient": "Patient",
+      "mrn": "MRN",
+      "ageGender": "Age / Gender",
+      "ageYears_one": "{{count}} yr",
+      "ageYears_other": "{{count}} yrs",
+      "careType": "Inpatient / Day-care",
+      "inpatient": "Inpatient",
+      "dayCare": "Day-care",
+      "admissionNumber": "Admission #",
+      "wardRoomBed": "Ward / Room / Bed",
+      "procedure": "Procedure",
+      "theatre": "Theatre",
+      "scheduled": "Scheduled",
+      "surgeon": "Surgeon",
+      "assistantSurgeon": "Assistant Surgeon",
+      "anesthetist": "Anesthetist",
+      "scrubNurse": "Scrub Nurse",
+      "circulatingNurse": "Circulating Nurse"
+    },
+    "preop": {
+      "title": "Pre-Operative Diagnosis",
+      "icdDiagnosis": "ICD Diagnosis (optional coded link)",
+      "icdSearchPlaceholder": "Search ICD diagnosis...",
+      "noneSelected": "-- none selected --",
+      "freeText": "Pre-Op Diagnosis (free text)",
+      "freeTextPlaceholder": "e.g. Acute appendicitis",
+      "indication": "Indication for Surgery",
+      "indicationPlaceholder": "Enter indication for surgery...",
+      "clinicalFindingsPlaceholder": "Enter relevant clinical findings...",
+      "investigationFindingsPlaceholder": "Enter relevant investigation findings...",
+      "previousTreatmentPlaceholder": "Enter previous treatment...",
+      "previousSurgeryPlaceholder": "Enter previous surgery, if relevant...",
+      "clinicalFindings": "Relevant Clinical Findings",
+      "investigationFindings": "Relevant Investigation Findings",
+      "previousTreatment": "Previous Treatment",
+      "previousSurgery": "Previous Surgery, if relevant",
+      "save": "Save Pre-Op Diagnosis",
+      "saved": "Pre-op diagnosis saved."
+    },
+    "consent": {
+      "title": "Consent",
+      "types": {
+        "procedure": "Procedure Consent",
+        "anesthesia": "Anesthesia Consent",
+        "bloodtransfusion": "Blood Transfusion Consent",
+        "highrisk": "High-Risk Consent"
+      },
+      "statuses": {
+        "pending": "Pending",
+        "obtained": "Obtained",
+        "refused": "Refused"
+      },
+      "status": "Status",
+      "patientOrAttendant": "Patient / Attendant Name",
+      "witnessedBy": "Witnessed By",
+      "refusalReason": "Refusal Reason",
+      "refusalReasonRequired": "A refusal reason is required.",
+      "obtainedBy": "Obtained by {{name}}",
+      "saved": "{{type}} saved."
+    },
+    "checklist": {
+      "title": "WHO Surgical Safety Checklist",
+      "description": "Ensure all safety checks are completed before, during and after surgery.",
+      "descriptions": {
+        "signIn": "Confirm patient identity and essential details",
+        "timeOut": "Pause before the procedure to confirm critical details",
+        "signOut": "Confirm completion and the post-operative plan"
+      },
+      "na": "N/A",
+      "completed": "Completed <bdi>{{date}}</bdi>",
+      "completedBy": "Completed <bdi>{{date}}</bdi> by {{name}}",
+      "markComplete": "Mark {{phase}} Complete",
+      "saved": "Checklist saved.",
+      "allergyDetails": "Allergy details",
+      "equipmentDetails": "Equipment problem details",
+      "phases": {
+        "signIn": "Sign In",
+        "timeOut": "Time Out",
+        "signOut": "Sign Out"
+      },
+      "items": {
+        "identity": "Patient identity, site, procedure, and consent confirmed",
+        "siteMarked": "Surgical site marked",
+        "anesthesiaCheck": "Anesthesia safety check completed",
+        "pulseOximeter": "Pulse oximeter on patient and functioning",
+        "knownAllergy": "Known allergy",
+        "difficultAirway": "Difficult airway or aspiration risk",
+        "bloodLoss": "Risk of blood loss over 500ml",
+        "teamIntroduced": "All team members introduced by name and role",
+        "verbalConfirm": "Surgeon, anesthesia, and nursing verbally confirm patient/site/procedure",
+        "criticalEvents": "Anticipated critical events reviewed",
+        "antibiotic": "Antibiotic prophylaxis given in the last 60 minutes",
+        "imaging": "Essential imaging displayed",
+        "procedureNameRecorded": "Name of procedure recorded",
+        "countsCorrect": "Instrument, sponge, and needle counts correct",
+        "specimenLabeled": "Specimen labeled (including patient name)",
+        "equipmentProblems": "Equipment problems to be addressed",
+        "recoveryConcerns": "Key concerns for recovery and management discussed"
+      }
+    },
+    "timing": {
+      "title": "Procedure Timing",
+      "fields": {
+        "patientEnteredOTTime": "Patient Entered OT",
+        "anesthesiaStartTime": "Anesthesia Start",
+        "actualStartTime": "Procedure Start",
+        "actualEndTime": "Procedure End",
+        "anesthesiaEndTime": "Anesthesia End",
+        "patientTransferredToRecoveryTime": "Patient Transferred to Recovery",
+        "otExitTime": "OT Exit"
+      },
+      "notes": {
+        "actualStartTime": "Set automatically when the case is started",
+        "actualEndTime": "Set automatically when the case is completed"
+      },
+      "save": "Save Timing",
+      "saved": "Timing saved."
+    }
+  },
+  "otVitals": {
+    "title": "Intra Operative Nurse Notes",
+    "recordedOn": "Recorded On",
+    "now": "Now",
+    "record": "Record",
+    "recorded": "Vitals recorded.",
+    "empty": "No vitals recorded yet",
+    "fields": {
+      "heartRate": "Heart Rate",
+      "systolicBP": "Systolic BP",
+      "diastolicBP": "Diastolic BP",
+      "spO2": "SpO2",
+      "etCO2": "EtCO2",
+      "temperatureCelsius": "Temp (°C)",
+      "respiratoryRate": "Respiratory Rate"
+    },
+    "table": {
+      "time": "Time",
+      "hr": "HR",
+      "bp": "BP",
+      "spo2": "SpO2",
+      "etco2": "EtCO2",
+      "temp": "Temp",
+      "rr": "RR",
+      "recordedBy": "Recorded By"
+    }
+  },
+  "otComplications": {
+    "title": "Complications",
+    "type": "Complication Type",
+    "typePlaceholder": "e.g. Hemorrhage, Anesthesia reaction",
+    "grade": "Clavien-Dindo Grade",
+    "gradeLabel": "Clavien-Dindo",
+    "notGraded": "Not graded",
+    "notGradedOption": "-- not graded --",
+    "description": "Description",
+    "actionTaken": "Action Taken",
+    "outcome": "Outcome",
+    "detectedAt": "Detected At",
+    "detected": "Detected",
+    "reportedBy": "Reported By",
+    "log": "Log Complication",
+    "logged": "Complication logged.",
+    "empty": "No complications recorded.",
+    "typeRequired": "Complication type is required.",
+    "descriptionRequired": "Description is required."
+  },
+  "otImplants": {
+    "title": "Implants & Consumables",
+    "searchItemPlaceholder": "Search item...",
+    "implants": {
+      "title": "Implants",
+      "searchItemMaster": "Search ItemMaster (optional)",
+      "noneSelected": "-- none selected --",
+      "deviceName": "Device Name",
+      "deviceNamePlaceholder": "e.g. Titanium Hip Stem",
+      "manufacturer": "Manufacturer",
+      "lotNumber": "Lot Number",
+      "serialNumber": "Serial Number",
+      "udi": "UDI",
+      "implantSite": "Implant Site",
+      "quantity": "Quantity",
+      "implantedOn": "Implanted On",
+      "add": "Add Implant",
+      "empty": "No implants recorded",
+      "deviceNameRequired": "Device name is required.",
+      "recorded": "Implant recorded.",
+      "cols": {
+        "device": "Device",
+        "manufacturer": "Manufacturer",
+        "lot": "Lot #",
+        "serial": "Serial #",
+        "udi": "UDI",
+        "site": "Site",
+        "qty": "Qty",
+        "implantedOn": "Implanted On"
+      }
+    },
+    "consumables": {
+      "title": "Consumables",
+      "itemMaster": "Item (ItemMaster)",
+      "selectItem": "-- select item --",
+      "quantityUsed": "Quantity Used",
+      "add": "Add Consumable",
+      "empty": "No consumables recorded",
+      "itemRequired": "Please select an item from ItemMaster.",
+      "quantityInvalid": "Quantity used must be greater than 0.",
+      "recorded": "Consumable recorded.",
+      "cols": {
+        "item": "Item",
+        "code": "Code",
+        "qtyUsed": "Qty Used"
+      }
+    }
+  },
+  "otBlood": {
+    "productTypes": {
+      "prbc": "PRBC",
+      "ffp": "FFP",
+      "platelets": "Platelets",
+      "cryoprecipitate": "Cryoprecipitate",
+      "wholeblood": "Whole Blood"
+    },
+    "transfusion": {
+      "title": "Blood Product Transfusion Log",
+      "productType": "Product Type",
+      "unitNumber": "Unit Number",
+      "volume": "Volume",
+      "startTime": "Start Time",
+      "invalidDateTime": "Enter a valid date and time.",
+      "endBeforeStart": "End Date & Time cannot be earlier than Start Date & Time.",
+      "endTime": "End Time",
+      "reactionObservedLabel": "Reaction Observed",
+      "reactionObserved": "Reaction observed",
+      "reactionDetails": "Reaction Details",
+      "reactionDetailsRequired": "Reaction details are required when a reaction is observed.",
+      "log": "Log Transfusion",
+      "logged": "Transfusion logged.",
+      "empty": "No transfusions recorded",
+      "cols": {
+        "product": "Product",
+        "unit": "Unit #",
+        "volume": "Volume",
+        "start": "Start",
+        "end": "End",
+        "reaction": "Reaction?",
+        "administeredBy": "Administered By"
+      }
+    },
+    "fluid": {
+      "title": "Fluid Balance",
+      "fields": {
+        "crystalloidVolumeMl": "Crystalloid",
+        "colloidVolumeMl": "Colloid",
+        "urineOutputMl": "Urine Output",
+        "otherLossesMl": "Other Losses"
+      },
+      "save": "Save Fluid Balance",
+      "saved": "Fluid balance saved."
+    }
+  },
+  "otPacu": {
+    "title": "PACU / Recovery Room",
+    "admissionTime": "PACU Admission Time",
+    "dischargeTime": "PACU Discharge Time",
+    "now": "Now",
+    "aldrete": {
+      "title": "Modified Aldrete Score",
+      "activity": "Activity",
+      "respiration": "Respiration",
+      "circulation": "Circulation",
+      "consciousness": "Consciousness",
+      "o2Saturation": "O2 Saturation",
+      "total": "Total:",
+      "notCalculated": "Not yet calculated",
+      "readyForDischarge": "Ready for discharge"
+    },
+    "painScore": "Pain Score",
+    "dischargeDestination": "Discharge Destination",
+    "destinations": {
+      "ward": "Ward",
+      "icu": "ICU",
+      "home": "Home",
+      "hdu": "HDU"
+    },
+    "complicationsLabel": "Complications in PACU",
+    "complicationsOccurred": "Complications occurred",
+    "complicationDetails": "Complication Details",
+    "save": "Save PACU Record",
+    "saved": "PACU record saved."
+  },
+  "otConstants": {
+    "priority": {
+      "elective": "Elective",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "status": {
+      "scheduled": "Scheduled",
+      "inprogress": "In Progress",
+      "in_progress": "In Progress",
+      "in_theatre": "In Theatre",
+      "in_recovery": "In Recovery",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "columns": {
+      "caseNumber": "Case #",
+      "patient": "Patient",
+      "mrn": "MRN",
+      "procedure": "Procedure",
+      "theatre": "Theatre",
+      "surgeon": "Surgeon",
+      "scheduled": "Scheduled",
+      "priority": "Priority",
+      "status": "Status",
+      "action": "Action"
+    },
+    "actions": {
+      "view": "View",
+      "start": "Start",
+      "cancel": "Cancel",
+      "complete": "Complete"
+    },
+    "form": {
+      "patient": "Patient",
+      "procedure": "Surgical Procedure",
+      "theatre": "Theatre",
+      "priority": "Priority",
+      "scheduledDate": "Scheduled Date & Time",
+      "duration": "Estimated Duration (minutes)",
+      "surgeon": "Surgeon",
+      "assistantSurgeon": "Assistant Surgeon",
+      "anesthesiologist": "Anesthesiologist",
+      "scrubNurse": "Scrub Nurse",
+      "circulatingNurse": "Circulating Nurse",
+      "notes": "Notes"
+    }
+  },
+  "otList": {
+    "title": "OT Cases",
+    "tableName": "OT Cases",
+    "bookCase": "Book Case",
+    "exit": "Exit",
+    "cancelDialog": {
+      "title": "Cancel OT Case",
+      "reasonPlaceholder": "Please enter reason for cancellation...",
+      "confirm": "Confirm Cancellation",
+      "requestBadge": "Cancellation Request",
+      "reasonLabel": "Reason for cancellation",
+      "characterCount": "{{count}} / {{max}} characters",
+      "notice": "This action will cancel the scheduled OT case.",
+      "keepCase": "Keep Case",
+      "cancelCase": "Cancel OT Case"
+    },
+    "toast": {
+      "started": "Case started.",
+      "completed": "Case completed.",
+      "cancelled": "Case cancelled."
+    }
+  },
+  "otCreate": {
+    "title": "OT Case Booking",
+    "subtitle": "Schedule a surgical case",
+    "bookCase": "Book Case",
+    "toast": {
+      "booked": "OT case booked successfully"
+    }
+  },
+  "otAnesthesia": {
+    "placeholders": {
+      "asaPhysicalStatus": "Select ASA physical status",
+      "anesthesiaTypeActual": "Select actual anesthesia type",
+      "airwayManagement": "Select airway management method",
+      "mallampatiScore": "Select Mallampati score",
+      "patientPosition": "Select patient position",
+      "inductionTechnique": "Select induction technique",
+      "ventilationMode": "Select ventilation mode",
+      "airwayDeviceSize": "e.g. ETT 7.0 mm",
+      "inductionTime": "Select induction date and time",
+      "emergenceTime": "Select emergence date and time",
+      "temperatureManagementMethod": "Enter temperature management method",
+      "complicationsNoted": "Select Yes or No",
+      "agentsAdministered": "Enter agents administered, doses and routes...",
+      "complicationsDetails": "Describe complications and actions taken...",
+      "anesthesiologistNotes": "Enter anesthesia observations and additional notes..."
+    },
+    "title": "Anesthesia Record",
+    "selectPlaceholder": "-- select --",
+    "saved": "Anesthesia record saved.",
+    "save": "Save Anesthesia Record",
+    "complicationsNotedCheckbox": "Complications noted during anesthesia",
+    "fields": {
+      "asaPhysicalStatus": "ASA Physical Status",
+      "anesthesiaTypeActual": "Anesthesia Type (Actual)",
+      "airwayManagement": "Airway Management",
+      "airwayDeviceSize": "Airway Device Size",
+      "mallampatiScore": "Mallampati Score",
+      "patientPosition": "Patient Position",
+      "inductionTechnique": "Induction Technique",
+      "ventilationMode": "Ventilation Mode",
+      "inductionTime": "Induction Time",
+      "emergenceTime": "Emergence Time",
+      "temperatureManagementMethod": "Temperature Management Method",
+      "complicationsNoted": "Complications Noted",
+      "agentsAdministered": "Agents Administered",
+      "complicationsDetails": "Complications Details",
+      "anesthesiologistNotes": "Anesthesiologist Notes"
+    },
+    "options": {
+      "anesthesiaType": {
+        "general": "General",
+        "regional": "Regional",
+        "spinal": "Spinal",
+        "epidural": "Epidural",
+        "local": "Local",
+        "mac": "MAC",
+        "combined": "Combined"
+      },
+      "airway": {
+        "mask": "Mask",
+        "lma": "LMA",
+        "ett": "ETT",
+        "nasal": "Nasal",
+        "tracheostomy": "Tracheostomy",
+        "none": "None"
+      },
+      "position": {
+        "supine": "Supine",
+        "prone": "Prone",
+        "lateral": "Lateral",
+        "lithotomy": "Lithotomy",
+        "trendelenburg": "Trendelenburg",
+        "sitting": "Sitting",
+        "other": "Other"
+      },
+      "induction": {
+        "iv": "IV",
+        "inhalational": "Inhalational",
+        "combined": "Combined"
+      },
+      "ventilation": {
+        "spontaneous": "Spontaneous",
+        "assisted": "Assisted",
+        "controlled": "Controlled"
+      }
+    }
+  },
+  "otOpNote": {
+    "title": "Operative Note",
+    "selectPlaceholder": "-- select --",
+    "saved": "Operative note saved.",
+    "save": "Save Operative Note",
+    "drainsPlacedCheckbox": "Drains were placed",
+    "specimensSentCheckbox": "Specimens were sent",
+    "fields": {
+      "postOperativeDiagnosis": "Post-Operative Diagnosis",
+      "woundClassification": "Wound Classification",
+      "operativeFindings": "Operative Findings",
+      "proceduretitle": "Procedure Title",
+      "procedurePerformedNarrative": "Procedure Performed (Narrative)",
+      "closureTechnique": "Closure Technique",
+      "estimatedBloodLossMl": "Estimated Blood Loss (mL)",
+      "drainsPlaced": "Drains Placed",
+      "drainsDetails": "Drains Details",
+      "specimensSent": "Specimens Sent",
+      "specimensDetails": "Specimens Details"
+    },
+    "options": {
+      "woundClassification": {
+        "clean": "Clean",
+        "clean_contaminated": "Clean-Contaminated",
+        "contaminated": "Contaminated",
+        "dirty_infected": "Dirty-Infected"
+      }
+    }
+  },
+  "otAdmit": {
+    "title": "Request Post-Op Admission",
+    "pendingNotice": "An admission request for this case is already pending review — no need to submit another.",
+    "selectType": "Select type...",
+    "noPreference": "No preference...",
+    "submitting": "Submitting...",
+    "requestAdmission": "Request Admission",
+    "fields": {
+      "admissionType": "Admission Type",
+      "priority": "Priority",
+      "preferredWard": "Preferred Ward (optional)",
+      "admittingDiagnosis": "Admitting Diagnosis",
+      "clinicalReason": "Clinical Reason / Notes (optional)"
+    },
+    "placeholders": {
+      "admittingDiagnosis": "Reason the patient needs post-op inpatient admission",
+      "clinicalReason": "Post-op complication, extended recovery, etc."
+    },
+    "columns": {
+      "diagnosis": "Diagnosis",
+      "type": "Type",
+      "priority": "Priority",
+      "status": "Status",
+      "reviewedBy": "Reviewed By"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "declined": "Declined",
+      "cancelled": "Cancelled"
+    },
+    "toast": {
+      "requested": "Admission requested — awaiting bed management approval",
+      "cancelled": "Admission request cancelled"
+    },
+    "errors": {
+      "noSurgeon": "Could not determine the operating surgeon for this case",
+      "selectType": "Please select an admission type",
+      "enterDiagnosis": "Please enter the admitting diagnosis",
+      "requestFailed": "Failed to request admission",
+      "cancelFailed": "Failed to cancel admission request"
+    }
+  },
+  "procedureMaster": {
+    "list": {
+      "title": "Surgical Procedure Master",
+      "add": "Add Procedure",
+      "exit": "Exit",
+      "tableName": "Procedure"
+    },
+    "columns": {
+      "serviceCode": "Service Code",
+      "serviceName": "Service Name",
+      "speciality": "Speciality",
+      "estDuration": "Est. Duration",
+      "anesthesia": "Anesthesia",
+      "grade": "Grade",
+      "implant": "Implant",
+      "active": "Active",
+      "action": "Action"
+    },
+    "minutesShort": "min",
+    "implant": {
+      "required": "Required",
+      "notRequired": "Not required"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "anesthesiaType": {
+      "general": "General",
+      "regional": "Regional",
+      "local": "Local",
+      "sedation": "Sedation"
+    },
+    "grade": {
+      "minor": "Minor",
+      "intermediate": "Intermediate",
+      "major": "Major",
+      "complex": "Complex"
+    },
+    "form": {
+      "service": "Service (Chargemaster)",
+      "anesthesiaType": "Anesthesia Type",
+      "grade": "Grade / Complexity",
+      "requiresImplant": "Requires Implant",
+      "otNotes": "OT Notes",
+      "otNotesPlaceholder": "Anything OT-specific — theatre requirements, special precautions, etc.",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Add OT Procedure Details",
+      "updateTitle": "Update OT Procedure Details",
+      "description": "Pick an existing chargemaster service and add its OT-specific details",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Procedure created successfully",
+      "updated": "Procedure updated successfully"
+    }
+  },
+  "theatreMaster": {
+    "list": {
+      "title": "Theatre Master",
+      "add": "Add Theatre",
+      "exit": "Exit",
+      "tableName": "Theatre"
+    },
+    "columns": {
+      "theatreCode": "Theatre Code",
+      "theatreName": "Theatre Name",
+      "type": "Type",
+      "buildingFloor": "Building / Floor",
+      "status": "Status",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "theatreType": {
+      "major": "Major",
+      "minor": "Minor",
+      "day_care": "Day Care",
+      "emergency": "Emergency"
+    },
+    "theatreStatus": {
+      "available": "Available",
+      "in_use": "In Use",
+      "under_maintenance": "Under Maintenance",
+      "closed": "Closed"
+    },
+    "form": {
+      "theatreCode": "Theatre Code",
+      "theatreName": "Theatre Name",
+      "theatreType": "Theatre Type",
+      "status": "Status",
+      "floor": "Floor",
+      "building": "Building",
+      "description": "Description",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Theatre Creation",
+      "updateTitle": "Update Theatre",
+      "description": "Set up theatre information",
+      "saveButton": "Save Theatre",
+      "updateButton": "Update Theatre"
+    },
+    "messages": {
+      "created": "Theatre created successfully",
+      "updated": "Theatre updated successfully"
+    }
+  },
+  "otFormPlaceholders": {
+    "consentStatus": "Select consent status",
+    "patientOrAttendantName": "Enter patient or attendant name",
+    "witnessedBy": "Enter witness name",
+    "refusalReason": "Describe the reason for refusing consent...",
+    "complicationType": "Enter complication type",
+    "clavienDindoGrade": "Select Clavien-Dindo grade (optional)",
+    "description": "Describe the complication...",
+    "actionTaken": "Describe the treatment or action taken...",
+    "outcome": "Enter the outcome of the complication",
+    "detectedAt": "Select detection date and time",
+    "pacuAdmissionTime": "Select PACU admission date and time",
+    "pacuDischargeTime": "Select PACU discharge date and time",
+    "aldreteScore": "Select score (0, 1 or 2)",
+    "painScore": "Enter pain score (0?10)",
+    "complicationsInPACU": "Select Yes or No",
+    "complicationsDetails": "Describe the complications in PACU...",
+    "dischargeDestination": "Select discharge destination",
+    "admissionType": "Select admission type",
+    "priority": "Select priority",
+    "preferredWardId": "Select preferred ward (optional)",
+    "admittingDiagnosis": "Enter the diagnosis requiring admission",
+    "clinicalReason": "Describe the clinical reason for admission...",
+    "postOperativeDiagnosis": "Enter post-operative diagnosis...",
+    "woundClassification": "Select wound classification",
+    "operativeFindings": "Describe operative findings...",
+    "proceduretitle": "Enter procedure title...",
+    "procedurePerformedNarrative": "Describe the procedure performed and key steps...",
+    "closureTechnique": "Enter closure technique...",
+    "estimatedBloodLossMl": "Enter estimated blood loss in mL",
+    "drainsPlaced": "Select Yes or No",
+    "drainsDetails": "Enter drain type, size and location...",
+    "specimensSent": "Select Yes or No",
+    "specimensDetails": "Enter specimen type and destination...",
+    "heartRate": "Enter heart rate (bpm)",
+    "systolicBP": "Enter systolic BP (mmHg)",
+    "diastolicBP": "Enter diastolic BP (mmHg)",
+    "spO2": "Enter SpO2 (%)",
+    "etCO2": "Enter EtCO2 (mmHg)",
+    "temperatureCelsius": "Enter temperature (C)",
+    "respiratoryRate": "Enter respiratory rate (/min)",
+    "deviceName": "Enter device name...",
+    "manufacturer": "Enter manufacturer...",
+    "lotNumber": "Enter lot number...",
+    "serialNumber": "Enter serial number...",
+    "udi": "Enter unique device identifier...",
+    "implantSite": "Enter implant site...",
+    "quantity": "Enter implant quantity",
+    "implantedOn": "Select implantation date and time",
+    "quantityUsed": "Enter quantity used",
+    "notes": "Enter additional notes...",
+    "productType": "Select blood product type",
+    "unitNumber": "Enter blood unit number...",
+    "volumeMl": "Enter volume in mL",
+    "startTime": "Select start date and time",
+    "endTime": "Select end date and time",
+    "reactionObserved": "Select Yes or No",
+    "reactionDetails": "Describe the reaction and actions taken...",
+    "fluidVolume": "Enter volume in mL"
+  }
+}

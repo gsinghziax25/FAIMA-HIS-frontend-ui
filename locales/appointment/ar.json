@@ -1,0 +1,522 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "none": "—"
+  },
+  "status": {
+    "scheduled": "مجدول",
+    "confirmed": "مؤكد",
+    "checked_in": "تم تسجيل الوصول",
+    "in_progress": "قيد التنفيذ",
+    "completed": "مكتمل",
+    "rescheduled": "أُعيدت جدولته",
+    "cancelled": "ملغي",
+    "no_show": "لم يحضر",
+    "vitals_recorded": "تم تسجيل العلامات الحيوية",
+    "triaged": "تم الفرز",
+    "roomed": "في الغرفة",
+    "on_hold": "معلّق",
+    "in_consultation": "في الاستشارة",
+    "consultation_completed": "اكتملت الاستشارة",
+    "left_without_being_seen": "غادر دون أن يُعاين",
+    "left_before_completion": "غادر قبل الاكتمال",
+    "unknown": "غير معروف"
+  },
+  "list": {
+    "title": "قائمة الزيارات / إدارة المواعيد",
+    "subtitle": "عرض وإدارة وتتبع جميع المواعيد المجدولة والمواعيد التي تم تسجيل وصولها والمواعيد المكتملة",
+    "viewList": "قائمة",
+    "viewListTitle": "عرض القائمة",
+    "viewCalendar": "التقويم",
+    "viewCalendarTitle": "عرض التقويم",
+    "cancelSelected": "إلغاء المحدد ({{total}})",
+    "clearSelection": "مسح التحديد",
+    "walkIn": "زيارة بدون موعد",
+    "add": "إضافة موعد",
+    "searchPlaceholder": "البحث حسب اسم المريض أو رقم الملف الطبي (MRN) أو رقم الهاتف أو رقم الموعد",
+    "tableName": "المواعيد",
+    "noAppointments": "ما لقينا أي مواعيد",
+    "loadError": "ما قدرنا نحمّل المواعيد. حاول مرة ثانية بعد شوي.",
+    "tabs": {
+      "all": "جميع المواعيد",
+      "today": "اليوم",
+      "upcoming": "القادمة",
+      "completed": "المكتملة",
+      "cancelled": "الملغاة",
+      "walkin": "مراجع بدون موعد"
+    },
+    "filters": {
+      "dateRange": "نطاق تاريخ الموعد",
+      "allStatuses": "كل الحالات",
+      "allLocations": "كل المواقع",
+      "allProviders": "كل الأطباء",
+      "reset": "إعادة تعيين",
+      "clearSearch": "مسح البحث"
+    },
+    "stats": {
+      "total": "إجمالي المواعيد",
+      "checkedIn": "سجّلوا وصولهم",
+      "inProgress": "عند الطبيب الحين",
+      "waiting": "بالانتظار",
+      "cancelled": "الملغاة",
+      "completed": "المكتملة",
+      "today": "مواعيد اليوم",
+      "ofToday": "{{percent}}٪ من مواعيد اليوم"
+    },
+    "toast": {
+      "selectAtLeastOne": "اختر موعداً واحداً على الأقل",
+      "invoiceNotFound": "ما لقينا رقم الفاتورة.",
+      "cancelledSuccess_zero": "تم إلغاء {{count}} موعد بنجاح",
+      "cancelledSuccess_one": "تم إلغاء موعد واحد بنجاح",
+      "cancelledSuccess_two": "تم إلغاء موعدين بنجاح",
+      "cancelledSuccess_few": "تم إلغاء {{count}} مواعيد بنجاح",
+      "cancelledSuccess_many": "تم إلغاء {{count}} موعداً بنجاح",
+      "cancelledSuccess_other": "تم إلغاء {{count}} موعد بنجاح",
+      "cancelFailed": "ما قدرنا نلغي المواعيد"
+    },
+    "walkInResult": {
+      "success": "تم تسجيل وصول زيارة بدون موعد — رقم الدور #{{token}}",
+      "failedTitle": "فشل تسجيل الوصول",
+      "failedFallback": "ما قدرنا نسجّل وصول الزيارة بدون موعد."
+    },
+    "bulkCancel": {
+      "title": "إلغاء عدة مواعيد؟",
+      "body_zero": "أنت على وشك إلغاء <strong>{{count}}</strong> موعد.",
+      "body_one": "أنت على وشك إلغاء موعد واحد.",
+      "body_two": "أنت على وشك إلغاء موعدين.",
+      "body_few": "أنت على وشك إلغاء <strong>{{count}}</strong> مواعيد.",
+      "body_many": "أنت على وشك إلغاء <strong>{{count}}</strong> موعداً.",
+      "body_other": "أنت على وشك إلغاء <strong>{{count}}</strong> موعد.",
+      "reasonLabel": "سبب الإلغاء",
+      "reasonPlaceholder": "اكتب سبب إلغاء هذه المواعيد...",
+      "confirm": "نعم، ألغِها",
+      "keep": "لا، أبقِها",
+      "reasonRequired": "اكتب سبب الإلغاء"
+    }
+  },
+  "columns": {
+    "appointmentId": "رقم الموعد",
+    "patientName": "اسم المريض",
+    "dateTime": "تاريخ ووقت الموعد",
+    "department": "القسم",
+    "service": "الخدمة",
+    "doctor": "الطبيب",
+    "status": "الحالة",
+    "action": "الإجراء",
+    "lead": "عميل محتمل",
+    "leadTitle": "تم إنشاؤه من عميل محتمل",
+    "na": "غير متوفر",
+    "time": "الوقت:",
+    "to": "إلى",
+    "actions": {
+      "viewDetails": "عرض التفاصيل",
+      "checkIn": "تسجيل الوصول",
+      "downloadInvoice": "تنزيل الفاتورة",
+      "generateInvoice": "إنشاء فاتورة",
+      "reschedule": "إعادة جدولة",
+      "opdAppointment": "موعد العيادات الخارجية",
+      "markNoShow": "تسجيل عدم الحضور"
+    }
+  },
+  "calendar": {
+    "today": "اليوم",
+    "previous": "السابق",
+    "next": "التالي",
+    "month": "شهر",
+    "week": "أسبوع",
+    "workWeek": "أسبوع العمل",
+    "day": "يوم",
+    "agenda": "جدول المواعيد",
+    "date": "التاريخ",
+    "time": "الوقت",
+    "event": "الموعد",
+    "allDay": "طوال اليوم",
+    "noEventsInRange": "ما فيه مواعيد في هذه الفترة.",
+    "yesterday": "أمس",
+    "tomorrow": "غداً",
+    "showMore": "+{{total}} أخرى",
+    "patientFallback": "مريض"
+  },
+  "detail": {
+    "loading": "جارِ تحميل تفاصيل الموعد...",
+    "title": "تفاصيل الموعد",
+    "subtitle": "اطّلع على بيانات الموعد وبيانات المريض وملخص الزيارة.",
+    "viewProfile": "عرض الملف",
+    "viewProfileTitle": "عرض ملف المريض",
+    "statusUnknown": "غير معروف",
+    "basicInfo": "البيانات الأساسية",
+    "addressInfo": "بيانات العنوان",
+    "correspondenceAddress": "عنوان المراسلة",
+    "permanentAddress": "العنوان الدائم",
+    "addressNotAvailable": "العنوان غير متوفر",
+    "appointment": "الموعد",
+    "appointmentInfo": "بيانات الموعد",
+    "basic": {
+      "mrn": "رقم الملف الطبي",
+      "dob": "تاريخ الميلاد",
+      "gender": "الجنس",
+      "bloodGroup": "فصيلة الدم",
+      "phone": "رقم الجوال",
+      "email": "البريد الإلكتروني"
+    },
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى"
+    },
+    "fields": {
+      "doctor": "الطبيب",
+      "department": "القسم",
+      "service": "الخدمة",
+      "location": "الموقع",
+      "walkIn": "بدون موعد مسبق",
+      "priority": "الأولوية",
+      "notes": "ملاحظات"
+    }
+  },
+  "info": {
+    "date": "التاريخ",
+    "startTime": "وقت البداية",
+    "endTime": "وقت النهاية",
+    "patientPhone": "جوال المريض",
+    "doctor": "الطبيب",
+    "department": "القسم",
+    "appointmentId": "رقم الموعد"
+  },
+  "notes": {
+    "createTitle": "إضافة ملاحظات الموعد",
+    "editTitle": "تعديل ملاحظة الموعد",
+    "subtitle": "إدارة ملاحظات الموعد بشكل مهني",
+    "noteType": "نوع الملاحظة",
+    "noteTypePlaceholder": "اختر نوع الملاحظة",
+    "types": {
+      "general": "عامة",
+      "nursing": "تمريضية",
+      "doctor": "الطبيب",
+      "admin": "إدارية"
+    },
+    "noteDetails": "تفاصيل الملاحظة",
+    "noteDetailsPlaceholder": "اكتب ملاحظة الموعد بالتفصيل...",
+    "hint": "اكتب ملاحظات مختصرة ومفيدة",
+    "characters_zero": "{{count}} حرف",
+    "characters_one": "حرف واحد",
+    "characters_two": "حرفان",
+    "characters_few": "{{count}} أحرف",
+    "characters_many": "{{count}} حرفًا",
+    "characters_other": "{{count}} حرف",
+    "update": "تحديث الملاحظة",
+    "updating": "جارِ التحديث...",
+    "add": "إضافة ملاحظة",
+    "addedNotes": "الملاحظات المضافة",
+    "reviewHint": "راجع الملاحظات قبل الإرسال النهائي",
+    "count_zero": "{{count}} ملاحظة",
+    "count_one": "ملاحظة واحدة",
+    "count_two": "ملاحظتان",
+    "count_few": "{{count}} ملاحظات",
+    "count_many": "{{count}} ملاحظة",
+    "count_other": "{{count}} ملاحظة",
+    "columns": {
+      "type": "النوع",
+      "note": "الملاحظة",
+      "action": "الإجراء"
+    },
+    "removeNote": "حذف الملاحظة",
+    "submitAll": "إرسال كل الملاحظات",
+    "saving": "جارِ حفظ الملاحظات..."
+  },
+  "action": {
+    "processing": "جارِ التنفيذ...",
+    "cancel": {
+      "title": "إلغاء الموعد",
+      "confirmLabel": "إلغاء الموعد",
+      "question": "هل أنت متأكد من إلغاء موعد <strong>{{name}}</strong>؟ لا يمكن التراجع عن هذا الإجراء.",
+      "reason": "سبب الإلغاء",
+      "reasonPlaceholder": "اكتب سبب الإلغاء"
+    },
+    "confirm": {
+      "title": "تأكيد الموعد",
+      "confirmLabel": "تأكيد",
+      "confirmedBy": "تم التأكيد بواسطة",
+      "confirmedByPlaceholder": "معرّف المستخدم أو الاسم",
+      "notes": "ملاحظات التأكيد",
+      "notesPlaceholder": "أضف أي ملاحظات على التأكيد..."
+    },
+    "checkIn": {
+      "title": "تسجيل وصول المريض",
+      "confirmLabel": "تسجيل الوصول",
+      "time": "وقت الوصول",
+      "notes": "ملاحظات الوصول",
+      "notesPlaceholder": "أضف أي ملاحظات على الوصول..."
+    },
+    "noShow": {
+      "title": "تسجيل عدم الحضور",
+      "confirmLabel": "تسجيل عدم الحضور",
+      "question": "هل أنت متأكد من تسجيل موعد <strong>{{name}}</strong> على أنه لم يحضر؟"
+    },
+    "opd": {
+      "title": "حجز موعد عيادة خارجية",
+      "confirmLabel": "حجز العيادة الخارجية",
+      "appointmentType": "نوع الموعد",
+      "appointmentTypePlaceholder": "اختر نوع الموعد",
+      "reason": "السبب",
+      "reasonPlaceholder": "اكتب السبب"
+    },
+    "toast": {
+      "cancelReasonRequired": "اكتب سبب الإلغاء.",
+      "cancelled": "تم إلغاء الموعد بنجاح.",
+      "cancelFailed": "ما قدرنا نلغي الموعد.",
+      "confirmed": "تم تأكيد الموعد بنجاح.",
+      "confirmFailed": "ما قدرنا نؤكد الموعد.",
+      "checkedIn": "تم تسجيل وصول المريض بنجاح.",
+      "checkInFailed": "ما قدرنا نسجّل وصول المريض.",
+      "noShowMarked": "تم تسجيل الموعد على أنه لم يحضر.",
+      "noShowFailed": "ما قدرنا نسجّل عدم الحضور.",
+      "selectAppointmentType": "اختر نوع الموعد",
+      "opdBooked": "تم حجز موعد العيادة الخارجية بنجاح",
+      "opdFailed": "ما قدرنا نحجز موعد العيادة الخارجية"
+    }
+  },
+  "reschedule": {
+    "title": "إعادة جدولة الموعد",
+    "doctor": "الطبيب",
+    "doctorPlaceholder": "اختر الطبيب",
+    "location": "الموقع",
+    "locationPlaceholder": "اختر الموقع",
+    "noLocation": "لا توجد مواقع متاحة",
+    "selectDay": "اختر يومًا متاحًا",
+    "selectDayHint": "اختر يومًا لعرض التواريخ والمواعيد المتاحة",
+    "available": "متاح",
+    "unavailable": "غير متاح",
+    "reason": "سبب إعادة الجدولة",
+    "reasonPlaceholder": "اكتب هنا..",
+    "submit": "إعادة جدولة",
+    "submitting": "جارِ إعادة الجدولة...",
+    "invalidSlot": "اختر موعدًا متاحًا صالحًا",
+    "success": "تمت إعادة جدولة الموعد بنجاح",
+    "failed": "ما قدرنا نعيد جدولة الموعد"
+  },
+  "booking": {
+    "start": {
+      "title": "حجز استشارة",
+      "subtitle": "استشر نخبة من الأطباء في مختلف التخصصات",
+      "searchSpeciality": "ابحث عن تخصص بالاسم أو الرمز...",
+      "searchDoctor": "ابحث عن طبيب...",
+      "tabs": {
+        "specialities": "التخصصات",
+        "doctors": "الأطباء"
+      }
+    },
+    "service": {
+      "title": "خدمات {{name}}",
+      "subtitle": "اختر خدمة لعرض الأطباء المتاحين",
+      "searchPlaceholder": "ابحث عن خدمة بالاسم أو الرمز...",
+      "defaultDescription": "خدمة استشارة",
+      "minutes": "{{value}} دقيقة"
+    },
+    "subService": {
+      "subtitle": "اختر خدمة فرعية لمتابعة حجز الموعد",
+      "searchPlaceholder": "ابحث عن خدمة فرعية بالاسم أو الرمز...",
+      "defaultDescription": "خدمة استشارة طبية متخصصة",
+      "price": "السعر:",
+      "duration": "المدة:",
+      "priceValue": "{{value}} ر.س",
+      "minutes": "{{value}} دقيقة",
+      "emptyTitle": "لا توجد خدمات فرعية",
+      "emptyNoMatch": "ما لقينا أي خدمة فرعية تطابق \"{{query}}\". جرّب كلمة بحث مختلفة.",
+      "emptyNone": "لا توجد خدمات فرعية متاحة لهذه الخدمة حاليًا."
+    },
+    "create": {
+      "title": "أطباء {{name}}",
+      "service": "الخدمة:",
+      "searchPlaceholder": "ابحث عن طبيب بالاسم أو الرمز...",
+      "consultType": "نوع الاستشارة",
+      "consultTypes": {
+        "all": "الكل",
+        "virtual": "عن بُعد",
+        "inPerson": "حضوري"
+      },
+      "legend": {
+        "available": "متاح",
+        "booked": "محجوز",
+        "selected": "محدد"
+      },
+      "empty": "لا يوجد أطباء لهذا التخصص",
+      "emptyVirtual": "الاستشارات عن بُعد ستكون متاحة قريباً، ونعمل على تفعيلها في أحد الإصدارات القادمة."
+    },
+    "availability": {
+      "loading": "جارٍ التحميل...",
+      "emptyTitle": "لا يوجد أطباء متاحون",
+      "emptyText": "ما قدرنا نلقى أي طبيب يطابق بحثك أو معايير التوفر. جرّب تغيير البحث أو اختيار تخصص آخر.",
+      "from": "من:",
+      "to": "إلى:",
+      "available": "متاح",
+      "unavailableTitle": "غير متاح",
+      "unavailableText": "{{name}} غير متاح يوم {{day}}.",
+      "days": {
+        "mon": "الاثنين",
+        "tue": "الثلاثاء",
+        "wed": "الأربعاء",
+        "thu": "الخميس",
+        "fri": "الجمعة",
+        "sat": "السبت",
+        "sun": "الأحد"
+      }
+    },
+    "error": {
+      "title": "خطأ",
+      "fallback": "حدث خطأ ما",
+      "goBack": "رجوع",
+      "noMappedProviders": "لا يوجد مقدمو رعاية مرتبطون بهذه الخدمة. يرجى اختيار خدمة أخرى.",
+      "noProvidersTitle": "لا يوجد مقدمو رعاية متاحون",
+      "noProviders": "لا يوجد مقدمو رعاية متاحون لتخصص {{specialty}}. يرجى اختيار تخصص آخر.",
+      "selectedSpecialty": "التخصص المحدد"
+    }
+  },
+  "slots": {
+    "profile": {
+      "heading": "نبذة تعريفية",
+      "defaultSummary": "{{name}} من الأطباء ذوي الخبرة العالية في تخصص {{specialty}}، ويحرص على تقديم رعاية ممتازة للمرضى.",
+      "generalSpecialty": "الطب العام",
+      "qualification": "المؤهلات",
+      "specialties": "التخصصات",
+      "notFound": "ما لقينا الطبيب",
+      "available": "أيام التوفر",
+      "viewSlotsFor": "اضغط لعرض المواعيد المتاحة يوم {{day}}",
+      "notAvailable": "غير متاح"
+    },
+    "calendar": {
+      "title": "اختر التاريخ والوقت",
+      "legend": {
+        "available": "متاح",
+        "booked": "محجوز",
+        "selected": "المحدد"
+      }
+    },
+    "form": {
+      "consultType": "نوع الاستشارة",
+      "virtual": "عن بُعد",
+      "inPerson": "حضوري",
+      "registerTitle": "تسجيل موعد",
+      "patientName": "اسم المريض",
+      "patientPlaceholder": "اختر المريض",
+      "createPatient": "إضافة مريض جديد",
+      "phone": "رقم الجوال",
+      "phoneRequired": "رقم الجوال مطلوب",
+      "speciality": "التخصص",
+      "specialityPlaceholder": "اختر التخصص",
+      "service": "الخدمة",
+      "servicePlaceholder": "اختر الخدمة",
+      "servicePlaceholderFirst": "اختر التخصص أول",
+      "servicePlaceholderNone": "ما فيه خدمات لهذا التخصص",
+      "subService": "الخدمة الفرعية",
+      "subServicePlaceholder": "اختر الخدمة الفرعية",
+      "subServicePlaceholderFirst": "اختر الخدمة أول",
+      "subServicePlaceholderNone": "ما فيه خدمات فرعية متاحة",
+      "doctor": "الطبيب",
+      "doctorPlaceholder": "اختر الطبيب",
+      "doctorPlaceholderFirst": "اختر الخدمة الفرعية أول",
+      "doctorPlaceholderNone": "ما فيه أطباء متاحين",
+      "location": "الموقع",
+      "locationPlaceholder": "اختر الموقع",
+      "clinicType": "نوع العيادة",
+      "clinicTypePlaceholder": "اختر نوع العيادة",
+      "appointmentType": "نوع الموعد",
+      "appointmentTypePlaceholder": "اختر نوع الموعد",
+      "appointmentTypes": {
+        "newPatient": "مريض جديد",
+        "followUp": "مراجعة",
+        "emergency": "طارئ",
+        "routine": "روتيني",
+        "specialist": "أخصائي",
+        "teleconsultation": "استشارة عن بُعد"
+      },
+      "date": "التاريخ",
+      "datePlaceholder": "اختر من التقويم ←",
+      "lead": "اختر العميل المحتمل",
+      "leadPlaceholder": "اختر العميل المحتمل",
+      "leadPlaceholderNone": "ما فيه عملاء محتملين بموعد استشارة مجدول",
+      "followUp": "زيارة متابعة؟",
+      "notes": "ملاحظات",
+      "notesHint": "(بحد أقصى 200 حرف)",
+      "notesPlaceholder": "أضف أي ملاحظات أو متطلبات خاصة",
+      "book": "حجز الموعد",
+      "update": "تحديث الموعد",
+      "booking": "جارِ الحجز...",
+      "updating": "جارِ التحديث..."
+    },
+    "toast": {
+      "selectDate": "اختر التاريخ من فضلك",
+      "selectTimeSlot": "اختر وقت الموعد من فضلك",
+      "selectLocation": "اختر الموقع من فضلك",
+      "selectClinicType": "اختر نوع العيادة من فضلك",
+      "slotUnresolved": "ما قدرنا نحدد وقت الموعد المختار. اختره مرة ثانية من فضلك.",
+      "loadDoctorsFailed": "ما قدرنا نحمّل الأطباء للخدمة الفرعية المختارة",
+      "updatedTitle": "تم تحديث الموعد!",
+      "updatedText": "تم تحديث الموعد بنجاح.",
+      "bookedTitle": "تم حجز الموعد!",
+      "bookedText": "تم جدولة الموعد بنجاح.",
+      "updateFailed": "فشل التحديث",
+      "bookedInvoiceFailed": "تم حجز الموعد، لكن فشل إنشاء الفاتورة",
+      "bookingFailed": "فشل الحجز",
+      "somethingWentWrong": "صار خطأ ما",
+      "appointmentIdMissing": "تم إنشاء الموعد لكن ما رجع رقمه التعريفي.",
+      "invoiceConfigIncomplete": "تم حجز الموعد، لكن إعدادات الفاتورة غير مكتملة.",
+      "serviceDetailsMissing": "تم حجز الموعد، لكن ما قدرنا نحمّل تفاصيل الخدمة المختارة.",
+      "invoiceIdMissing": "تم إنشاء الفاتورة لكن ما رجع رقمها التعريفي."
+    }
+  },
+  "cards": {
+    "doctor": {
+      "bookedTitle": "محجوز",
+      "bookedText": "يوم {{day}} محجوز بالفعل.",
+      "available": "الأيام المتاحة:",
+      "bookedHint": "محجوز بالفعل، مرّر لعرض المزيد",
+      "selectHint": "اضغط للاختيار، مرّر لعرض المزيد"
+    },
+    "service": {
+      "defaultDescription": "خدمة استشارة طبية متخصصة",
+      "estDuration": "المدة المقدّرة:"
+    },
+    "action": {
+      "doctors": "أطباء"
+    }
+  },
+  "appointmentType": {
+    "list": {
+      "title": "إنشاء نوع الموعد",
+      "add": "إضافة نوع موعد",
+      "exit": "خروج"
+    },
+    "fields": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "colorCode": "رمز اللون",
+      "duration": "المدة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "createTitle": "إنشاء نوع الموعد",
+      "updateTitle": "تحديث نوع الموعد",
+      "description": "إعداد بيانات نوع الموعد",
+      "reset": "إعادة تعيين",
+      "save": "حفظ نوع الموعد",
+      "update": "تحديث نوع الموعد"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع الموعد بنجاح",
+      "updated": "تم تحديث نوع الموعد بنجاح"
+    }
+  }
+}

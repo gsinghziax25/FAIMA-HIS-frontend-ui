@@ -1,0 +1,634 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "invoiceComponentsB": {
+    "serviceTable": {
+      "title": "الخدمات والرسوم",
+      "addNew": "إضافة خدمة جديدة",
+      "emptyTitle": "ما تمت إضافة أي خدمة بعد",
+      "emptyHint": "اضغط «إضافة خدمة جديدة» لإضافة بند",
+      "serviceName": "اسم الخدمة",
+      "providerName": "اسم مقدم الخدمة",
+      "quantity": "الكمية",
+      "rate": "السعر",
+      "discount": "الخصم",
+      "tax": "الضريبة",
+      "amount": "المبلغ",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "taxFallback": "ضريبة",
+      "na": "غير متوفر"
+    },
+    "returnTable": {
+      "title": "اختيار الخدمات المراد إرجاعها",
+      "loading": "جارٍ تحميل الخدمات...",
+      "empty": "ما لقينا خدمات. الرجاء اختيار فاتورة أولاً.",
+      "select": "اختيار",
+      "serviceName": "اسم الخدمة",
+      "quantity": "الكمية",
+      "rate": "السعر",
+      "discountPct": "نسبة الخصم",
+      "taxPct": "نسبة الضريبة",
+      "returnAmount": "المبلغ المرجع",
+      "summary": "الملخص",
+      "amount": "المبلغ",
+      "subtotal": "المجموع الفرعي (قيمة الخدمات)",
+      "totalDiscount": "إجمالي الخصم",
+      "taxableAmount": "المبلغ الخاضع للضريبة",
+      "totalTax": "إجمالي الضريبة",
+      "grandTotal": "الإجمالي الكلي"
+    },
+    "payers": {
+      "selfPay": "دفع ذاتي",
+      "insurance": "تأمين"
+    },
+    "totals": {
+      "summary": "ملخص الفاتورة",
+      "subtotal": "المجموع الفرعي",
+      "totalDiscount": "إجمالي الخصم",
+      "taxableAmount": "المبلغ الخاضع للضريبة",
+      "serviceTax": "ضريبة الخدمات",
+      "additionalTaxes": "ضرائب إضافية",
+      "additionalTaxTotal": "إجمالي الضرائب الإضافية",
+      "addAdditionalTax": "إضافة ضريبة إضافية",
+      "selectTaxToAdd": "اختر ضريبة للإضافة",
+      "allTaxesAdded": "تمت إضافة جميع الضرائب المتاحة",
+      "totalTax": "إجمالي الضريبة",
+      "netPayable": "صافي المبلغ المستحق"
+    },
+    "patientDetails": {
+      "title": "بيانات المريض",
+      "patientNameLabel": "اسم المريض",
+      "patientNamePlaceholder": "اسم المريض",
+      "patientNameRequired": "اسم المريض*",
+      "selectPatient": "اختر اسم المريض",
+      "email": "البريد الإلكتروني",
+      "contact": "رقم التواصل",
+      "age": "العمر",
+      "address": "العنوان"
+    },
+    "taxSelector": {
+      "label": "الضريبة",
+      "taxRate": "نسبة الضريبة",
+      "selectTax": "اختر ضريبة",
+      "noTaxes": "لا توجد ضرائب متاحة"
+    },
+    "header": {
+      "logoAlt": "شعار FAIMA",
+      "invoiceDate": "تاريخ الفاتورة",
+      "financialYear": "السنة المالية",
+      "selectYear": "اختر السنة...",
+      "invoiceNo": "رقم الفاتورة",
+      "invoiceNoPlaceholder": "رقم الفاتورة"
+    }
+  },
+  "invoiceReturn": {
+    "nav": {
+      "exit": "خروج"
+    },
+    "status": {
+      "completed": "مكتمل",
+      "inDraft": "مسودة",
+      "pending": "قيد الانتظار",
+      "approved": "معتمد",
+      "rejected": "مرفوض",
+      "cancelled": "ملغي",
+      "unknown": "غير معروف"
+    },
+    "list": {
+      "title": "قائمة مرتجعات الفواتير",
+      "newReturn": "مرتجع فاتورة جديد",
+      "downloadView": "تنزيل/عرض",
+      "columns": {
+        "payerName": "اسم جهة الدفع",
+        "returnNo": "رقم المرتجع",
+        "returnDate": "تاريخ المرتجع",
+        "remarks": "الملاحظات",
+        "status": "الحالة",
+        "action": "الإجراء"
+      }
+    },
+    "create": {
+      "titleCreate": "إنشاء مرتجع فاتورة",
+      "titleEdit": "تعديل مرتجع الفاتورة",
+      "loading": "جارٍ تحميل بيانات الفاتورة...",
+      "selectInvoice": "اختيار الفاتورة:",
+      "selectInvoicePlaceholder": "اختر فاتورة...",
+      "returnNo": "رقم المرتجع:",
+      "returnNoPlaceholder": "رقم مرتجع الفاتورة",
+      "returnDate": "تاريخ المرتجع:",
+      "returnReasonLabel": "اختيار سبب الإرجاع*",
+      "returnReasonPlaceholder": "اختر السبب...",
+      "remarks": "الملاحظات",
+      "remarksPlaceholder": "اكتب الملاحظات هنا...",
+      "saveDraft": "حفظ كمسودة",
+      "updating": "جارٍ التحديث...",
+      "submitting": "جارٍ الإرسال...",
+      "markCompleted": "تحديد كمكتمل",
+      "submitForApproval": "إرسال للاعتماد",
+      "errorAlert": "خطأ: {{message}}",
+      "errors": {
+        "invoiceRequired": "الرجاء اختيار فاتورة",
+        "dateRequired": "تاريخ المرتجع مطلوب",
+        "servicesRequired": "الرجاء اختيار خدمة واحدة على الأقل للإرجاع",
+        "reasonRequired": "الرجاء اختيار سبب الإرجاع",
+        "returnQtyRequired": "يجب أن تكون الكمية المرجعة لكل الخدمات المختارة أكبر من 0",
+        "invoiceNotLoaded": "ما تم تحميل بيانات الفاتورة المختارة",
+        "saveFailed": "ما قدرنا نحفظ مرتجع الفاتورة"
+      }
+    },
+    "details": {
+      "loading": "جارٍ تحميل تفاصيل مرتجع الفاتورة...",
+      "loadError": "ما قدرنا نحمّل تفاصيل مرتجع الفاتورة.",
+      "title": "تفاصيل مرتجع الفاتورة",
+      "returnNoTitle": "رقم مرتجع الفاتورة: <bdi>#{{no}}</bdi>",
+      "returnDate": "تاريخ المرتجع:",
+      "createdBy": "أنشئ بواسطة:",
+      "approvedBy": "اعتمد بواسطة:",
+      "byOn": "<b>{{name}}</b> بتاريخ <bdi>{{date}}</bdi>",
+      "patientInvoice": "تفاصيل المريض والفاتورة",
+      "name": "الاسم:",
+      "uhid": "رقم الملف الطبي (UHID):",
+      "invoiceNo": "رقم الفاتورة:",
+      "visitNo": "رقم الزيارة:",
+      "doctor": "الطبيب:",
+      "department": "القسم:",
+      "payerType": "نوع جهة الدفع:",
+      "remarks": "الملاحظات:",
+      "approvalTimeline": "الخط الزمني للاعتماد",
+      "createdByStep": "أنشأه <b>{{name}}</b>",
+      "pendingReview": "بانتظار المراجعة",
+      "statusBy": "{{status}} بواسطة <b>{{name}}</b>",
+      "awaitingAction": "بانتظار الإجراء",
+      "reject": "رفض",
+      "approve": "اعتماد"
+    }
+  },
+  "invoiceCreation": {
+    "list": {
+      "title": "الفواتير",
+      "newInvoice": "فاتورة جديدة",
+      "columns": {
+        "payerName": "اسم الدافع",
+        "invoiceNo": "رقم الفاتورة",
+        "invoiceDate": "تاريخ الفاتورة",
+        "remarks": "ملاحظات إضافية",
+        "status": "الحالة",
+        "action": "الإجراء"
+      },
+      "status": {
+        "completed": "مكتملة",
+        "pending": "قيد الانتظار"
+      },
+      "actions": {
+        "edit": "تعديل الفاتورة",
+        "download": "عرض / تنزيل الفاتورة"
+      }
+    },
+    "create": {
+      "loading": "جارٍ تحميل بيانات الفاتورة...",
+      "breadcrumb": "الفواتير",
+      "titleCreate": "إنشاء فاتورة",
+      "titleEdit": "تعديل الفاتورة",
+      "badgeDraft": "مسودة",
+      "badgeEditing": "قيد التعديل",
+      "exit": "خروج",
+      "download": "تنزيل",
+      "updating": "جارٍ التحديث...",
+      "saveInvoice": "حفظ الفاتورة",
+      "updateInvoice": "تحديث الفاتورة",
+      "toast": {
+        "created": "تم إنشاء الفاتورة بنجاح",
+        "updated": "تم تحديث الفاتورة بنجاح",
+        "serviceDeleted": "تم حذف الخدمة بنجاح.",
+        "serviceDeleteFailed": "ما قدرنا نحذف الخدمة.",
+        "serviceRemoved": "تمت إزالة الخدمة بنجاح."
+      }
+    }
+  },
+  "invoiceComponentsA": {
+    "serviceModal": {
+      "addTitle": "إضافة خدمة جديدة",
+      "editTitle": "تعديل الخدمة",
+      "serviceName": "اسم الخدمة*",
+      "selectService": "اختر الخدمة",
+      "provider": "مقدم الخدمة*",
+      "selectProvider": "اختر مقدم الخدمة",
+      "serviceTax": "ضريبة الخدمة",
+      "selectServiceFirstLong": "الرجاء اختيار الخدمة أولاً",
+      "selectServiceFirst": "اختر الخدمة أولاً",
+      "noTaxesMapped": "لا توجد ضرائب مرتبطة بهذه الخدمة",
+      "rate": "السعر*",
+      "quantity": "الكمية",
+      "commissionPct": "العمولة (%)",
+      "selectCommission": "اختر العمولة",
+      "noCommission": "بدون عمولة",
+      "discountPct": "الخصم (%)",
+      "selectDiscount": "اختر الخصم",
+      "noDiscount": "بدون خصم",
+      "serviceDescription": "وصف الخدمة",
+      "update": "تحديث",
+      "requiredFields": "الرجاء تعبئة جميع الحقول المطلوبة"
+    },
+    "invoiceHooks": {
+      "date": "التاريخ",
+      "fieldRequired": "{{field}} مطلوب",
+      "selectPatient": "الرجاء اختيار المريض",
+      "addService": "الرجاء إضافة خدمة واحدة على الأقل",
+      "created": "تم إنشاء الفاتورة بنجاح!",
+      "updated": "تم تحديث الفاتورة بنجاح!"
+    }
+  },
+  "invoiceView": {
+    "title": "عرض الفاتورة",
+    "backToInvoices": "الفواتير",
+    "exit": "خروج",
+    "download": "تنزيل",
+    "loading": "جارٍ تحميل الفاتورة...",
+    "voucherGenerated": "تم إنشاء القيد — بانتظار اعتماد المالية",
+    "footerThanks": "شكراً لاختياركم مستشفانا. نتمنى لكم دوام الصحة والعافية.",
+    "invoice": "فاتورة",
+    "invoiceNo": "رقم الفاتورة",
+    "date": "التاريخ",
+    "billTo": "فاتورة إلى",
+    "signature": "التوقيع",
+    "columns": {
+      "serviceName": "اسم الخدمة",
+      "providerName": "اسم مقدم الخدمة",
+      "rate": "السعر",
+      "quantity": "الكمية",
+      "discount": "الخصم",
+      "tax": "الضريبة",
+      "amount": "المبلغ"
+    },
+    "finance": {
+      "label": "المالية",
+      "loadingStatus": "جارٍ تحميل حالة القيد...",
+      "viewVoucher": "عرض القيد",
+      "statusUnavailable": "القيد <bdi>{{id}}</bdi> (ما قدرنا نحمّل الحالة)",
+      "posting": "جارٍ الترحيل إلى المالية...",
+      "generateVoucher": "إنشاء قيد"
+    },
+    "summary": {
+      "title": "ملخص الفاتورة",
+      "subtotal": "المجموع الفرعي",
+      "totalDiscount": "إجمالي الخصم",
+      "totalTax": "إجمالي الضريبة",
+      "netPayable": "المبلغ الصافي المستحق"
+    },
+    "terms": {
+      "title": "الشروط والأحكام",
+      "body": "يجب إعادة المبلغ المدفوع بنفس الحالة."
+    },
+    "notes": {
+      "title": "ملاحظات",
+      "body": "جميع الرسوم نهائية."
+    }
+  },
+  "invoiceComponentsC": {
+    "returnDetails": {
+      "title": "بيانات المريض والفاتورة",
+      "selectInvoiceHint": "الرجاء اختيار فاتورة من الأعلى لعرض بيانات المريض",
+      "patientName": "اسم المريض",
+      "uhid": "رقم الملف الطبي",
+      "visitType": "نوع الزيارة",
+      "payerType": "نوع جهة الدفع",
+      "payerName": "اسم جهة الدفع",
+      "payerTypes": {
+        "self": "المريض نفسه",
+        "insurance": "تأمين",
+        "corporate": "شركة",
+        "government": "جهة حكومية",
+        "unknown": "غير معروف"
+      }
+    },
+    "columns": {
+      "serviceName": "اسم الخدمة",
+      "providerName": "اسم مقدم الخدمة",
+      "quantity": "الكمية",
+      "rate": "السعر",
+      "discount": "الخصم",
+      "tax": "الضريبة",
+      "amount": "المبلغ",
+      "edit": "تعديل",
+      "delete": "حذف"
+    },
+    "paymentDetails": {
+      "title": "تفاصيل الدفع",
+      "paymentMethods": "طرق الدفع",
+      "cardHolderName": "اسم حامل البطاقة"
+    },
+    "notes": {
+      "title": "ملاحظات",
+      "placeholder": "أضف أي ملاحظات لهذه الفاتورة..."
+    }
+  },
+  "billingPanel": {
+    "title": "الفوترة",
+    "caseCharges": "رسوم الحالة",
+    "noPending": "لا توجد رسوم معلّقة.",
+    "pendingTotal": "إجمالي المعلّق",
+    "viewOnlyHint": "للاطلاع فقط. تُصدر الفواتير من قِبل قسم الفوترة.",
+    "forProcedure": "لإجراء: {{name}}",
+    "item": "صنف",
+    "itemKind": {
+      "drug": "دواء",
+      "consumable": "مستهلك",
+      "implant": "زرعة"
+    },
+    "status": {
+      "pending": "معلّق"
+    },
+    "show": "إظهار",
+    "hide": "إخفاء"
+  },
+  "itemsUsed": {
+    "title": "المواد المستخدمة",
+    "loading": "جارٍ تحميل المواد…",
+    "empty": "لم تُسجَّل أي مواد لهذا الإجراء بعد.",
+    "itemCount_zero": "لا توجد مواد",
+    "itemCount_one": "مادة واحدة",
+    "itemCount_two": "مادتان",
+    "itemCount_few": "{{count}} مواد",
+    "itemCount_many": "{{count}} مادةً",
+    "itemCount_other": "{{count}} مادة",
+    "recorded_zero": "لم تُسجَّل أي مادة",
+    "recorded_one": "تم تسجيل مادة واحدة",
+    "recorded_two": "تم تسجيل مادتين",
+    "recorded_few": "تم تسجيل {{count}} مواد",
+    "recorded_many": "تم تسجيل {{count}} مادةً",
+    "recorded_other": "تم تسجيل {{count}} مادة",
+    "recordFailed": "تعذّر تسجيل المواد. يرجى المحاولة مرة أخرى.",
+    "reversed": "ملغاة",
+    "billableTotal": "إجمالي المبلغ القابل للفوترة",
+    "bundledCount_zero": "لا توجد مواد مشمولة",
+    "bundledCount_one": "مادة واحدة مشمولة (دون رسوم)",
+    "bundledCount_two": "مادتان مشمولتان (دون رسوم)",
+    "bundledCount_few": "{{count}} مواد مشمولة (دون رسوم)",
+    "bundledCount_many": "{{count}} مادةً مشمولة (دون رسوم)",
+    "bundledCount_other": "{{count}} مادة مشمولة (دون رسوم)",
+    "cols": {
+      "item": "المادة",
+      "batch": "التشغيلة",
+      "qty": "الكمية",
+      "unitPrice": "سعر الوحدة",
+      "amount": "المبلغ",
+      "mode": "الفوترة",
+      "charge": "الرسوم"
+    },
+    "kind": {
+      "Drug": "دواء",
+      "Consumable": "مستهلكات",
+      "Implant": "زرعة طبية"
+    },
+    "mode": {
+      "Billable": "قابل للفوترة",
+      "Bundled": "مشمول بالرسوم",
+      "Waived": "معفى"
+    },
+    "chargeStatus": {
+      "Pending": "قيد الانتظار",
+      "Billed": "تمت الفوترة",
+      "Voided": "ملغاة",
+      "noPrice": "بلا سعر"
+    },
+    "picker": {
+      "placeholder": "ابحث عن مادة بالاسم أو الرمز…",
+      "searching": "جارٍ البحث…",
+      "noResults": "لا توجد مواد مطابقة.",
+      "added": "مضافة",
+      "notPriced": "بلا سعر",
+      "nonStock": "مادة غير مخزنية",
+      "inStock": "المتوفر في المخزون:"
+    },
+    "add": {
+      "title": "إضافة مواد",
+      "qty": "الكمية",
+      "mode": "نمط الفوترة",
+      "modeAuto": "تلقائي",
+      "remove": "إزالة",
+      "exceedsStock": "الكمية أكبر من المتوفر في المخزون، وقد يرفضها النظام.",
+      "notesPlaceholder": "ملاحظات (اختياري)",
+      "clear": "مسح",
+      "record_zero": "تسجيل",
+      "record_one": "تسجيل مادة واحدة",
+      "record_two": "تسجيل مادتين",
+      "record_few": "تسجيل {{count}} مواد",
+      "record_many": "تسجيل {{count}} مادةً",
+      "record_other": "تسجيل {{count}} مادة",
+      "recording": "جارٍ التسجيل…"
+    },
+    "kit": {
+      "apply": "تطبيق المجموعة الافتراضية",
+      "loading": "جارٍ تحميل المجموعة…",
+      "empty": "لا توجد مجموعة افتراضية محددة لهذا الإجراء.",
+      "alreadyApplied": "جميع مواد المجموعة موجودة بالفعل في القائمة.",
+      "applied_zero": "لم تُضَف أي مادة",
+      "applied_one": "أُضيفت مادة واحدة من المجموعة",
+      "applied_two": "أُضيفت مادتان من المجموعة",
+      "applied_few": "أُضيفت {{count}} مواد من المجموعة",
+      "applied_many": "أُضيفت {{count}} مادةً من المجموعة",
+      "applied_other": "أُضيفت {{count}} مادة من المجموعة",
+      "loadFailed": "تعذّر تحميل المجموعة الافتراضية.",
+      "bundledTag": "مشمولة (المجموعة)",
+      "onlyAddOns": "لا توجد مجموعة افتراضية لهذا الإجراء، بل مواد إضافية اختيارية فقط تظهر أدناه.",
+      "addOnsTitle": "مواد إضافية مقترحة",
+      "addOnsHint": "مواد اختيارية لهذا الإجراء. اضغط على أي منها لإضافتها إلى القائمة.",
+      "addOnAdd": "إضافة {{name}}",
+      "addOnTag": "إضافية"
+    },
+    "reverse": {
+      "action": "عكس هذا الاستخدام",
+      "billedHint": "تمت فوترتها بالفعل؛ أصدر إشعارًا دائنًا لتصحيحها.",
+      "title": "عكس استخدام المادة",
+      "warning": "هل تريد عكس استخدام {{name}}؟ سيُعاد المخزون وتُلغى الرسوم المعلّقة.",
+      "reason": "السبب",
+      "reasonPlaceholder": "ما سبب عكس هذا الاستخدام؟",
+      "keep": "إبقاء",
+      "confirm": "عكس الاستخدام",
+      "reversing": "جارٍ العكس…",
+      "done": "تم عكس الاستخدام.",
+      "failed": "تعذّر عكس الاستخدام."
+    }
+  },
+  "payments": {
+    "card": {
+      "title": "الدفع بالبطاقة",
+      "description": "سجّل الدفعة المعتمدة عبر جهاز الدفع بالبطاقة.",
+      "details": "تفاصيل الدفع",
+      "reference": "مرجع تفويض الدفع",
+      "referencePlaceholder": "أدخل المرجع من إيصال جهاز الدفع",
+      "back": "رجوع",
+      "cardDetails": "تفاصيل البطاقة",
+      "number": "رقم البطاقة",
+      "holder": "اسم حامل البطاقة",
+      "holderPlaceholder": "الاسم على البطاقة",
+      "expiry": "تاريخ الانتهاء",
+      "securityCode": "رمز التحقق",
+      "save": "حفظ البطاقة للدفعات المستقبلية",
+      "gatewayUnavailable": "الدفع الإلكتروني بالبطاقة غير متاح. استخدم جهاز الدفع لتحصيل الدفعة.",
+      "useTerminal": "تسجيل دفعة جهاز الدفع",
+      "payAmount": "دفع {{amount}}",
+      "onlineDescription": "راجع الفاتورة وتفاصيل الدفع بالبطاقة.",
+      "information": "معلومات الدفع",
+      "currency": "العملة",
+      "status": "الحالة",
+      "terminalHelp": "اعتمد الدفعة عبر جهاز الدفع ثم سجّل مرجع التفويض.",
+      "security": "الأمان والثقة",
+      "terminalPrivacy": "لا تُدرج بيانات البطاقة المدخلة في هذه الصفحة في سجلات دفعات جهاز الدفع.",
+      "help": "هل تحتاج إلى مساعدة؟",
+      "helpText": "تواصل مع فريق الفوترة للحصول على المساعدة في الدفع.",
+      "contactUs": "تواصل معنا",
+      "gatewayNotice": "قد يطلب البنك التحقق من هذه الدفعة.",
+      "processing": "جارٍ المعالجة…",
+      "submitted": "تم إرسال الدفعة. راجع الفاتورة لمعرفة حالة الدفع النهائية.",
+      "validation": {
+        "number": "أدخل رقم بطاقة صالحًا.",
+        "name": "أدخل الاسم الموجود على البطاقة.",
+        "expiry": "أدخل تاريخ انتهاء صالحًا وغير منتهٍ (MM / YY).",
+        "cvc": "أدخل رمز التحقق المكوّن من 3 أو 4 أرقام."
+      },
+      "errors": {
+        "missingContext": "الفاتورة أو جلسة الفوترة غير متاحة. أعد فتح الفاتورة وحاول مرة أخرى.",
+        "declined": "رفضت بوابة الدفع العملية. تحقق من البيانات أو استخدم بطاقة أخرى.",
+        "gatewayFailed": "تعذر إكمال الطلب عبر ميسر. حاول مرة أخرى.",
+        "gatewayResponse": "لم يتضمن رد بوابة الدفع بيانات رجوع صالحة. تحقق من الدفعة قبل إعادة المحاولة.",
+        "initiateFailed": "نجح طلب بوابة الدفع وتعذر بدء دفع الفاتورة. اختر الدفع لإعادة محاولة البدء."
+      },
+      "recordAmount": "تسجيل {{amount}}"
+    },
+    "success": {
+      "title": "تم الدفع بنجاح",
+      "description": "تم تأكيد دفعتك.",
+      "paymentId": "معرّف الدفعة",
+      "awaitingReceipt": "أفاد ميسر بنجاح الدفع. إيصال الفاتورة بانتظار التأكيد.",
+      "viewReceipt": "عرض الإيصال"
+    },
+    "selection": {
+      "title": "اختر طريقة الدفع",
+      "description": "اختر طريقة استلام الدفعة.",
+      "badge": "دفع الفاتورة",
+      "summary": "ملخص الفاتورة",
+      "invoiceNumber": "رقم الفاتورة",
+      "patientName": "اسم المريض",
+      "outstanding": "المبلغ المستحق",
+      "choose": "اختر طريقة الدفع",
+      "cashHint": "الدفع لدى قسم الفوترة",
+      "cardHint": "تسجيل دفعة بالبطاقة",
+      "selected": "محدد",
+      "continue": "متابعة",
+      "loading": "جارٍ تحميل ملخص الفاتورة…",
+      "back": "العودة إلى الفاتورة",
+      "backToAppointments": "العودة إلى المواعيد"
+    },
+    "title": "الفواتير والمدفوعات",
+    "empty": "لا توجد فواتير لهذا المريض حتى الآن.",
+    "onlyOpen": "غير المسددة فقط",
+    "invoice": "الفاتورة",
+    "total": "الإجمالي",
+    "paid": "المسدد",
+    "balance": "المتبقي",
+    "state": {
+      "unpaid": "غير مسددة",
+      "partial": "مسددة جزئيًا",
+      "paid": "مسددة"
+    },
+    "collect": "تحصيل دفعة",
+    "receiptsBtn": "الإيصالات",
+    "viewOnlyHint": "يتولى قسم الفوترة تحصيل المدفوعات.",
+    "dialog": {
+      "title": "تحصيل دفعة",
+      "invoiceLine": "الفاتورة {{no}} · {{name}}",
+      "amount": "المبلغ",
+      "amountHint": "حتى الرصيد المتبقي {{balance}}",
+      "amountInvalid": "أدخل مبلغًا بين 0.01 و{{balance}}.",
+      "mode": "طريقة الدفع",
+      "modes": {
+        "cash": "نقدًا",
+        "card": "بطاقة",
+        "bankTransfer": "تحويل بنكي",
+        "cheque": "شيك",
+        "other": "أخرى"
+      },
+      "reference": "المرجع",
+      "referencePlaceholder": "رقم تفويض البطاقة أو التحويل أو الشيك",
+      "referenceRequired": "المرجع مطلوب لطريقة الدفع هذه.",
+      "notes": "ملاحظات (اختياري)",
+      "record": "تسجيل الدفعة",
+      "recording": "جارٍ التسجيل…",
+      "recorded": "تم تسجيل الدفعة {{receiptNo}}.",
+      "failed": "تعذّر تسجيل الدفعة.",
+      "fullyPaid": "هذه الفاتورة مسددة بالكامل.",
+      "close": "إغلاق",
+      "loadFailed": "تعذّر تحميل الفاتورة."
+    },
+    "receipts": {
+      "title": "الإيصالات",
+      "none": "لم تُسجَّل أي دفعات بعد.",
+      "print": "طباعة",
+      "void": "إلغاء",
+      "voided": "ملغى",
+      "voidReason": "سبب الإلغاء",
+      "voidReasonPlaceholder": "سبب إلغاء الإيصال (مطلوب)",
+      "voidConfirm": "إلغاء الإيصال",
+      "voidDone": "تم إلغاء الإيصال.",
+      "voidFailed": "تعذّر إلغاء الإيصال.",
+      "keep": "إبقاء الإيصال"
+    },
+    "doc": {
+      "title": "إيصال دفع",
+      "receiptNo": "رقم الإيصال",
+      "date": "التاريخ",
+      "receivedFrom": "استُلم من",
+      "invoice": "عن الفاتورة",
+      "mode": "طريقة الدفع",
+      "reference": "المرجع",
+      "amount": "المبلغ المستلم",
+      "invoiceTotal": "إجمالي الفاتورة",
+      "paidToDate": "المسدد حتى الآن",
+      "balance": "المتبقي",
+      "voidedStamp": "ملغى",
+      "signature": "توقيع أمين الصندوق"
+    },
+    "hold": {
+      "note": "يلزم السداد قبل المتابعة",
+      "override": "تجاوز الحجز",
+      "prompt": {
+        "title": "هل تريد تجاوز حجز السداد؟",
+        "body": "لم تتم فوترة أو سداد «{{name}}». يتيح التجاوز المضي دون سداد، ويُسجَّل باسمك.",
+        "placeholder": "سبب التجاوز (مطلوب)",
+        "confirm": "تجاوز الحجز",
+        "keep": "إبقاء الحجز",
+        "reasonRequired": "أدخل سببًا لا يقل عن 5 أحرف.",
+        "done": "تم تجاوز حجز السداد.",
+        "failed": "تعذّر تجاوز حجز السداد."
+      }
+    }
+  }
+}

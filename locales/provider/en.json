@@ -1,0 +1,472 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "doctorCreation": {
+    "list": {
+      "title": "Doctor List",
+      "add": "Add Doctor",
+      "exit": "Exit",
+      "tableName": "Doctor",
+      "notAvailable": "N/A"
+    },
+    "columns": {
+      "code": "Code",
+      "specialization": "Specialization",
+      "doctorName": "Doctor Name",
+      "email": "Email",
+      "contact": "Contact",
+      "qualification": "Qualification",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "name": "Name",
+      "type": "Type",
+      "qualification": "Qualification",
+      "designation": "Designation",
+      "experienceYears": "Experience Years",
+      "experienceRange": "{{from}}–{{to}} Years",
+      "experienceOver": "{{years}}+ Years",
+      "specialization": "Specialization",
+      "registrationNumber": "Registration Number",
+      "contactNumber": "Contact Number",
+      "email": "Email",
+      "address": "Address",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "genderMale": "Male",
+      "genderFemale": "Female",
+      "profileImageUrl": "Profile Image URL",
+      "languagesSpoken": "Languages Spoken",
+      "languages": {
+        "english": "English",
+        "hindi": "Hindi",
+        "arabic": "Arabic",
+        "urdu": "Urdu",
+        "punjabi": "Punjabi"
+      },
+      "awards": "Awards",
+      "memberships": "Memberships",
+      "educationDetails": "Education Details",
+      "publications": "Publications",
+      "isActive": "Is Active",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 0 and 500 characters.",
+      "summary": "Summary"
+    },
+    "create": {
+      "createTitle": "Provider Creation",
+      "updateTitle": "Update Provider",
+      "description": "Set up provider information",
+      "saveButton": "Save Provider",
+      "updateButton": "Update Provider",
+      "creating": "Creating...",
+      "updating": "Updating..."
+    }
+  },
+  "doctorTypeCreation": {
+    "list": {
+      "title": "Provider Type Master List",
+      "add": "Add Provider Type",
+      "exit": "Exit",
+      "tableName": "provider type"
+    },
+    "columns": {
+      "code": "Provider Type Code",
+      "name": "Provider Type Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Provider Type Code",
+      "codePlaceholder": "Enter provider type code",
+      "name": "Provider Type Name",
+      "namePlaceholder": "Enter provider type name",
+      "isActive": "Is Active",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 0 and 500 characters.",
+      "descriptionPlaceholder": "Enter description"
+    },
+    "create": {
+      "formTitle": "Provider Type Master Form",
+      "createTitle": "Provider Type Creation",
+      "updateTitle": "Update Provider Type",
+      "description": "Set up provider type master information",
+      "saveButton": "Save Provider Type",
+      "updateButton": "Update Provider Type"
+    }
+  },
+  "providerAvailabilityCreation": {
+    "list": {
+      "title": "Provider Availability",
+      "add": "Add Availability",
+      "exit": "Exit",
+      "tableName": "availability"
+    },
+    "columns": {
+      "provider": "Provider",
+      "subService": "Sub Service",
+      "dayOfWeek": "Day of Week",
+      "slotType": "Slot Type",
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "duration": "Duration (min)",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "days": {
+      "sunday": "Sunday",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday"
+    },
+    "slotTypes": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "night": "Night"
+    },
+    "form": {
+      "provider": "Provider",
+      "providerPlaceholder": "Select Provider",
+      "subService": "Sub Service",
+      "subServicePlaceholder": "Select Sub Service",
+      "dayOfWeek": "Day of Week",
+      "dayPlaceholder": "Select Day",
+      "slotType": "Slot Type",
+      "slotTypePlaceholder": "Select Slot Type",
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "duration": "Duration (minutes)",
+      "durationPlaceholder": "Enter duration in minutes",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Provider Availability Creation",
+      "updateTitle": "Update Provider Availability",
+      "description": "Set up provider availability schedules",
+      "saveButton": "Save Availability",
+      "updateButton": "Update Availability"
+    },
+    "messages": {
+      "endBeforeStart": "End Time Date must be greater than Start Time Date"
+    }
+  },
+  "userProviderMapping": {
+    "list": {
+      "title": "User Provider Mapping",
+      "add": "Add User Provider Mapping",
+      "exit": "Exit",
+      "tableName": "User Provider Mapping"
+    },
+    "columns": {
+      "userName": "User Name",
+      "providerName": "Provider Name",
+      "specialization": "Specialization",
+      "designation": "Designation",
+      "consultationFee": "Consultation Fee",
+      "teleconsultation": "Teleconsultation",
+      "availableTime": "Available Time",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "user": "User",
+      "providerType": "Provider Type",
+      "provider": "Provider",
+      "providerPlaceholder": "Select Provider",
+      "providerTypeFirst": "Please select Provider Type first",
+      "department": "Department",
+      "availableFrom": "Available From",
+      "availableTo": "Available to",
+      "slotDuration": "Slot Duration",
+      "slotMinutes": "{{value}} Minutes",
+      "consultationFee": "Consultation Fee",
+      "maxPatientsPerDay": "Max Patient Per Day",
+      "teleconsultation": "Is Available for Tele communication"
+    },
+    "create": {
+      "createTitle": "Create User Provider Mapping",
+      "updateTitle": "Update User Provider Mapping",
+      "description": "Set up user provider mapping information"
+    },
+    "messages": {
+      "created": "User Provider Mapping created successfully",
+      "createFailed": "Failed to create user provider mapping",
+      "updated": "User Provider Mapping updated successfully",
+      "updateFailed": "Failed to update user provider mapping"
+    }
+  },
+  "providerPatientMapping": {
+    "list": {
+      "title": "Provider Patient Mapping",
+      "add": "Add Provider Patient Mapping",
+      "exit": "Exit",
+      "tableName": "Provider Patient Mapping"
+    },
+    "columns": {
+      "patientName": "Patient Name",
+      "mrn": "MRN",
+      "provider": "Provider",
+      "providerType": "Provider Type",
+      "assignmentType": "Assignment Type",
+      "assignedDate": "Assigned Date",
+      "createdOn": "Created On",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "assignmentType": {
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "emergency": "Emergency"
+    },
+    "form": {
+      "provider": "Provider",
+      "patient": "Patient",
+      "patientMrn": "Patient MRN",
+      "assignmentType": "Assignment Type",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Create Provider Patient Mapping",
+      "updateTitle": "Update Provider Patient Mapping",
+      "description": "Manage provider patient assignment",
+      "saveButton": "Save Mapping",
+      "updateButton": "Update Mapping"
+    },
+    "messages": {
+      "created": "Provider Patient Mapping created successfully",
+      "updated": "Provider Patient Mapping updated successfully"
+    }
+  },
+  "providerCommissionCreation": {
+    "list": {
+      "title": "Provider Commission Mapping List",
+      "add": "Add Provider Commission",
+      "exit": "Exit",
+      "tableName": "provider commission",
+      "showing_one": "Showing <strong>{{page}}</strong> of <strong>{{count}}</strong> page",
+      "showing_other": "Showing <strong>{{page}}</strong> of <strong>{{count}}</strong> pages",
+      "rows": "Rows:",
+      "rowsPlaceholder": "Rows per page"
+    },
+    "columns": {
+      "providerName": "Provider Name",
+      "commissionRate": "Commission Rate (%)",
+      "commissionValue": "Commission Value",
+      "minAmount": "Min Amount",
+      "maxAmount": "Max Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "provider": "Provider",
+      "providerPlaceholder": "Select Provider",
+      "serviceCommissionMapping": "Service Commission Mapping",
+      "serviceCommissionPlaceholder": "Select Service Commission",
+      "commissionRate": "Commission Rate (%)",
+      "commissionValue": "Commission Value",
+      "minCommissionAmount": "Min Commission Amount",
+      "maxCommissionAmount": "Max Commission Amount",
+      "isActive": "Is Active",
+      "isDelete": "Is Delete",
+      "unknownCommission": "Unknown Commission",
+      "unknownService": "Unknown Service"
+    },
+    "create": {
+      "formTitle": "Provider Commission Form",
+      "createTitle": "Provider Commission Creation",
+      "updateTitle": "Update Provider Commission",
+      "description": "Set up provider commission information",
+      "saveButton": "Save Provider Commission",
+      "updateButton": "Update Provider Commission"
+    }
+  },
+  "providerDiscountCreation": {
+    "list": {
+      "title": "Provider Discount Mapping List",
+      "add": "Add Provider Discount",
+      "exit": "Exit",
+      "tableName": "provider discount",
+      "showing_one": "Showing <strong>{{page}}</strong> of <strong>{{count}}</strong> page",
+      "showing_other": "Showing <strong>{{page}}</strong> of <strong>{{count}}</strong> pages",
+      "rows": "Rows:",
+      "rowsPlaceholder": "Rows per page"
+    },
+    "columns": {
+      "providerName": "Provider Name",
+      "discountRate": "Discount Rate (%)",
+      "discountAmount": "Discount Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "provider": "Provider",
+      "providerPlaceholder": "Select Provider",
+      "serviceDiscountMapping": "Service Discount Mapping",
+      "serviceDiscountPlaceholder": "Select Service Discount",
+      "discountRate": "Discount Rate (%)",
+      "discountAmount": "Discount Amount",
+      "isActive": "Is Active",
+      "isDelete": "Is Delete",
+      "unknownDiscount": "Unknown Discount",
+      "unknownService": "Unknown Service"
+    },
+    "create": {
+      "formTitle": "Provider Discount Mapping Form",
+      "createTitle": "Provider Discount Creation",
+      "updateTitle": "Update Provider Discount",
+      "description": "Set up provider discount mapping information",
+      "saveButton": "Save Provider Discount",
+      "updateButton": "Update Provider Discount"
+    }
+  },
+  "providerNurseMapping": {
+    "list": {
+      "title": "Provider Nurse Mapping",
+      "add": "Add Provider Nurse Mapping",
+      "exit": "Exit",
+      "tableName": "Provider Nurse Mapping"
+    },
+    "columns": {
+      "doctorName": "Doctor Name",
+      "nurseName": "Nurse Name",
+      "createdOn": "Created On",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "doctor": "Doctor",
+      "doctorPlaceholder": "Select Doctor",
+      "nurse": "Nurse",
+      "nursePlaceholder": "Select Nurse",
+      "nurses": "Nurses",
+      "nursesPlaceholder": "Select Nurses",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Create Provider Nurse Mapping",
+      "updateTitle": "Update Provider Nurse Mapping",
+      "description": "Manage nurse assignment to doctors",
+      "saveButton": "Save Mapping",
+      "updateButton": "Update Mapping"
+    },
+    "messages": {
+      "created": "Provider Nurse Mapping created successfully",
+      "updated": "Provider Nurse Mapping updated successfully",
+      "deleteConfirm": "Are you sure you want to delete this mapping?",
+      "deleted": "Provider Nurse Mapping deleted successfully",
+      "deleteFailed": "Failed to delete provider nurse mapping",
+      "loadFailed": "Failed to load mapping details"
+    }
+  },
+  "nurseModuleMapping": {
+    "list": {
+      "title": "Nurse Module Mapping",
+      "add": "Add Nurse Module Mapping",
+      "exit": "Exit",
+      "tableName": "Nurse Module Mapping"
+    },
+    "columns": {
+      "providerName": "Provider Name",
+      "moduleType": "Module",
+      "locationName": "Location",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "modules": {
+      "IPD": "Inpatient (IPD)",
+      "ICU": "Intensive Care (ICU)",
+      "OT": "Operation Theatre (OT)",
+      "ED": "Emergency (ED)"
+    },
+    "form": {
+      "provider": "Nurse",
+      "providerPlaceholder": "Select Nurse",
+      "moduleType": "Module",
+      "moduleTypePlaceholder": "Select Module",
+      "ward": "Ward",
+      "wardPlaceholder": "Select Ward",
+      "theatre": "Theatre",
+      "theatrePlaceholder": "Select Theatre",
+      "zone": "Zone",
+      "zonePlaceholder": "Select Zone",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Create Nurse Module Mapping",
+      "updateTitle": "Update Nurse Module Mapping",
+      "description": "Assign nurses to a module and location",
+      "saveButton": "Save Mapping",
+      "updateButton": "Update Mapping"
+    },
+    "messages": {
+      "created": "Nurse Module Mapping created successfully",
+      "updated": "Nurse Module Mapping updated successfully"
+    }
+  }
+}

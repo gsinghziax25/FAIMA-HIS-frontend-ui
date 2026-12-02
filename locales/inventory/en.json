@@ -1,0 +1,1011 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "inventoryItemsA": {
+    "create": {
+      "title": "Add New Item",
+      "description": "Create a new master record . auto generated item code",
+      "exit": "Exit"
+    },
+    "actions": {
+      "saveItem": "Save Item",
+      "updateItem": "Update Item"
+    },
+    "tabs": {
+      "basicInformation": "Basic Information",
+      "inventoryRules": "Inventory Rules",
+      "medicalInformation": "Medical Information",
+      "pricingTax": "Pricing & Tax",
+      "storageCondition": "Storage Conditions",
+      "barcodeTracking": "Barcode & Tracking"
+    },
+    "form": {
+      "itemCode": "Item Code",
+      "itemName": "Item Name",
+      "category": "Category",
+      "typeId": "Type Id",
+      "group": "Group",
+      "unit": "Unit",
+      "section": "Section",
+      "schedule": "Schedule",
+      "country": "Country",
+      "description": "Description",
+      "descriptionLength": "Description must be between 250 and 500 characters.",
+      "returnType": "Return Type",
+      "stockType": "Stock Type",
+      "minStock": "Min Stock",
+      "maxStock": "Max Stock",
+      "reorderLevel": "Reorder Level",
+      "reorderQuantity": "Reorder Quantity",
+      "batchApplicable": "Batch Applicable",
+      "expiryApplicable": "Expiry Applicable",
+      "stockItem": "Stock Item",
+      "strength": "Strength",
+      "strengthUnit": "Strength Unit",
+      "dosageForm": "Dosage Form",
+      "isPrescription": "Is Prescription",
+      "purchasePrice": "Purchase Price",
+      "salePrice": "Sale Price",
+      "mrp": "MRP",
+      "vat": "VAT %",
+      "hsnCode": "HSN Code",
+      "storageCondition": "Storage Condition",
+      "minTemperature": "Min Temperature",
+      "maxTemperature": "Max Temperature",
+      "temperatureSensitive": "Is Temperature Sensitive",
+      "barcode": "Barcode",
+      "referenceCode": "Reference Code",
+      "itemKind": "Item Kind",
+      "itemKindOptions": {
+        "Drug": "Drug",
+        "Consumable": "Consumable",
+        "Implant": "Implant"
+      },
+      "isBillable": "Billable When Used"
+    },
+    "columns": {
+      "item": "Item",
+      "composition": "Composition",
+      "manufacturer": "Manufacturer",
+      "pricing": "Pricing",
+      "stockLevels": "Stock Levels",
+      "attributes": "Attributes",
+      "status": "Status",
+      "action": "Action",
+      "rxRequired": "Rx Required",
+      "mrp": "MRP",
+      "purchaseShort": "P",
+      "saleShort": "S",
+      "gst": "GST",
+      "reorder": "Reorder",
+      "qty": "qty",
+      "batch": "Batch",
+      "expiry": "Expiry",
+      "returnable": "Returnable"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "messages": {
+      "created": "Item created successfully.",
+      "updated": "Item updated successfully.",
+      "completed": "Operation completed successfully."
+    },
+    "validation": {
+      "requiredInTab": "Please fill all required fields in {{tab}}."
+    }
+  },
+  "inventoryItemsB": {
+    "list": {
+      "title": "Items List",
+      "add": "Add Items",
+      "exit": "Exit",
+      "tableName": "Items"
+    },
+    "basic": {
+      "validationRequired": "Please fill all required fields in Basic Information."
+    },
+    "medical": {
+      "validationRequired": "Please fill all required fields in Medical Information."
+    },
+    "messages": {
+      "operationCompleted": "Operation completed successfully."
+    },
+    "validation": {
+      "intro": "Please fill all required fields:",
+      "separator": ", ",
+      "tabs": {
+        "basic_information": "Basic Information",
+        "inventory_rules": "Inventory Rules",
+        "medical_information": "Medical Information",
+        "pricing_tax": "Pricing & Tax",
+        "storage_conditions": "Storage Conditions",
+        "barcode_tracking": "Barcode & Tracking"
+      },
+      "fields": {
+        "itemCode": "Item Code",
+        "itemName": "Item Name",
+        "categoryId": "Category",
+        "typeId": "Type",
+        "groupId": "Group",
+        "unitId": "Unit",
+        "sectionId": "Section",
+        "scheduleId": "Schedule",
+        "countryOfOrigin": "Country",
+        "returnTypeId": "Return Type",
+        "stockTypeId": "Stock Type",
+        "minStockLevel": "Min Stock",
+        "maxStockLevel": "Max Stock",
+        "reorderLevel": "Reorder Level",
+        "reorderQuantity": "Reorder Quantity",
+        "strength": "Strength",
+        "strengthUnit": "Strength Unit",
+        "purchasePrice": "Purchase Price",
+        "salePrice": "Sale Price",
+        "mrp": "MRP",
+        "gstPercentage": "GST %",
+        "storageCondtionId": "Storage Condition",
+        "barcode": "Barcode",
+        "internalReferenceCode": "Reference Code"
+      }
+    }
+  },
+  "inventoryItemBatch": {
+    "list": {
+      "title": "Item Batch List",
+      "add": "Add Item Batch",
+      "exit": "Exit",
+      "tableName": "Using Batch No.",
+      "notAvailable": "N/A"
+    },
+    "columns": {
+      "itemName": "Item Name",
+      "batchNo": "Batch No",
+      "mrp": "MRP",
+      "availableQty": "Available Quantity",
+      "purchaseRate": "Purchase Rate",
+      "manufactureDate": "Manufacture Date",
+      "expiryDate": "Expiry Date",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "itemId": "Inventory Item",
+      "batchNo": "Batch No",
+      "manufactureDate": "Manufacture Date",
+      "expiryDate": "Expiry Date",
+      "purchaseRate": "Purchase Rate",
+      "mrp": "MRP",
+      "gstPercent": "GST Percent (%)",
+      "availableQty": "Available Qty",
+      "isExpired": "Is Expired"
+    },
+    "create": {
+      "createTitle": "Item Batch Creation",
+      "updateTitle": "Update Item Batch",
+      "description": "Set up item batch information",
+      "saveButton": "Save Item Batch",
+      "updateButton": "Update Item Batch"
+    },
+    "messages": {
+      "created": "Item batch created successfully",
+      "updated": "Item batch updated successfully",
+      "mrpBelowPurchaseRate": "MRP must be greater than or equal to Purchase Rate"
+    }
+  },
+  "inventoryType": {
+    "list": {
+      "title": "Item Type List",
+      "add": "Add Item Type",
+      "exit": "Exit",
+      "tableName": "Item Type"
+    },
+    "columns": {
+      "typeCode": "Type Code",
+      "typeName": "Type Name",
+      "groupName": "Group Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "typeCode": "Type Code",
+      "typeName": "Type Name",
+      "groupId": "Item Group",
+      "active": "Active",
+      "description": "Description",
+      "descriptionLength": "Description must be between 250 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Item Type Creation",
+      "updateTitle": "Update Item Type",
+      "description": "Set up item type information",
+      "saveButton": "Save Item Type",
+      "updateButton": "Update Item Type"
+    },
+    "messages": {
+      "created": "Item type created successfully",
+      "updated": "Item type updated successfully"
+    }
+  },
+  "inventoryReturnType": {
+    "list": {
+      "title": "Return Type List",
+      "add": "Add Return Type",
+      "exit": "Exit",
+      "tableName": "Return Type"
+    },
+    "columns": {
+      "returnTypeCode": "Return Type Code",
+      "returnTypeName": "Return Type Name",
+      "description": "Description",
+      "patientReturnAllowed": "Patient Return Allowed",
+      "vendorReturnAllowed": "Vendor Return Allowed",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "allowed": "Allowed",
+      "notAllowed": "Not Allowed"
+    },
+    "form": {
+      "returnTypeCode": "Return Type Code",
+      "returnTypeName": "Return Type Name",
+      "maxReturnDays": "Max Return Days",
+      "description": "Description",
+      "descriptionLength": "Description must be between 250 and 500 characters.",
+      "patientReturnAllowed": "Patient Return Allowed",
+      "vendorReturnAllowed": "Vendor Return Allowed",
+      "delete": "Delete"
+    },
+    "create": {
+      "createTitle": "Return Type Creation",
+      "updateTitle": "Update Return Type",
+      "description": "Set up return type information",
+      "saveButton": "Save Return Type",
+      "updateButton": "Update Return Type"
+    },
+    "messages": {
+      "created": "Return type created successfully",
+      "updated": "Return type updated successfully"
+    }
+  },
+  "inventorySchedule": {
+    "list": {
+      "title": "Item Schedule List",
+      "add": "Add Item Schedule",
+      "exit": "Exit",
+      "tableName": "Inventory Schedule"
+    },
+    "columns": {
+      "scheduleName": "Schedule Name",
+      "description": "Description",
+      "maxIssueDays": "Max Issue Days",
+      "maxQuantityPerPrescription": "Max Quantity Per Prescription",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "allowed": "Allowed",
+      "notAllowed": "Not Allowed"
+    },
+    "form": {
+      "scheduleCode": "Schedule Code",
+      "scheduleName": "Schedule Name",
+      "auditFrequency": "Audit Frequency",
+      "maxIssueDays": "Max Issue Days",
+      "description": "Description",
+      "descriptionLength": "Description must be between 250 and 500 characters.",
+      "maxQuantityPerPrescription": "Max Quantity Per Prescription",
+      "prescriptionRequired": "Prescription Required",
+      "isControlledDrug": "Controlled Drug",
+      "isSpecialRegisterRequired": "Special Register Required",
+      "active": "Active",
+      "delete": "Delete"
+    },
+    "create": {
+      "createTitle": "Item Schedule Creation",
+      "updateTitle": "Update Item Schedule",
+      "description": "Set up item schedule information",
+      "saveButton": "Save Item Schedule",
+      "updateButton": "Update Item Schedule"
+    },
+    "messages": {
+      "created": "Item schedule created successfully",
+      "updated": "Item schedule updated successfully"
+    }
+  },
+  "inventorySection": {
+    "list": {
+      "exit": "Exit",
+      "title": "Item Section List",
+      "add": "Add Item Section",
+      "tableName": "Item Section"
+    },
+    "columns": {
+      "description": "Description",
+      "active": "Active",
+      "action": "Action",
+      "sectionCode": "Section Code",
+      "sectionName": "Section Name"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "sectionCode": "Section Code",
+      "sectionName": "Section Name",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 250 and 500 characters.",
+      "active": "Active",
+      "delete": "Delete"
+    },
+    "create": {
+      "createTitle": "Item Section Creation",
+      "updateTitle": "Update Item Section",
+      "description": "Set up item section information",
+      "saveButton": "Save Item Section",
+      "updateButton": "Update Item Section"
+    },
+    "messages": {
+      "created": "Inventory Section created successfully",
+      "updated": "Inventory Section updated successfully"
+    }
+  },
+  "inventoryUnit": {
+    "list": {
+      "exit": "Exit",
+      "title": "Item Unit List",
+      "add": "Add Item Unit",
+      "tableName": "Item Unit"
+    },
+    "columns": {
+      "description": "Description",
+      "active": "Active",
+      "action": "Action",
+      "unitCode": "Unit Code",
+      "unitName": "Unit Name"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "unitCode": "Unit Code",
+      "unitName": "Unit Name",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 250 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Item Unit Creation",
+      "updateTitle": "Update Item Unit",
+      "description": "Set up item unit information",
+      "saveButton": "Save Item Unit",
+      "updateButton": "Update Item Unit"
+    },
+    "messages": {
+      "created": "Item Unit created successfully",
+      "updated": "Item Unit updated successfully"
+    }
+  },
+  "inventoryStorageCondition": {
+    "list": {
+      "exit": "Exit",
+      "title": "Item Storage Condition List",
+      "add": "Add Item Storage Condition",
+      "tableName": "Inventory Storage Condition"
+    },
+    "columns": {
+      "description": "Description",
+      "active": "Active",
+      "action": "Action",
+      "storageConditionCode": "Storage Condition Code",
+      "storageConditionName": "Storage Condition Name"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "storageConditionCode": "Storage Condition Code",
+      "storageConditionName": "Storage Condition Name",
+      "minHumidity": "Minimum Humidity",
+      "maxHumidity": "Maximum Humidity",
+      "maxTemperature": "Maximum Temperature",
+      "minTemperature": "Minimum Temperature",
+      "lightSensitive": "Light Sensitive",
+      "airTightRequired": "Air Tight Required",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 250 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Item Storage Condition Creation",
+      "updateTitle": "Update Item Storage Condition",
+      "description": "Set up item storage condition information",
+      "saveButton": "Save Item Storage Condition",
+      "updateButton": "Update Item Storage Condition"
+    },
+    "messages": {
+      "created": "Item Storage Condition created successfully",
+      "updated": "Item Storage Condition updated successfully"
+    }
+  },
+  "inventoryStock": {
+    "list": {
+      "exit": "Exit",
+      "title": "Inventory Stock List",
+      "add": "Add Inventory Stock",
+      "tableName": "Inventory Stock"
+    },
+    "columns": {
+      "active": "Active",
+      "action": "Action",
+      "item": "Item",
+      "batch": "Batch",
+      "section": "Section"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "item": "Item",
+      "batch": "Batch",
+      "unit": "Unit",
+      "section": "Section",
+      "availableQty": "Available Quantity",
+      "reservedQty": "Reserved Quantity",
+      "reorderLevel": "Reorder Level",
+      "minStock": "Min Stock",
+      "maxStock": "Max Stock"
+    },
+    "create": {
+      "createTitle": "Inventory Stock Creation",
+      "updateTitle": "Update Inventory Stock",
+      "description": "Set up inventory batch information",
+      "saveButton": "Save Inventory Stock",
+      "updateButton": "Update Inventory Stock"
+    },
+    "messages": {
+      "created": "Inventory Stock created successfully",
+      "updated": "Inventory Stock updated successfully"
+    }
+  },
+  "inventoryStockType": {
+    "list": {
+      "exit": "Exit",
+      "title": "Item Stock Type List",
+      "add": "Add Item Stock Type",
+      "tableName": "Item Stock Type"
+    },
+    "columns": {
+      "description": "Description",
+      "active": "Active",
+      "action": "Action",
+      "stockTypeCode": "Stock Type Code",
+      "stockTypeName": "Stock Type Name"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "stockTypeCode": "Stock Type Code",
+      "stockTypeName": "Stock Type Name",
+      "expirable": "Expirable",
+      "nonExpirable": "Non-Expirable",
+      "reusable": "Reusable",
+      "nonReusable": "Non-Reusable",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 250 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Item Stock Type Creation",
+      "updateTitle": "Update Item Stock Type",
+      "description": "Set up item stock type information",
+      "saveButton": "Save Item Stock Type",
+      "updateButton": "Update Item Stock Type"
+    },
+    "messages": {
+      "created": "Inventory Stock Type created successfully",
+      "updated": "Inventory Stock Type updated successfully"
+    }
+  },
+  "inventoryVendorMaster": {
+    "list": {
+      "title": "Vendors List",
+      "add": "Add Vendor",
+      "exit": "Exit",
+      "tableName": "Inventory VendorMaster"
+    },
+    "columns": {
+      "vendorName": "Vendor Name",
+      "city": "City",
+      "contactPerson": "Contact Person",
+      "mobile": "Mobile",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "vendorName": "Vendor Name",
+      "vendorTypeId": "Vendor Type Id",
+      "commercialRegNo": "Commercial Reg. No",
+      "vatRegNo": "Vat Reg. No",
+      "invalidVatRegNo": "VAT registration number must contain exactly 15 digits, starting and ending with 3.",
+      "nationalAddressId": "National Address Id",
+      "contactPerson": "Contact Person",
+      "mobileNo": "Mobile No.",
+      "invalidContactNumber": "Enter a valid number containing 8 to 11 digits only.",
+      "phoneNo": "Alternative Mobile No",
+      "email": "Email",
+      "addressLine1": "Address Line-1",
+      "city": "City",
+      "addressLine2": "Address Line-2",
+      "stateProvince": "State",
+      "area": "Area",
+      "country": "Country",
+      "postalCode": "Postal Code",
+      "creditLimit": "Credit Limit",
+      "creditDays": "Credit Days",
+      "currencyCode": "Currency Code",
+      "paymentTerms": "Payment Terms",
+      "bankName": "Bank Name",
+      "iban": "IBAN",
+      "bankAccountNo": "Bank Account No."
+    },
+    "create": {
+      "createTitle": "Vendor Creation",
+      "updateTitle": "Update Vendor",
+      "description": "Set up vendor creation information",
+      "saveButton": "Save Vendor Master",
+      "updateButton": "Update Vendor Master"
+    },
+    "messages": {
+      "created": "Vendor created successfully",
+      "updated": "Vendor updated successfully"
+    }
+  },
+  "inventoryVendorTypeMaster": {
+    "list": {
+      "title": "Vendor Type List",
+      "add": "Add Vendor Type",
+      "exit": "Exit",
+      "tableName": "Vendor Type"
+    },
+    "columns": {
+      "vendorTypeName": "Vendor Type Name",
+      "vendorTypeCode": "Vendor Type Code",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "vendorTypeName": "Vendor Type Name",
+      "vendorTypeCode": "Vendor Type Code",
+      "description": "Description",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Add Vendor Type",
+      "updateTitle": "Update Vendor Type",
+      "description": "Fill vendor type details",
+      "saveButton": "Save Vendor Type",
+      "updateButton": "Update Vendor Type"
+    },
+    "messages": {
+      "created": "Vendor Type created successfully",
+      "updated": "Vendor Type updated successfully"
+    }
+  },
+  "inventoryItemVendor": {
+    "list": {
+      "title": "Item-Vendor Mapping List",
+      "add": "Add Item-Vendor Mapping",
+      "exit": "Exit",
+      "tableName": "Item-Vendor Mapping"
+    },
+    "columns": {
+      "vendorName": "Vendor Name",
+      "itemName": "Item Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "item": "Inventory Item",
+      "vendor": "Inventory Vendor"
+    },
+    "create": {
+      "createTitle": "Item-Vendor Mapping",
+      "updateTitle": "Update Item-Vendor Mapping",
+      "description": "Set up item and vendor mapping information",
+      "saveButton": "Save Mapping",
+      "updateButton": "Update Mapping"
+    },
+    "messages": {
+      "created": "Item-Vendor mapping created successfully",
+      "updated": "Item-Vendor mapping updated successfully"
+    }
+  },
+  "inventoryPurchaseOrder": {
+    "list": {
+      "title": "Purchase Order List",
+      "add": "Add Purchase Order",
+      "exit": "Exit",
+      "tableName": "Purchase Order"
+    },
+    "columns": {
+      "poNumber": "Purchase Order No.",
+      "poDate": "Purchase Order Date",
+      "status": "Status",
+      "totalAmount": "Total Amount",
+      "discount": "Discount",
+      "taxAmount": "Tax Amount",
+      "netAmount": "Net Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "statusValue": {
+      "pending": "Pending",
+      "approved": "Approved"
+    },
+    "form": {
+      "poNumber": "Purchase Order No.",
+      "poDate": "Purchase Order Date",
+      "status": "Status",
+      "totalAmount": "Total Amount",
+      "discount": "Discount",
+      "taxAmount": "Tax Amount",
+      "netAmount": "Net Amount",
+      "expectedDate": "Expected Date"
+    },
+    "create": {
+      "createTitle": "Purchase Order Creation",
+      "updateTitle": "Update Purchase Order",
+      "description": "Set up purchase order information",
+      "saveButton": "Save Purchase Order",
+      "updateButton": "Update Purchase Order"
+    },
+    "messages": {
+      "created": "Purchase order created successfully",
+      "updated": "Purchase order updated successfully"
+    }
+  },
+  "inventoryPurchaseOrderItem": {
+    "list": {
+      "title": "Purchase Order Item List",
+      "add": "Add Purchase Order Item",
+      "exit": "Exit",
+      "tableName": "Purchase Order Item"
+    },
+    "columns": {
+      "purchaseOrderName": "Purchase Order Name",
+      "itemName": "Item Name",
+      "quantity": "Quantity",
+      "purchaseRate": "Purchase Rate",
+      "gstPercentage": "Gst Percentage",
+      "amount": "Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "item": "Inventory Item",
+      "purchaseOrder": "Purchase Order",
+      "quantity": "Quantity",
+      "purchaseRate": "Purchase Rate",
+      "gstPercent": "GST Percentage",
+      "amount": "Amount",
+      "delete": "Delete"
+    },
+    "create": {
+      "createTitle": "Purchase Order Item Creation",
+      "updateTitle": "Update Purchase Order Item",
+      "description": "Set up purchase order item information",
+      "saveButton": "Save Purchase Order Item",
+      "updateButton": "Update Purchase Order Item"
+    },
+    "messages": {
+      "created": "Purchase order item created successfully",
+      "updated": "Purchase order item updated successfully"
+    }
+  },
+  "inventoryCategory": {
+    "list": {
+      "title": "Category List",
+      "add": "Add Category",
+      "exit": "Exit",
+      "tableName": "Inventory Category"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "name": "Inventory Category Name",
+      "code": "Code",
+      "description": "Description",
+      "descriptionError": "Description must be between 0 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Category Creation",
+      "updateTitle": "Update Category",
+      "description": "Set up inventory category information",
+      "saveButton": "Save Category",
+      "updateButton": "Update Category"
+    },
+    "messages": {
+      "created": "Inventory category created successfully",
+      "updated": "Inventory category updated successfully"
+    }
+  },
+  "inventoryGroup": {
+    "list": {
+      "title": "Group List",
+      "add": "Add Group",
+      "exit": "Exit",
+      "tableName": "Group"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "name": "Inventory Group Name",
+      "code": "Code",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 250 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Group Creation",
+      "updateTitle": "Update Group",
+      "description": "Set up group information",
+      "saveButton": "Save Group",
+      "updateButton": "Update Group"
+    },
+    "messages": {
+      "created": "Inventory Group created successfully",
+      "updated": "Inventory Group updated successfully"
+    }
+  },
+  "inventoryHSNCode": {
+    "validation": {
+      "dateRequired": "{{label}} is required.",
+      "invalidDate": "Enter a valid date.",
+      "dateRange": "Effective To must be later than Effective From.",
+      "unavailable": "The selected HSN Code is not effective today. Select a currently effective HSN Code or clear the selection."
+    },
+    "list": {
+      "title": "HSN Code List",
+      "add": "Add HSN Code",
+      "exit": "Exit",
+      "tableName": "HSN Code"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "name": "Inventory HSN Code Name",
+      "code": "HSN Code",
+      "effectiveFrom": "Effective From",
+      "effectiveTo": "Effective To",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 250 and 500 characters."
+    },
+    "create": {
+      "createTitle": "HSN Code Creation",
+      "updateTitle": "Update HSN Code",
+      "description": "Set up HSN information",
+      "saveButton": "Save HSN Code",
+      "updateButton": "Update HSN Code"
+    },
+    "messages": {
+      "created": "Inventory HSN Code created successfully",
+      "updated": "Inventory HSN Code updated successfully"
+    }
+  },
+  "inventoryServiceItem": {
+    "list": {
+      "title": "Inventory Service Items",
+      "add": "Add Item",
+      "exit": "Exit",
+      "tableName": "Inventory Service Items"
+    },
+    "columns": {
+      "subService": "Sub Service",
+      "inventoryItem": "Inventory Item",
+      "quantity": "Quantity",
+      "active": "Active",
+      "action": "Action",
+      "role": "Role",
+      "bundled": "Charging"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "pagination": {
+      "showing": "Showing <strong>{{page}}</strong> of <strong>{{total}}</strong> page(s)",
+      "rows": "Rows:"
+    },
+    "form": {
+      "subService": "Sub Service",
+      "inventoryItem": "Inventory Item",
+      "quantity": "Quantity",
+      "role": "Role",
+      "bundled": "Charging"
+    },
+    "create": {
+      "createTitle": "Create Inventory Service Item",
+      "updateTitle": "Update Inventory Service Item",
+      "description": "Manage service inventory mapping",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Created successfully",
+      "updated": "Updated successfully"
+    },
+    "role": {
+      "Default": "Default kit item",
+      "AddOn": "Optional add-on"
+    },
+    "bundled": {
+      "yes": "Bundled in fee",
+      "no": "Charged separately"
+    }
+  },
+  "indentMaster": {
+    "list": {
+      "title": "Indent Master List",
+      "add": "Add Indent",
+      "exit": "Exit",
+      "tableName": "Indent Master"
+    },
+    "columns": {
+      "indentNo": "Indent No",
+      "indentDate": "Indent Date",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "indentNo": "Indent No",
+      "indentDate": "Indent Date",
+      "show": "Show",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Create Indent Master",
+      "updateTitle": "Update Indent Master",
+      "description": "Fill indent details",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Indent created successfully",
+      "updated": "Indent updated successfully"
+    }
+  },
+  "quotationMaster": {
+    "list": {
+      "title": "Quotations Master List",
+      "add": "Add Quotation Master",
+      "exit": "Exit",
+      "tableName": "Indent Master"
+    },
+    "columns": {
+      "indent": "Indent",
+      "indentNo": "Indent No",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "quotationDate": "Quotation Date",
+      "quotationNumber": "Quotation Number",
+      "indentNumber": "Indent Number",
+      "ledgerList": "Ledger List",
+      "remarks": "Remarks",
+      "isShow": "Is Show"
+    },
+    "create": {
+      "createTitle": "Quotation Master Creation",
+      "updateTitle": "Update Quotation Master",
+      "description": "Set up quotation master information",
+      "saveButton": "Save Indent Ledger",
+      "updateButton": "Update Indent Ledger"
+    },
+    "messages": {
+      "created": "Indent Ledger created successfully",
+      "updated": "Indent Ledger updated successfully",
+      "error": "Error occurred"
+    }
+  }
+}

@@ -1,0 +1,653 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "chartPage": {
+    "header": {
+      "title": "ملف المريض الإلكتروني",
+      "mrn": "رقم الملف الطبي",
+      "exit": "خروج",
+      "gender": {
+        "male": "ذكر",
+        "female": "أنثى",
+        "other": "آخر"
+      },
+      "ageYears_zero": "{{count}} سنة",
+      "ageYears_one": "{{count}} سنة",
+      "ageYears_two": "سنتان",
+      "ageYears_few": "{{count}} سنوات",
+      "ageYears_many": "{{count}} سنة",
+      "ageYears_other": "{{count}} سنة"
+    },
+    "picker": {
+      "title": "اختر مريضاً لفتح ملفه",
+      "description": "ابحث عن المريض الذي تريد عرض ملفه الطبي الشامل."
+    },
+    "source": {
+      "label": "يُسجَّل أثناء: {{source}}",
+      "problems": "التشخيصات المسجلة أثناء زيارات العيادات الخارجية أو حالات التنويم.",
+      "opdIntake": "استقبال زيارة العيادات الخارجية.",
+      "medications": "مسار الوصفات الطبية في العيادات الخارجية أو أوامر الأدوية في التنويم.",
+      "historyTaking": "استقبال زيارة العيادات الخارجية / أخذ التاريخ المرضي من الطبيب."
+    },
+    "columns": {
+      "onsetDate": "تاريخ البدء",
+      "severity": "الشدة",
+      "date": "التاريخ",
+      "action": "الإجراء",
+      "status": "الحالة",
+      "type": "النوع"
+    },
+    "badges": {
+      "clinicalStatus": {
+        "active": "نشط",
+        "resolved": "تم الشفاء",
+        "inactive": "غير نشط",
+        "chronic": "مزمن",
+        "remission": "في فترة هدأة",
+        "ongoing": "مستمر",
+        "entered_in_error": "أُدخل بالخطأ"
+      },
+      "verification": {
+        "unconfirmed": "غير مؤكد",
+        "provisional": "مبدئي",
+        "differential": "تفريقي",
+        "confirmed": "مؤكد",
+        "refuted": "مستبعد",
+        "entered_in_error": "أُدخل بالخطأ"
+      },
+      "medicationSource": {
+        "opd_prescription": "وصفة عيادة خارجية",
+        "ipd_active_order": "أمر تنويم نشط",
+        "discharge_medication": "دواء الخروج"
+      },
+      "medicationStatus": {
+        "active": "نشط",
+        "continue": "مستمر",
+        "new": "جديد",
+        "changed": "معدّل",
+        "completed": "مكتمل",
+        "discontinued": "موقوف",
+        "stopped": "موقوف",
+        "on_hold": "معلّق"
+      },
+      "encounterType": {
+        "opd": "عيادات خارجية",
+        "ed": "طوارئ",
+        "ipd": "تنويم",
+        "ot": "عمليات"
+      },
+      "encounterStatus": {
+        "active": "نشط",
+        "scheduled": "مجدول",
+        "waiting": "في الانتظار",
+        "checked_in": "تم تسجيل الوصول",
+        "in_consultation": "في المعاينة",
+        "on_hold": "معلّق",
+        "in_theatre": "في غرفة العمليات",
+        "in_recovery": "في الإفاقة",
+        "admitted": "منوَّم",
+        "discharged": "تم الخروج",
+        "completed": "مكتمل",
+        "cancelled": "ملغي"
+      },
+      "severity": {
+        "mild": "خفيفة",
+        "moderate": "متوسطة",
+        "severe": "شديدة",
+        "critical": "حرجة"
+      },
+      "historyType": {
+        "medical": "طبي",
+        "surgical": "جراحي",
+        "other": "أخرى"
+      }
+    },
+    "toast": {
+      "problemMarked": "تم تغيير حالة المشكلة الصحية إلى {{status}}."
+    },
+    "problems": {
+      "title": "قائمة المشاكل الصحية",
+      "pageName": "المشاكل الصحية",
+      "colProblem": "المشكلة الصحية",
+      "colVerification": "حالة التحقق",
+      "icd": "ICD:"
+    },
+    "allergies": {
+      "title": "الحساسيات",
+      "pageName": "الحساسيات",
+      "colAllergen": "مسبّب الحساسية",
+      "colReaction": "التفاعل"
+    },
+    "medications": {
+      "title": "الأدوية الحالية",
+      "pageName": "الأدوية",
+      "scopeActive": "الحالية",
+      "scopeAll": "الكل",
+      "colSource": "المصدر",
+      "colMedicine": "الدواء",
+      "colDose": "الجرعة",
+      "colFrequency": "التكرار",
+      "colPrescribedBy": "وصفه",
+      "colPrescribedDate": "تاريخ الوصف",
+      "colEncounterRef": "مرجع الزيارة"
+    },
+    "immunizations": {
+      "title": "التطعيمات",
+      "pageName": "التطعيمات",
+      "colVaccine": "اللقاح",
+      "colDoseNumber": "رقم الجرعة",
+      "colAdministered": "تاريخ الإعطاء",
+      "colNextDue": "الموعد القادم",
+      "colSiteRoute": "الموضع / طريقة الإعطاء",
+      "colManufacturerLot": "الشركة المصنّعة / رقم التشغيلة"
+    },
+    "medicalHistory": {
+      "title": "التاريخ المرضي والجراحي",
+      "pageName": "التاريخ المرضي",
+      "colConditionProcedure": "الحالة / الإجراء"
+    },
+    "familyHistory": {
+      "title": "التاريخ العائلي",
+      "pageName": "التاريخ العائلي",
+      "colRelationship": "صلة القرابة",
+      "colCondition": "الحالة",
+      "colAgeOfOnset": "العمر عند البدء",
+      "colDeceased": "متوفى",
+      "yesWithAge": "نعم (العمر {{age}})"
+    },
+    "socialHistory": {
+      "title": "التاريخ الاجتماعي",
+      "empty": "ما في تاريخ اجتماعي مسجّل.",
+      "smoking": "التدخين",
+      "alcohol": "الكحول",
+      "exercise": "النشاط البدني",
+      "diet": "النظام الغذائي",
+      "occupation": "المهنة",
+      "maritalStatus": "الحالة الاجتماعية",
+      "livingSituation": "السكن والمعيشة"
+    },
+    "ipdNotes": {
+      "admission": "تنويم رقم",
+      "surgicalLabel": "التاريخ الجراحي السابق — من حالات التنويم",
+      "familySocialLabel": "التاريخ العائلي والاجتماعي — من حالات التنويم (ملاحظة مجمّعة)"
+    },
+    "encounters": {
+      "title": "سجل الزيارات",
+      "pageName": "الزيارات",
+      "colEncounterNumber": "رقم الزيارة",
+      "colReasonDiagnosis": "السبب / التشخيص",
+      "colProvider": "مقدم الخدمة",
+      "viewDetails": "عرض التفاصيل"
+    }
+  },
+  "encPage": {
+    "title": "تفاصيل الزيارة",
+    "backToChart": "العودة إلى ملف المريض"
+  },
+  "encShared": {
+    "notCalculated": "لم تُحسب بعد",
+    "status": {
+      "admitted": "منوَّم",
+      "discharged": "تم الخروج",
+      "transferred": "تم النقل",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "discontinued": "موقوف",
+      "stopped": "موقوف",
+      "held": "مؤجل",
+      "on_hold": "معلّق",
+      "completed": "مكتمل",
+      "cancelled": "ملغي",
+      "canceled": "ملغي",
+      "pending": "قيد الانتظار",
+      "approved": "تمت الموافقة",
+      "declined": "مرفوض",
+      "rejected": "مرفوض",
+      "scheduled": "مجدول",
+      "confirmed": "مؤكد",
+      "checked_in": "تم تسجيل الوصول",
+      "waiting": "في الانتظار",
+      "roomed": "في الغرفة",
+      "in_consultation": "في المعاينة",
+      "consultation_completed": "اكتملت المعاينة",
+      "in_progress": "قيد التنفيذ",
+      "inprogress": "قيد التنفيذ",
+      "in_theatre": "في غرفة العمليات",
+      "in_recovery": "في الإفاقة",
+      "no_show": "لم يحضر",
+      "ordered": "تم الطلب",
+      "sample_collected": "تم سحب العينة",
+      "samplecollected": "تم سحب العينة",
+      "received": "تم الاستلام",
+      "processing": "قيد المعالجة",
+      "result_entered": "تم إدخال النتيجة",
+      "resultentered": "تم إدخال النتيجة",
+      "verified": "تم التحقق",
+      "preliminary_report": "تقرير مبدئي",
+      "preliminaryreport": "تقرير مبدئي",
+      "final_report": "تقرير نهائي",
+      "finalreport": "تقرير نهائي",
+      "continue": "استمرار",
+      "new": "جديد",
+      "changed": "معدّل",
+      "resolved": "تم الشفاء",
+      "expired": "منتهي الصلاحية"
+    },
+    "newsRisk": {
+      "low": "منخفض",
+      "low_medium": "منخفض إلى متوسط",
+      "medium": "متوسط",
+      "high": "مرتفع"
+    }
+  },
+  "opdEnc": {
+    "visit": "الزيارة",
+    "visitDate": "تاريخ الزيارة",
+    "reason": "سبب الزيارة",
+    "triageSeverity": "مستوى الفرز",
+    "chiefComplaints": "الشكاوى الرئيسية",
+    "chiefComplaintsEmpty": "ما تم تسجيل شكاوى رئيسية.",
+    "appointmentNo": "رقم الموعد",
+    "appointmentTime": "وقت الموعد",
+    "token": "رقم الدور",
+    "checkIn": "وقت الوصول",
+    "waitTime": "مدة الانتظار",
+    "duration": "المدة",
+    "severity": "الشدة",
+    "informant": "مصدر المعلومات",
+    "normal": "طبيعي",
+    "abnormal": "غير طبيعي",
+    "present": "موجود",
+    "absent": "غير موجود",
+    "yes": "نعم",
+    "no": "لا",
+    "patient": {
+      "mrn": "رقم الملف الطبي",
+      "ageGender": "العمر / الجنس",
+      "dob": "تاريخ الميلاد",
+      "bloodGroup": "فصيلة الدم",
+      "contact": "رقم التواصل",
+      "email": "البريد الإلكتروني",
+      "nationality": "الجنسية",
+      "nationalId": "رقم الهوية / الجواز",
+      "confidential": "سري",
+      "gender": {
+        "male": "ذكر",
+        "female": "أنثى",
+        "other": "آخر"
+      }
+    },
+    "tabs": {
+      "overview": "نظرة عامة",
+      "history": "التاريخ المرضي والفحص",
+      "assessment": "التقييم",
+      "orders": "الطلبات",
+      "care": "خطة الرعاية"
+    },
+    "vitals": {
+      "title": "العلامات الحيوية",
+      "empty": "ما تم تسجيل علامات حيوية خلال هذه الزيارة."
+    },
+    "hpi": {
+      "title": "تاريخ الحالة الحالية",
+      "empty": "ما تم توثيق تاريخ الحالة الحالية لهذه الزيارة.",
+      "description": "الوصف",
+      "timeline": "التسلسل الزمني",
+      "onsetType": "طريقة البدء",
+      "location": "الموضع",
+      "character": "الطبيعة",
+      "associatedSymptoms": "الأعراض المصاحبة",
+      "aggravatingFactors": "العوامل المفاقمة",
+      "alleviatingFactors": "العوامل المخففة",
+      "radiation": "الانتشار",
+      "timing": "التوقيت",
+      "severity": "الشدة"
+    },
+    "ros": {
+      "title": "مراجعة الأجهزة",
+      "empty": "ما تم توثيق مراجعة الأجهزة."
+    },
+    "generalExam": {
+      "title": "الفحص العام",
+      "empty": "ما تم توثيق فحص عام.",
+      "pallor": "الشحوب",
+      "icterus": "اليرقان",
+      "cyanosis": "الزرقة",
+      "clubbing": "تعجّر الأصابع",
+      "edema": "الوذمة"
+    },
+    "physicalExam": {
+      "title": "الفحص السريري",
+      "empty": "ما تم توثيق فحص سريري."
+    },
+    "systemExam": {
+      "title": "فحص الأجهزة",
+      "empty": "ما تم توثيق فحص الأجهزة."
+    },
+    "consultation": {
+      "title": "المعاينة (SOAP)",
+      "empty": "ما تم توثيق معاينة لهذه الزيارة.",
+      "subjective": "المعطيات الذاتية (Subjective)",
+      "objective": "المعطيات الموضوعية (Objective)",
+      "assessment": "التقييم (Assessment)",
+      "plan": "الخطة (Plan)",
+      "author": "الكاتب",
+      "signedBy": "موقّع من {{name}}",
+      "amendment": "تعديل"
+    },
+    "diagnoses": {
+      "title": "التشخيصات",
+      "empty": "ما تم تسجيل تشخيصات خلال هذه الزيارة.",
+      "primary": "رئيسي"
+    },
+    "prescriptions": {
+      "title": "الوصفات الطبية",
+      "empty": "ما تم صرف وصفات طبية خلال هذه الزيارة.",
+      "medicine": "الدواء",
+      "dosage": "الجرعة",
+      "frequency": "التكرار",
+      "duration": "المدة",
+      "route": "طريقة الإعطاء",
+      "instructions": "التعليمات"
+    },
+    "investigations": {
+      "title": "الفحوصات",
+      "empty": "ما تم طلب فحوصات خلال هذه الزيارة.",
+      "category": "الفئة",
+      "orderDate": "تاريخ الطلب",
+      "referenceRange": "المعدل المرجعي",
+      "indication": "دواعي الطلب",
+      "results": "النتائج"
+    },
+    "procedures": {
+      "title": "الإجراءات",
+      "empty": "ما تم طلب إجراءات خلال هذه الزيارة.",
+      "orderDate": "تاريخ الطلب",
+      "performedOn": "تاريخ التنفيذ",
+      "laterality": "الجهة",
+      "anesthesia": "التخدير",
+      "cancelReason": "سبب الإلغاء"
+    },
+    "followUp": {
+      "title": "المتابعة",
+      "empty": "ما فيه متابعة مجدولة.",
+      "provider": "مقدم الخدمة",
+      "department": "القسم",
+      "appointmentDate": "تاريخ الموعد"
+    },
+    "referrals": {
+      "title": "الإحالات",
+      "empty": "ما تمت إحالات خلال هذه الزيارة.",
+      "date": "تاريخ الإحالة",
+      "expiry": "تاريخ الانتهاء",
+      "reason": "السبب"
+    },
+    "carePlan": {
+      "title": "أهداف خطة الرعاية",
+      "empty": "ما تم تحديد أهداف لخطة الرعاية.",
+      "target": "الموعد المستهدف: {{date}}",
+      "goal": "الهدف",
+      "measure": "مقياس التقييم"
+    },
+    "education": {
+      "title": "تثقيف المريض",
+      "empty": "ما تم تقديم تثقيف للمريض.",
+      "method": "الطريقة",
+      "understanding": "مدى فهم المريض",
+      "providedAt": "تاريخ التقديم"
+    },
+    "encounterSummary": {
+      "title": "ملخص الزيارة",
+      "empty": "ما تم توثيق ملخص للزيارة.",
+      "disposition": "وجهة الخروج",
+      "acknowledged": "إقرار المريض",
+      "providedAt": "تاريخ التقديم",
+      "generalInstructions": "التعليمات العامة",
+      "dietInstructions": "التعليمات الغذائية",
+      "activityRestrictions": "قيود النشاط",
+      "warningSigns": "علامات الخطر",
+      "whenToSeekHelp": "متى تطلب المساعدة"
+    }
+  },
+  "ipdEnc": {
+    "admission": {
+      "heading": "التنويم رقم <num>{{number}}</num>",
+      "admitted": "تاريخ التنويم",
+      "wardRoomBed": "الجناح / الغرفة / السرير",
+      "attendingPhysician": "الطبيب المعالج",
+      "lengthOfStay": "مدة الإقامة",
+      "lengthOfStayDays_zero": "{{count}} يوم",
+      "lengthOfStayDays_one": "يوم واحد",
+      "lengthOfStayDays_two": "يومان",
+      "lengthOfStayDays_few": "{{count}} أيام",
+      "lengthOfStayDays_many": "{{count}} يوماً",
+      "lengthOfStayDays_other": "{{count}} يوم",
+      "admittingDiagnosis": "تشخيص التنويم"
+    },
+    "hp": {
+      "title": "التاريخ المرضي والفحص السريري",
+      "empty": "ما فيه تاريخ مرضي وفحص سريري موثّق لهذا التنويم.",
+      "chiefComplaints": "الشكاوى الرئيسية",
+      "historyOfPresentIllness": "تاريخ الحالة الحالية",
+      "relevantHistory": "التاريخ المرضي ذو الصلة",
+      "pastSurgicalHistory": "التاريخ الجراحي السابق",
+      "familySocialHistory": "التاريخ العائلي والاجتماعي",
+      "homeMedicationHistory": "التاريخ الدوائي المنزلي",
+      "initialExaminationFindings": "نتائج الفحص الأولي"
+    },
+    "vitals": {
+      "title": "العلامات الحيوية واتجاه NEWS2",
+      "empty": "ما سُجلت علامات حيوية خلال هذا التنويم.",
+      "recorded": "وقت التسجيل",
+      "by": "بواسطة",
+      "keyValues": "القيم الرئيسية"
+    },
+    "meds": {
+      "title": "طلبات الأدوية",
+      "empty": "ما فيه طلبات أدوية خلال هذا التنويم.",
+      "status": "الحالة",
+      "medicine": "الدواء",
+      "doseRouteFrequency": "الجرعة / طريقة الإعطاء / التكرار",
+      "ordered": "تاريخ الطلب",
+      "physician": "الطبيب"
+    },
+    "notes": {
+      "title": "ملاحظات التمريض (DAR)",
+      "empty": "ما سُجلت ملاحظات تمريض خلال هذا التنويم.",
+      "noteFallback": "ملاحظة",
+      "data": "البيانات (Data)",
+      "action": "الإجراء (Action)",
+      "response": "الاستجابة (Response)"
+    },
+    "io": {
+      "title": "المدخول والمخرج (I&O)",
+      "empty": "ما سُجلت قيود مدخول/مخرج خلال هذا التنويم.",
+      "totalIntake": "إجمالي المدخول",
+      "totalOutput": "إجمالي المخرج",
+      "balance": "التوازن",
+      "category": "الفئة",
+      "type": "النوع",
+      "amount": "الكمية",
+      "recorded": "وقت التسجيل"
+    },
+    "discharge": {
+      "title": "ملخص الخروج",
+      "discharged": "تاريخ الخروج",
+      "disposition": "وجهة الخروج",
+      "condition": "الحالة عند الخروج",
+      "dischargingPhysician": "الطبيب المسؤول عن الخروج",
+      "finalDiagnosis": "التشخيص النهائي",
+      "proceduresPerformed": "الإجراءات المنفذة",
+      "complications": "المضاعفات",
+      "summaryNotes": "ملاحظات ملخص الخروج",
+      "dietAdvice": "النصائح الغذائية",
+      "activityRestrictions": "قيود النشاط",
+      "warningSigns": "علامات الخطر",
+      "followUp": "المتابعة: <d>{{date}}</d>",
+      "followUpWith": "المتابعة: <d>{{date}}</d> مع <doc>{{doctor}}</doc>",
+      "medications": "أدوية الخروج",
+      "action": "الإجراء",
+      "medicine": "الدواء",
+      "doseRouteFrequency": "الجرعة / طريقة الإعطاء / التكرار"
+    }
+  },
+  "otEnc": {
+    "title": "ملخص الحالة الجراحية",
+    "caseLabel": "حالة جراحية",
+    "inpatient": "منوَّم",
+    "outpatient": "عيادات خارجية",
+    "ageYears_zero": "{{count}} سنة",
+    "ageYears_one": "سنة واحدة",
+    "ageYears_two": "سنتان",
+    "ageYears_few": "{{count}} سنوات",
+    "ageYears_many": "{{count}} سنة",
+    "ageYears_other": "{{count}} سنة",
+    "durationMinutes_zero": "{{count}} دقيقة",
+    "durationMinutes_one": "دقيقة واحدة",
+    "durationMinutes_two": "دقيقتان",
+    "durationMinutes_few": "{{count}} دقائق",
+    "durationMinutes_many": "{{count}} دقيقة",
+    "durationMinutes_other": "{{count}} دقيقة",
+    "priority": {
+      "elective": "اختياري",
+      "urgent": "عاجل",
+      "emergency": "طارئ"
+    },
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى",
+      "other": "آخر"
+    },
+    "sections": {
+      "patient": "معلومات المريض",
+      "procedure": "معلومات الإجراء",
+      "team": "الفريق الجراحي",
+      "clinical": "المعلومات السريرية",
+      "timeline": "الخط الزمني للعملية"
+    },
+    "fields": {
+      "patientName": "اسم المريض",
+      "mrn": "رقم الملف الطبي",
+      "age": "العمر",
+      "gender": "الجنس",
+      "patientType": "نوع المريض",
+      "admissionNumber": "رقم التنويم",
+      "ward": "الجناح",
+      "roomBed": "الغرفة / السرير",
+      "procedure": "الإجراء",
+      "theatre": "غرفة العمليات",
+      "scheduledDate": "الموعد المجدول",
+      "estimatedDuration": "المدة المقدّرة",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "surgeon": "الجرّاح",
+      "assistantSurgeon": "مساعد الجرّاح",
+      "anesthesiologist": "طبيب التخدير",
+      "scrubNurse": "ممرض التعقيم",
+      "circulatingNurse": "ممرض الدوران",
+      "preOpDiagnosis": "التشخيص قبل العملية",
+      "icdCode": "رمز ICD",
+      "indication": "دواعي الجراحة",
+      "clinicalFindings": "الموجودات السريرية ذات الصلة",
+      "investigationFindings": "نتائج الفحوصات ذات الصلة",
+      "previousTreatment": "العلاج السابق",
+      "previousSurgery": "الجراحة السابقة",
+      "patientEnteredOT": "دخول المريض غرفة العمليات",
+      "anesthesiaStart": "بداية التخدير",
+      "anesthesiaEnd": "نهاية التخدير",
+      "actualStart": "بداية الإجراء",
+      "actualEnd": "نهاية الإجراء",
+      "transferredToRecovery": "نقل المريض إلى الإفاقة",
+      "otExit": "خروج المريض من غرفة العمليات",
+      "createdOn": "تاريخ الإنشاء"
+    }
+  },
+  "chartPicker": {
+    "title": "اختيار مريض",
+    "description": "ابحث باسم المريض أو رقم الملف الطبي أو رقم التواصل.",
+    "loadError": "ما قدرنا نحمّل قائمة المرضى، حاول مرة ثانية.",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "ageYears_zero": "{{count}} سنة",
+    "ageYears_one": "سنة واحدة",
+    "ageYears_two": "سنتان",
+    "ageYears_few": "{{count}} سنوات",
+    "ageYears_many": "{{count}} سنة",
+    "ageYears_other": "{{count}} سنة",
+    "filters": {
+      "gender": "الجنس",
+      "genderPlaceholder": "اختر الجنس",
+      "maritalStatus": "الحالة الاجتماعية",
+      "maritalStatusPlaceholder": "اختر الحالة الاجتماعية",
+      "bloodGroup": "فصيلة الدم",
+      "bloodGroupPlaceholder": "اختر فصيلة الدم"
+    },
+    "columns": {
+      "patient": "المريض",
+      "dobAge": "تاريخ الميلاد / العمر",
+      "gender": "الجنس",
+      "contact": "رقم التواصل",
+      "email": "البريد الإلكتروني",
+      "registeredOn": "تاريخ التسجيل",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "backToPatientMaster": "رجوع إلى بيانات المرضى",
+    "searchPlaceholder": "ابحث باسم المريض أو رقم الملف الطبي أو رقم التواصل...",
+    "openFilters": "فتح عوامل التصفية",
+    "tableName": "المرضى",
+    "emptySearch": "ما لقينا مرضى مطابقين.",
+    "empty": "ما لقينا أي مرضى.",
+    "emptySearchHint": "جرّب اسماً أو رقم ملف طبي أو رقم تواصل ثاني.",
+    "emptyHint": "سيظهر المرضى المسجلون هنا."
+  },
+  "chartNav": {
+    "ariaLabel": "أقسام ملف المريض",
+    "sections": {
+      "problems": "قائمة المشاكل الصحية",
+      "medications": "الأدوية الحالية",
+      "immunizations": "التطعيمات",
+      "medicalHistory": "التاريخ المرضي والجراحي",
+      "allergies": "الحساسيات",
+      "familyHistory": "التاريخ العائلي",
+      "socialHistory": "التاريخ الاجتماعي",
+      "encounters": "سجل الزيارات"
+    }
+  },
+  "chartAllergy": {
+    "label": "الحساسيات:",
+    "none": "لا توجد حساسيات معروفة مسجلة.",
+    "reaction": "التفاعل: {{reaction}}",
+    "severity": {
+      "severe": "شديدة",
+      "moderate": "متوسطة",
+      "mild": "خفيفة"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+name: Build and Push Production Docker Image
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+    inputs:
+      confirm_build:
+        description: "Confirm production frontend configuration is ready"
+        required: true
+        type: choice
+        options:
+          - "NO"
+          - YES_BUILD_IMAGE
+        default: "NO"
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: faima-production-image-build
+  cancel-in-progress: false
+
+env:
+  IMAGE_NAME: ghcr.io/ziax-ai/faima-his-frontend
+jobs:
+  build-and-push:
+    name: Build and Push to GHCR
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Enforce production main branch
+        id: branch_guard
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ "$GITHUB_REF" != "refs/heads/main" ]]; then
+            echo "ERROR: Production workflows can only run from the main branch."
+            echo "Selected ref: $GITHUB_REF"
+            exit 1
+          fi
+
+          echo "Production branch verified: main"
+
+      - name: Authorize production workflow user
+        if: github.event_name == 'workflow_dispatch'
+        id: authorize
+        shell: bash
+        env:
+          ALLOWED_ACTORS: ${{ vars.PROD_ALLOWED_ACTORS }}
+          TRIGGERING_ACTOR: ${{ github.triggering_actor }}
+        run: |
+          set -euo pipefail
+
+          if [[ -z "${ALLOWED_ACTORS:-}" ]]; then
+            echo "ERROR: PROD_ALLOWED_ACTORS repository variable is missing."
+            exit 1
+          fi
+
+          AUTHORIZED=false
+          IFS=',' read -ra ACTORS <<< "$ALLOWED_ACTORS"
+
+          for ALLOWED_ACTOR in "${ACTORS[@]}"; do
+            ALLOWED_ACTOR="${ALLOWED_ACTOR//[[:space:]]/}"
+
+            if [[ "$TRIGGERING_ACTOR" == "$ALLOWED_ACTOR" ]]; then
+              AUTHORIZED=true
+              break
+            fi
+          done
+
+          if [[ "$AUTHORIZED" != "true" ]]; then
+            echo "ERROR: GitHub user '$TRIGGERING_ACTOR' is not authorized for production."
+            exit 1
+          fi
+
+          echo "Production workflow access authorized for: $TRIGGERING_ACTOR"
+
+      - name: Require manual confirmation
+        if: github.event_name == 'workflow_dispatch'
+        shell: bash
+        env:
+          CONFIRM_BUILD: ${{ inputs.confirm_build }}
+        run: |
+          set -euo pipefail
+
+          if [[ "$CONFIRM_BUILD" != "YES_BUILD_IMAGE" ]]; then
+            echo "Build cancelled. Explicit confirmation is required."
+            exit 1
+          fi
+
+      - name: Notify Slack - Build started
+        if: success()
+        shell: bash
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          set -euo pipefail
+
+          if [[ -z "${SLACK_WEBHOOK_URL:-}" ]]; then
+            echo "Slack webhook not configured; skipping notification."
+            exit 0
+          fi
+
+          RUN_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+
+          PAYLOAD="$(jq -n \
+            --arg workflow "$GITHUB_WORKFLOW" \
+            --arg run "$GITHUB_RUN_NUMBER" \
+            --arg actor "$GITHUB_ACTOR" \
+            --arg commit "${GITHUB_SHA:0:12}" \
+            --arg url "$RUN_URL" \
+            '{text: (":rocket: *" + $workflow + "* started\nRun: #" + $run + "\nCommit: `" + $commit + "`\nTriggered by: " + $actor + "\n" + $url)}')"
+
+          if ! curl -fsS --connect-timeout 10 --max-time 20 \
+            -H "Content-Type: application/json" \
+            --data "$PAYLOAD" "$SLACK_WEBHOOK_URL"; then
+            echo "::warning::Slack start notification failed."
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Validate production build configuration
+        shell: bash
+        env:
+          PROD_BUILD_CONFIG_READY: ${{ vars.PROD_BUILD_CONFIG_READY }}
+          NEXT_PUBLIC_AI_BACKEND_URL: ${{ vars.PROD_NEXT_PUBLIC_AI_BACKEND_URL }}
+          NEXT_PUBLIC_BACKEND_URL: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL }}
+          NEXT_PUBLIC_BACKEND_URL2: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL2 }}
+          NEXT_PUBLIC_BACKEND_URL3: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL3 }}
+          NEXT_PUBLIC_BACKEND_URL4: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL4 }}
+          NEXT_PUBLIC_BACKEND_URL5: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL5 }}
+          NEXT_PUBLIC_BACKEND_URL6: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL6 }}
+          NEXT_PUBLIC_BACKEND_URL7: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL7 }}
+          NEXT_PUBLIC_BACKEND_URL8: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL8 }}
+          NEXT_PUBLIC_BACKEND_URL9: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL9 }}
+          NEXT_PUBLIC_BACKEND_URL10: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL10 }}
+          NEXT_PUBLIC_BACKEND_URL11: ${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL11 }}
+          NEXT_PUBLIC_FACE_AI_URL: ${{ vars.PROD_NEXT_PUBLIC_FACE_AI_URL }}
+          NEXT_PUBLIC_FACEBOOK_APP_ID: ${{ vars.PROD_NEXT_PUBLIC_FACEBOOK_APP_ID }}
+          NEXT_PUBLIC_FACEBOOK_CONFIGURATION_ID: ${{ vars.PROD_NEXT_PUBLIC_FACEBOOK_CONFIGURATION_ID }}
+          NEXT_PUBLIC_FACEBOOK_SCOPES: ${{ vars.PROD_NEXT_PUBLIC_FACEBOOK_SCOPES }}
+          NEXT_PUBLIC_INSTAGRAM_REDIRECT_URI: ${{ vars.PROD_NEXT_PUBLIC_INSTAGRAM_REDIRECT_URI }}
+          NEXT_PUBLIC_INSTAGRAM_SCOPES: ${{ vars.PROD_NEXT_PUBLIC_INSTAGRAM_SCOPES }}
+          NEXT_PUBLIC_META_GRAPH_VERSION: ${{ vars.PROD_NEXT_PUBLIC_META_GRAPH_VERSION }}
+          NEXT_PUBLIC_META_REDIRECT_URI: ${{ vars.PROD_NEXT_PUBLIC_META_REDIRECT_URI }}
+          NEXT_PUBLIC_SNAPCHAT_SCOPES: ${{ vars.PROD_NEXT_PUBLIC_SNAPCHAT_SCOPES }}
+          NEXT_PUBLIC_SNAP_REDIRECT_URI: ${{ vars.PROD_NEXT_PUBLIC_SNAP_REDIRECT_URI }}
+          NEXT_PUBLIC_BILLING_CURRENCY: ${{ vars.PROD_NEXT_PUBLIC_BILLING_CURRENCY }}
+        run: |
+          set -euo pipefail
+
+          if [[ "$PROD_BUILD_CONFIG_READY" != "true" ]]; then
+            echo "Production build is blocked."
+            echo "Configure all PROD_NEXT_PUBLIC_* repository variables first."
+            exit 1
+          fi
+
+          required_vars=(
+            NEXT_PUBLIC_AI_BACKEND_URL
+            NEXT_PUBLIC_BACKEND_URL
+            NEXT_PUBLIC_BACKEND_URL2
+            NEXT_PUBLIC_BACKEND_URL3
+            NEXT_PUBLIC_BACKEND_URL4
+            NEXT_PUBLIC_BACKEND_URL5
+            NEXT_PUBLIC_BACKEND_URL6
+            NEXT_PUBLIC_BACKEND_URL7
+            NEXT_PUBLIC_BACKEND_URL8
+            NEXT_PUBLIC_BACKEND_URL9
+            NEXT_PUBLIC_BACKEND_URL10
+            NEXT_PUBLIC_BACKEND_URL11
+            NEXT_PUBLIC_FACE_AI_URL
+            NEXT_PUBLIC_FACEBOOK_APP_ID
+            NEXT_PUBLIC_FACEBOOK_CONFIGURATION_ID
+            NEXT_PUBLIC_FACEBOOK_SCOPES
+            NEXT_PUBLIC_INSTAGRAM_REDIRECT_URI
+            NEXT_PUBLIC_INSTAGRAM_SCOPES
+            NEXT_PUBLIC_META_GRAPH_VERSION
+            NEXT_PUBLIC_META_REDIRECT_URI
+            NEXT_PUBLIC_SNAPCHAT_SCOPES
+            NEXT_PUBLIC_SNAP_REDIRECT_URI
+            NEXT_PUBLIC_BILLING_CURRENCY
+          )
+
+          missing=0
+          for name in "${required_vars[@]}"; do
+            if [[ -z "${!name:-}" ]]; then
+              echo "Missing repository variable: PROD_${name}"
+              missing=1
+            fi
+          done
+
+          if [[ "$missing" -ne 0 ]]; then
+            echo "Production build configuration is incomplete."
+            exit 1
+          fi
+
+          echo "Production build configuration checks passed."
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push Docker image
+        id: build_image
+        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+        with:
+          context: .
+          file: ./Dockerfile
+          platforms: linux/amd64
+          push: true
+          tags: ghcr.io/ziax-ai/faima-his-frontend:prod-${{ github.run_number }}-r${{ github.run_attempt }}-${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=https://github.com/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+            org.opencontainers.image.version=v1.0.${{ github.run_number }}${{ github.run_attempt != 1 && format('-r{0}', github.run_attempt) || '' }}
+          build-args: |
+            NEXT_PUBLIC_AI_BACKEND_URL=${{ vars.PROD_NEXT_PUBLIC_AI_BACKEND_URL }}
+            NEXT_PUBLIC_BACKEND_URL=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL }}
+            NEXT_PUBLIC_BACKEND_URL2=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL2 }}
+            NEXT_PUBLIC_BACKEND_URL3=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL3 }}
+            NEXT_PUBLIC_BACKEND_URL4=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL4 }}
+            NEXT_PUBLIC_BACKEND_URL5=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL5 }}
+            NEXT_PUBLIC_BACKEND_URL6=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL6 }}
+            NEXT_PUBLIC_BACKEND_URL7=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL7 }}
+            NEXT_PUBLIC_BACKEND_URL8=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL8 }}
+            NEXT_PUBLIC_BACKEND_URL9=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL9 }}
+            NEXT_PUBLIC_BACKEND_URL10=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL10 }}
+            NEXT_PUBLIC_BACKEND_URL11=${{ vars.PROD_NEXT_PUBLIC_BACKEND_URL11 }}
+            NEXT_PUBLIC_FACE_AI_URL=${{ vars.PROD_NEXT_PUBLIC_FACE_AI_URL }}
+            NEXT_PUBLIC_FACEBOOK_APP_ID=${{ vars.PROD_NEXT_PUBLIC_FACEBOOK_APP_ID }}
+            NEXT_PUBLIC_FACEBOOK_CONFIGURATION_ID=${{ vars.PROD_NEXT_PUBLIC_FACEBOOK_CONFIGURATION_ID }}
+            NEXT_PUBLIC_FACEBOOK_SCOPES=${{ vars.PROD_NEXT_PUBLIC_FACEBOOK_SCOPES }}
+            NEXT_PUBLIC_INSTAGRAM_REDIRECT_URI=${{ vars.PROD_NEXT_PUBLIC_INSTAGRAM_REDIRECT_URI }}
+            NEXT_PUBLIC_INSTAGRAM_SCOPES=${{ vars.PROD_NEXT_PUBLIC_INSTAGRAM_SCOPES }}
+            NEXT_PUBLIC_META_GRAPH_VERSION=${{ vars.PROD_NEXT_PUBLIC_META_GRAPH_VERSION }}
+            NEXT_PUBLIC_META_REDIRECT_URI=${{ vars.PROD_NEXT_PUBLIC_META_REDIRECT_URI }}
+            NEXT_PUBLIC_SNAPCHAT_SCOPES=${{ vars.PROD_NEXT_PUBLIC_SNAPCHAT_SCOPES }}
+            NEXT_PUBLIC_SNAP_REDIRECT_URI=${{ vars.PROD_NEXT_PUBLIC_SNAP_REDIRECT_URI }}
+            NEXT_PUBLIC_BILLING_CURRENCY=${{ vars.PROD_NEXT_PUBLIC_BILLING_CURRENCY }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Generate deployment metadata
+        id: result
+        shell: bash
+        env:
+          IMAGE_DIGEST: ${{ steps.build_image.outputs.digest }}
+        run: |
+          set -Eeuo pipefail
+
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          image = os.environ["IMAGE_NAME"]
+          digest = os.environ["IMAGE_DIGEST"]
+
+          metadata = {
+              "repository": os.environ["GITHUB_REPOSITORY"],
+              "environment": "production",
+              "branch": "main",
+              "source_commit_sha": os.environ["GITHUB_SHA"],
+              "source_run_number": os.environ["GITHUB_RUN_NUMBER"],
+              "source_run_id": os.environ["GITHUB_RUN_ID"],
+              "source_run_attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+              "image": image,
+              "image_digest": digest,
+              "image_ref": f"{image}@{digest}",
+          }
+
+          Path("deployment-metadata.json").write_text(
+              json.dumps(metadata, indent=2) + "\n"
+          )
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"image_ref={image}@{digest}\n")
+
+          print(json.dumps(metadata, indent=2))
+          PY
+
+      - name: Upload deployment metadata
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: deployment-metadata-${{ github.run_id }}-${{ github.run_attempt }}
+          path: deployment-metadata.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Notify Slack - Build result
+        if: >-
+          always() &&
+          steps.branch_guard.outcome == 'success' &&
+          (steps.authorize.outcome == 'success' ||
+           steps.authorize.outcome == 'skipped')
+        shell: bash
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          set -euo pipefail
+
+          if [[ -z "${SLACK_WEBHOOK_URL:-}" ]]; then
+            echo "Slack webhook not configured; skipping notification."
+            exit 0
+          fi
+
+          case "$JOB_STATUS" in
+            success) ICON=":white_check_mark:" ;;
+            failure) ICON=":x:" ;;
+            cancelled) ICON=":warning:" ;;
+            *) ICON=":information_source:" ;;
+          esac
+
+          RUN_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+
+          PAYLOAD="$(jq -n \
+            --arg icon "$ICON" \
+            --arg status "$JOB_STATUS" \
+            --arg workflow "$GITHUB_WORKFLOW" \
+            --arg run "$GITHUB_RUN_NUMBER" \
+            --arg actor "$GITHUB_ACTOR" \
+            --arg commit "${GITHUB_SHA:0:12}" \
+            --arg url "$RUN_URL" \
+            '{text: ($icon + " *" + $workflow + "* finished\nStatus: *" + $status + "*\nRun: #" + $run + "\nCommit: `" + $commit + "`\nTriggered by: " + $actor + "\n" + $url)}')"
+
+          if ! curl -fsS --connect-timeout 10 --max-time 20 \
+            -H "Content-Type: application/json" \
+            --data "$PAYLOAD" "$SLACK_WEBHOOK_URL"; then
+            echo "::warning::Slack final notification failed."
+          fi

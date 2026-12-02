@@ -1,0 +1,697 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "edBoard": {
+    "title": "ED Track Board",
+    "pageName": "ED visits",
+    "registerPatient": "Register Patient",
+    "bayMaster": "Bay Master",
+    "exit": "Exit",
+    "assignDoctor": "Assign doctor...",
+    "assignBay": "Assign bay...",
+    "updateStatus": "Update status...",
+    "esiLevelTitle": "ESI Level {{level}}",
+    "ageYears": "{{age}}y",
+    "columns": {
+      "esi": "ESI",
+      "visitNo": "Visit #",
+      "patient": "Patient",
+      "chiefComplaint": "Chief Complaint",
+      "doctor": "Doctor",
+      "bay": "Bay",
+      "timeInEd": "Time in ED",
+      "reassessment": "Reassessment",
+      "status": "Status"
+    },
+    "elapsed": {
+      "hoursMinutes": "{{h}}h {{m}}m",
+      "minutes": "{{m}}m"
+    },
+    "reassess": {
+      "overdue": "Overdue {{minutes}}m",
+      "dueIn": "Due in {{minutes}}m"
+    },
+    "actions": {
+      "triage": "Triage",
+      "requestAdmission": "Request Admission",
+      "recordDisposition": "Record Disposition",
+      "notes": "Notes",
+      "vitals": "Vitals",
+      "nursingAssessment": "Nursing Assessment",
+      "investigations": "Investigations",
+      "procedures": "Procedures",
+      "results": "Results",
+      "medications": "Medications",
+      "radiology": "Radiology"
+    },
+    "status": {
+      "registered": "Registered",
+      "triaged": "Triaged",
+      "intreatment": "In Treatment",
+      "dispositionpending": "Disposition Pending",
+      "disposed": "Disposed",
+      "lwbs": "LWBS",
+      "cancelled": "Cancelled"
+    },
+    "disposition": {
+      "dischargedhome": "Discharged Home",
+      "transferredtofacility": "Transferred",
+      "leftama": "Left AMA",
+      "expired": "Expired",
+      "admitted": "Admitted"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "form": {
+      "title": "Register ED Patient",
+      "searchPlaceholder": "Search patient by name...",
+      "searching": "Searching...",
+      "change": "Change",
+      "arrivalMode": "Arrival Mode",
+      "chiefComplaint": "Chief Complaint",
+      "chiefComplaintPlaceholder": "Reason for the ED visit",
+      "register": "Register Patient",
+      "registering": "Registering...",
+      "selectPatientFirst": "Please select a patient first",
+      "enterChiefComplaint": "Please enter the chief complaint"
+    },
+    "toast": {
+      "registered": "Patient registered in ED",
+      "registerFailed": "Failed to register patient",
+      "statusUpdated": "Status updated to {{status}}",
+      "statusFailed": "Failed to update status",
+      "bayAssigned": "Bay assigned",
+      "bayFailed": "Failed to assign bay",
+      "providerAssigned": "Treating provider assigned",
+      "providerFailed": "Failed to assign provider"
+    }
+  },
+  "edTriage": {
+    "title": "ESI Triage",
+    "decisionPoints": "ESI Decision Points (ENA standard)",
+    "dyingQuestion": "A) Is the patient dying / requires immediate life-saving intervention?",
+    "highRiskQuestion": "B) High-risk situation — this patient shouldn't wait?",
+    "resourcesLabel": "C) Expected Resources Needed (labs, imaging, IV fluids, procedures...)",
+    "resources": {
+      "zero": "0 resources",
+      "one": "1 resource",
+      "twoPlus": "2+ resources"
+    },
+    "dangerVitals": "D) Danger-Zone Vitals ({{basis}})",
+    "thresholdAge": "age {{age}} thresholds",
+    "thresholdAdult": "adult thresholds",
+    "heartRate": "Heart Rate (bpm)",
+    "respRate": "Resp Rate (/min)",
+    "spo2": "SpO₂ (%)",
+    "dangerAbove": "> {{value}} = danger",
+    "dangerBelow": "< {{value}} = danger",
+    "notes": "Triage Notes (optional)",
+    "preview": "Preview ESI Level",
+    "complete": "Complete Triage",
+    "success": "Triage complete — ESI Level {{level}}",
+    "failed": "Failed to complete triage"
+  },
+  "edVitals": {
+    "title": "Vitals",
+    "reassessmentLine": "ESI Level {{level}} — reassessment: {{hint}}",
+    "hint": {
+      "level1": "Continuous / at least every 5–15 min",
+      "level2": "At least hourly for the first 4h, then q2h if stable",
+      "level3": "At least every 2h for the first 4h, then q4h if stable",
+      "level4": "At least every 2–4h",
+      "level5": "At least every 2–4h"
+    },
+    "recordNew": "Record New Reading",
+    "loadingTypes": "Loading vital types...",
+    "record": "Record Vitals",
+    "history": "History",
+    "loadingHistory": "Loading history...",
+    "empty": "No vitals recorded yet for this visit.",
+    "columns": {
+      "vital": "Vital",
+      "value": "Value",
+      "recordedAt": "Recorded At",
+      "recordedBy": "Recorded By"
+    },
+    "enterOne": "Enter at least one vital value",
+    "success": "Vitals recorded",
+    "failed": "Failed to record vitals"
+  },
+  "edMeds": {
+    "title": "Medications",
+    "safety": {
+      "unavailableTitle": "Safety check unavailable",
+      "unavailableText": "The drug-safety check could not be completed. Save the prescription without it?",
+      "saveAnyway": "Save anyway",
+      "blockedTitle": "Prescription blocked — contraindicated or life-threatening conflicts",
+      "alertsTitle": "Safety alerts detected",
+      "alertLine": "{{severity}} {{type}}",
+      "management": "Management: {{text}}",
+      "ok": "OK",
+      "proceed": "Proceed",
+      "severity": {
+        "contraindicated": "Contraindicated",
+        "lifethreatening": "Life-threatening",
+        "major": "Major",
+        "severe": "Severe",
+        "moderate": "Moderate",
+        "minor": "Minor",
+        "high": "High",
+        "low": "Low",
+        "critical": "Critical"
+      },
+      "alertType": {
+        "drugallergy": "Drug Allergy",
+        "druginteraction": "Drug Interaction",
+        "allergy": "Allergy",
+        "contraindication": "Contraindication",
+        "duplicatemedication": "Duplicate Medication",
+        "nonformulary": "Non-formulary",
+        "restricteddrug": "Restricted Drug",
+        "safetywarning": "Safety Warning"
+      }
+    },
+    "formulary": {
+      "formulary": "Formulary",
+      "nonformulary": "Non-formulary",
+      "restricted": "Restricted"
+    },
+    "searchPlaceholder": "Search medicine by name or code...",
+    "dosagePlaceholder": "Dosage (e.g. 500mg)",
+    "instructionsPlaceholder": "Instructions",
+    "orderButton": "Order Medication(s)",
+    "orderedSoFar": "Ordered So Far",
+    "noneOrdered": "No medications ordered yet for this visit.",
+    "columns": {
+      "medicine": "Medicine",
+      "dosage": "Dosage",
+      "frequency": "Frequency",
+      "duration": "Duration",
+      "instructions": "Instructions"
+    },
+    "toast": {
+      "saved": "Medication order(s) saved.",
+      "saveFailed": "Failed to save medication order(s)"
+    }
+  },
+  "edInv": {
+    "title": "Investigations",
+    "searchPlaceholder": "Search lab test code or name...",
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "samplecollected": "Sample collected",
+      "received": "Received",
+      "processing": "Processing",
+      "resultentered": "Result entered",
+      "verified": "Verified",
+      "completed": "Completed",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "indicationPlaceholder": "Clinical indication (why this test is needed)",
+    "diagnosisNone": "Diagnosis: none",
+    "orderButton": "Order Investigation(s)",
+    "orderedSoFar": "Ordered So Far",
+    "noneOrdered": "No investigations ordered yet for this visit.",
+    "columns": {
+      "investigation": "Investigation",
+      "priority": "Priority",
+      "status": "Status",
+      "action": "Action"
+    },
+    "viewResult": "View Result",
+    "pendingInLab": "Pending in Lab",
+    "result": {
+      "label": "Result",
+      "referenceRange": "Reference Range",
+      "abnormal": "Abnormal",
+      "critical": "Critical",
+      "notEntered": "Result not yet entered."
+    },
+    "toast": {
+      "ordered": "Investigation(s) ordered.",
+      "failed": "Failed to save investigation(s)"
+    }
+  },
+  "edRad": {
+    "title": "Radiology",
+    "searchPlaceholder": "Search imaging study by name or code...",
+    "contrast": "Contrast",
+    "laterality": {
+      "na": "NA",
+      "left": "Left",
+      "right": "Right",
+      "bilateral": "Bilateral"
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "scheduled": "Scheduled",
+      "arrived": "Arrived",
+      "inprogress": "In progress",
+      "preliminaryreport": "Preliminary report",
+      "finalreport": "Final report",
+      "cancelled": "Cancelled"
+    },
+    "reportStatus": {
+      "preliminary": "Preliminary",
+      "final": "Final",
+      "draft": "Draft",
+      "amended": "Amended",
+      "addended": "Addended"
+    },
+    "indicationPlaceholder": "Clinical indication",
+    "diagnosisNone": "Diagnosis: none",
+    "orderButton": "Order Study(ies)",
+    "orderedSoFar": "Ordered So Far",
+    "noneOrdered": "No imaging studies ordered yet for this visit.",
+    "columns": {
+      "study": "Study",
+      "priority": "Priority",
+      "status": "Status",
+      "action": "Action"
+    },
+    "viewReport": "View Report",
+    "pendingInRadiology": "Pending in Radiology",
+    "report": {
+      "findings": "Findings",
+      "impression": "Impression",
+      "status": "Status",
+      "criticalFinding": "Critical finding",
+      "notEntered": "Report not yet entered."
+    },
+    "toast": {
+      "placed": "Radiology order placed.",
+      "failed": "Failed to place radiology order"
+    }
+  },
+  "edResults": {
+    "title": "Results Review",
+    "pending_one": "{{count}} pending",
+    "pending_other": "{{count}} pending",
+    "empty": "No completed lab or imaging results for this visit yet.",
+    "source": {
+      "lab": "Lab",
+      "radiology": "Radiology"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "samplecollected": "Sample collected",
+      "received": "Received",
+      "processing": "Processing",
+      "resultentered": "Result entered",
+      "verified": "Verified",
+      "completed": "Completed",
+      "scheduled": "Scheduled",
+      "arrived": "Arrived",
+      "inprogress": "In progress",
+      "preliminaryreport": "Preliminary report",
+      "finalreport": "Final report",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "reviewedBy": "Reviewed by {{name}}",
+    "reviewed": "Reviewed",
+    "markReviewed": "Mark Reviewed",
+    "toast": {
+      "reviewed": "{{name}} marked reviewed",
+      "failed": "Failed to mark result reviewed"
+    }
+  },
+  "edProc": {
+    "title": "Procedures",
+    "orderHeading": "Order a Procedure",
+    "selectProcedure": "Select procedure...",
+    "consentRequiredSuffix": "(consent required)",
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT"
+    },
+    "indicationPlaceholder": "Clinical indication",
+    "ordering": "Ordering...",
+    "orderButton": "Order Procedure",
+    "orderedSoFar": "Ordered So Far",
+    "empty": "No procedures ordered yet for this visit.",
+    "status": {
+      "ordered": "Ordered",
+      "inprogress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "performedBy": "Performed by {{name}}",
+    "complicationsInline": "Complications: {{value}}",
+    "none": "None",
+    "cancelledReason": "Cancelled: {{reason}}",
+    "markCompleted": "Mark Completed",
+    "completeTitle": "Complete: {{name}}",
+    "consentNotice": "This procedure requires documented consent before completion.",
+    "consentObtained": "Consent obtained (verbal/written) from patient or guardian",
+    "witnessPlaceholder": "Witness name (optional)",
+    "procedureNotes": "Procedure Notes",
+    "complications": "Complications",
+    "cancelPrompt": "Reason for cancelling this procedure order:",
+    "validation": {
+      "selectProcedure": "Select a procedure to order",
+      "indication": "Enter the clinical indication for this procedure",
+      "consent": "Consent must be obtained before this procedure can be marked completed"
+    },
+    "toast": {
+      "ordered": "Procedure ordered",
+      "orderFailed": "Failed to order procedure",
+      "completed": "Procedure marked completed",
+      "completeFailed": "Failed to complete procedure",
+      "cancelled": "Procedure order cancelled",
+      "cancelFailed": "Failed to cancel procedure order"
+    }
+  },
+  "edNursing": {
+    "title": "Initial Nursing Assessment",
+    "morse": {
+      "heading": "Morse Fall Scale",
+      "historyOfFalling": {
+        "label": "History of falling (immediate or within 3 months)",
+        "options": {
+          "no": "No",
+          "yes": "Yes"
+        }
+      },
+      "secondaryDiagnosis": {
+        "label": "Secondary diagnosis (more than one medical diagnosis)",
+        "options": {
+          "no": "No",
+          "yes": "Yes"
+        }
+      },
+      "ambulatoryAid": {
+        "label": "Ambulatory aid",
+        "options": {
+          "none": "None / bed rest / nurse assist",
+          "support": "Crutches / cane / walker",
+          "furniture": "Furniture"
+        }
+      },
+      "ivOrHeparinLock": {
+        "label": "IV / heparin lock",
+        "options": {
+          "no": "No",
+          "yes": "Yes"
+        }
+      },
+      "gait": {
+        "label": "Gait",
+        "options": {
+          "normal": "Normal / bed rest / immobile",
+          "weak": "Weak",
+          "impaired": "Impaired"
+        }
+      },
+      "mentalStatus": {
+        "label": "Mental status",
+        "options": {
+          "oriented": "Oriented to own ability",
+          "forgets": "Overestimates / forgets limitations"
+        }
+      }
+    },
+    "fallRiskScore": "Fall Risk Score",
+    "risk": {
+      "low": "Low",
+      "moderate": "Moderate",
+      "high": "High"
+    },
+    "pain": {
+      "heading": "Pain Assessment (0-10 scale)",
+      "score": "Score",
+      "location": "Location",
+      "quality": "Quality (sharp, dull...)"
+    },
+    "allergy": {
+      "heading": "Allergy Verification",
+      "reviewed": "Allergies reviewed with patient/family",
+      "notesPlaceholder": "Allergy notes (NKDA, or specifics)"
+    },
+    "generalNotes": "General Nursing Notes",
+    "save": "Save Assessment",
+    "history": "History",
+    "painInline": "Pain {{score}}/10",
+    "fallRiskInline": "Fall risk: {{level}} ({{score}})",
+    "validation": {
+      "allergies": "Confirm allergies have been reviewed before saving"
+    },
+    "toast": {
+      "recorded": "Nursing assessment recorded — Fall risk {{level}}",
+      "failed": "Failed to record nursing assessment"
+    }
+  },
+  "edDisposition": {
+    "title": "Record Disposition",
+    "type": "Disposition Type",
+    "selectType": "Select type...",
+    "selectGeneric": "Select...",
+    "types": {
+      "dischargedhome": "Discharged Home",
+      "transferredtofacility": "Transferred to Another Facility",
+      "leftama": "Left Against Medical Advice (AMA)",
+      "expired": "Expired"
+    },
+    "condition": "Condition at Discharge",
+    "conditions": {
+      "stable": "Stable",
+      "improved": "Improved",
+      "unchanged": "Unchanged"
+    },
+    "dischargeInstructions": "Discharge Instructions",
+    "dischargeInstructionsPlaceholder": "Medications, activity restrictions, wound care, etc.",
+    "followUpInstructions": "Follow-Up Instructions",
+    "followUpPlaceholder": "Follow up with PCP in 3-5 days, return if symptoms worsen, etc.",
+    "receivingFacility": "Receiving Facility",
+    "receivingFacilityPlaceholder": "Name of the receiving hospital/facility",
+    "transferReason": "Transfer Reason",
+    "transferReasonPlaceholder": "Higher level of care, specialist unavailable, patient request, etc.",
+    "transportMode": "Transport Mode",
+    "transport": {
+      "ambulance_bls": "Ambulance (BLS)",
+      "ambulance_als": "Ambulance (ALS)",
+      "air_ambulance": "Air Ambulance",
+      "private_vehicle": "Private Vehicle"
+    },
+    "amaReason": "AMA Reason",
+    "amaReasonPlaceholder": "Patient's stated reason for leaving against medical advice",
+    "risksExplained": "Risks of leaving were explained to the patient",
+    "notes": "Notes (optional)",
+    "record": "Record Disposition",
+    "recording": "Recording...",
+    "validation": {
+      "provider": "Could not determine your provider profile",
+      "type": "Please select a disposition type",
+      "condition": "Please select the discharge condition",
+      "transfer": "Receiving facility and transfer reason are required",
+      "ama": "Please document the AMA reason"
+    },
+    "toast": {
+      "recorded": "Disposition recorded",
+      "failed": "Failed to record disposition"
+    }
+  },
+  "edConsult": {
+    "title": "ED Clinical Documentation",
+    "soap": {
+      "subjective": "Subjective",
+      "objective": "Objective",
+      "assessment": "Assessment",
+      "plan": "Plan"
+    },
+    "edNote": "ED Note",
+    "addendum": "Addendum",
+    "addendumTo": "Addendum to:",
+    "addAddendum": "Add Addendum",
+    "newAddendum": "New Addendum",
+    "newNote": "New SOAP Note",
+    "correcting": "Correcting: {{text}}",
+    "saveNote": "Save Note",
+    "history": "Notes History",
+    "empty": "No notes recorded yet for this visit.",
+    "validation": {
+      "soap": "Please complete Subjective, Objective, Assessment, and Plan.",
+      "user": "Could not determine the current user. Please re-login."
+    },
+    "toast": {
+      "addendumAdded": "Addendum added",
+      "saved": "Note saved",
+      "failed": "Failed to save note"
+    }
+  },
+  "edAdmit": {
+    "title": "Request IPD Admission",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "declined": "Declined",
+      "cancelled": "Cancelled"
+    },
+    "pending": "An admission request for this ED visit is already pending review — no need to submit another.",
+    "admissionType": "Admission Type",
+    "selectType": "Select type...",
+    "priority": "Priority",
+    "preferredWard": "Preferred Ward (optional)",
+    "noPreference": "No preference...",
+    "admittingDiagnosis": "Admitting Diagnosis",
+    "admittingDiagnosisPlaceholder": "Reason the patient needs inpatient admission",
+    "clinicalReason": "Clinical Reason / Notes (optional)",
+    "clinicalReasonPlaceholder": "Clinical course in the ED, working diagnosis, etc.",
+    "request": "Request Admission",
+    "submitting": "Submitting...",
+    "validation": {
+      "provider": "Could not determine your provider profile",
+      "type": "Please select an admission type",
+      "diagnosis": "Please enter the admitting diagnosis"
+    },
+    "toast": {
+      "requested": "Admission requested — awaiting bed management approval",
+      "failed": "Failed to request admission",
+      "cancelled": "Admission request cancelled",
+      "cancelFailed": "Failed to cancel admission request"
+    }
+  },
+  "triageQueue": {
+    "title": "Triage Queue",
+    "subtitle": "Patients awaiting initial triage — oldest arrival first.",
+    "waitingCount_one": "{{count}} waiting",
+    "waitingCount_other": "{{count}} waiting",
+    "tableName": "Triage Queue",
+    "columns": {
+      "patient": "Patient",
+      "chiefComplaint": "Chief Complaint",
+      "arrivalMode": "Arrival Mode",
+      "waiting": "Waiting"
+    },
+    "ageYears": "{{age}}y",
+    "waitingHM": "{{h}}h {{m}}m",
+    "waitingM": "{{m}}m",
+    "overdue": "(overdue)",
+    "triageNow": "Triage Now",
+    "trackBoard": "Track Board",
+    "exit": "Exit",
+    "arrivalMode": {
+      "ambulance": "Ambulance",
+      "walk_in": "Walk-in",
+      "wheelchair": "Wheelchair",
+      "stretcher": "Stretcher",
+      "police": "Police",
+      "referral": "Referral",
+      "other": "Other"
+    },
+    "toast": {
+      "triaged": "Patient triaged"
+    }
+  },
+  "bayMaster": {
+    "title": "ED Bay Master",
+    "newBay": "New Bay",
+    "exit": "Exit",
+    "tableName": "ED Bay",
+    "columns": {
+      "bayCode": "Bay Code",
+      "bayName": "Bay Name",
+      "zone": "Zone",
+      "status": "Status"
+    },
+    "status": {
+      "vacant": "Vacant",
+      "occupied": "Occupied",
+      "cleaning": "Cleaning",
+      "outofservice": "Out of Service"
+    },
+    "actions": {
+      "release": "Release",
+      "markCleaning": "Mark Cleaning",
+      "markReady": "Mark Ready"
+    },
+    "form": {
+      "title": "New ED Bay",
+      "bayCode": "Bay Code",
+      "bayName": "Bay Name",
+      "bayNamePlaceholder": "Resuscitation Bay 1",
+      "zone": "Zone / Care Area (optional)",
+      "selectZone": "Select zone...",
+      "description": "Description (optional)",
+      "create": "Create Bay"
+    },
+    "validation": {
+      "codeNameRequired": "Bay code and name are required"
+    },
+    "toast": {
+      "created": "ED bay created",
+      "createFailed": "Failed to create bay",
+      "markedCleaning": "Bay marked for cleaning",
+      "updateFailed": "Failed to update bay",
+      "released": "Bay released",
+      "releaseFailed": "Failed to release bay"
+    }
+  },
+  "zoneMaster": {
+    "title": "ED Zone Master",
+    "newZone": "New Zone",
+    "exit": "Exit",
+    "tableName": "ED Zone",
+    "columns": {
+      "code": "Code",
+      "name": "Zone / Care Area",
+      "description": "Description"
+    },
+    "form": {
+      "title": "New ED Zone / Care Area",
+      "code": "Code",
+      "name": "Zone / Care Area Name",
+      "namePlaceholder": "Resuscitation / Trauma Bay",
+      "description": "Description (optional)",
+      "create": "Create Zone"
+    },
+    "validation": {
+      "codeNameRequired": "Zone code and name are required"
+    },
+    "toast": {
+      "created": "ED zone created",
+      "createFailed": "Failed to create zone"
+    }
+  }
+}

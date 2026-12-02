@@ -1,0 +1,3479 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "campaignsB": {
+    "list": {
+      "title": "الحملات",
+      "subtitle": "المنشورات العضوية وحملات العملاء المحتملين المدفوعة عبر حساباتك المرتبطة.",
+      "create": "إنشاء حملة",
+      "refresh": "تحديث",
+      "searchPlaceholder": "ابحث في الحملات...",
+      "platform": "المنصة",
+      "platformAll": "الكل",
+      "platformPlaceholder": "اختر المنصة",
+      "adAccount": "حساب الإعلانات",
+      "adAccountPlaceholder": "اختر حساب إعلانات",
+      "unnamedAccount": "حساب بدون اسم",
+      "loadError": "ما قدرنا نحمّل الحملات.",
+      "retry": "إعادة المحاولة",
+      "perRequest": "عدد الحملات لكل طلب",
+      "records_one": "سجل واحد",
+      "records_other": "{{count}} سجل",
+      "records_zero": "لا توجد سجلات",
+      "records_two": "سجلان",
+      "records_few": "{{count}} سجلات",
+      "records_many": "{{count}} سجلًا",
+      "pageOf": "الصفحة {{current}} من {{total}}",
+      "pageAria": "الصفحة {{page}}",
+      "earlierPages": "الصفحات السابقة",
+      "morePages": "المزيد من الصفحات",
+      "pageLocked": "زر الصفحات السابقة أولًا — Graph API يستخدم مؤشرًا تسلسليًا"
+    },
+    "columns": {
+      "campaign": "الحملة",
+      "budget": "الميزانية",
+      "platform": "المنصة",
+      "objective": "الهدف",
+      "createdTime": "وقت الإنشاء",
+      "status": "الحالة",
+      "action": "الإجراء",
+      "actions": "الإجراءات",
+      "type": "النوع",
+      "platforms": "المنصات",
+      "adAccount": "حساب الإعلانات",
+      "createdOn": "تاريخ الإنشاء",
+      "lastUpdated": "تاريخ آخر تحديث",
+      "leads": "العملاء المحتملون",
+      "scheduledDate": "تاريخ الجدولة",
+      "dailyBudget": "الميزانية اليومية",
+      "bidStrategy": "استراتيجية المزايدة",
+      "startDate": "تاريخ البداية",
+      "endDate": "تاريخ النهاية",
+      "editCampaign": "تعديل الحملة"
+    },
+    "status": {
+      "active": "نشطة",
+      "paused": "متوقفة مؤقتًا",
+      "unknown": "حالة غير معروفة",
+      "defaultCampaign": "الحملة",
+      "switchLabel": "حالة التفعيل للحملة {{name}}"
+    },
+    "objective": {
+      "outcome_leads": "العملاء المحتملون",
+      "outcome_awareness": "الوعي بالعلامة",
+      "outcome_traffic": "الزيارات",
+      "outcome_engagement": "التفاعل",
+      "outcome_app_promotion": "الترويج للتطبيق",
+      "outcome_sales": "المبيعات"
+    },
+    "bidStrategy": {
+      "lowest_cost_without_cap": "أقل تكلفة بدون حد أقصى",
+      "lowest_cost_with_bid_cap": "أقل تكلفة مع حد أقصى للمزايدة",
+      "cost_cap": "حد أقصى للتكلفة",
+      "lowest_cost_with_min_roas": "أقل تكلفة مع حد أدنى لـ ROAS"
+    },
+    "tooltip": {
+      "moreInfo": "مزيد من المعلومات"
+    },
+    "validation": {
+      "ageRequired": "فضلًا أدخل العمر.",
+      "ageMin": "يجب ألا يقل العمر عن 18.",
+      "ageWhole": "فضلًا أدخل عمرًا صحيحًا بدون كسور.",
+      "ageMax": "يجب ألا يزيد العمر عن 65.",
+      "ageRange": "يجب أن يكون الحد الأقصى للعمر أكبر من الحد الأدنى أو مساويًا له."
+    },
+    "questions": {
+      "title": "الأسئلة",
+      "tooltip": "اختر المعلومات التي تريد جمعها من العملاء المحتملين عبر النموذج.",
+      "hint": "اختر معلومات العميل التي تريد جمعها.",
+      "labelPlaceholder": "عنوان السؤال",
+      "moveUp": "نقل السؤال للأعلى",
+      "moveDown": "نقل السؤال للأسفل",
+      "remove": "حذف السؤال",
+      "keyPlaceholder": "المفتاح (اختياري، يُولَّد من العنوان)",
+      "optionsPlaceholder": "خيارات الإجابة، مفصولة بفواصل",
+      "min": "الحد الأدنى",
+      "max": "الحد الأقصى",
+      "step": "الخطوة",
+      "dealerSource": "قائمة الوكلاء / مرجع مصدر البيانات",
+      "storeSource": "قائمة المتاجر / مرجع مصدر البيانات",
+      "add": "إضافة سؤال"
+    },
+    "questionGroups": {
+      "standard_fields": "الحقول القياسية",
+      "national_id": "الهوية الوطنية",
+      "configurable_fields": "حقول قابلة للتهيئة"
+    },
+    "questionTypes": {
+      "full_name": "الاسم الكامل",
+      "first_name": "الاسم الأول",
+      "last_name": "اسم العائلة",
+      "email": "البريد الإلكتروني",
+      "work_email": "البريد الإلكتروني للعمل",
+      "email_alias": "اسم مستعار للبريد الإلكتروني",
+      "phone": "رقم الجوال",
+      "phone_otp": "رقم الجوال (موثّق برمز OTP)",
+      "work_phone_number": "رقم هاتف العمل",
+      "whatsapp_number": "رقم WhatsApp",
+      "user_provided_phone_number": "رقم الجوال المُدخل من المستخدم",
+      "gender": "الجنس",
+      "dob": "تاريخ الميلاد",
+      "maritial_status": "الحالة الاجتماعية",
+      "relationship_status": "الحالة العاطفية",
+      "military_status": "الحالة العسكرية",
+      "education_level": "المستوى التعليمي",
+      "job_title": "المسمى الوظيفي",
+      "company_name": "اسم الشركة",
+      "website": "الموقع الإلكتروني",
+      "city": "المدينة",
+      "state": "الولاية",
+      "province": "المنطقة",
+      "country": "الدولة",
+      "street_address": "عنوان الشارع",
+      "address_line_two": "سطر العنوان 2",
+      "post_code": "الرمز البريدي",
+      "zip": "الرمز البريدي (ZIP)",
+      "date_time": "التاريخ/الوقت",
+      "join_code": "رمز الانضمام/الإحالة",
+      "vin": "رقم تعريف المركبة",
+      "license_plate": "لوحة المركبة",
+      "thread_link": "رابط محادثة المراسلة",
+      "messenger": "جهة اتصال Messenger",
+      "facebook_lead_id": "معرّف العميل المحتمل في Facebook",
+      "id_cpf": "CPF (البرازيل)",
+      "id_ar_dni": "DNI (الأرجنتين)",
+      "id_cl_rut": "RUT (تشيلي)",
+      "id_co_cc": "CC (كولومبيا)",
+      "id_ec_ci": "CI (الإكوادور)",
+      "id_pe_dni": "DNI (بيرو)",
+      "id_mx_rfc": "RFC (المكسيك)",
+      "local_dealer": "الوكيل المحلي",
+      "store_lookup": "البحث عن متجر",
+      "store_lookup_with_typeahead": "البحث عن متجر (إكمال تلقائي)",
+      "slider": "شريط تمرير",
+      "custom": "مخصص"
+    },
+    "step1": {
+      "unnamedAccount": "حساب بدون اسم",
+      "yourPage": "صفحتك على Facebook",
+      "yourFormName": "اسم النموذج",
+      "privacyPolicy": "سياسة الخصوصية",
+      "loadError": "ما قدرنا نحمّل النموذج الفوري.",
+      "retry": "إعادة المحاولة",
+      "loading": "جارٍ تحميل النموذج الفوري...",
+      "stepOf": "الخطوة 1 من 4",
+      "viewTitle": "عرض النموذج الفوري",
+      "createTitle": "إنشاء النموذج الفوري",
+      "readOnlyHint": "لا يمكن تعديل النماذج الفورية بعد إنشائها.",
+      "createHint": "حدّد البيانات التي يجمعها Facebook، والوجهة التي ينتقل إليها الشخص بعد الإرسال.",
+      "page": "صفحة Facebook",
+      "pageTooltip": "اختر صفحة Facebook التي سيُستخدم فيها نموذج العملاء المحتملين.",
+      "pagePlaceholder": "اختر صفحة Facebook",
+      "pageHint": "ستُستخدم الصفحة المختارة كصفحة للإعلان.",
+      "formName": "اسم النموذج",
+      "formNameTooltip": "أدخل اسمًا فريدًا لتتعرّف على نموذج العملاء المحتملين بسهولة.",
+      "formNamePlaceholder": "مثال: نموذج تسجيل المرضى",
+      "specialty": "التخصص",
+      "specialtyTooltip": "أدخل التخصص الطبي المرتبط بنموذج العملاء المحتملين هذا.",
+      "specialtyPlaceholder": "مثال: أمراض القلب",
+      "specialtyHint": "أدخل تخصص هذه الحملة، مثل أمراض القلب. يُرفق كبيانات مخفية ولا يظهر كسؤال للعميل.",
+      "privacyUrl": "رابط سياسة الخصوصية",
+      "privacyUrlTooltip": "رابط سياسة الخصوصية الخاصة بمنشأتك. تشترطه Meta في نماذج جمع العملاء المحتملين.",
+      "linkText": "نص الرابط",
+      "linkTextTooltip": "النص القابل للنقر الذي يظهر لرابط سياسة الخصوصية، مثل «سياسة الخصوصية».",
+      "linkTextPlaceholder": "مثال: سياسة الخصوصية",
+      "followUpUrl": "رابط المتابعة",
+      "followUpUrlTooltip": "الصفحة التي ينتقل إليها الشخص بعد إرسال النموذج، مثل صفحة الحجز أو صفحة الشكر.",
+      "followUpHint": "الوجهة التي ينتقل إليها الشخص بعد إرسال النموذج.",
+      "saveContinue": "حفظ ومتابعة",
+      "preview": "معاينة النموذج",
+      "agree": "بإرسال النموذج فإنك توافق على <link>{{linkText}}</link>.",
+      "errors": {
+        "detailsNotReady": "تفاصيل الحملة غير متاحة بعد. انتظر قليلًا أو أعد تحميل الحملة.",
+        "noInstantForm": "لا يوجد نموذج فوري لهذه الحملة. يجب إنشاء النماذج الفورية أثناء إنشاء الحملة.",
+        "missingIds": "معرّف النموذج الفوري أو الربط أو المنشأة غير موجود. أعد تحميل الحملة.",
+        "selectPage": "فضلًا اختر صفحة Facebook أولًا.",
+        "formName": "فضلًا أدخل اسم النموذج.",
+        "specialty": "فضلًا أدخل التخصص.",
+        "privacyUrl": "فضلًا أدخل رابط سياسة الخصوصية.",
+        "followUpUrl": "فضلًا أدخل رابط المتابعة.",
+        "linkText": "فضلًا أدخل نص الرابط.",
+        "atLeastOneQuestion": "فضلًا اختر سؤالًا واحدًا على الأقل.",
+        "questionLabel": "فضلًا أدخل عنوان السؤال.",
+        "leadgenFailed": "تم إنشاء النموذج الفوري، لكن ما قدرنا نشترك في خدمة leadgen على Facebook.",
+        "noFormId": "تم إنشاء النموذج الفوري لكن لم يتم إرجاع معرّف النموذج.",
+        "createFailed": "ما قدرنا ننشئ النموذج الفوري. حاول مرة ثانية."
+      }
+    },
+    "step4": {
+      "campaignId": "معرّف الحملة",
+      "campaignIdTooltip": "المعرّف الفريد للحملة المختارة.",
+      "adSetId": "معرّف المجموعة الإعلانية",
+      "adSetIdTooltip": "المعرّف الفريد للمجموعة الإعلانية التي أُنشئت في الخطوة 2",
+      "createdStep2": "أُنشئت في الخطوة 2.",
+      "creativeId": "معرّف المحتوى الإعلاني",
+      "creativeIdTooltip": "المعرّف الفريد للمحتوى الإعلاني المرتبط بهذه الحملة.",
+      "createdStep3": "أُنشئ في الخطوة 3.",
+      "notSet": "غير محدد",
+      "adName": "اسم الإعلان",
+      "adNameTooltip": "أدخل اسمًا لتتعرّف على الإعلان وتديره بسهولة.",
+      "adNamePlaceholder": "مثال: استشارة أمراض القلب - إعلان عملاء محتملين",
+      "adStatus": "حالة الإعلان",
+      "adStatusTooltip": "اختر الحالة الحالية للإعلان، مثل نشط أو متوقف مؤقتًا.",
+      "statusPaused": "متوقف مؤقتًا",
+      "statusActive": "نشط",
+      "statusHint": "يُنصح بالإيقاف المؤقت لمراجعة الإعلان قبل بدء عرضه.",
+      "billing": "الانتقال إلى الفوترة في Facebook",
+      "saveDraft": "حفظ كمسودة",
+      "createAd": "إنشاء الإعلان",
+      "createdTitle": "تم إنشاء الحملة بنجاح",
+      "updatedTitle": "تم تحديث الحملة بنجاح",
+      "createdBody": "تم إنشاء حملتك وهي حاليًا {{state}}.",
+      "updatedBody": "تم تحديث حملتك وهي حاليًا {{state}}.",
+      "stateActive": "نشطة",
+      "statePaused": "متوقفة مؤقتًا",
+      "errors": {
+        "detailsUnavailable": "تفاصيل الحملة غير متاحة. أعد فتح الحملة.",
+        "adName": "فضلًا أدخل اسم الإعلان.",
+        "missingIds": "معرّف الإعلان أو الربط أو المنشأة غير موجود. أعد فتح الحملة.",
+        "saveFailed": "ما قدرنا نحفظ الإعلان. حاول مرة ثانية."
+      }
+    }
+  },
+  "settingsC": {
+    "shared": {
+      "exit": "خروج",
+      "status": "الحالة",
+      "action": "الإجراء",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "yesDelete": "نعم، احذفه",
+      "deleting": "جارٍ الحذف...",
+      "showing": "عرض الصفحة {{page}} من {{total}}",
+      "deleteWarning": "لا يمكن التراجع عن هذا الإجراء."
+    },
+    "entityTypes": {
+      "lead": "عميل محتمل",
+      "contact": "جهة اتصال",
+      "account": "حساب",
+      "deal": "صفقة"
+    },
+    "fieldTypes": {
+      "text": "نص",
+      "number": "رقم",
+      "date": "تاريخ",
+      "boolean": "نعم/لا",
+      "select": "قائمة اختيار"
+    },
+    "leadScoring": {
+      "pageTitle": "تقييم العملاء المحتملين",
+      "addBtn": "إضافة تقييم",
+      "addTitle": "إضافة تقييم العميل المحتمل",
+      "editTitle": "تعديل تقييم العميل المحتمل",
+      "ruleName": "اسم القاعدة",
+      "ruleNamePlaceholder": "أدخل اسم القاعدة.",
+      "ruleType": "نوع القاعدة",
+      "ruleTypePlaceholder": "أدخل نوع القاعدة.",
+      "criteria": "المعيار",
+      "criteriaPlaceholder": "أدخل المعيار.",
+      "scorePoints": "نقاط التقييم",
+      "scorePointsPlaceholder": "أدخل نقاط التقييم.",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أدخل الوصف.",
+      "activeStatus": "نشط",
+      "colRuleName": "اسم القاعدة",
+      "colCondition": "الشرط",
+      "colRuleType": "نوع القاعدة",
+      "colScore": "النقاط",
+      "saveRule": "حفظ القاعدة",
+      "updateRule": "تحديث القاعدة",
+      "updating": "جارٍ التحديث...",
+      "deleteTitle": "حذف قاعدة التقييم",
+      "deleteConfirm": "هل أنت متأكد من حذف قاعدة التقييم هذه؟",
+      "deleteRule": "القاعدة",
+      "errors": {
+        "ruleName": "اسم القاعدة مطلوب",
+        "ruleType": "نوع القاعدة مطلوب",
+        "scorePoints": "نقاط التقييم مطلوبة"
+      }
+    },
+    "tags": {
+      "pageTitle": "الوسوم",
+      "addBtn": "إضافة وسم جديد",
+      "addTitle": "إضافة وسم جديد",
+      "editTitle": "تعديل الوسم",
+      "tagName": "اسم الوسم",
+      "tagNamePlaceholder": "أدخل اسم الوسم.",
+      "tagType": "نوع الوسم",
+      "tagColor": "لون الوسم",
+      "tagColorPlaceholder": "مثال: #FF0000",
+      "activeStatus": "الحالة",
+      "colTagName": "اسم الوسم",
+      "colTagType": "نوع الوسم",
+      "colColor": "اللون",
+      "colActive": "نشط",
+      "saveTag": "حفظ الآن",
+      "updateTag": "تحديث الوسم",
+      "updating": "جارٍ التحديث...",
+      "deleteTitle": "حذف الوسم",
+      "deleteConfirm": "هل أنت متأكد من حذف هذا الوسم؟",
+      "deleteTag": "الوسم",
+      "errors": {
+        "tagName": "اسم الوسم مطلوب",
+        "tagType": "نوع الوسم مطلوب",
+        "tagColor": "لون الوسم مطلوب",
+        "tagColorInvalid": "أدخل لوناً صحيحاً بصيغة hex (مثال: #000000)"
+      }
+    },
+    "customFields": {
+      "title": "الحقول المخصصة",
+      "add": "إضافة حقل",
+      "addTitle": "إضافة حقل مخصص",
+      "editTitle": "تعديل الحقل المخصص",
+      "fieldName": "اسم الحقل",
+      "fieldLabel": "تسمية الحقل",
+      "fieldType": "نوع الحقل",
+      "entityType": "نوع الكيان",
+      "fieldOptions": "خيارات الحقل",
+      "displayOrder": "ترتيب العرض",
+      "namePlaceholder": "مثال: القسم",
+      "selectFieldType": "اختر نوع الحقل",
+      "selectEntityType": "اختر نوع الكيان",
+      "optionsPlaceholder": "الخيارات (مفصولة بفواصل لقائمة الاختيار)",
+      "createField": "إنشاء حقل",
+      "updateField": "تحديث الحقل",
+      "deleteTitle": "حذف الحقل المخصص",
+      "deleteConfirm": "هل أنت متأكد من حذف هذا الحقل المخصص؟",
+      "notFound": "ما لقينا حقول مخصصة",
+      "errors": {
+        "fieldName": "اسم الحقل مطلوب",
+        "fieldLabel": "تسمية الحقل مطلوبة",
+        "fieldType": "نوع الحقل مطلوب",
+        "entityType": "نوع الكيان مطلوب"
+      }
+    }
+  },
+  "connections": {
+    "connectDescription": "اربط حسابك الإعلاني على {{name}}",
+    "searchAccounts": "ابحث في الحسابات المتصلة...",
+    "platform": "المنصة",
+    "accountName": "اسم الحساب",
+    "accountId": "معرّف الحساب",
+    "accountStatus": "الحالة",
+    "noMatchingAccounts": "لم يتم العثور على حسابات مطابقة.",
+    "noConnectedAccounts": "لا توجد حسابات متصلة بعد.",
+    "accountCount": "{{count}} حسابات متصلة",
+    "missingLeadSource": "????? ???? ?????? ??? ????? ???? ??????. ???? ??? ?????? ??? ????.",
+    "actionFailed": "???? ????? ????? ??????. ???? ???????? ??? ????.",
+    "loadFailed": "???? ????? ???????? ???????. ???? ???????? ??? ????.",
+    "eyebrow": "الربط",
+    "title": "ربط حسابات التواصل الاجتماعي",
+    "subtitle": "اربط حساباتك على وسائل التواصل الاجتماعي وأدرها لمزامنة العملاء المحتملين من حملاتك تلقائيًا",
+    "loading": "جارٍ تحميل حسابات التواصل الاجتماعي...",
+    "availableChannels": "القنوات المتاحة",
+    "connectedAccounts": "الحسابات المرتبطة",
+    "connectedAccountsSubtitle": "أدر حساباتك الإعلانية المتصلة واعرض تفاصيلها.",
+    "needsAttention": "تحتاج إلى انتباه",
+    "cardTitle": "اربط منصاتك وتابع عملاءك المحتملين في مكان واحد",
+    "cardSubtitle": "أدِر صلاحيات النشر وأعد ربط الحسابات المنتهية الصلاحية.",
+    "status": {
+      "connected": "مرتبط",
+      "expired": "منتهي الصلاحية",
+      "disconnected": "غير مرتبط"
+    },
+    "accountConnected": "حساب مرتبط",
+    "noAccount": "لا يوجد حساب مرتبط",
+    "publishingUnavailable": "النشر غير متاح حالياً",
+    "comingSoon": "قريباً",
+    "connectFacebook": "ربط Facebook",
+    "connectInstagram": "ربط Instagram",
+    "connectSnapchat": "ربط سناب شات",
+    "connectGoogleAds": "ربط إعلانات Google",
+    "reconnect": "إعادة الربط",
+    "connecting": "جارٍ الربط...",
+    "disconnect": "فصل",
+    "disconnectTitle": "فصل حساب {{name}}",
+    "disconnectConfirm": "هل أنت متأكد من فصل حساب {{name}} هذا؟ ما راح تستقبل عملاء محتملين من هذا الحساب بعد الآن."
+  },
+  "activities": {
+    "title": "الأنشطة",
+    "newActivity": "نشاط جديد",
+    "exit": "خروج",
+    "tabs": {
+      "list": "قائمة",
+      "calendar": "التقويم"
+    },
+    "search": "بحث...",
+    "filter": "تصفية",
+    "clear": "مسح",
+    "rowsLabel": "الصفوف:",
+    "columns": {
+      "type": "النوع",
+      "subject": "الموضوع",
+      "relatedTo": "مرتبط بـ",
+      "dueDate": "تاريخ الاستحقاق",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "action": "الإجراءات"
+    },
+    "filters": {
+      "status": "الحالة"
+    },
+    "type": {
+      "call": "مكالمة",
+      "email": "بريد إلكتروني",
+      "meeting": "اجتماع",
+      "task": "مهمة",
+      "note": "ملاحظة",
+      "appointment": "موعد"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "in_progress": "قيد التنفيذ",
+      "completed": "مكتمل",
+      "cancelled": "ملغي",
+      "overdue": "متأخر"
+    },
+    "priority": {
+      "high": "عالية",
+      "medium": "متوسطة",
+      "low": "منخفضة"
+    },
+    "relatedType": {
+      "lead": "عميل محتمل",
+      "contact": "جهة اتصال",
+      "account": "حساب",
+      "deal": "صفقة",
+      "appointment": "موعد"
+    },
+    "overdueMsg": "قد تكون بعض الأنشطة متأخرة",
+    "overdueTitle": "نشاط متأخر",
+    "pageInfo": "عرض <strong>{{page}}</strong> من <strong>{{total}}</strong> صفحة — {{rows}} سجل",
+    "delete": {
+      "title": "حذف النشاط",
+      "confirm": "هل أنت متأكد من حذف هذا النشاط؟",
+      "warning": "لا يمكن التراجع عن هذا الإجراء.",
+      "deleting": "جاري الحذف...",
+      "yes": "نعم، احذف"
+    },
+    "calendar": {
+      "today": "اليوم",
+      "previous": "السابق",
+      "next": "التالي",
+      "month": "شهر",
+      "week": "أسبوع",
+      "day": "يوم",
+      "agenda": "جدول الأعمال",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "event": "الحدث",
+      "noEvents": "لا توجد أنشطة في هذه الفترة.",
+      "allDay": "طوال اليوم",
+      "showMore": "+{{count}} أخرى"
+    },
+    "form": {
+      "createTitle": "إنشاء نشاط",
+      "updateTitle": "تحديث النشاط",
+      "sections": {
+        "info": "معلومات النشاط",
+        "relatedTo": "مرتبط بـ",
+        "dates": "التواريخ والجدولة",
+        "reminder": "التذكير",
+        "additional": "معلومات إضافية",
+        "description": "الوصف"
+      },
+      "fields": {
+        "activityType": "نوع النشاط",
+        "subject": "الموضوع",
+        "priority": "الأولوية",
+        "status": "الحالة",
+        "duration": "المدة (بالدقائق)",
+        "relatedToType": "نوع الارتباط",
+        "relatedTo": "مرتبط بـ",
+        "assignTo": "إسناد إلى",
+        "startDate": "تاريخ البدء",
+        "dueDate": "تاريخ الاستحقاق",
+        "setReminder": "تفعيل التذكير",
+        "reminderDateTime": "تاريخ ووقت التذكير",
+        "active": "نشط",
+        "notes": "ملاحظات"
+      },
+      "placeholders": {
+        "subject": "مثال: مكالمة متابعة مع المريض",
+        "duration": "مثال: 30",
+        "notes": "أضف وصفًا أو ملاحظات عن هذا النشاط…"
+      },
+      "validation": {
+        "subjectRequired": "الموضوع مطلوب.",
+        "wholeNumber": "يُسمح بالأعداد الصحيحة الموجبة فقط",
+        "startRequired": "تاريخ البدء مطلوب",
+        "startFuture": "يجب أن يكون تاريخ ووقت البدء في المستقبل",
+        "startBeforeDue": "يجب أن يكون تاريخ البدء قبل تاريخ الاستحقاق",
+        "dueAfterStart": "يجب أن يكون تاريخ الاستحقاق بعد تاريخ البدء",
+        "duePast": "لا يمكن أن يكون تاريخ الاستحقاق في الماضي"
+      },
+      "createBtn": "إنشاء النشاط",
+      "updateBtn": "تحديث النشاط"
+    },
+    "detail": {
+      "loadFailed": "ما قدرنا نحمّل تفاصيل النشاط.",
+      "goBack": "رجوع",
+      "typeActivity": "نشاط {{type}}",
+      "untitled": "نشاط بدون عنوان",
+      "completeActivity": "إكمال النشاط",
+      "created": "تاريخ الإنشاء:",
+      "lastModified": "آخر تعديل:",
+      "reminder": "التذكير:",
+      "reminderActive": "مفعّل",
+      "reminderNotSet": "غير محدد",
+      "cards": {
+        "info": "معلومات النشاط",
+        "people": "الأشخاص والعلاقات",
+        "timeline": "الخط الزمني",
+        "description": "الوصف",
+        "outcome": "النتيجة"
+      },
+      "fields": {
+        "type": "النوع",
+        "priority": "الأولوية",
+        "status": "الحالة",
+        "duration": "المدة",
+        "assignedTo": "المسند إليه",
+        "relatedTo": "مرتبط بـ",
+        "reminder": "التذكير",
+        "startDate": "تاريخ البدء",
+        "dueDate": "تاريخ الاستحقاق",
+        "completedOn": "تاريخ الإكمال"
+      },
+      "unassigned": "غير مسند",
+      "minutes_zero": "{{count}} دقيقة",
+      "minutes_one": "{{count}} دقيقة",
+      "minutes_two": "دقيقتان",
+      "minutes_few": "{{count}} دقائق",
+      "minutes_many": "{{count}} دقيقة",
+      "minutes_other": "{{count}} دقيقة",
+      "noReminder": "ما تم ضبط تذكير",
+      "notCompleted": "لم يكتمل بعد",
+      "noDescription": "لم يتم إدخال وصف",
+      "noOutcome": "ما تم تسجيل نتيجة بعد",
+      "markCompleteLink": "أكمل النشاط لإضافة النتيجة ←",
+      "activityStatus": "النشاط {{status}}",
+      "dialog": {
+        "title": "إكمال النشاط",
+        "outcomeLabel": "نتيجة النشاط",
+        "outcomePlaceholder": "اكتب نتيجة هذا النشاط أو ملاحظاتك عنه...",
+        "completing": "جاري الإكمال...",
+        "markComplete": "تحديد كمكتمل"
+      },
+      "characters_zero": "{{count}} حرف",
+      "characters_one": "{{count}} حرف",
+      "characters_two": "حرفان",
+      "characters_few": "{{count}} أحرف",
+      "characters_many": "{{count}} حرفًا",
+      "characters_other": "{{count}} حرف"
+    }
+  },
+  "crmAuth": {
+    "footer": {
+      "copyright": "© 2026 Faima HIS - إدارة علاقات العملاء. جميع الحقوق محفوظة.",
+      "links": "سياسة الخصوصية | شروط الاستخدام"
+    },
+    "layout": {
+      "loginImageAlt": "صورة تسجيل الدخول",
+      "logoAlt": "الشعار"
+    },
+    "login": {
+      "welcome": "مرحبًا بعودتك",
+      "subtitle": "يرجى تسجيل الدخول للوصول إلى نظام إدارة علاقات العملاء للرعاية الصحية.",
+      "username": "اسم المستخدم",
+      "usernamePlaceholder": "أدخل اسم المستخدم",
+      "password": "كلمة المرور",
+      "passwordPlaceholder": "أدخل كلمة المرور",
+      "forgotPassword": "هل نسيت كلمة المرور؟",
+      "signIn": "تسجيل الدخول",
+      "signingIn": "جاري تسجيل الدخول...",
+      "showPassword": "إظهار كلمة المرور",
+      "hidePassword": "إخفاء كلمة المرور"
+    },
+    "forgot": {
+      "title": "هل نسيت كلمة المرور؟",
+      "subtitle1": "أدخل بريدك الإلكتروني المسجل أو رقم جوالك.",
+      "subtitle2": "سنرسل لك رمز تحقق لإعادة تعيين كلمة المرور.",
+      "label": "البريد الإلكتروني أو رقم الجوال",
+      "placeholder": "البريد الإلكتروني أو رقم الجوال",
+      "button": "إرسال رمز التحقق",
+      "back": "العودة إلى تسجيل الدخول"
+    },
+    "verify": {
+      "title": "التحقق",
+      "subtitle": "أدخل رمز التحقق المكوّن من 6 أرقام المرسل إلى جوالك / بريدك الإلكتروني المسجل.",
+      "enterOtp": "أدخل رمز التحقق",
+      "verify": "تحقق",
+      "resend": "إعادة إرسال الرمز",
+      "expired": "انتهت صلاحية الرمز"
+    },
+    "reset": {
+      "title": "إنشاء كلمة مرور جديدة",
+      "subtitle": "يجب أن تكون كلمة المرور الجديدة مختلفة عن كلمات المرور السابقة.",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور الجديدة",
+      "placeholder": "أدخل كلمة المرور",
+      "button": "إعادة تعيين كلمة المرور",
+      "mismatch": "كلمتا المرور غير متطابقتين",
+      "successTitle": "تمت إعادة تعيين كلمة المرور بنجاح!",
+      "successBody": "تمت إعادة تعيين كلمة المرور بنجاح. يرجى تسجيل الدخول باستخدام كلمة المرور الجديدة.",
+      "goToLogin": "الذهاب إلى تسجيل الدخول"
+    }
+  },
+  "crmComponents": {
+    "navbar": {
+      "toggleLanguage": "تبديل اللغة",
+      "lastLogin": "آخر تسجيل دخول",
+      "entity": "المنشأة",
+      "tenant": "الجهة (Tenant)",
+      "role": "الدور",
+      "na": "غير متوفر",
+      "userAlt": "المستخدم",
+      "logout": "تسجيل الخروج",
+      "logoutConfirm": "تسجيل الخروج؟",
+      "logoutConfirmText": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+      "logoutSuccess": "تم تسجيل الخروج بنجاح!"
+    },
+    "sidebar": {
+      "appName": "نظام إدارة علاقات العملاء",
+      "dashboard": "لوحة المتابعة",
+      "leads": "العملاء المحتملون",
+      "contacts": "جهات الاتصال",
+      "accounts": "الحسابات",
+      "deals": "الصفقات",
+      "activities": "الأنشطة",
+      "reports": "التقارير",
+      "settings": "الإعدادات",
+      "leadStatuses": "حالات العملاء المحتملين",
+      "leadSources": "مصادر العملاء المحتملين",
+      "pipelines": "مسارات المبيعات",
+      "tags": "الوسوم",
+      "emailTemplates": "قوالب البريد الإلكتروني",
+      "workflows": "سير العمل",
+      "leadScoring": "تقييم العملاء المحتملين",
+      "referringDoctors": "الأطباء المحوِّلون",
+      "insuranceProviders": "شركات التأمين",
+      "customFields": "الحقول المخصصة",
+      "hisAI": "المساعد الذكي",
+      "connections": "الربط",
+      "socialAccounts": "حسابات التواصل الاجتماعي",
+      "agents": "الوكلاء",
+      "logs": "السجلات",
+      "callScheduled": "المكالمات المجدولة",
+      "phoneNumber": "رقم الهاتف",
+      "campaigns": "الحملات",
+      "allCampaigns": "جميع الحملات",
+      "scheduled": "مجدولة",
+      "active": "نشطة",
+      "completed": "مكتملة",
+      "failed": "فاشلة",
+      "allLeads": "جميع العملاء المحتملين"
+    },
+    "sidebarShell": {
+      "logoAlt": "الشعار",
+      "logout": "تسجيل الخروج",
+      "collapse": "طي الشريط الجانبي",
+      "expand": "توسيع الشريط الجانبي",
+      "toggle": "تبديل الشريط الجانبي"
+    },
+    "notifications": {
+      "title": "الإشعارات",
+      "unreadCount": "{{n}} غير مقروء",
+      "live": "مباشر",
+      "reconnecting": "جارٍ إعادة الاتصال…",
+      "realtimeConnected": "متصل مباشرةً",
+      "markAllRead": "تعيين الكل كمقروء",
+      "empty": "لا توجد إشعارات هنا",
+      "tabs": {
+        "all": "الكل",
+        "unread": "غير المقروءة"
+      },
+      "types": {
+        "leadassigned": "إسناد عميل محتمل",
+        "activitydue": "تذكير",
+        "activityreminder": "تذكير",
+        "activityoverdue": "متأخر",
+        "leadconverted": "تحويل عميل محتمل",
+        "workflowtriggered": "سير العمل",
+        "workflowexecuted": "سير العمل"
+      },
+      "time": {
+        "fewSeconds": "قبل لحظات",
+        "minute_zero": "قبل {{count}} دقيقة",
+        "minute_one": "قبل دقيقة",
+        "minute_two": "قبل دقيقتين",
+        "minute_few": "قبل {{count}} دقائق",
+        "minute_many": "قبل {{count}} دقيقة",
+        "minute_other": "قبل {{count}} دقيقة",
+        "hour_zero": "قبل {{count}} ساعة",
+        "hour_one": "قبل ساعة",
+        "hour_two": "قبل ساعتين",
+        "hour_few": "قبل {{count}} ساعات",
+        "hour_many": "قبل {{count}} ساعة",
+        "hour_other": "قبل {{count}} ساعة",
+        "day_zero": "قبل {{count}} يوم",
+        "day_one": "قبل يوم",
+        "day_two": "قبل يومين",
+        "day_few": "قبل {{count}} أيام",
+        "day_many": "قبل {{count}} يومًا",
+        "day_other": "قبل {{count}} يوم",
+        "month_zero": "قبل {{count}} شهر",
+        "month_one": "قبل شهر",
+        "month_two": "قبل شهرين",
+        "month_few": "قبل {{count}} أشهر",
+        "month_many": "قبل {{count}} شهرًا",
+        "month_other": "قبل {{count}} شهر",
+        "year_zero": "قبل {{count}} سنة",
+        "year_one": "قبل سنة",
+        "year_two": "قبل سنتين",
+        "year_few": "قبل {{count}} سنوات",
+        "year_many": "قبل {{count}} سنة",
+        "year_other": "قبل {{count}} سنة"
+      }
+    },
+    "activitiesCard": {
+      "title": "الأنشطة الأخيرة",
+      "viewAll": "عرض الكل",
+      "types": {
+        "call": "مكالمة",
+        "email": "بريد إلكتروني",
+        "meeting": "اجتماع",
+        "task": "مهمة"
+      },
+      "status": {
+        "pending": "قيد الانتظار",
+        "in_progress": "قيد التنفيذ",
+        "overdue": "متأخر",
+        "completed": "مكتمل"
+      }
+    },
+    "recentCampaigns": {
+      "title": "أحدث الحملات",
+      "viewAll": "عرض الكل",
+      "loading": "جارٍ تحميل الحملات...",
+      "empty": "لا توجد حملات.",
+      "paid": "مدفوعة",
+      "leadsCount_zero": "{{count}} عميل محتمل",
+      "leadsCount_one": "{{count}} عميل محتمل",
+      "leadsCount_two": "عميلان محتملان",
+      "leadsCount_few": "{{count}} عملاء محتملين",
+      "leadsCount_many": "{{count}} عميلًا محتملًا",
+      "leadsCount_other": "{{count}} عميل محتمل",
+      "status": {
+        "draft": "مسودة",
+        "paused": "متوقفة مؤقتًا",
+        "active": "نشطة",
+        "completed": "مكتملة"
+      }
+    },
+    "topLeads": {
+      "title": "أحدث العملاء المحتملين",
+      "viewAll": "عرض الكل",
+      "stages": {
+        "new": "جديد",
+        "social_media": "وسائل التواصل الاجتماعي",
+        "enquiry": "استفسار",
+        "contacted": "تم التواصل",
+        "qualified": "مؤهَّل",
+        "consulted": "تمت المعاينة",
+        "consultation_scheduled": "معاينة مجدولة",
+        "not_visited": "لم يراجع العيادة",
+        "converted": "تم التحويل"
+      }
+    }
+  },
+  "leadsD": {
+    "notes": {
+      "title": "ملاحظات إضافية",
+      "loading": "جارٍ تحميل الملاحظات…",
+      "empty": "ما فيه ملاحظات للحين.",
+      "pin": "تثبيت",
+      "unpin": "إلغاء التثبيت",
+      "addNote": "إضافة ملاحظة",
+      "placeholder": "اكتب ملاحظة…"
+    },
+    "history": {
+      "by": "بواسطة",
+      "noDetails": "لا تتوفر تفاصيل للحقول.",
+      "loadError": "ما قدرنا نحمّل السجل، حاول مرة ثانية.",
+      "empty": "لا يوجد سجل نشاط",
+      "action": {
+        "convert": "تحويل",
+        "update": "تحديث",
+        "create": "إنشاء",
+        "delete": "حذف",
+        "assign": "إسناد",
+        "statuschange": "تغيير الحالة"
+      },
+      "fields": {
+        "isConverted": "تم التحويل",
+        "convertedOn": "تاريخ التحويل",
+        "lifecycleStage": "مرحلة دورة الحياة",
+        "contactId": "معرّف جهة الاتصال",
+        "accountId": "معرّف الحساب",
+        "patientId": "معرّف المريض",
+        "status": "الحالة",
+        "assignedTo": "مسند إلى",
+        "priority": "الأولوية",
+        "name": "الاسم",
+        "email": "البريد الإلكتروني",
+        "phone": "الجوال",
+        "source": "المصدر"
+      }
+    },
+    "timeline": {
+      "types": {
+        "Appointment": "موعد",
+        "CrmActivity": "نشاط CRM",
+        "Note": "ملاحظة",
+        "OpdVisit": "زيارة العيادات الخارجية",
+        "event": "حدث"
+      },
+      "status": {
+        "pending": "قيد الانتظار",
+        "completed": "مكتمل",
+        "cancelled": "ملغي",
+        "inprogress": "قيد التنفيذ"
+      },
+      "performedBy": "تم بواسطة:",
+      "relatedId": "المعرّف المرتبط: {{id}}",
+      "ref": "المرجع",
+      "loadError": "ما قدرنا نحمّل الخط الزمني السريري.",
+      "empty": "ما فيه أحداث سريرية مسجلة للحين."
+    },
+    "appointmentCard": {
+      "status": {
+        "confirmed": "مؤكد",
+        "pending": "قيد الانتظار",
+        "cancelled": "ملغي",
+        "unknown": "غير معروف"
+      },
+      "appointmentNo": "رقم الموعد:",
+      "dateTime": "التاريخ والوقت:",
+      "doctorName": "اسم الطبيب:",
+      "speciality": "التخصص:",
+      "location": "الموقع:"
+    },
+    "kanban": {
+      "sourceOther": "أخرى",
+      "unknownType": "غير معروف",
+      "score": "الدرجة",
+      "notAvailable": "غير متاح"
+    },
+    "layout": {
+      "title": "العملاء المحتملون",
+      "newLead": "عميل محتمل جديد",
+      "exit": "خروج",
+      "list": "قائمة",
+      "kanban": "لوحة كانبان"
+    },
+    "social": {
+      "title": "العملاء المحتملون من {{platform}}",
+      "columns": {
+        "leadType": "نوع العميل المحتمل",
+        "chiefComplaint": "الشكوى الرئيسية",
+        "specialty": "التخصص",
+        "status": "الحالة",
+        "score": "الدرجة",
+        "name": "الاسم",
+        "action": "الإجراء"
+      },
+      "convertedLabel": "تم تحويل العميل المحتمل",
+      "convertedTooltip": "تم تحويل هذا العميل المحتمل.",
+      "viewLead": "عرض العميل المحتمل",
+      "editLead": "تعديل العميل المحتمل",
+      "searchPlaceholder": "ابحث في العملاء المحتملين...",
+      "loadError": "ما قدرنا نحمّل العملاء المحتملين من {{platform}}، حاول مرة ثانية.",
+      "deleteTitle": "حذف العميل المحتمل",
+      "deleteConfirm": "هل أنت متأكد أنك تريد حذف {{name}}؟ لا يمكن التراجع عن هذا الإجراء.",
+      "deleteError": "ما قدرنا نحذف العميل المحتمل، حاول مرة ثانية.",
+      "deleting": "جارٍ الحذف...",
+      "confirmDelete": "نعم، احذفه"
+    }
+  },
+  "campaignsC": {
+    "common": {
+      "searchPlaceholder": "ابحث في الحملات...",
+      "platform": "المنصة",
+      "selectPlatform": "اختر المنصة",
+      "createCampaign": "إنشاء حملة"
+    },
+    "scheduled": {
+      "title": "الحملات المجدولة",
+      "subtitle": "اعرض حملاتك المجدولة وأدرها قبل انطلاقها"
+    },
+    "active": {
+      "title": "الحملات النشطة",
+      "subtitle": "راقب وأدر الحملات التي تعمل حاليًا عبر المنصات المتصلة بحسابك في المملكة العربية السعودية",
+      "loadError": "ما قدرنا نحمّل الحملات النشطة، حاول مرة ثانية."
+    },
+    "completed": {
+      "title": "الحملات المكتملة",
+      "subtitle": "اعرض أداء حملاتك المكتملة وحلّله."
+    },
+    "wizard": {
+      "title": "حملة جذب عملاء محتملين مدفوعة",
+      "subtitle": "جهّز حملتك خطوة بخطوة.",
+      "step": "الخطوة {{number}}",
+      "steps": {
+        "instantForm": "إنشاء النموذج الفوري",
+        "adSet": "ضبط المجموعة الإعلانية",
+        "adCreative": "إنشاء المحتوى الإعلاني",
+        "ad": "إنشاء الإعلان"
+      }
+    },
+    "statusChange": {
+      "missingCampaignId": "معرّف الحملة في المنصة غير موجود. حدّث الصفحة وحاول مرة ثانية.",
+      "missingDetails": "بيانات ربط الحملة أو المستخدم غير موجودة. حدّث الصفحة وحاول مرة ثانية.",
+      "confirmTitle": "تغيير حالة الحملة",
+      "confirmPause": "هل أنت متأكد أنك تريد إيقاف هذه الحملة مؤقتاً؟",
+      "confirmActivate": "هل أنت متأكد أنك تريد تفعيل هذه الحملة؟",
+      "paused": "تم إيقاف الحملة مؤقتاً بنجاح.",
+      "activated": "تم تفعيل الحملة بنجاح.",
+      "updateError": "ما قدرنا نحدّث حالة الحملة، حاول مرة ثانية."
+    }
+  },
+  "accounts": {
+    "industry": {
+      "healthcare": "الرعاية الصحية",
+      "finance": "المالية",
+      "technology": "التقنية",
+      "manufacturing": "التصنيع",
+      "retail": "التجزئة",
+      "education": "التعليم",
+      "real_estate": "العقارات",
+      "hospitality": "الضيافة",
+      "other": "أخرى"
+    },
+    "type": {
+      "customer": "عميل",
+      "partner": "شريك",
+      "prospect": "عميل مرتقب",
+      "vendor": "مورّد",
+      "competitor": "منافس",
+      "other": "أخرى"
+    },
+    "stage": {
+      "customer": "عميل",
+      "lead": "عميل محتمل",
+      "opportunity": "فرصة بيع"
+    },
+    "source": {
+      "patient": "مريض",
+      "website": "الموقع الإلكتروني",
+      "referral": "تحويل",
+      "advertisement": "إعلان",
+      "walk_in": "زيارة بدون موعد",
+      "social_media": "وسائل التواصل الاجتماعي",
+      "other": "أخرى"
+    },
+    "list": {
+      "title": "الحسابات",
+      "newAccount": "حساب جديد",
+      "exit": "خروج",
+      "columns": {
+        "name": "اسم الحساب",
+        "industry": "المجال",
+        "type": "النوع",
+        "phone": "الجوال",
+        "city": "المدينة",
+        "action": "الإجراء"
+      },
+      "showing": "الصفحة {{current}} من {{total}}",
+      "deleteTitle": "حذف الحساب",
+      "deleteConfirm": "هل أنت متأكد أنك تبغى تحذف هذا الحساب؟",
+      "leadLabel": "العميل المحتمل:",
+      "cannotUndo": "لا يمكن التراجع عن هذا الإجراء.",
+      "deleting": "جارٍ الحذف...",
+      "confirmDelete": "نعم، احذفه"
+    },
+    "form": {
+      "loadingAccount": "جارٍ تحميل بيانات الحساب...",
+      "titleCreate": "إنشاء حساب",
+      "titleUpdate": "تحديث الحساب",
+      "creating": "جارٍ الإنشاء...",
+      "updating": "جارٍ التحديث...",
+      "sections": {
+        "accountInfo": "بيانات الحساب",
+        "contactInfo": "بيانات التواصل",
+        "address": "العنوان",
+        "parentAccount": "الحساب الرئيسي",
+        "description": "الوصف"
+      },
+      "accountName": "اسم الحساب",
+      "accountNamePlaceholder": "أدخل اسم الحساب",
+      "industry": "المجال",
+      "accountType": "نوع الحساب",
+      "annualRevenue": "الإيرادات السنوية",
+      "numberOfEmployees": "عدد الموظفين",
+      "website": "الموقع الإلكتروني",
+      "isActive": "نشط",
+      "phone": "الجوال",
+      "email": "البريد الإلكتروني",
+      "emailPlaceholder": "أدخل البريد الإلكتروني",
+      "addressLine1": "العنوان (السطر 1)",
+      "addressLine1Placeholder": "أدخل العنوان",
+      "addressLine2": "العنوان (السطر 2)",
+      "addressLine2Placeholder": "شقة، مكتب، إلخ.",
+      "country": "الدولة",
+      "state": "المنطقة",
+      "city": "المدينة",
+      "postalCode": "الرمز البريدي",
+      "hasParent": "له حساب رئيسي",
+      "parentAccount": "الحساب الرئيسي",
+      "parentPlaceholder": "اختر الحساب الرئيسي...",
+      "descriptionPlaceholder": "أدخل الوصف... (الحد الأقصى 1000 حرف)",
+      "errors": {
+        "accountNameRequired": "اسم الحساب مطلوب",
+        "onlyNumbers": "الأرقام فقط مسموحة",
+        "mustBePositive": "يجب أن يكون الرقم موجباً",
+        "invalidWebsite": "الرجاء إدخال رابط موقع صحيح",
+        "invalidEmail": "الرجاء إدخال بريد إلكتروني صحيح",
+        "postalCode": "يجب أن لا يقل الرمز البريدي عن 5 أرقام",
+        "notesMax": "الملاحظات ما تقدر تتجاوز 1000 حرف"
+      }
+    },
+    "detail": {
+      "title": "تفاصيل الحساب",
+      "infoTitle": "معلومات المريض",
+      "industry": "المجال",
+      "type": "النوع",
+      "revenue": "الإيرادات",
+      "employees": "الموظفون",
+      "phone": "الجوال",
+      "website": "الموقع الإلكتروني",
+      "owner": "المالك",
+      "accountName": "اسم الحساب",
+      "annualRev": "الإيرادات السنوية",
+      "address": "العنوان",
+      "notAvailable": "غير متوفر",
+      "unknown": "غير معروف",
+      "tabs": {
+        "overview": "نظرة عامة",
+        "contacts": "جهات الاتصال",
+        "activity": "النشاط",
+        "deals": "الصفقات"
+      }
+    },
+    "contacts": {
+      "loading": "جارٍ تحميل جهات الاتصال...",
+      "failed": "ما قدرنا نحمّل جهات الاتصال",
+      "title": "جهات الاتصال",
+      "count_zero": "لا توجد جهات اتصال",
+      "count_one": "جهة اتصال واحدة",
+      "count_two": "جهتا اتصال",
+      "count_few": "{{count}} جهات اتصال",
+      "count_many": "{{count}} جهة اتصال",
+      "count_other": "{{count}} جهة اتصال",
+      "emptyTitle": "لا توجد جهات اتصال بعد",
+      "emptyDesc": "ستظهر هنا جهات الاتصال المرتبطة بهذا الحساب.",
+      "primary": "رئيسية"
+    },
+    "deals": {
+      "loading": "جارٍ تحميل الصفقات...",
+      "failed": "ما قدرنا نحمّل الصفقات",
+      "title": "الصفقات",
+      "count_zero": "لا توجد صفقات",
+      "count_one": "صفقة واحدة",
+      "count_two": "صفقتان",
+      "count_few": "{{count}} صفقات",
+      "count_many": "{{count}} صفقة",
+      "count_other": "{{count}} صفقة",
+      "emptyTitle": "لا توجد صفقات بعد",
+      "emptyDesc": "ستظهر هنا الصفقات المرتبطة بهذا الحساب."
+    }
+  },
+  "reports": {
+    "layout": {
+      "title": "التقارير",
+      "newActivity": "نشاط جديد",
+      "exit": "خروج",
+      "tabLeads": "العملاء المحتملون",
+      "tabSales": "المبيعات",
+      "tabActivities": "الأنشطة"
+    },
+    "filters": {
+      "filters": "الفلاتر",
+      "drawerTitle": "تصفية التقارير",
+      "dateRange": "الفترة الزمنية",
+      "from": "من",
+      "to": "إلى",
+      "groupAndFilter": "التجميع والتصفية",
+      "groupBy": "تجميع حسب",
+      "selectGroup": "اختر التجميع…",
+      "groupByStatus": "الحالة",
+      "groupBySource": "المصدر",
+      "groupByOwner": "المالك",
+      "groupByMonth": "الشهر",
+      "leadStatus": "حالة العميل المحتمل",
+      "allStatuses": "كل الحالات",
+      "leadSource": "مصدر العميل المحتمل",
+      "allSources": "كل المصادر",
+      "pipeline": "مسار المبيعات",
+      "allPipelines": "كل المسارات",
+      "clear": "مسح",
+      "apply": "تطبيق الفلاتر",
+      "applying": "جارٍ التطبيق…",
+      "export": "تصدير"
+    },
+    "leads": {
+      "title": "تقرير العملاء المحتملين",
+      "byStatus": "حسب الحالة",
+      "bySource": "حسب المصدر",
+      "monthlyTrend": "الاتجاه الشهري",
+      "newLeads": "عملاء محتملون جدد",
+      "convertedLeads": "عملاء محتملون تم تحويلهم",
+      "noDataAvailable": "ما لقينا بيانات",
+      "totalLeads": "إجمالي العملاء المحتملين",
+      "newThisMonth": "الجدد هذا الشهر",
+      "conversionRate": "معدل التحويل %",
+      "averageScore": "متوسط النقاط"
+    },
+    "sales": {
+      "title": "تقرير المبيعات",
+      "dealsByStage": "الصفقات حسب المرحلة",
+      "stageBreakdown": "تفصيل المراحل",
+      "dealsByOwner": "الصفقات حسب المالك",
+      "monthlyWonTrend": "الاتجاه الشهري للصفقات المكسوبة",
+      "stage": "المرحلة",
+      "deals": "الصفقات",
+      "value": "القيمة",
+      "share": "النسبة",
+      "wonValue": "قيمة الصفقات المكسوبة",
+      "noStageData": "ما لقينا بيانات للمراحل",
+      "noData": "ما لقينا بيانات",
+      "totalDeals": "إجمالي الصفقات",
+      "wonDeals": "الصفقات المكسوبة",
+      "lostDeals": "الصفقات الخاسرة",
+      "winRate": "معدل الفوز %",
+      "pipelineValue": "قيمة مسار المبيعات",
+      "avgDealSize": "متوسط حجم الصفقة",
+      "avgSalesCycle": "متوسط دورة المبيعات (أيام)"
+    },
+    "activities": {
+      "title": "تقرير الأنشطة",
+      "totalActivities": "إجمالي الأنشطة",
+      "completed": "مكتملة",
+      "overdue": "متأخرة",
+      "pending": "قيد الانتظار",
+      "completionRate": "معدل الإنجاز",
+      "completedLabel": "مكتمل",
+      "activitiesByType": "الأنشطة حسب النوع",
+      "typeBreakdown": "تفصيل الأنواع",
+      "activitiesByAssignee": "الأنشطة حسب المسؤول",
+      "type": "النوع",
+      "total": "الإجمالي",
+      "rate": "النسبة",
+      "noData": "ما لقينا بيانات",
+      "noTypeData": "ما لقينا بيانات للأنواع"
+    },
+    "enums": {
+      "status": {
+        "new": "جديد",
+        "contacted": "تم التواصل",
+        "qualified": "مؤهَّل",
+        "proposal": "عرض سعر",
+        "negotiation": "تفاوض",
+        "won": "مكسوب",
+        "lost": "خاسر",
+        "converted": "تم التحويل",
+        "unqualified": "غير مؤهَّل"
+      },
+      "source": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "snapchat": "Snapchat",
+        "whatsapp": "WhatsApp",
+        "google": "Google",
+        "website": "الموقع الإلكتروني",
+        "referral": "إحالة",
+        "walk_in": "زيارة مباشرة",
+        "phone": "هاتف",
+        "other": "أخرى"
+      },
+      "stage": {
+        "new": "جديد",
+        "contacted": "تم التواصل",
+        "qualified": "مؤهَّل",
+        "proposal": "عرض سعر",
+        "negotiation": "تفاوض",
+        "won": "مكسوب",
+        "lost": "خاسر"
+      },
+      "activityType": {
+        "call": "مكالمة",
+        "email": "بريد إلكتروني",
+        "meeting": "اجتماع",
+        "task": "مهمة",
+        "note": "ملاحظة",
+        "appointment": "موعد"
+      }
+    }
+  },
+  "deals": {
+    "title": "الصفقات",
+    "newDeal": "صفقة جديدة",
+    "exit": "خروج",
+    "tabs": {
+      "list": "قائمة",
+      "pipeline": "مسار المبيعات"
+    },
+    "list": {
+      "columns": {
+        "dealName": "اسم الصفقة",
+        "account": "الحساب",
+        "stage": "المرحلة",
+        "amount": "المبلغ (SAR)",
+        "closeDate": "تاريخ الإغلاق",
+        "source": "المصدر",
+        "active": "نشط",
+        "action": "الإجراء"
+      },
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "pageInfo": "صفحة <strong>{{page}}</strong> من <strong>{{total}}</strong> — {{records}} سجل",
+      "rows": "الصفوف:",
+      "delete": {
+        "title": "حذف الصفقة",
+        "confirm": "هل أنت متأكد من حذف هذه الصفقة؟",
+        "dealLine": "الصفقة: {{name}}",
+        "warning": "لا يمكن التراجع عن هذا الإجراء.",
+        "deleting": "جارٍ الحذف...",
+        "confirmBtn": "نعم، احذفها"
+      },
+      "aria": {
+        "view": "عرض الصفقة",
+        "edit": "تعديل الصفقة",
+        "delete": "حذف الصفقة"
+      }
+    },
+    "pipeline": {
+      "title": "مسار المبيعات",
+      "prob": "الاحتمالية: {{value}}%",
+      "probability": "احتمالية {{value}}%",
+      "noDeals": "لا توجد صفقات"
+    },
+    "create": {
+      "createTitle": "إنشاء صفقة",
+      "updateTitle": "تحديث الصفقة",
+      "saveCreate": "إنشاء الصفقة",
+      "saveUpdate": "تحديث الصفقة",
+      "sections": {
+        "basic": "المعلومات الأساسية للصفقة",
+        "value": "قيمة الصفقة",
+        "clinical": "المعلومات السريرية",
+        "additional": "معلومات إضافية",
+        "description": "الوصف"
+      },
+      "fields": {
+        "dealName": "اسم الصفقة",
+        "account": "الحساب / المريض ",
+        "contact": "جهة الاتصال",
+        "pipeline": "مسار المبيعات",
+        "dealStage": "مرحلة الصفقة",
+        "dealSource": "مصدر الصفقة",
+        "amount": "المبلغ",
+        "probability": "الاحتمالية (%)",
+        "expectedCloseDate": "تاريخ الإغلاق المتوقع",
+        "actualCloseDate": "تاريخ الإغلاق الفعلي",
+        "serviceType": "نوع الخدمة",
+        "department": "القسم",
+        "admissionType": "نوع التنويم",
+        "lostReason": "سبب الخسارة",
+        "active": "نشط",
+        "notes": "ملاحظات"
+      },
+      "placeholders": {
+        "dealName": "مثال: جراحة الركبة – راجيش شارما",
+        "lostReason": "السبب في حال خسارة الصفقة",
+        "notes": "أضف وصفاً أو ملاحظات عن هذه الصفقة… (بحد أقصى 1000 حرف)"
+      },
+      "validation": {
+        "dealNameRequired": "اسم الصفقة مطلوب",
+        "onlyNumbers": "الأرقام فقط مسموحة",
+        "positive": "يجب أن يكون الرقم موجباً",
+        "notesMax": "الملاحظات ما تتجاوز 1000 حرف"
+      }
+    },
+    "detail": {
+      "title": "تفاصيل الصفقة",
+      "probability": "الاحتمالية: {{value}}%",
+      "info": "معلومات الصفقة",
+      "tabs": {
+        "overview": "نظرة عامة",
+        "activity": "النشاط"
+      },
+      "overview": "نظرة عامة",
+      "unknown": "غير معروف",
+      "na": "غير متوفر",
+      "labels": {
+        "amount": "المبلغ:",
+        "stage": "المرحلة:",
+        "owner": "المالك:",
+        "created": "تاريخ الإنشاء:",
+        "modified": "تاريخ التعديل:",
+        "expectedClose": "الإغلاق المتوقع:",
+        "actualClose": "الإغلاق الفعلي:",
+        "dealName": "اسم الصفقة:",
+        "pipeline": "مسار المبيعات:",
+        "stageColor": "لون المرحلة:",
+        "account": "الحساب:",
+        "contact": "جهة الاتصال:",
+        "admissionType": "نوع التنويم:",
+        "department": "القسم:",
+        "probability": "الاحتمالية:",
+        "source": "المصدر:",
+        "serviceType": "نوع الخدمة:"
+      },
+      "description": "الوصف",
+      "lostReason": "سبب الخسارة"
+    },
+    "enums": {
+      "source": {
+        "patient": "مريض",
+        "website": "الموقع الإلكتروني",
+        "referral": "ترشيح",
+        "advertisement": "إعلان",
+        "walk_in": "زيارة بدون موعد",
+        "social_media": "وسائل التواصل الاجتماعي"
+      },
+      "serviceType": {
+        "opd_consultation": "استشارة عيادات خارجية",
+        "ipd_admission": "تنويم",
+        "day_care": "رعاية يومية",
+        "surgery": "جراحة",
+        "health_checkup_package": "باقة الفحص الصحي",
+        "corporate_package": "باقة الشركات",
+        "medical_tourism_package": "باقة السياحة العلاجية"
+      },
+      "department": {
+        "opd": "العيادات الخارجية",
+        "ipd": "التنويم",
+        "emergency": "الطوارئ",
+        "icu": "العناية المركزة",
+        "surgery": "الجراحة",
+        "radiology": "الأشعة",
+        "laboratory": "المختبر"
+      },
+      "admissionType": {
+        "new": "جديد",
+        "follow_up": "متابعة",
+        "emergency": "طارئ",
+        "re_admission": "إعادة تنويم"
+      }
+    }
+  },
+  "contacts": {
+    "list": {
+      "title": "جهات الاتصال",
+      "newContact": "جهة اتصال جديدة",
+      "exit": "خروج",
+      "search": "ابحث بالاسم أو البريد الإلكتروني...",
+      "colName": "الاسم",
+      "colAccount": "الحساب",
+      "colEmail": "البريد الإلكتروني",
+      "colPhone": "الهاتف",
+      "colActive": "الحالة",
+      "colAction": "الإجراءات",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "pageInfo": "عرض الصفحة <strong>{{page}}</strong> من <strong>{{total}}</strong>",
+      "rows": "عدد الصفوف:",
+      "deleteContact": "حذف جهة الاتصال",
+      "deleteConfirm": "هل أنت متأكد من حذف جهة الاتصال هذي؟",
+      "deleteLabel": "جهة الاتصال: <bdi>{{name}}</bdi>",
+      "deleteWarning": "لا يمكن التراجع عن هذا الإجراء.",
+      "deleting": "جارٍ الحذف...",
+      "yesDelete": "نعم، احذفها"
+    },
+    "create": {
+      "createTitle": "إنشاء جهة اتصال",
+      "updateTitle": "تحديث جهة الاتصال",
+      "contactInfo": "بيانات جهة الاتصال",
+      "account": "الحساب",
+      "firstName": "الاسم الأول",
+      "firstNamePlaceholder": "أدخل الاسم الأول",
+      "firstNameRequired": "الاسم الأول مطلوب",
+      "lastName": "اسم العائلة",
+      "lastNamePlaceholder": "أدخل اسم العائلة",
+      "email": "البريد الإلكتروني",
+      "emailPlaceholder": "أدخل البريد الإلكتروني",
+      "emailRequired": "البريد الإلكتروني مطلوب",
+      "emailInvalid": "الرجاء إدخال بريد إلكتروني صحيح",
+      "phone": "الهاتف",
+      "mobile": "الجوال",
+      "jobTitle": "المسمى الوظيفي",
+      "jobTitlePlaceholder": "أدخل المسمى الوظيفي",
+      "department": "القسم",
+      "departmentPlaceholder": "أدخل القسم",
+      "linkedInUrl": "رابط LinkedIn",
+      "twitter": "تويتر",
+      "urlInvalid": "الرجاء إدخال رابط موقع صحيح",
+      "lifecycleStage": "مرحلة دورة الحياة",
+      "primaryContact": "جهة الاتصال الأساسية",
+      "isActive": "نشط",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أدخل الوصف.."
+    },
+    "lifecycle": {
+      "enquiry": "استفسار",
+      "scheduled": "تم الحجز",
+      "consulted": "تمت المعاينة",
+      "proposed": "تم تقديم العرض",
+      "admitted": "تم التنويم",
+      "treated": "تم العلاج",
+      "lost": "خاسر"
+    },
+    "detail": {
+      "title": "تفاصيل جهة الاتصال",
+      "score": "التقييم",
+      "contactInformation": "معلومات الاتصال",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "account": "الحساب",
+      "jobTitle": "المسمى الوظيفي",
+      "department": "القسم",
+      "created": "تاريخ الإنشاء",
+      "owner": "المالك",
+      "unknown": "غير معروف",
+      "na": "غير متوفر",
+      "tabOverview": "نظرة عامة",
+      "tabActivities": "الأنشطة",
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
+      "linkedIn": "LinkedIn",
+      "viewProfile": "عرض الملف الشخصي",
+      "lifecycle": "دورة الحياة"
+    },
+    "activities": {
+      "loading": "جارٍ تحميل الأنشطة...",
+      "title": "الأنشطة",
+      "total": "الإجمالي: {{total}}",
+      "empty": "ما لقينا أنشطة",
+      "type": {
+        "call": "مكالمة",
+        "email": "بريد إلكتروني",
+        "meeting": "اجتماع",
+        "task": "مهمة",
+        "note": "ملاحظة",
+        "appointment": "موعد"
+      },
+      "status": {
+        "completed": "مكتمل",
+        "pending": "قيد الانتظار",
+        "in_progress": "قيد التنفيذ",
+        "cancelled": "ملغي"
+      }
+    }
+  },
+  "settingsD": {
+    "leadSources": {
+      "pageTitle": "مصادر العملاء المحتملين",
+      "addBtn": "إضافة مصدر",
+      "exit": "خروج",
+      "saveSource": "حفظ المصدر",
+      "updateSource": "تحديث المصدر",
+      "updating": "جارٍ التحديث...",
+      "yesDelete": "نعم، احذفه",
+      "deleting": "جارٍ الحذف...",
+      "addTitle": "إضافة مصدر عملاء محتملين",
+      "editTitle": "تعديل مصدر العملاء المحتملين",
+      "sourceName": "اسم المصدر",
+      "sourceNamePlaceholder": "أدخل اسم المصدر.",
+      "sourceCode": "رمز المصدر",
+      "sourceCodePlaceholder": "أدخل رمز المصدر.",
+      "sortOrder": "ترتيب العرض",
+      "sortOrderPlaceholder": "أدخل ترتيب العرض.",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أدخل الوصف.",
+      "activeStatus": "الحالة",
+      "columns": {
+        "sourceName": "اسم المصدر",
+        "code": "الرمز",
+        "description": "الوصف",
+        "order": "الترتيب",
+        "active": "الحالة",
+        "action": "الإجراء"
+      },
+      "status": {
+        "active": "نشط",
+        "inactive": "غير نشط"
+      },
+      "showing": "صفحة {{page}} من {{total}}",
+      "deleteTitle": "حذف مصدر العملاء المحتملين",
+      "deleteConfirm": "هل أنت متأكد من حذف هذا المصدر؟",
+      "deleteSource": "المصدر",
+      "deleteWarning": "ما يمكن التراجع عن هذا الإجراء.",
+      "validation": {
+        "sourceName": "اسم المصدر مطلوب",
+        "sourceCode": "رمز المصدر مطلوب",
+        "sortOrder": "ترتيب العرض مطلوب"
+      }
+    },
+    "emailTemplates": {
+      "title": "قوالب البريد الإلكتروني",
+      "addTemplate": "إضافة قالب",
+      "exit": "خروج",
+      "table": {
+        "name": "اسم القالب",
+        "subject": "الموضوع",
+        "category": "الفئة",
+        "active": "الحالة",
+        "action": "الإجراء",
+        "activeStatus": "نشط",
+        "inactiveStatus": "غير نشط"
+      },
+      "showing": "صفحة {{page}} من {{total}}",
+      "delete": {
+        "title": "حذف قالب البريد الإلكتروني",
+        "desc": "هل أنت متأكد من حذف هذا القالب؟",
+        "warning": "ما يمكن التراجع عن هذا الإجراء.",
+        "confirm": "نعم، احذف",
+        "templateLabel": "القالب"
+      }
+    },
+    "emailTemplateForm": {
+      "title": "إضافة قالب بريد إلكتروني",
+      "templateName": "اسم القالب",
+      "templateNamePlaceholder": "بريد الترحيب بالعميل المحتمل",
+      "subject": "الموضوع",
+      "subjectPlaceholder": "مرحباً بك في مستشفى ABC",
+      "category": "الفئة",
+      "categoryPlaceholder": "الفئة",
+      "emailBody": "نص البريد",
+      "active": "نشط",
+      "saveTemplate": "حفظ القالب",
+      "validation": {
+        "templateName": "اسم القالب مطلوب",
+        "subject": "الموضوع مطلوب",
+        "emailBody": "نص البريد مطلوب"
+      }
+    }
+  },
+  "components": {
+    "agentPerformance": {
+      "title": "أداء الموظفين",
+      "subtitle": "العملاء المحتملون والتحويلات والتقييمات",
+      "columns": {
+        "ownerName": "الموظف",
+        "totalLeads": "العملاء المحتملون",
+        "convertedLeads": "تم تحويلهم",
+        "conversionRate": "معدل التحويل",
+        "averageScore": "التقييم"
+      },
+      "agentFallback": "موظف {{n}}",
+      "empty": {
+        "title": "لا يوجد موظفون بعد",
+        "description": "ستظهر بيانات أداء الموظفين هنا بعد إسناد العملاء المحتملين."
+      },
+      "agentCount_zero": "لا يوجد موظفون",
+      "agentCount_one": "موظف واحد",
+      "agentCount_two": "موظفان",
+      "agentCount_few": "{{count}} موظفين",
+      "agentCount_many": "{{count}} موظفاً",
+      "agentCount_other": "{{count}} موظف"
+    },
+    "leadFunnel": {
+      "title": "قمع العملاء المحتملين",
+      "subtitle": "المراحل والأعداد ونسب التسرّب",
+      "empty": {
+        "title": "لا توجد بيانات للقمع بعد",
+        "description": "ستظهر مراحل القمع هنا بعد تتبّع العملاء المحتملين."
+      },
+      "carriedOver": "انتقلوا للمرحلة التالية",
+      "overall": "معدل التحويل الإجمالي",
+      "stages": {
+        "enquiry": "استفسار",
+        "scheduled": "مجدول",
+        "consulted": "تمت الاستشارة",
+        "proposed": "تم تقديم عرض",
+        "admitted": "تم التنويم",
+        "treated": "تم العلاج",
+        "lost": "خاسر",
+        "mql": "مؤهَّل تسويقياً (MQL)",
+        "sql": "مؤهَّل مبيعياً (SQL)",
+        "new": "جديد",
+        "contacted": "تم التواصل",
+        "qualified": "مؤهَّل",
+        "proposal": "عرض سعر",
+        "negotiation": "تفاوض",
+        "won": "مكسوب"
+      },
+      "stageCount_zero": "لا توجد مراحل",
+      "stageCount_one": "مرحلة واحدة",
+      "stageCount_two": "مرحلتان",
+      "stageCount_few": "{{count}} مراحل",
+      "stageCount_many": "{{count}} مرحلة",
+      "stageCount_other": "{{count}} مرحلة"
+    },
+    "leadSource": {
+      "title": "مصادر العملاء المحتملين",
+      "subtitle": "من أين يأتي العملاء المحتملون",
+      "totalLeads": "إجمالي العملاء المحتملين",
+      "unknown": "غير معروف",
+      "empty": {
+        "title": "لا توجد مصادر بعد",
+        "description": "ستظهر بيانات مصادر العملاء المحتملين هنا بعد البدء باستقبال العملاء."
+      },
+      "leadsCount_zero": "لا يوجد عملاء محتملون",
+      "leadsCount_one": "عميل محتمل واحد",
+      "leadsCount_two": "عميلان محتملان",
+      "leadsCount_few": "{{count}} عملاء محتملين",
+      "leadsCount_many": "{{count}} عميلاً محتملاً",
+      "leadsCount_other": "{{count}} عميل محتمل"
+    },
+    "monthlyTrend": {
+      "title": "الاتجاه الشهري",
+      "subtitle": "العملاء الجدد مقابل المحوَّلين",
+      "series": {
+        "newLeads": "عملاء جدد",
+        "converted": "تم تحويلهم"
+      },
+      "empty": {
+        "title": "لا توجد بيانات بعد",
+        "description": "ستظهر اتجاهات العملاء المحتملين هنا بعد إضافة عملاء إلى النظام."
+      }
+    },
+    "pipelineStage": {
+      "title": "مسار المبيعات حسب المرحلة",
+      "subtitle": "القيمة والصفقات لكل مرحلة",
+      "dealsShort": "{{count}} صفقة",
+      "totalValue": "إجمالي قيمة مسار المبيعات",
+      "empty": {
+        "title": "لا توجد بيانات للمسار بعد",
+        "description": "ستظهر تفاصيل المراحل هنا بعد إضافة الصفقات."
+      },
+      "dealCount_zero": "لا توجد صفقات",
+      "dealCount_one": "صفقة واحدة",
+      "dealCount_two": "صفقتان",
+      "dealCount_few": "{{count}} صفقات",
+      "dealCount_many": "{{count}} صفقة",
+      "dealCount_other": "{{count}} صفقة",
+      "acrossStages_zero": "لا توجد مراحل",
+      "acrossStages_one": "عبر مرحلة واحدة",
+      "acrossStages_two": "عبر مرحلتين",
+      "acrossStages_few": "عبر {{count}} مراحل",
+      "acrossStages_many": "عبر {{count}} مرحلة",
+      "acrossStages_other": "عبر {{count}} مرحلة"
+    },
+    "summaryCard": {
+      "title": "ملخص",
+      "openDeals": "الصفقات المفتوحة",
+      "consulted": "تمت الاستشارة",
+      "converted": "تم التحويل",
+      "activitiesToday": "أنشطة اليوم"
+    },
+    "topDoctors": {
+      "title": "أكثر الأطباء تحويلاً",
+      "subtitle": "مرتبون حسب عدد العملاء المحتملين المحوَّلين",
+      "empty": {
+        "title": "لا توجد تحويلات بعد",
+        "description": "ستظهر بيانات الأطباء المحوِّلين هنا بعد وصول العملاء المحتملين."
+      },
+      "doctorCount_zero": "لا يوجد أطباء",
+      "doctorCount_one": "طبيب واحد",
+      "doctorCount_two": "طبيبان",
+      "doctorCount_few": "{{count}} أطباء",
+      "doctorCount_many": "{{count}} طبيباً",
+      "doctorCount_other": "{{count}} طبيب"
+    }
+  },
+  "campaignsA": {
+    "create": {
+      "title": "حملة مدفوعة لجذب العملاء المحتملين",
+      "titleEdit": "تحديث الحملة المدفوعة لجذب العملاء المحتملين",
+      "subtitle": "أنشئ هيكل الحملة، ثم ابنِ النموذج والمجموعة الإعلانية والمحتوى الإعلاني والإعلان.",
+      "detailsEyebrow": "تفاصيل الحملة",
+      "shellHeading": "إنشاء هيكل الحملة",
+      "editHeading": "تعديل تفاصيل الحملة",
+      "shellSubtitle": "حدّد هدف الحملة وإعدادات الامتثال. تُضاف المجموعات الإعلانية والمحتوى الإعلاني في الخطوات التالية.",
+      "platform": "المنصة",
+      "platformTooltip": "منصة الإعلانات المرتبطة (مثل Facebook وInstagram) التي ستعمل عليها هذه الحملة.",
+      "platformPlaceholder": "اختر منصة مرتبطة",
+      "platformHelp": "تُرسل كمنصة مع طلب إنشاء الحملة.",
+      "fbAccountEyebrow": "حساب إعلانات Facebook",
+      "chooseAccount": "اختر حسابًا",
+      "accountScope": "الحملات والمؤشرات مرتبطة بهذا الحساب.",
+      "adAccount": "حساب الإعلانات",
+      "adAccountTooltip": "حساب إعلانات Meta الذي ستُنشأ الحملة وتُحاسَب عليه.",
+      "adAccountPlaceholder": "اختر حساب إعلانات",
+      "unnamedAccount": "حساب بدون اسم",
+      "campaignName": "اسم الحملة",
+      "campaignNameTooltip": "اسم داخلي لتمييز هذه الحملة. لا يظهر لجمهورك.",
+      "campaignNamePlaceholder": "مثال: حملة جذب العملاء المحتملين للربع الرابع",
+      "charCount": "{{current}}/{{max}} حرف",
+      "objective": "الهدف",
+      "objectiveTooltip": "ما تريد أن تحققه هذه الحملة — تعمل Meta على تحسين عرض الإعلانات نحو هذا الهدف.",
+      "objectives": {
+        "outcome_leads": "جذب العملاء المحتملين",
+        "outcome_traffic": "زيادة الزيارات",
+        "outcome_awareness": "الوعي بالعلامة التجارية"
+      },
+      "deliveryStatus": "حالة العرض",
+      "deliveryStatusTooltip": "تحدد إن كانت الحملة تبدأ العرض فور إنشائها أو تبقى متوقفة مؤقتًا.",
+      "delivery": {
+        "paused": {
+          "title": "متوقفة مؤقتًا",
+          "description": "راجعها بأمان قبل الإطلاق"
+        },
+        "active": {
+          "title": "نشطة",
+          "description": "جاهزة للعرض فورًا"
+        }
+      },
+      "specialCategories": "فئات الإعلانات الخاصة",
+      "specialCategoriesTooltip": "تشترط Meta هذا الإقرار للإعلانات المتعلقة بالسكن أو التوظيف أو الائتمان أو الفئات المنظَّمة المماثلة.",
+      "specialCategoriesHelp": "اختر «بدون» للحملة العادية، أو حدّد كل فئة خاصة تنطبق.",
+      "categories": {
+        "none": "بدون",
+        "housing": "الإسكان",
+        "financial": "المنتجات والخدمات المالية",
+        "employment": "التوظيف",
+        "social": "القضايا الاجتماعية أو الانتخابات أو السياسة"
+      },
+      "creating": "جارٍ الإنشاء…",
+      "updating": "جارٍ التحديث…",
+      "continue": "متابعة",
+      "secureNote": "تُرسل بشكل آمن إلى نظام CRM المرتبط.",
+      "launchPosture": "وضع الإطلاق",
+      "deliveryEyebrow": "العرض",
+      "pausedByDefault": "متوقفة مؤقتًا افتراضيًا",
+      "pausedByDefaultText": "إجراء أمان مقصود. تُنشأ الحملة دون أن يبدأ عرضها، لتتمكن من مراجعتها في Meta Ads Manager.",
+      "notSelected": "لم يتم الاختيار",
+      "specialCategory": "الفئة الخاصة",
+      "reviewLocation": "موقع المراجعة",
+      "whyPaused": "لماذا يُنصح بالإيقاف المؤقت",
+      "whyPausedText": "تكون الحملة متوقفة مؤقتًا افتراضيًا لتراجع المجموعة الإعلانية والمحتوى الإعلاني ونموذج العملاء المحتملين قبل بدء العرض.",
+      "errors": {
+        "selectAdAccount": "الرجاء اختيار حساب إعلانات Facebook.",
+        "enterName": "الرجاء إدخال اسم الحملة.",
+        "noCampaignId": "تم إنشاء الحملة لكن لم يتم إرجاع معرّف الحملة.",
+        "saveFailed": "ما قدرنا نحفظ الحملة. حاول مرة ثانية."
+      },
+      "success": {
+        "updated": "تم تحديث الحملة بنجاح.",
+        "saved": "تم حفظ الحملة بنجاح."
+      }
+    },
+    "step2": {
+      "stepOf": "الخطوة {{current}} من {{total}}",
+      "heading": "إعداد المجموعة الإعلانية",
+      "subtitle": "حدّد الاستهداف والميزانية اليومية وجدولة الحملة.",
+      "campaignId": "معرّف الحملة",
+      "campaignIdTooltip": "المعرّف الفريد للحملة المحددة.",
+      "campaignIdHelp": "مقفل من الحملة المحددة.",
+      "adAccountId": "معرّف حساب الإعلانات",
+      "adAccountIdTooltip": "معرّف حساب إعلانات Facebook المحدد المستخدم لهذه الحملة.",
+      "adAccountIdHelp": "يُعبَّأ تلقائيًا من الحساب المحدد.",
+      "pageId": "معرّف الصفحة",
+      "pageIdTooltip": "معرّف صفحة Facebook المرتبطة بهذه الحملة.",
+      "pageIdHelp": "يُعبَّأ تلقائيًا من الصفحة المحددة.",
+      "adSetName": "اسم المجموعة الإعلانية",
+      "adSetNameTooltip": "اسم داخلي لتمييز هذه المجموعة الإعلانية. لا يظهر لجمهورك.",
+      "adSetNamePlaceholder": "مثال: القلب - المرضى المحليون",
+      "dailyBudget": "الميزانية اليومية",
+      "dailyBudgetTooltip": "حد الإنفاق اليومي بعملة حساب الإعلانات.",
+      "dailyBudgetPlaceholder": "مثال: ₹100",
+      "dailyAmount": "المبلغ اليومي",
+      "countriesLabel": "الدول",
+      "countriesTooltip": "الدول التي ستُعرض فيها هذه المجموعة الإعلانية للناس.",
+      "countriesPlaceholder": "اختر الدول",
+      "countriesSearch": "ابحث عن الدول...",
+      "countriesHelp": "اختر دولة واحدة أو أكثر.",
+      "countries": {
+        "IN": "الهند",
+        "SA": "المملكة العربية السعودية",
+        "AE": "الإمارات العربية المتحدة",
+        "PK": "باكستان",
+        "GB": "المملكة المتحدة"
+      },
+      "status": "الحالة",
+      "statusTooltip": "تحدد إن كانت هذه المجموعة الإعلانية نشطة أو متوقفة مؤقتًا بعد الإنشاء.",
+      "statuses": {
+        "paused": "متوقفة مؤقتًا",
+        "active": "نشطة"
+      },
+      "startDateTime": "تاريخ ووقت البدء",
+      "startHelp": "تبدأ الحملة في التاريخ والوقت المحددين وتظهر بحالة «مجدولة».",
+      "endDateTime": "تاريخ ووقت الانتهاء",
+      "endHelp": "تُصنَّف الحملة «مكتملة» بعد التاريخ والوقت المحددين.",
+      "minAge": "الحد الأدنى للعمر",
+      "minAgeTooltip": "أصغر عمر يجب أن يكون عليه الشخص ليرى هذا الإعلان.",
+      "minAgePlaceholder": "مثال: 18",
+      "maxAge": "الحد الأقصى للعمر",
+      "maxAgeTooltip": "أكبر عمر يمكن أن يكون عليه الشخص ليرى هذا الإعلان.",
+      "maxAgePlaceholder": "مثال: 65",
+      "bidStrategy": "استراتيجية المزايدة",
+      "bidStrategyTooltip": "كيف تزايد Meta على إعلاناتك في المزادات للتحكم في التكلفة والنتائج.",
+      "bid": {
+        "lowest_cost_without_cap": "أقل تكلفة (بدون حد أقصى)",
+        "lowest_cost_with_bid_cap": "أقل تكلفة مع حد أقصى للمزايدة",
+        "cost_cap": "حد أقصى للتكلفة",
+        "lowest_cost_with_min_roas": "أقل تكلفة مع حد أدنى لـ ROAS"
+      },
+      "saveContinue": "حفظ ومتابعة",
+      "summaryTitle": "ملخص الاستهداف",
+      "summaryLocation": "الموقع",
+      "summaryAge": "العمر",
+      "summaryBudget": "الميزانية",
+      "perDay": "/ يوميًا",
+      "summaryStartDate": "تاريخ البدء",
+      "summaryEndDate": "تاريخ الانتهاء",
+      "errors": {
+        "ageEnter": "الرجاء إدخال العمر.",
+        "ageMin": "يجب أن يكون العمر 18 أو أكثر.",
+        "ageWhole": "الرجاء إدخال عمر صحيح بدون كسور.",
+        "ageMax": "يجب أن يكون العمر 65 أو أقل.",
+        "ageOrder": "يجب أن يكون الحد الأقصى للعمر أكبر من الحد الأدنى أو مساويًا له.",
+        "detailsUnavailable": "تفاصيل الحملة غير متاحة. الرجاء إعادة فتح الحملة.",
+        "enterName": "الرجاء إدخال اسم المجموعة الإعلانية.",
+        "invalidBudget": "الرجاء إدخال ميزانية يومية صحيحة أكبر من 0.",
+        "missingIds": "معرّف المجموعة الإعلانية أو الاتصال أو الجهة غير موجود. الرجاء إعادة فتح الحملة.",
+        "updateFailed": "ما قدرنا نحدّث المجموعة الإعلانية. حاول مرة ثانية.",
+        "missingCampaign": "معرّف الحملة غير موجود. الرجاء إنشاء الحملة من جديد.",
+        "selectCountry": "الرجاء اختيار دولة واحدة على الأقل.",
+        "createFailed": "ما قدرنا ننشئ المجموعة الإعلانية. حاول مرة ثانية."
+      }
+    },
+    "step3": {
+      "stepOf": "الخطوة {{current}} من {{total}}",
+      "heading": "إنشاء المحتوى الإعلاني",
+      "subtitle": "ادمج نموذج العملاء المحتملين والنص والصورة في الإعلان الموجَّه للعملاء.",
+      "adAccountId": "معرّف حساب الإعلانات",
+      "adAccountIdTooltip": "معرّف حساب إعلانات Facebook المحدد المستخدم لهذه الحملة.",
+      "adAccountIdHelp": "يُعبَّأ تلقائيًا من هيكل الحملة.",
+      "notSet": "غير محدد",
+      "pageId": "معرّف الصفحة",
+      "pageIdHelp": "يُعبَّأ من الخطوة 2.",
+      "leadFormId": "معرّف نموذج العملاء المحتملين",
+      "leadFormIdTooltip": "المعرّف الفريد لنموذج العملاء المحتملين المرتبط بهذه الحملة.",
+      "leadFormIdHelp": "يعود من استجابة واجهة البرمجة في الخطوة 1.",
+      "instagramActorId": "معرّف حساب Instagram",
+      "instagramActorIdTooltip": "معرّف حساب Instagram الذي يمثّل الإعلان.",
+      "instagramLoading": "جارٍ تحميل حساب Instagram المرتبط...",
+      "instagramError": "ما قدرنا نحمّل حساب Instagram المرتبط. أدخل المعرّف يدويًا.",
+      "instagramAutofilled": "يُعبَّأ تلقائيًا من حساب Instagram المرتبط بالصفحة المحددة.",
+      "creativeName": "اسم المحتوى الإعلاني",
+      "creativeNameTooltip": "أدخل اسمًا لتسهل عليك معرفة المحتوى الإعلاني وإدارته.",
+      "creativeNamePlaceholder": "مثال: إعلان استشارة القلب",
+      "uploadImage": "رفع صورة الإعلان",
+      "uploadImageTooltip": "ارفع الصورة التي ستظهر في إعلانك.",
+      "processing": "جارٍ المعالجة...",
+      "replace": "استبدال",
+      "upload": "رفع",
+      "imageHelp": "JPG أو PNG أو WEBP. الحد الأقصى 4 MB. نسبة الأبعاد: من 4:5 إلى 1.91:1.",
+      "imageHash": "بصمة الصورة (Image hash)",
+      "imageHashTooltip": "المعرّف الفريد للصورة المرفوعة الذي تستخدمه Meta.",
+      "imageHashPlaceholder": "تُنشأ بعد رفع الصورة",
+      "imageHashHelp": "تُنشأ تلقائيًا من الصورة المحددة. غير قابلة للتعديل.",
+      "primaryMessage": "الرسالة الرئيسية",
+      "primaryMessageTooltip": "النص الرئيسي الذي يظهر مع إعلانك لجذب جمهورك.",
+      "primaryMessagePlaceholder": "مثال: احجز موعدك مع أخصائينا اليوم.",
+      "charCount": "{{current}}/{{max}} حرف",
+      "headline": "العنوان الرئيسي",
+      "headlineTooltip": "العنوان الرئيسي الذي يظهر مع إعلانك.",
+      "headlinePlaceholder": "مثال: احجز موعدك مع الأخصائي",
+      "destinationLink": "رابط الوجهة",
+      "destinationLinkTooltip": "الرابط الذي يُوجَّه إليه المستخدمون بعد النقر على الإعلان.",
+      "callToAction": "زر الإجراء",
+      "callToActionTooltip": "زر الإجراء الظاهر في الإعلان، مثل اعرف المزيد أو سجّل أو تواصل معنا.",
+      "cta": {
+        "sign_up": "سجّل الآن",
+        "learn_more": "اعرف المزيد",
+        "contact_us": "تواصل معنا"
+      },
+      "saveDraft": "حفظ كمسودة",
+      "creating": "جارٍ الإنشاء...",
+      "createCreative": "إنشاء المحتوى الإعلاني",
+      "createdSuccess": "تم إنشاء المحتوى الإعلاني بنجاح.",
+      "previewTitle": "معاينة الإعلان المباشرة",
+      "yourPage": "صفحتك",
+      "sponsored": "ممول",
+      "messagePlaceholder": "ستظهر رسالة إعلانك هنا.",
+      "previewAlt": "معاينة المحتوى الإعلاني",
+      "noImage": "لم يتم رفع صورة",
+      "headlinePreview": "عنوانك هنا",
+      "errors": {
+        "fileType": "الرجاء رفع صورة بصيغة JPG أو PNG أو WEBP.",
+        "fileSize": "حجم الصورة يتجاوز 4 MB. الرجاء رفع صورة أصغر.",
+        "noDimensions": "تعذّر تحديد أبعاد الصورة.",
+        "aspectRatio": "نسبة الأبعاد غير مدعومة. الرجاء رفع صورة بنسبة بين 9:16 و1.91:1. الصورة الحالية: {{width}}×{{height}} ({{ratio}}:1).",
+        "readFailed": "تعذّرت قراءة الصورة المحددة.",
+        "processFailed": "تعذّرت معالجة الصورة المحددة.",
+        "compressFailed": "تعذّر ضغط الصورة المحددة.",
+        "noHash": "لم يُرجع رفع الصورة بصمة للصورة. حاول مرة ثانية.",
+        "uploadFailed": "ما قدرنا نرفع الصورة المحددة. حاول مرة ثانية.",
+        "detailsUnavailable": "تفاصيل الحملة غير متاحة. الرجاء إعادة فتح الحملة.",
+        "missingIds": "معرّف المحتوى الإعلاني أو الاتصال أو الجهة غير موجود. الرجاء إعادة فتح الحملة.",
+        "enterCreativeName": "الرجاء إدخال اسم المحتوى الإعلاني.",
+        "replaceImage": "الرجاء رفع صورة بديلة قبل الحفظ.",
+        "updateFailed": "ما قدرنا نحدّث المحتوى الإعلاني. حاول مرة ثانية.",
+        "missingLeadForm": "معرّف نموذج العملاء المحتملين غير موجود. الرجاء الرجوع إلى الخطوة 1 وإنشاء النموذج الفوري من جديد.",
+        "fillRequired": "الرجاء تعبئة جميع الحقول المطلوبة ورفع صورة.",
+        "createFailed": "ما قدرنا ننشئ المحتوى الإعلاني. حاول مرة ثانية."
+      }
+    }
+  },
+  "hisAIB": {
+    "duration": {
+      "sec": "{{n}} ث",
+      "min": "{{n}} د",
+      "minSec": "{{min}} د {{sec}} ث"
+    },
+    "callStatus": {
+      "initiated": "تم البدء",
+      "in_progress": "قيد التنفيذ",
+      "completed": "مكتمل",
+      "busy": "مشغول",
+      "failed": "فشل",
+      "no_answer": "لم يتم الرد",
+      "cancelled": "ملغي",
+      "canceled": "ملغي",
+      "rescheduled": "أُعيدت جدولته",
+      "reached_voicemail": "بريد صوتي",
+      "voicemail": "بريد صوتي",
+      "pending": "قيد الانتظار",
+      "answered": "تم الرد",
+      "success": "ناجح",
+      "missed": "فائت",
+      "triggered": "تم التشغيل",
+      "unknown": "غير معروف"
+    },
+    "agentType": {
+      "inbound": "وارد",
+      "outbound": "صادر",
+      "voice_widget": "أداة صوتية (Voice Widget)"
+    },
+    "queueType": {
+      "inbound": "وارد",
+      "outbound": "صادر",
+      "scheduled": "مجدول",
+      "callback": "معاودة اتصال",
+      "retry": "إعادة محاولة"
+    },
+    "numberType": {
+      "local": "محلي",
+      "toll_free": "مجاني",
+      "mobile": "جوال",
+      "national": "وطني"
+    },
+    "agentCards": {
+      "inbound": {
+        "title": "وارد",
+        "description": "للمكالمات الواردة"
+      },
+      "outbound": {
+        "title": "صادر",
+        "description": "للمكالمات الصادرة"
+      },
+      "voice_widget": {
+        "title": "أداة صوتية (Voice Widget)",
+        "description": "أداة قابلة للتضمين"
+      }
+    },
+    "agentTypeOptions": {
+      "all": "كل الأنواع",
+      "inbound": "وارد",
+      "outbound": "صادر"
+    },
+    "editingModes": {
+      "prompt_builder": {
+        "title": "منشئ التعليمات (Prompt)",
+        "description": "اكتب تعليمات واحدة لتحديد سلوك المساعد."
+      },
+      "flow_designer": {
+        "title": "مصمم المسار",
+        "description": "صمّم مسار حوار منظم باستخدام العُقد والشروط."
+      }
+    },
+    "settingsItems": {
+      "general": "عام",
+      "voice": "الصوت",
+      "end_call": "أسباب إنهاء المكالمة",
+      "security": "الأمان والامتثال",
+      "knowledge": "المعرفة والذاكرة",
+      "call": "إعدادات المكالمة"
+    },
+    "languages": {
+      "en": "الإنجليزية",
+      "hi": "الهندية",
+      "ar": "العربية",
+      "de": "الألمانية",
+      "fr": "الفرنسية",
+      "it": "الإيطالية",
+      "ko": "الكورية",
+      "ja": "اليابانية",
+      "ru": "الروسية",
+      "tr": "التركية",
+      "th": "التايلاندية",
+      "uk": "الأوكرانية",
+      "sl": "السلوفينية"
+    },
+    "agentsTable": {
+      "agentName": "اسم المساعد",
+      "phone": "رقم الهاتف",
+      "language": "اللغة",
+      "type": "النوع",
+      "timezone": "المنطقة الزمنية",
+      "createdOn": "تاريخ الإنشاء",
+      "action": "الإجراء",
+      "editAgent": "تعديل المساعد",
+      "viewCallLogs": "عرض سجل المكالمات",
+      "deleteAgent": "حذف المساعد"
+    },
+    "availability": {
+      "editTitle": "تعديل أوقات التوفّر",
+      "setTitle": "تحديد أوقات التوفّر",
+      "close": "إغلاق أوقات التوفّر",
+      "available": "متاح",
+      "unavailable": "غير متاح",
+      "addFor": "إضافة وقت توفّر ليوم {{day}}",
+      "startTimeFor": "وقت البداية - {{day}}",
+      "endTimeFor": "وقت النهاية - {{day}}",
+      "removeSlotFor": "إزالة فترة {{day}}",
+      "addAnotherSlot": "إضافة فترة زمنية أخرى",
+      "update": "تحديث أوقات التوفّر",
+      "save": "حفظ أوقات التوفّر",
+      "saved": "تم حفظ أوقات التوفّر بنجاح!",
+      "saveFailed": "ما قدرنا نحفظ أوقات التوفّر. حاول مرة ثانية.",
+      "deleteFailed": "ما قدرنا نحذف هذه الفترة. حاول مرة ثانية.",
+      "assistantIdMissing": "معرّف المساعد مفقود. احفظ المساعد مرة ثانية.",
+      "noChanges": "لا توجد تغييرات في أوقات التوفّر لتحديثها.",
+      "days": {
+        "monday": "الاثنين",
+        "tuesday": "الثلاثاء",
+        "wednesday": "الأربعاء",
+        "thursday": "الخميس",
+        "friday": "الجمعة",
+        "saturday": "السبت",
+        "sunday": "الأحد"
+      },
+      "dayInitials": {
+        "monday": "ن",
+        "tuesday": "ث",
+        "wednesday": "ر",
+        "thursday": "خ",
+        "friday": "ج",
+        "saturday": "س",
+        "sunday": "ح"
+      }
+    },
+    "scheduledTable": {
+      "callId": "رقم المكالمة",
+      "status": "الحالة",
+      "queuedAt": "وقت الإضافة للقائمة",
+      "triggerAt": "وقت التشغيل",
+      "scheduledAt": "وقت الجدولة",
+      "type": "النوع",
+      "attempts": "المحاولات",
+      "assistant": "المساعد",
+      "action": "الإجراء",
+      "viewDetails": "عرض التفاصيل",
+      "cancelSchedule": "إلغاء الجدولة"
+    },
+    "executionTable": {
+      "callId": "رقم المكالمة",
+      "status": "الحالة",
+      "from": "من",
+      "to": "إلى",
+      "startedAt": "وقت البدء",
+      "endedAt": "وقت الانتهاء",
+      "duration": "المدة"
+    },
+    "scheduleView": {
+      "loading": "جارٍ تحميل تفاصيل الجدولة...",
+      "loadFailed": "ما قدرنا نحمّل تفاصيل الجدولة.",
+      "title": "تفاصيل الجدولة",
+      "cancelSchedule": "إلغاء الجدولة",
+      "scheduleInfo": "معلومات الجدولة",
+      "assistantInfo": "معلومات المساعد",
+      "executionHistory": "سجل تنفيذ المكالمات",
+      "confirmTitle": "هل أنت متأكد؟",
+      "confirmText": "سيتم حذف هذه المكالمة المجدولة نهائياً!",
+      "confirmDelete": "نعم، احذفها!",
+      "deletedTitle": "تم الحذف!",
+      "deletedText": "تمت إزالة المكالمة المجدولة.",
+      "deleteFailedTitle": "فشل الحذف",
+      "deleteFailedText": "ما قدرنا نحذف المكالمة المجدولة. حاول مرة ثانية.",
+      "fields": {
+        "scheduleId": "رقم الجدولة",
+        "status": "الحالة",
+        "queueType": "نوع القائمة",
+        "attempts": "المحاولات",
+        "scheduledAt": "وقت الجدولة",
+        "queuedAt": "وقت الإضافة للقائمة",
+        "triggeredAt": "وقت التشغيل",
+        "assistantName": "اسم المساعد",
+        "assistantType": "نوع المساعد",
+        "assistantId": "معرّف المساعد"
+      }
+    },
+    "phoneCreate": {
+      "title": "شراء رقم",
+      "selectCountry": "اختر الدولة",
+      "numberType": "نوع الرقم",
+      "loadingNumbers": "جارٍ تحميل أرقام الهاتف...",
+      "continue": "المتابعة بالرقم المحدد",
+      "selectOne": "الرجاء اختيار رقم هاتف واحد",
+      "purchased": "تم شراء رقم الهاتف بنجاح",
+      "confirmTitle": "تأكيد رقم الهاتف",
+      "confirmBody": "الرجاء تأكيد رقم الهاتف الذي تريد شراءه.",
+      "selectedNumber": "رقم الهاتف المحدد",
+      "type": "النوع",
+      "price": "السعر",
+      "purchasing": "جارٍ الشراء...",
+      "confirmPurchase": "تأكيد وشراء"
+    },
+    "logs": {
+      "title": "سجل المكالمات",
+      "selectDateRange": "اختر الفترة الزمنية",
+      "selectCallType": "اختر نوع المكالمة",
+      "selectCallStatus": "اختر حالة المكالمة",
+      "selectAgent": "اختر المساعد",
+      "unnamedAgent": "مساعد بلا اسم",
+      "confirmTitle": "هل أنت متأكد؟",
+      "confirmText": "سيتم حذف سجل المكالمة نهائياً!",
+      "confirmDelete": "نعم، احذفه!",
+      "deleted": "تمت إزالة سجل المكالمة.",
+      "deleteFailedTitle": "فشل الحذف",
+      "deleteFailedText": "ما قدرنا نحذف سجل المكالمة. حاول مرة ثانية."
+    },
+    "logsTable": {
+      "callId": "رقم المكالمة",
+      "date": "التاريخ",
+      "agent": "المساعد",
+      "callStatus": "حالة المكالمة",
+      "fromTo": "من ← إلى",
+      "duration": "المدة",
+      "action": "الإجراء",
+      "viewCallLog": "عرض سجل المكالمة"
+    },
+    "callLog": {
+      "loading": "جارٍ تحميل تفاصيل المكالمة...",
+      "errorTitle": "ما قدرنا نحمّل تفاصيل المكالمة",
+      "errorBody": "ما قدرنا نجلب سجل هذه المكالمة. حاول مرة ثانية أو ارجع إلى سجل المكالمات.",
+      "backToLogs": "العودة إلى سجل المكالمات",
+      "tryAgain": "حاول مرة ثانية",
+      "title": "تفاصيل المكالمة",
+      "exit": "خروج",
+      "sections": {
+        "info": "معلومات المكالمة",
+        "recording": "التسجيل",
+        "transcript": "النص المكتوب للمكالمة"
+      },
+      "fields": {
+        "callId": "رقم المكالمة",
+        "assistantName": "اسم المساعد",
+        "assistantId": "معرّف المساعد",
+        "callStatus": "حالة المكالمة",
+        "callType": "نوع المكالمة",
+        "from": "من",
+        "to": "إلى",
+        "duration": "المدة",
+        "startTime": "وقت البداية",
+        "endTime": "وقت النهاية",
+        "endReason": "سبب الإنهاء"
+      },
+      "audioUnsupported": "متصفحك لا يدعم تشغيل الصوت.",
+      "recordingUnavailable": "التسجيل غير متاح",
+      "searchTranscript": "ابحث في النص...",
+      "loadingTranscript": "جارٍ تحميل النص...",
+      "transcriptLoadFailed": "ما قدرنا نحمّل النص.",
+      "noTranscript": "لا يوجد نص متاح.",
+      "caller": "المتصل",
+      "aiAssistant": "المساعد الذكي"
+    }
+  },
+  "leadsB": {
+    "allLeads": {
+      "search": "بحث...",
+      "cols": {
+        "name": "الاسم",
+        "platform": "المنصة",
+        "leadType": "نوع العميل المحتمل",
+        "complaint": "الشكوى الرئيسية",
+        "specialty": "التخصص",
+        "status": "الحالة",
+        "score": "النقاط",
+        "action": "الإجراءات"
+      },
+      "converted": {
+        "aria": "تم تحويل العميل المحتمل",
+        "tooltip": "تم تحويل هذا العميل المحتمل."
+      },
+      "filters": {
+        "title": "التصفية",
+        "status": "الحالة",
+        "source": "المصدر",
+        "leadType": "نوع العميل المحتمل",
+        "specialty": "التخصص",
+        "referring": "الطبيب المحوِّل",
+        "insurance": "التأمين",
+        "gender": "الجنس",
+        "lifecycle": "دورة الحياة",
+        "score": "النقاط",
+        "created": "تاريخ الإنشاء",
+        "min": "الحد الأدنى",
+        "max": "الحد الأقصى",
+        "to": "إلى",
+        "all": "الكل",
+        "clear": "مسح",
+        "apply": "تطبيق"
+      },
+      "leadTypes": {
+        "patient": "مريض",
+        "corporate": "شركات",
+        "medical_tourism": "السياحة العلاجية",
+        "referral_partner": "شريك تحويل",
+        "insurance": "تأمين",
+        "empanelment": "الاعتماد ضمن شبكات التأمين"
+      },
+      "specialties": {
+        "cardiology": "القلب",
+        "orthopedics": "العظام",
+        "neurology": "الأعصاب",
+        "oncology": "الأورام"
+      },
+      "genders": {
+        "male": "ذكر",
+        "female": "أنثى",
+        "other": "آخر",
+        "prefer_not_to_say": "أفضّل عدم الإفصاح"
+      },
+      "lifecycle": {
+        "enquiry": "استفسار",
+        "scheduled": "مجدول",
+        "consulted": "تمت المعاينة",
+        "proposed": "تم تقديم عرض",
+        "admitted": "تم التنويم",
+        "treated": "تم العلاج",
+        "lost": "خاسر"
+      },
+      "pagination": {
+        "showing": "عرض الصفحة <strong>{{page}}</strong> من <strong>{{total}}</strong>",
+        "rows": "الصفوف:"
+      },
+      "delete": {
+        "title": "حذف العميل المحتمل",
+        "confirm": "هل أنت متأكد من حذف هذا العميل المحتمل؟",
+        "lead": "العميل المحتمل",
+        "warning": "لا يمكن التراجع عن هذا الإجراء.",
+        "deleting": "جارٍ الحذف...",
+        "yes": "نعم، احذفه"
+      }
+    },
+    "detail": {
+      "title": "تفاصيل العميل المحتمل",
+      "scoreLabel": "النقاط",
+      "convertLead": "تحويل العميل المحتمل",
+      "converted": "تم التحويل",
+      "patientInfo": "معلومات المريض",
+      "side": {
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "mobile": "الجوال",
+        "stage": "المرحلة",
+        "score": "النقاط",
+        "source": "المصدر",
+        "campaign": "الحملة",
+        "created": "تاريخ الإنشاء",
+        "owner": "المالك",
+        "tags": "الوسوم:",
+        "noTags": "لا توجد وسوم"
+      },
+      "tabs": {
+        "overview": "نظرة عامة",
+        "notes": "ملاحظات",
+        "activities": "الأنشطة",
+        "customFields": "حقول مخصصة",
+        "tags": "الوسوم",
+        "appointment": "الموعد",
+        "clinicalTimeline": "الخط الزمني السريري",
+        "history": "السجل"
+      },
+      "overview": {
+        "firstName": "الاسم الأول",
+        "lastName": "اسم العائلة",
+        "phone": "الهاتف",
+        "email": "البريد الإلكتروني",
+        "status": "الحالة",
+        "address": "العنوان",
+        "lifecycle": "دورة الحياة",
+        "source": "المصدر",
+        "clinicalInfo": "المعلومات الطبية للمريض",
+        "leadType": "نوع العميل المحتمل",
+        "chiefComplaint": "الشكوى الرئيسية",
+        "insuranceProvider": "شركة التأمين",
+        "preferredLanguage": "اللغة المفضلة",
+        "gender": "الجنس",
+        "specialtyInterest": "التخصص المطلوب",
+        "policyNumber": "رقم البوليصة",
+        "estTreatmentValue": "القيمة التقديرية للعلاج",
+        "dateOfBirth": "تاريخ الميلاد",
+        "referringDoctor": "الطبيب المحوِّل",
+        "nationality": "الجنسية",
+        "age": "العمر"
+      },
+      "convert": {
+        "createFrom": "إنشاء من هذا العميل المحتمل:",
+        "contact": "جهة اتصال",
+        "account": "حساب",
+        "deal": "صفقة",
+        "createPatient": "إنشاء مريض",
+        "scheduleAppointment": "جدولة موعد",
+        "accountDetails": "تفاصيل الحساب",
+        "newAccountName": "اسم الحساب الجديد",
+        "newAccountPlaceholder": "مثال: شركة الأمل",
+        "existingAccount": "أو استخدم حساباً موجوداً",
+        "dealDetails": "تفاصيل الصفقة",
+        "dealName": "اسم الصفقة",
+        "dealNamePlaceholder": "مثال: جراحة الركبة – مريض",
+        "dealAmount": "مبلغ الصفقة",
+        "pipeline": "مسار المبيعات *",
+        "dealStage": "مرحلة الصفقة *",
+        "converting": "جارٍ التحويل..."
+      },
+      "leadTypes": {
+        "patient": "مريض",
+        "corporate": "شركات",
+        "medical_tourism": "السياحة العلاجية",
+        "referral_partner": "شريك تحويل",
+        "insurance": "تأمين",
+        "empanelment": "الاعتماد ضمن شبكات التأمين"
+      },
+      "specialties": {
+        "cardiology": "القلب",
+        "orthopedics": "العظام",
+        "neurology": "الأعصاب",
+        "oncology": "الأورام"
+      },
+      "genders": {
+        "male": "ذكر",
+        "female": "أنثى",
+        "other": "آخر",
+        "prefer_not_to_say": "أفضّل عدم الإفصاح"
+      },
+      "lifecycle": {
+        "enquiry": "استفسار",
+        "scheduled": "مجدول",
+        "consulted": "تمت المعاينة",
+        "proposed": "تم تقديم عرض",
+        "admitted": "تم التنويم",
+        "treated": "تم العلاج",
+        "lost": "خاسر"
+      }
+    },
+    "appointment": {
+      "loading": "جارٍ تحميل المواعيد...",
+      "title": "المواعيد",
+      "newAppointment": "موعد جديد",
+      "empty": {
+        "title": "ما لقينا مواعيد",
+        "hint": "اضغط على «موعد جديد» لحجز موعد"
+      },
+      "schedule": "جدولة موعد",
+      "scheduling": "جارٍ الجدولة...",
+      "sections": {
+        "clinical": "المعلومات الطبية",
+        "providerLocation": "مقدم الخدمة والموقع",
+        "dateTime": "اختيار التاريخ والوقت"
+      },
+      "fields": {
+        "speciality": "التخصص",
+        "service": "الخدمة",
+        "subService": "الخدمة الفرعية",
+        "provider": "الطبيب / مقدم الخدمة",
+        "location": "الموقع",
+        "clinicType": "نوع العيادة"
+      },
+      "placeholders": {
+        "speciality": "اختر التخصص",
+        "service": "اختر الخدمة",
+        "subService": "اختر الخدمة الفرعية",
+        "provider": "اختر مقدم الخدمة",
+        "location": "اختر الموقع",
+        "clinicType": "اختر نوع العيادة"
+      },
+      "duration": "المدة (بالدقائق)",
+      "min": "دقيقة",
+      "available": "متاح",
+      "notAvailable": "غير متاح",
+      "days": {
+        "mon": "الإثنين",
+        "tue": "الثلاثاء",
+        "wed": "الأربعاء",
+        "thu": "الخميس",
+        "fri": "الجمعة",
+        "sat": "السبت",
+        "sun": "الأحد"
+      },
+      "slotsFor": "الأوقات المتاحة بتاريخ",
+      "noSlots": "لا توجد أوقات متاحة في هذا التاريخ",
+      "selectDateHint": "اختر تاريخاً لعرض الأوقات المتاحة",
+      "selected": "المحدد",
+      "at": "الساعة",
+      "selectProviderHint": "اختر الطبيب / مقدم الخدمة لعرض الجدول",
+      "reasonForVisit": "سبب الزيارة",
+      "reasonPlaceholder": "مثال: استشارة متابعة، فحص القلب...",
+      "notes": "ملاحظات الموعد",
+      "notesPlaceholder": "أضف أي ملاحظات للموعد...",
+      "noPatient": {
+        "label": "ملاحظة:",
+        "text": "ما لقينا مريض مرتبط بهذا العميل المحتمل. سيتم جدولة الموعد بدون رقم مريض. حوّل العميل المحتمل أولاً لربطه بمريض."
+      },
+      "validation": {
+        "dateSlot": "الرجاء اختيار التاريخ والوقت.",
+        "speciality": "الرجاء اختيار التخصص.",
+        "provider": "الرجاء اختيار الطبيب / مقدم الخدمة."
+      }
+    }
+  },
+  "leadsC": {
+    "activities": {
+      "loading": "جارٍ تحميل الأنشطة...",
+      "loadFailed": "ما قدرنا نحمّل الأنشطة",
+      "title": "الأنشطة",
+      "addActivity": "إضافة نشاط",
+      "emptyTitle": "ما فيه أنشطة بعد",
+      "emptyHint": "ابدأ بإنشاء نشاط جديد لهذا العميل المحتمل.",
+      "createActivity": "إنشاء نشاط",
+      "creating": "جارٍ الإنشاء...",
+      "sections": {
+        "info": "معلومات النشاط",
+        "dates": "التواريخ",
+        "reminder": "التذكير"
+      },
+      "fields": {
+        "type": "نوع النشاط",
+        "subject": "الموضوع",
+        "priority": "الأولوية",
+        "status": "الحالة",
+        "duration": "المدة",
+        "durationUnit": "دقائق",
+        "assignTo": "إسناد إلى",
+        "startDate": "تاريخ البدء",
+        "dueDate": "تاريخ الاستحقاق",
+        "setReminder": "تفعيل التذكير",
+        "reminderDateTime": "تاريخ ووقت التذكير",
+        "description": "الوصف",
+        "outcome": "النتيجة"
+      },
+      "placeholders": {
+        "selectType": "اختر النوع…",
+        "selectPriority": "اختر الأولوية…",
+        "selectStatus": "اختر الحالة…",
+        "selectAssignee": "اختر المسؤول…",
+        "subject": "مثال: مكالمة متابعة مع المريض",
+        "duration": "مثال: 30",
+        "description": "أضف أي ملاحظات أو تفاصيل إضافية عن هذا النشاط…",
+        "outcome": "أدخل نتيجة النشاط..."
+      },
+      "validation": {
+        "typeRequired": "نوع النشاط مطلوب",
+        "subjectRequired": "الموضوع مطلوب",
+        "priorityRequired": "الأولوية مطلوبة",
+        "statusRequired": "الحالة مطلوبة",
+        "assigneeRequired": "المسؤول مطلوب",
+        "durationInvalid": "يُسمح بالأعداد الصحيحة الموجبة فقط",
+        "startRequired": "تاريخ البدء مطلوب",
+        "startFuture": "يجب أن يكون تاريخ ووقت البدء في المستقبل",
+        "startBeforeDue": "يجب أن يكون تاريخ البدء قبل تاريخ الاستحقاق",
+        "dueAfterStart": "يجب أن يكون تاريخ الاستحقاق بعد تاريخ البدء",
+        "duePast": "تاريخ الاستحقاق ما يصير يكون في الماضي"
+      },
+      "delete": {
+        "title": "حذف النشاط",
+        "confirm": "هل أنت متأكد من حذف هذا النشاط؟",
+        "warning": "حذف هذا النشاط يزيله نهائياً.",
+        "yesDelete": "نعم، احذف",
+        "deleting": "جارٍ الحذف..."
+      },
+      "complete": {
+        "title": "إنهاء النشاط",
+        "completing": "جارٍ الإنهاء..."
+      },
+      "type": {
+        "call": "مكالمة",
+        "email": "بريد إلكتروني",
+        "meeting": "اجتماع",
+        "task": "مهمة",
+        "note": "ملاحظة",
+        "appointment": "موعد"
+      },
+      "priority": {
+        "low": "منخفضة",
+        "medium": "متوسطة",
+        "high": "عالية"
+      },
+      "status": {
+        "pending": "قيد الانتظار",
+        "in_progress": "قيد التنفيذ",
+        "completed": "مكتمل",
+        "cancelled": "ملغي"
+      }
+    },
+    "customFields": {
+      "title": "الحقول المخصصة",
+      "fieldCount_zero": "لا حقول",
+      "fieldCount_one": "حقل واحد",
+      "fieldCount_two": "حقلان",
+      "fieldCount_few": "{{count}} حقول",
+      "fieldCount_many": "{{count}} حقلاً",
+      "fieldCount_other": "{{count}} حقل",
+      "empty": "ما فيه قيم للحقول المخصصة بعد",
+      "addTitle": "إضافة قيمة حقل مخصص",
+      "selectField": "اختيار الحقل",
+      "chooseField": "-- اختر حقلاً --",
+      "existingFields": "الحقول الحالية",
+      "newFields": "حقول جديدة",
+      "noneConfigured": "لا توجد حقول مخصصة نشطة",
+      "value": "القيمة",
+      "valueLower": "القيمة",
+      "enterValue": "أدخل {{label}}…",
+      "type": {
+        "text": "نص",
+        "number": "رقم",
+        "date": "تاريخ",
+        "boolean": "نعم/لا",
+        "select": "قائمة اختيار"
+      }
+    },
+    "detail": {
+      "leadFallback": "عميل محتمل",
+      "patientInfo": "معلومات المريض",
+      "clinicalInfo": "المعلومات الشخصية / السريرية للمريض",
+      "noTags": "لا توجد وسوم",
+      "age": "العمر: {{age}}",
+      "tabs": {
+        "overview": "نظرة عامة",
+        "notes": "ملاحظات",
+        "activities": "الأنشطة",
+        "customFields": "الحقول المخصصة",
+        "tags": "الوسوم",
+        "appointment": "الموعد"
+      },
+      "fields": {
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "mobile": "الجوال",
+        "score": "التقييم",
+        "source": "المصدر",
+        "created": "تاريخ الإنشاء",
+        "owner": "المالك",
+        "tags": "الوسوم",
+        "firstName": "الاسم الأول",
+        "lastName": "اسم العائلة",
+        "status": "الحالة",
+        "address": "العنوان",
+        "lifecycle": "مرحلة دورة الحياة",
+        "leadType": "نوع العميل المحتمل",
+        "chiefComplaint": "الشكوى الرئيسية",
+        "insuranceProvider": "شركة التأمين",
+        "preferredLanguage": "اللغة المفضلة",
+        "gender": "الجنس",
+        "specialtyInterest": "التخصص المطلوب",
+        "policyNumber": "رقم البوليصة",
+        "estTreatmentValue": "القيمة التقديرية للعلاج",
+        "dateOfBirth": "تاريخ الميلاد",
+        "referringDoctor": "الطبيب المحوِّل",
+        "nationality": "الجنسية"
+      }
+    },
+    "import": {
+      "title": "استيراد العملاء المحتملين",
+      "uploadingFile": "جارٍ رفع الملف...",
+      "dragDrop": "اسحب ملف CSV وأفلته هنا",
+      "or": "أو",
+      "browse": "استعراض الملفات",
+      "supported": "المدعوم: ملفات CSV فقط",
+      "maxSize": "الحجم الأقصى:",
+      "csvOnlyAlert": "يُسمح بملفات CSV فقط",
+      "upload": "رفع",
+      "uploading": "جارٍ الرفع...",
+      "completed": "اكتمل الاستيراد",
+      "totalRows": "إجمالي الصفوف",
+      "success": "ناجح",
+      "duplicates": "مكررة",
+      "failed": "فاشلة",
+      "viewDuplicates": "عرض المكررات",
+      "hideDuplicates": "إخفاء المكررات",
+      "duplicateRecords": "السجلات المكررة",
+      "row": "الصف",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "reason": "السبب",
+      "done": "تم"
+    },
+    "tags": {
+      "title": "الوسوم",
+      "assignedCount_zero": "لا وسوم مسندة",
+      "assignedCount_one": "وسم واحد مسند",
+      "assignedCount_two": "وسمان مسندان",
+      "assignedCount_few": "{{count}} وسوم مسندة",
+      "assignedCount_many": "{{count}} وسماً مسنداً",
+      "assignedCount_other": "{{count}} وسم مسند",
+      "empty": "ما فيه وسوم مسندة بعد",
+      "removeTag": "إزالة الوسم",
+      "assignTitle": "إسناد وسم",
+      "selectPlaceholder": "اختر وسماً…",
+      "assign": "إسناد"
+    }
+  },
+  "settingsB": {
+    "referringDoctors": {
+      "pageTitle": "الأطباء المُحيلون",
+      "addBtn": "إضافة طبيب مُحيل",
+      "exit": "خروج",
+      "saveDoctor": "حفظ الطبيب",
+      "updateDoctor": "تحديث الطبيب",
+      "updating": "جارٍ التحديث...",
+      "yesDelete": "نعم، احذفه",
+      "deleting": "جارٍ الحذف...",
+      "addTitle": "إضافة طبيب مُحيل",
+      "editTitle": "تعديل الطبيب المُحيل",
+      "fullName": "الاسم الكامل",
+      "fullNamePlaceholder": "أدخل الاسم الكامل.",
+      "specialty": "التخصص",
+      "specialtyPlaceholder": "أدخل التخصص.",
+      "clinicHospital": "العيادة / المستشفى",
+      "clinicHospitalPlaceholder": "أدخل اسم العيادة أو المستشفى.",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "emailPlaceholder": "أدخل البريد الإلكتروني.",
+      "regNumber": "رقم التسجيل",
+      "regNumberPlaceholder": "أدخل رقم التسجيل.",
+      "notesPlaceholder": "أدخل الملاحظات.",
+      "activeStatus": "الحالة النشطة",
+      "colName": "اسم الطبيب",
+      "colSpecialty": "التخصص",
+      "colHospital": "العيادة / المستشفى",
+      "colPhone": "الهاتف",
+      "colEmail": "البريد الإلكتروني",
+      "colRegNumber": "رقم التسجيل",
+      "colActive": "نشط",
+      "colAction": "الإجراء",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "showing": "الصفحة {{page}} من {{total}}",
+      "deleteTitle": "حذف الطبيب المُحيل",
+      "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا الطبيب؟",
+      "deleteDoctor": "الطبيب",
+      "deleteWarning": "لا يمكن التراجع عن هذا الإجراء.",
+      "validation": {
+        "nameRequired": "الاسم مطلوب",
+        "specialtyRequired": "التخصص مطلوب",
+        "phoneRequired": "رقم الهاتف مطلوب",
+        "phoneDigits": "يجب أن يتكون رقم الهاتف من 10 أرقام (أرقام فقط)",
+        "emailInvalid": "أدخل بريدًا إلكترونيًا صحيحًا"
+      }
+    },
+    "insuranceProviders": {
+      "pageTitle": "مزودو التأمين",
+      "addBtn": "إضافة مزود",
+      "exit": "خروج",
+      "saveProvider": "حفظ المزود",
+      "updateProvider": "تحديث المزود",
+      "updating": "جارٍ التحديث...",
+      "yesDelete": "نعم، احذفه",
+      "deleting": "جارٍ الحذف...",
+      "addTitle": "إضافة مزود تأمين",
+      "editTitle": "تعديل مزود التأمين",
+      "providerName": "اسم المزود",
+      "providerNamePlaceholder": "أدخل اسم المزود.",
+      "providerCode": "رمز المزود",
+      "providerCodePlaceholder": "أدخل رمز المزود.",
+      "contactPerson": "مسؤول التواصل",
+      "contactPersonPlaceholder": "أدخل اسم مسؤول التواصل.",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "emailPlaceholder": "أدخل البريد الإلكتروني.",
+      "notesPlaceholder": "أدخل الملاحظات.",
+      "activeStatus": "الحالة النشطة",
+      "colProviderName": "اسم المزود",
+      "colCode": "الرمز",
+      "colContactPerson": "مسؤول التواصل",
+      "colPhone": "الهاتف",
+      "colEmail": "البريد الإلكتروني",
+      "colActive": "نشط",
+      "colAction": "الإجراء",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "showing": "الصفحة {{page}} من {{total}}",
+      "deleteTitle": "حذف مزود التأمين",
+      "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا المزود؟",
+      "deleteProvider": "المزود",
+      "deleteWarning": "لا يمكن التراجع عن هذا الإجراء.",
+      "validation": {
+        "providerNameRequired": "اسم المزود مطلوب",
+        "providerCodeRequired": "رمز المزود مطلوب",
+        "contactPersonRequired": "مسؤول التواصل مطلوب",
+        "phoneRequired": "رقم الهاتف مطلوب",
+        "phoneDigits": "يجب أن يتكون رقم الهاتف من 10 أرقام بالضبط",
+        "emailRequired": "البريد الإلكتروني مطلوب",
+        "emailInvalid": "البريد الإلكتروني غير صحيح"
+      }
+    },
+    "leadStatuses": {
+      "title": "حالات العملاء المحتملين",
+      "addStatus": "إضافة حالة",
+      "editStatus": "تعديل حالة العميل المحتمل",
+      "createStatus": "إضافة حالة عميل محتمل",
+      "statusName": "اسم الحالة",
+      "statusCode": "رمز الحالة",
+      "color": "اللون",
+      "order": "الترتيب",
+      "defaultStatus": "الحالة الافتراضية",
+      "activeStatus": "الحالة النشطة",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "exit": "خروج",
+      "save": "حفظ الحالة",
+      "update": "تحديث الحالة",
+      "updating": "جارٍ التحديث...",
+      "statusNamePlaceholder": "أدخل اسم الحالة.",
+      "statusCodePlaceholder": "أدخل رمز الحالة.",
+      "orderPlaceholder": "أدخل ترتيب الحالة.",
+      "deleteTitle": "حذف حالة العميل المحتمل",
+      "deleteDesc": "هل أنت متأكد أنك تريد حذف حالة العميل المحتمل هذه؟",
+      "deleteConfirm": "نعم، احذفها",
+      "deleting": "جارٍ الحذف...",
+      "warning": "لا يمكن التراجع عن هذا الإجراء.",
+      "statusLabel": "الحالة",
+      "showing": "الصفحة {{page}} من {{total}}",
+      "action": "الإجراءات",
+      "code": "الرمز",
+      "validation": {
+        "statusNameRequired": "اسم الحالة مطلوب",
+        "statusCodeRequired": "رمز الحالة مطلوب",
+        "colorRequired": "اللون مطلوب",
+        "colorInvalid": "أدخل لونًا بصيغة hex صحيحة (مثل #fff أو #ffffff)",
+        "orderRequired": "الترتيب مطلوب"
+      }
+    }
+  },
+  "leadsA": {
+    "create": {
+      "title": {
+        "create": "إنشاء عميل محتمل",
+        "update": "تحديث العميل المحتمل"
+      },
+      "sections": {
+        "patientInfo": "بيانات المريض",
+        "contactInfo": "بيانات التواصل",
+        "clinicalInfo": "البيانات السريرية",
+        "referralInsurance": "التحويل والتأمين",
+        "corporateInfo": "بيانات الشركة",
+        "leadClassification": "تصنيف العميل المحتمل",
+        "address": "العنوان (اختياري)",
+        "description": "الوصف"
+      },
+      "fields": {
+        "leadType": "نوع العميل المحتمل",
+        "gender": "الجنس",
+        "dob": "تاريخ الميلاد",
+        "age": "العمر",
+        "firstName": "الاسم الأول",
+        "lastName": "اسم العائلة",
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "mobile": "الجوال",
+        "jobTitle": "المسمى الوظيفي",
+        "website": "الموقع الإلكتروني",
+        "chiefComplaint": "الشكوى الرئيسية",
+        "specialtyInterest": "التخصص المطلوب",
+        "estTreatmentValue": "القيمة التقديرية للعلاج (ريال)",
+        "referringDoctor": "الطبيب المحوِّل",
+        "insuranceProvider": "شركة التأمين",
+        "policyNumber": "رقم البوليصة",
+        "nationality": "الجنسية",
+        "language": "اللغة",
+        "companyName": "اسم الشركة",
+        "industry": "القطاع",
+        "leadStatus": "حالة العميل المحتمل",
+        "leadSource": "مصدر العميل المحتمل",
+        "lifecycle": "دورة الحياة",
+        "score": "التقييم",
+        "statusColor": "لون الحالة",
+        "addressLine1": "العنوان - السطر 1",
+        "addressLine2": "العنوان - السطر 2",
+        "country": "الدولة",
+        "state": "المنطقة",
+        "city": "المدينة",
+        "zip": "الرمز البريدي",
+        "notes": "ملاحظات"
+      },
+      "placeholders": {
+        "age": "أدخل العمر",
+        "firstName": "محمد",
+        "lastName": "العتيبي",
+        "email": "أدخل البريد الإلكتروني",
+        "jobTitle": "مدير",
+        "enter": "أدخل",
+        "companyName": "اسم الشركة",
+        "score": "0-100",
+        "notes": "أدخل الوصف (حد أقصى 1000 حرف)"
+      },
+      "errors": {
+        "dobRequired": "تاريخ الميلاد مطلوب",
+        "firstNameRequired": "الاسم الأول مطلوب",
+        "emailInvalid": "الرجاء إدخال بريد إلكتروني صحيح",
+        "websiteInvalid": "الرجاء إدخال رابط موقع صحيح",
+        "amountInvalid": "أدخل مبلغاً صحيحاً (حد أقصى خانتان عشريتان)",
+        "scoreNumeric": "يسمح بالأرقام فقط",
+        "scoreRange": "يجب أن يكون التقييم بين 0 و100",
+        "zipInvalid": "يجب أن يتكون الرمز البريدي من 5 أرقام على الأقل",
+        "notesMax": "لا يمكن أن تتجاوز الملاحظات 1000 حرف"
+      },
+      "options": {
+        "leadType": {
+          "patient": "مريض",
+          "corporate": "شركات",
+          "medical_tourism": "سياحة علاجية",
+          "referral_partner": "شريك تحويل",
+          "insurance": "تأمين",
+          "empanelment": "اعتماد شبكة"
+        },
+        "gender": {
+          "male": "ذكر",
+          "female": "أنثى",
+          "other": "آخر"
+        },
+        "lifecycle": {
+          "enquiry": "استفسار",
+          "scheduled": "تم الجدولة",
+          "consulted": "تمت المعاينة",
+          "proposed": "تم تقديم عرض",
+          "admitted": "تم التنويم",
+          "treated": "تم العلاج",
+          "cancelled": "ملغي",
+          "noshow": "لم يحضر",
+          "lost": "خاسر"
+        },
+        "language": {
+          "english": "الإنجليزية",
+          "arabic": "العربية",
+          "hindi": "الهندية"
+        },
+        "industry": {
+          "healthcare": "الرعاية الصحية",
+          "finance": "التمويل",
+          "technology": "التقنية",
+          "manufacturing": "التصنيع"
+        }
+      },
+      "includeExternalDoctors": "تضمين الأطباء الخارجيين",
+      "duplicate": {
+        "title": "تم اكتشاف عميل محتمل مكرر",
+        "subtitle": "توجد بيانات مشابهة لهذا العميل المحتمل في النظام.",
+        "notice": "الرجاء مراجعة سجلات العملاء المحتملين الموجودة قبل إنشاء سجل جديد.",
+        "createAnyway": "إنشاء على أي حال"
+      }
+    },
+    "convert": {
+      "title": "تحويل العميل المحتمل",
+      "converting": "جارٍ التحويل...",
+      "createFrom": "إنشاء من هذا العميل المحتمل:",
+      "createPatient": "إنشاء مريض",
+      "scheduleAppointment": "حجز موعد",
+      "patientDetails": "بيانات المريض",
+      "nationality": "الجنسية",
+      "residency": "الإقامة",
+      "appointmentDetails": "بيانات الموعد",
+      "appointmentConfigured": "تم ضبط الموعد",
+      "configureAppointment": "ضبط الموعد",
+      "dateLabel": "التاريخ:",
+      "timeLabel": "الوقت:",
+      "notesLabel": "ملاحظات:",
+      "days": {
+        "sun": "الأحد",
+        "mon": "الاثنين",
+        "tue": "الثلاثاء",
+        "wed": "الأربعاء",
+        "thu": "الخميس",
+        "fri": "الجمعة",
+        "sat": "السبت"
+      },
+      "modal": {
+        "title": "حجز موعد",
+        "clinicalInfo": "المعلومات السريرية",
+        "speciality": "التخصص",
+        "selectSpeciality": "اختر التخصص",
+        "service": "الخدمة",
+        "selectService": "اختر الخدمة",
+        "subService": "الخدمة الفرعية",
+        "selectSubService": "اختر الخدمة الفرعية",
+        "providerLocation": "مقدم الخدمة والموقع",
+        "provider": "الطبيب / مقدم الخدمة",
+        "selectProvider": "اختر مقدم الخدمة",
+        "location": "الموقع",
+        "selectLocation": "اختر الموقع",
+        "clinicType": "نوع العيادة",
+        "selectClinicType": "اختر نوع العيادة",
+        "selectDateTime": "اختر التاريخ والوقت",
+        "available": "متاح",
+        "viewSlotsFor": "انقر لعرض المواعيد المتاحة يوم {{day}}",
+        "notAvailable": "غير متاح",
+        "selected": "المحدد:",
+        "selectedSummary": "{{date}} الساعة <strong>{{time}}</strong>",
+        "selectProviderHint": "اختر الطبيب / مقدم الخدمة لعرض الجدول",
+        "notes": "ملاحظات الموعد",
+        "notesPlaceholder": "أضف أي ملاحظات للموعد...",
+        "save": "حفظ بيانات الموعد"
+      },
+      "errors": {
+        "nationalityRequired": "الجنسية مطلوبة",
+        "residencyRequired": "الإقامة مطلوبة",
+        "configureAppointment": "الرجاء ضبط بيانات الموعد",
+        "providerRequired": "مقدم الخدمة مطلوب",
+        "specialityRequired": "التخصص مطلوب",
+        "serviceRequired": "الخدمة مطلوبة",
+        "subServiceRequired": "الخدمة الفرعية مطلوبة",
+        "doctorRequired": "الطبيب / مقدم الخدمة مطلوب",
+        "locationRequired": "الموقع مطلوب",
+        "clinicTypeRequired": "نوع العيادة مطلوب",
+        "selectDate": "الرجاء اختيار تاريخ الموعد",
+        "selectTimeSlot": "الرجاء اختيار وقت الموعد",
+        "fillRequired": "الرجاء تعبئة جميع الحقول المطلوبة"
+      }
+    }
+  },
+  "dashboardHome": {
+    "welcomeBack": "مرحبًا بعودتك! المشرف",
+    "newLead": "عميل محتمل جديد",
+    "addActivity": "إضافة نشاط",
+    "stats": {
+      "activeCampaigns": "الحملات النشطة",
+      "totalLeads": "إجمالي العملاء المحتملين",
+      "connectedAccounts": "الحسابات المتصلة",
+      "newThisMonth": "الجدد هذا الشهر"
+    }
+  },
+  "hisAIA": {
+    "agents": {
+      "title": "وكلائي",
+      "newAgent": "وكيل جديد",
+      "exit": "خروج",
+      "pageName": "وكيل",
+      "menu": {
+        "voice": {
+          "title": "وكيل صوتي",
+          "description": "يُستخدم للمكالمات الهاتفية والتفاعلات الصوتية."
+        },
+        "chat": {
+          "title": "وكيل محادثة",
+          "description": "يُستخدم للرسائل والمحادثات المباشرة."
+        },
+        "import": {
+          "title": "استيراد من ملف JSON",
+          "description": "ارفع ملف JSON لإعدادات الوكيل."
+        }
+      },
+      "typeFilter": {
+        "all": "كل الأنواع",
+        "inbound": "وارد",
+        "outbound": "صادر"
+      },
+      "agentTypes": {
+        "inbound": {
+          "title": "وارد",
+          "description": "للمكالمات الواردة"
+        },
+        "outbound": {
+          "title": "صادر",
+          "description": "للمكالمات الصادرة"
+        },
+        "voice_widget": {
+          "title": "أداة الصوت",
+          "description": "أداة قابلة للتضمين"
+        }
+      },
+      "editingModes": {
+        "prompt_builder": {
+          "title": "منشئ التوجيهات",
+          "description": "اكتب توجيهًا واحدًا لتحديد سلوك الوكيل."
+        },
+        "flow_designer": {
+          "title": "مصمم المسارات",
+          "description": "صمّم مسار حوار منظّم باستخدام العُقد والشروط."
+        }
+      },
+      "languageNames": {
+        "english": "الإنجليزية",
+        "arabic": "العربية"
+      },
+      "chooseType": "اختر نوع الوكيل",
+      "inboundOptions": {
+        "appointment": "موعد",
+        "followup": "متابعة",
+        "speciality": "التخصص",
+        "universal": "عام"
+      },
+      "selectEditingMode": "اختر كيفية إنشاء وكيلك",
+      "createAgent": "إنشاء الوكيل",
+      "delete": {
+        "confirmTitle": "هل أنت متأكد؟",
+        "confirmText": "سيتم حذف هذا الوكيل نهائيًا!",
+        "confirmButton": "نعم، احذفه!",
+        "doneTitle": "تم الحذف!",
+        "doneText": "تمت إزالة الوكيل.",
+        "failedTitle": "فشل الحذف",
+        "failedFallback": "ما قدرنا نحذف الوكيل، حاول مرة ثانية."
+      }
+    },
+    "details": {
+      "header": {
+        "assistantNameAria": "اسم المساعد",
+        "editNameAria": "تعديل اسم المساعد",
+        "defaultInbound": "مساعدي للمكالمات الواردة",
+        "defaultOutbound": "مساعدي للمكالمات الصادرة",
+        "noPhoneNumber": "لا يوجد رقم هاتف",
+        "settings": "الإعدادات",
+        "editAvailability": "تعديل التوفّر",
+        "test": "تجربة",
+        "webCall": "مكالمة ويب",
+        "phoneCall": "مكالمة هاتفية",
+        "chat": "محادثة",
+        "update": "تحديث",
+        "moreActions": "المزيد من الإجراءات"
+      },
+      "alerts": {
+        "selectVoice": "فضلاً اختر صوتًا.",
+        "selectPhone": "فضلاً اختر رقم هاتف.",
+        "noChanges": "ما في تغييرات للتحديث.",
+        "updated": "تم تحديث المساعد بنجاح!",
+        "missingId": "تم إنشاء المساعد لكن الخادم ما أرجع معرّفه.",
+        "saved": "تم حفظ المساعد بنجاح!",
+        "saveFailed": "ما قدرنا نحفظ المساعد، حاول مرة ثانية.",
+        "saveFirst": "فضلاً احفظ المساعد أولاً."
+      },
+      "greeting": {
+        "title": "رسالة الترحيب",
+        "agentFirst": "الوكيل يتحدث أولاً",
+        "humanFirst": "المتصل يتحدث أولاً",
+        "autoGenerated": "ترحيب يُنشأ تلقائيًا",
+        "configure": "إعداد",
+        "agentDescription": "يبدأ الوكيل المحادثة برسالة ترحيب ودّية لتهيئة توقعات المتصل.",
+        "humanDescription": "ينتظر الوكيل حتى يتحدث المتصل قبل بدء المحادثة.",
+        "message": "الرسالة",
+        "messageHelp": "أول رسالة سيقولها الوكيل",
+        "placeholder": "أهلاً، اتصلت بـ [الشركة]. كيف أقدر أساعدك اليوم؟"
+      },
+      "prompt": {
+        "title": "التوجيه",
+        "guidelines": "إرشادات كتابة التوجيه",
+        "preCallVariables": "متغيرات ما قبل المكالمة",
+        "actionResults": "نتائج الإجراءات",
+        "actions": "الإجراءات",
+        "aria": "توجيه الوكيل"
+      },
+      "settings": {
+        "title": "الإعدادات العامة",
+        "closeAria": "إغلاق الإعدادات",
+        "items": {
+          "general": "عام",
+          "voice": "الصوت",
+          "end_call": "أسباب إنهاء المكالمة",
+          "security": "الأمان والامتثال",
+          "knowledge": "المعرفة والذاكرة",
+          "call": "إعدادات المكالمة"
+        }
+      },
+      "general": {
+        "attachPhoneNumber": "ربط رقم هاتف",
+        "selectPhoneNumber": "اختر رقم هاتف",
+        "unnamedNumber": "رقم بدون اسم",
+        "language": "اللغة",
+        "languageHelp": "اللغة التي يفهمها الوكيل ويتحدث بها.",
+        "languagePlaceholder": "اختر اللغة",
+        "aiModel": "نموذج الذكاء الاصطناعي",
+        "aiModelHelp": "نموذج الذكاء الاصطناعي المستخدم لتوليد الردود.",
+        "timezone": "المنطقة الزمنية"
+      },
+      "voice": {
+        "label": "الصوت",
+        "select": "اختر صوتًا",
+        "choose": "اختر صوتًا للوكيل",
+        "idLabel": "المعرّف",
+        "speed": "السرعة",
+        "speedHelp": "ضبط سرعة كلام الوكيل.",
+        "stability": "الثبات",
+        "stabilityHelp": "ضبط ثبات صوت الوكيل.",
+        "similarity": "التشابه",
+        "similarityHelp": "ضبط درجة تشابه صوت الوكيل.",
+        "unnamed": "صوت بدون اسم",
+        "defaultDescription": "صوت حواري طبيعي"
+      },
+      "security": {
+        "saveRecordings": "حفظ التسجيلات",
+        "saveRecordingsHelp": "تخزين التسجيلات لمراجعتها لاحقًا.",
+        "saveTranscripts": "حفظ النصوص المكتوبة",
+        "saveTranscriptsHelp": "تخزين النصوص المكتوبة للمكالمات."
+      },
+      "endCall": {
+        "description": "حدّد المواقف التي ينهي فيها الوكيل المكالمة. يمكن تفعيلها في أي لحظة أثناء المحادثة.",
+        "removeAria": "إزالة {{reason}}",
+        "placeholder": "مثال: «لا يوجد رد من العميل»",
+        "enter": "إدخال"
+      },
+      "webCall": {
+        "title": "مكالمة ويب",
+        "closeAria": "إغلاق مكالمة الويب",
+        "transferNote": "يُرجى العلم أن تحويل المكالمة غير مدعوم في مكالمة الويب.",
+        "start": "بدء مكالمة ويب",
+        "connecting": "جارٍ الاتصال بمكالمة الويب...",
+        "settingUp": "جارٍ تجهيز البث الصوتي المباشر",
+        "toggleMic": "تشغيل/إيقاف الميكروفون",
+        "volumeAria": "مستوى صوت المكالمة",
+        "end": "إنهاء المكالمة"
+      },
+      "voiceModal": {
+        "title": "اختيار الصوت",
+        "filters": "عوامل التصفية",
+        "language": "اللغة",
+        "accent": "اللهجة",
+        "gender": "الجنس",
+        "allLanguages": "كل اللغات",
+        "allAccents": "كل اللهجات",
+        "all": "الكل",
+        "female": "أنثى",
+        "male": "ذكر",
+        "searchPlaceholder": "ابحث باسم الصوت أو المعرّف...",
+        "clearSearchAria": "مسح البحث عن الصوت",
+        "noMatch": "ما في أصوات تطابق هذه العوامل.",
+        "languageLabel": "اللغة: {{value}}",
+        "accentLabel": "اللهجة: {{value}}",
+        "previewAria": "معاينة {{name}}"
+      },
+      "accents": {
+        "american": "أمريكية",
+        "british": "بريطانية",
+        "australian": "أسترالية",
+        "saudi": "سعودية",
+        "none": "بدون"
+      },
+      "genders": {
+        "female": "أنثى",
+        "male": "ذكر",
+        "not_specified": "غير محدد"
+      },
+      "voiceLanguages": {
+        "english": "الإنجليزية",
+        "arabic": "العربية"
+      },
+      "attach": {
+        "knowledgeTitle": "إرفاق قاعدة معرفة",
+        "memoryTitle": "إرفاق مجموعة ذاكرة",
+        "add": "إضافة",
+        "searchKnowledge": "ابحث في قاعدة المعرفة...",
+        "searchMemory": "ابحث في مجموعة الذاكرة...",
+        "refreshAria": "تحديث القائمة",
+        "insightEngine": "محرّك الرؤى",
+        "oneDocument": "مستند واحد",
+        "noMemory": "ما لقينا مجموعات ذاكرة",
+        "noMemoryDesc": "ستظهر هنا مجموعات الذاكرة الخاصة بوكلائك."
+      }
+    }
+  },
+  "settingsA": {
+    "pipelines": {
+      "title": "مسارات المبيعات",
+      "newPipeline": "مسار مبيعات جديد",
+      "exit": "خروج",
+      "listTitle": "مسارات المبيعات",
+      "noPipelines": "ما لقينا مسارات مبيعات.",
+      "defaultTag": "(افتراضي)",
+      "defaultType": "مسار مبيعات",
+      "stages": "المراحل",
+      "addStage": "إضافة مرحلة",
+      "showing": "عرض {{from}} إلى {{to}} من {{total}} عنصر",
+      "activeStatus": "حالة التفعيل",
+      "saveNow": "حفظ الآن",
+      "columns": {
+        "stage": "المرحلة",
+        "code": "الرمز",
+        "order": "الترتيب",
+        "winProbability": "احتمالية الفوز",
+        "status": "الحالة"
+      },
+      "stageStatus": {
+        "won": "مكسوبة",
+        "closed": "مغلقة",
+        "open": "مفتوحة"
+      },
+      "pipelineDialog": {
+        "addTitle": "إضافة مسار مبيعات",
+        "editTitle": "تعديل مسار المبيعات",
+        "name": "اسم المسار",
+        "namePlaceholder": "أدخل اسم المسار.",
+        "type": "نوع المسار",
+        "typePlaceholder": "أدخل نوع المسار.",
+        "description": "الوصف",
+        "descriptionPlaceholder": "أدخل الوصف.",
+        "setDefault": "تعيين كمسار افتراضي"
+      },
+      "stageDialog": {
+        "addTitle": "إضافة مرحلة",
+        "editTitle": "تعديل المرحلة",
+        "name": "اسم المرحلة",
+        "namePlaceholder": "أدخل اسم المرحلة.",
+        "code": "رمز المرحلة",
+        "codePlaceholder": "أدخل رمز المرحلة.",
+        "order": "ترتيب المرحلة",
+        "orderPlaceholder": "أدخل الترتيب.",
+        "winProbability": "احتمالية الفوز (%)",
+        "probabilityPlaceholder": "أدخل الاحتمالية.",
+        "color": "لون المرحلة",
+        "isWon": "مرحلة مكسوبة",
+        "isClosed": "مرحلة مغلقة"
+      },
+      "errors": {
+        "pipelineName": "اسم المسار مطلوب",
+        "stageName": "اسم المرحلة مطلوب",
+        "stageCode": "رمز المرحلة مطلوب",
+        "stageOrder": "ترتيب المرحلة مطلوب",
+        "probability": "أدخل قيمة بين 0 و100",
+        "color": "اللون مطلوب"
+      }
+    },
+    "workflows": {
+      "title": "سير العمل",
+      "addBtn": "إضافة سير عمل",
+      "exit": "خروج",
+      "saveWorkflow": "حفظ سير العمل",
+      "updateWorkflow": "تحديث سير العمل",
+      "updating": "جارٍ التحديث...",
+      "yesDelete": "نعم، احذفه",
+      "deleting": "جارٍ الحذف...",
+      "addTitle": "إنشاء سير عمل",
+      "editTitle": "تعديل سير العمل",
+      "workflowName": "اسم سير العمل",
+      "workflowNamePlaceholder": "أدخل اسم سير العمل",
+      "triggerType": "نوع المشغّل",
+      "triggerTypePlaceholder": "اختر نوع المشغّل",
+      "triggerCondition": "شرط التشغيل",
+      "triggerConditionPlaceholder": "مثال: status == 'Hot'  (اتركه فارغاً إذا ما فيه شرط)",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أدخل الوصف",
+      "activeStatus": "نشط",
+      "actions": "الإجراءات",
+      "addAction": "إضافة إجراء",
+      "noActions": "ما أضفت أي إجراءات للحين. اضغط \"إضافة إجراء\" للبدء.",
+      "pagesInfo": "عرض {{page}} من {{total}} صفحات",
+      "actionCount_zero": "لا إجراءات",
+      "actionCount_one": "إجراء واحد",
+      "actionCount_two": "إجراءان",
+      "actionCount_few": "{{count}} إجراءات",
+      "actionCount_many": "{{count}} إجراءً",
+      "actionCount_other": "{{count}} إجراء",
+      "deleteTitle": "حذف سير العمل",
+      "deleteConfirm": "هل أنت متأكد أنك تريد حذف سير العمل هذا؟",
+      "deleteWorkflowName": "سير العمل: {{name}}",
+      "deleteWarning": "لا يمكن التراجع عن هذا الإجراء.",
+      "columns": {
+        "workflowName": "اسم سير العمل",
+        "triggerType": "نوع المشغّل",
+        "condition": "الشرط",
+        "actionsCount": "عدد الإجراءات",
+        "executions": "مرات التنفيذ",
+        "status": "الحالة"
+      },
+      "status": {
+        "active": "نشط",
+        "inactive": "غير نشط"
+      },
+      "errors": {
+        "workflowName": "اسم سير العمل مطلوب.",
+        "triggerType": "نوع المشغّل مطلوب.",
+        "actions": "الإجراء مطلوب."
+      },
+      "triggerTypes": {
+        "leadcreated": "إنشاء عميل محتمل",
+        "statuschanged": "تغيّر الحالة",
+        "leadassigned": "إسناد عميل محتمل",
+        "leadupdated": "تحديث عميل محتمل",
+        "datebased": "حسب التاريخ",
+        "followupdue": "استحقاق المتابعة"
+      },
+      "actionTypes": {
+        "sendemail": "إرسال بريد إلكتروني",
+        "sendsms": "إرسال رسالة نصية SMS",
+        "assignlead": "إسناد عميل محتمل",
+        "createactivity": "إنشاء نشاط",
+        "addnote": "إضافة ملاحظة",
+        "updatefield": "تحديث حقل",
+        "sendnotification": "إرسال إشعار"
+      },
+      "activityTypes": {
+        "call": "مكالمة",
+        "meeting": "اجتماع",
+        "task": "مهمة"
+      },
+      "params": {
+        "subject": "الموضوع",
+        "body": "نص الرسالة",
+        "message": "الرسالة",
+        "title": "العنوان",
+        "use": "— استخدم",
+        "emailSubjectPlaceholder": "مثال: أهلاً بك في مستشفانا",
+        "emailBodyPlaceholder": "عزيزي {{token}}، شكراً لتواصلك معنا.",
+        "smsPlaceholder": "مرحباً {{token}}، استلمنا استفسارك.",
+        "assignUserId": "إسناد إلى معرّف المستخدم",
+        "userIdPlaceholder": "مثال: 3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "activitySubjectPlaceholder": "مثال: مكالمة متابعة",
+        "activityType": "نوع النشاط",
+        "dueDays": "الاستحقاق (بعد كم يوم من الآن)",
+        "noteContent": "محتوى الملاحظة",
+        "notePlaceholder": "ملاحظة تلقائية: تم إنشاء العميل المحتمل عبر نموذج الموقع.",
+        "fieldName": "اسم الحقل",
+        "fieldNamePlaceholder": "مثال: status",
+        "value": "القيمة",
+        "valuePlaceholder": "مثال: Hot",
+        "notificationTitlePlaceholder": "مثال: تم إسناد عميل محتمل جديد",
+        "notificationMessagePlaceholder": "{{token}} يحتاج مكالمة متابعة خلال 24 ساعة"
+      }
+    }
+  },
+  "hisAIC": {
+    "callScheduled": {
+      "title": "المكالمات المجدولة",
+      "pageName": "مكالمة مجدولة",
+      "unnamedAgent": "مساعد بدون اسم",
+      "cancelled": "تم إلغاء المكالمة المجدولة بنجاح.",
+      "filters": {
+        "dateRange": "اختر النطاق الزمني",
+        "status": "اختر حالة المكالمة",
+        "agent": "اختر المساعد"
+      },
+      "confirm": {
+        "title": "هل أنت متأكد؟",
+        "text": "هل أنت متأكد أنك تريد إلغاء هذه المكالمة المجدولة؟",
+        "yes": "نعم، ألغِها!"
+      },
+      "cancelFailed": {
+        "title": "تعذّر الإلغاء",
+        "text": "ما قدرنا نلغي هذه المكالمة المجدولة. حاول مرة ثانية."
+      }
+    },
+    "phoneNumber": {
+      "title": "الأرقام النشطة",
+      "addPhoneNumber": "رقم هاتف",
+      "exit": "خروج",
+      "delete": "حذف",
+      "selectNumber": "اختيار {{number}}",
+      "columns": {
+        "country": "الدولة",
+        "phoneNumber": "رقم الهاتف",
+        "type": "النوع",
+        "actions": "الإجراءات",
+        "select": "اختيار",
+        "price": "السعر"
+      },
+      "confirm": {
+        "title": "هل أنت متأكد؟",
+        "text": "سيتم حذف {{number}} نهائياً!",
+        "textGeneric": "سيتم حذف رقم الهاتف هذا نهائياً!",
+        "yes": "نعم، احذفه!"
+      },
+      "deleted": {
+        "title": "تم الحذف!",
+        "text": "تمت إزالة رقم الهاتف."
+      },
+      "deleteFailed": {
+        "title": "تعذّر الحذف",
+        "text": "ما قدرنا نحذف رقم الهاتف. حاول مرة ثانية."
+      }
+    },
+    "overview": {
+      "title": "أداء وكلاء الذكاء الاصطناعي",
+      "subtitle": "راقب أداء المكالمات ومعدلات التحويل لوكلاء الذكاء الاصطناعي",
+      "selectDateRange": "اختر نطاق التاريخ",
+      "vsPrevious": "مقارنة بالفترة السابقة",
+      "truncated": "الإحصائيات مبنية على أحدث {{count}} مكالمة في هذا النطاق.",
+      "topPerformers": {
+        "title": "أفضل 3 وكلاء أداءً",
+        "subtitle": "بناءً على المواعيد المحجوزة ومعدل التحويل",
+        "empty": "لم يتم حجز مواعيد بعد"
+      },
+      "duration": {
+        "sec": "{{sec}} ث",
+        "minSec": "{{min}} د {{sec}} ث"
+      },
+      "kpi": {
+        "totalCalls": "إجمالي المكالمات",
+        "answeredCalls": "المكالمات المُجابة",
+        "missedCalls": "المكالمات الفائتة",
+        "appointmentsBooked": "المواعيد المحجوزة",
+        "conversionRate": "معدل التحويل",
+        "avgDuration": "متوسط مدة المكالمة"
+      },
+      "appointments": {
+        "title": "قائمة المواعيد",
+        "subtitle": "إجمالي المواعيد المحجوزة في نطاق التاريخ المحدد",
+        "total": "إجمالي المواعيد",
+        "empty": "لا توجد مواعيد محجوزة في هذا النطاق"
+      },
+      "outcomes": {
+        "title": "نتائج المكالمات",
+        "totalCalls": "إجمالي المكالمات",
+        "empty": "لا توجد مكالمات في هذا النطاق",
+        "appointment": "تم حجز موعد",
+        "interested": "مهتم / متابعة",
+        "notInterested": "غير مهتم",
+        "noAnswer": "لم يتم الرد",
+        "busy": "مشغول",
+        "other": "أخرى"
+      },
+      "agents": {
+        "title": "أداء الوكلاء",
+        "subtitle": "نظرة عامة على المكالمات والمواعيد لكل وكيل",
+        "unnamed": "وكيل بدون اسم",
+        "viewLogs": "عرض سجل المكالمات",
+        "editAgent": "تعديل الوكيل",
+        "columns": {
+          "index": "#",
+          "agentName": "اسم الوكيل",
+          "specialty": "التخصص",
+          "totalCalls": "إجمالي المكالمات",
+          "answered": "المُجابة",
+          "missed": "الفائتة",
+          "appointments": "المواعيد",
+          "conversionRate": "معدل التحويل",
+          "avgDuration": "متوسط المدة",
+          "actions": "الإجراءات",
+          "bookedAppointments": "المواعيد المحجوزة"
+        }
+      }
+    }
+  }
+}

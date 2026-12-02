@@ -1,0 +1,740 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "specialityCreation": {
+    "list": {
+      "title": "قائمة التخصصات",
+      "add": "إضافة تخصص",
+      "exit": "خروج",
+      "tableName": "التخصص"
+    },
+    "columns": {
+      "specialityCode": "رمز التخصص",
+      "specialityName": "اسم التخصص",
+      "description": "الوصف",
+      "isClinical": "تخصص سريري",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "specialityName": "اسم التخصص",
+      "isClinical": "تخصص سريري",
+      "isActive": "نشط",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 10 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء تخصص",
+      "updateTitle": "تحديث التخصص",
+      "description": "إعداد بيانات التخصص",
+      "saveButton": "حفظ التخصص",
+      "updateButton": "تحديث التخصص"
+    }
+  },
+  "serviceTypeCreation": {
+    "list": {
+      "title": "قائمة أنواع الخدمات",
+      "add": "إضافة نوع خدمة",
+      "exit": "خروج",
+      "tableName": "نوع الخدمة"
+    },
+    "columns": {
+      "serviceCode": "رمز الخدمة",
+      "speciality": "التخصص",
+      "serviceName": "اسم الخدمة",
+      "estimatedDuration": "المدة التقديرية",
+      "durationValue": "{{value}} دقيقة",
+      "isAppointmentRequired": "يتطلب موعدًا",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "speciality": "التخصص",
+      "serviceName": "اسم الخدمة",
+      "estimatedDurationMin": "المدة التقديرية (بالدقائق)",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 10 و500 حرف.",
+      "isAppointmentRequired": "يتطلب موعدًا",
+      "isActive": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع خدمة",
+      "updateTitle": "تحديث نوع الخدمة",
+      "description": "إعداد بيانات نوع الخدمة",
+      "saveButton": "حفظ نوع الخدمة",
+      "updateButton": "تحديث نوع الخدمة"
+    }
+  },
+  "serviceCreationA": {
+    "list": {
+      "title": "إنشاء الخدمات",
+      "create": "إنشاء خدمة",
+      "exit": "خروج",
+      "tableName": "الخدمات",
+      "minutes": "{{value}} دقيقة",
+      "priceValue": "{{value}} ر.س"
+    },
+    "columns": {
+      "serviceCode": "رمز الخدمة",
+      "serviceName": "اسم الخدمة",
+      "serviceType": "نوع الخدمة",
+      "speciality": "التخصص",
+      "serviceDuration": "مدة الخدمة",
+      "price": "السعر",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "breadcrumb": {
+      "service": "الخدمة"
+    },
+    "create": {
+      "createTitle": "إنشاء خدمة",
+      "updateTitle": "تحديث الخدمة",
+      "createDescription": "أنشئ خدمة فرعية جديدة واضبطها بإدخال تفاصيلها ومدتها وسعرها.",
+      "updateDescription": "عدّل تفاصيل الخدمة وأدر جميع إعداداتها المرتبطة من مكان واحد.",
+      "detailsTitle": "تفاصيل الخدمة",
+      "detailsDescription": "أدخل معلومات الخدمة",
+      "createButton": "إنشاء الخدمة",
+      "updateButton": "تحديث الخدمة"
+    },
+    "tabs": {
+      "config": "إعداد الخدمة",
+      "discount": "الخصم",
+      "commission": "العمولة",
+      "doctor": "الطبيب",
+      "location": "الموقع",
+      "resource": "المورد",
+      "tax": "الضريبة",
+      "consumables": "المستهلكات"
+    },
+    "form": {
+      "serviceCode": "رمز الخدمة",
+      "serviceCodePlaceholder": "أدخل رمز الخدمة",
+      "serviceName": "اسم الخدمة",
+      "serviceNamePlaceholder": "أدخل اسم الخدمة",
+      "duration": "مدة الخدمة (بالدقائق)",
+      "durationPlaceholder": "مدة الخدمة",
+      "price": "السعر",
+      "pricePlaceholder": "أدخل السعر",
+      "speciality": "التخصص",
+      "serviceType": "نوع الخدمة",
+      "serviceActive": "الخدمة نشطة",
+      "description": "وصف الخدمة",
+      "descriptionPlaceholder": "أدخل الوصف..."
+    },
+    "messages": {
+      "fillRequired": "يرجى تعبئة جميع الحقول المطلوبة في إنشاء الخدمة",
+      "saveFailed": "ما قدرنا نحفظ الخدمة!",
+      "updated": "تم تحديث الخدمة!",
+      "created": "تم إنشاء الخدمة!",
+      "idMissing": "تم إنشاء الخدمة، لكن لم يتم إرجاع معرّف الخدمة الفرعية."
+    },
+    "doctor": {
+      "selectFirst": "يرجى اختيار الطبيب أولاً:",
+      "unknownDoctor": "طبيب غير معروف",
+      "config": {
+        "title": "إعداد الطبيب",
+        "description": "أدخل معلومات الطبيب",
+        "addDoctor": "إضافة طبيب",
+        "saveDoctor": "حفظ الطبيب",
+        "updateDoctor": "تحديث الطبيب"
+      },
+      "configList": {
+        "title": "قائمة إعدادات الأطباء"
+      },
+      "commissionConfig": {
+        "title": "إعداد عمولة الطبيب",
+        "description": "أدخل معلومات عمولة الطبيب",
+        "save": "حفظ عمولة الطبيب"
+      },
+      "commissionList": {
+        "title": "عمولة الطبيب",
+        "description": "جميع العمولات المتاحة لهذه الخدمة"
+      },
+      "discountConfig": {
+        "title": "إعداد خصم الطبيب",
+        "description": "أدخل معلومات خصم الطبيب",
+        "save": "حفظ خصم الطبيب"
+      },
+      "discountList": {
+        "title": "خصم الطبيب",
+        "description": "جميع الخصومات المتاحة لهذه الخدمة"
+      },
+      "fields": {
+        "startDateTime": "تاريخ ووقت البداية",
+        "endDateTime": "تاريخ ووقت النهاية",
+        "duration": "مدة الخدمة (بالدقائق)",
+        "durationPlaceholder": "مدة الخدمة",
+        "dayOfWeek": "يوم الأسبوع",
+        "dayOfWeekPlaceholder": "اختر يوم الأسبوع",
+        "doctor": "الطبيب",
+        "doctorPlaceholder": "اختر الطبيب",
+        "serviceCommission": "عمولة الخدمة",
+        "commissionRate": "نسبة العمولة (%)",
+        "commissionValue": "قيمة العمولة",
+        "maxCommissionAmount": "الحد الأقصى لمبلغ العمولة",
+        "minCommissionAmount": "الحد الأدنى لمبلغ العمولة",
+        "selectDiscount": "اختر الخصم",
+        "selectDiscountPlaceholder": "اختر الخصم",
+        "discountAmount": "مبلغ الخصم",
+        "discountAmountPlaceholder": "مبلغ الخصم",
+        "discountRate": "نسبة الخصم",
+        "discountRatePlaceholder": "نسبة الخصم"
+      },
+      "columns": {
+        "doctorName": "اسم الطبيب",
+        "daysOfWeek": "أيام الأسبوع",
+        "startDateTime": "تاريخ ووقت البداية",
+        "endDateTime": "تاريخ ووقت النهاية",
+        "duration": "المدة",
+        "doctor": "الطبيب",
+        "commissionName": "اسم العمولة",
+        "commissionRate": "نسبة العمولة",
+        "maxCommissionAmount": "الحد الأقصى لمبلغ العمولة",
+        "minCommissionAmount": "الحد الأدنى لمبلغ العمولة",
+        "discount": "الخصم",
+        "type": "النوع",
+        "amount": "المبلغ"
+      },
+      "discountType": {
+        "percentage": "نسبة مئوية",
+        "fixed": "مبلغ ثابت"
+      },
+      "days": {
+        "sunday": "الأحد",
+        "monday": "الاثنين",
+        "tuesday": "الثلاثاء",
+        "wednesday": "الأربعاء",
+        "thursday": "الخميس",
+        "friday": "الجمعة",
+        "saturday": "السبت"
+      },
+      "messages": {
+        "fillRequiredAppointment": "يرجى تعبئة جميع الحقول المطلوبة في موعد الطبيب",
+        "selectDoctor": "يرجى اختيار الطبيب",
+        "endAfterStart": "يجب أن يكون وقت النهاية بعد وقت البداية",
+        "availabilitySaveFailed": "ما قدرنا نحفظ توفّر الطبيب!",
+        "availabilitySaved": "تم حفظ إعداد موعد الطبيب!",
+        "appointmentSaveFailed": "ما قدرنا نحفظ موعد الطبيب!",
+        "fillRequiredCommission": "يرجى تعبئة جميع الحقول المطلوبة في عمولة الطبيب",
+        "noCommissionMapping": "ما لقينا ربط عمولة لهذه الخدمة. يرجى إضافة العمولة أولاً.",
+        "commissionSaveFailed": "ما قدرنا نحفظ عمولة الطبيب!",
+        "commissionSaved": "تم حفظ إعداد عمولة الطبيب!",
+        "fillRequiredDiscount": "يرجى تعبئة جميع الحقول المطلوبة في خصم الطبيب",
+        "noDiscountMapping": "ما لقينا ربط خصم لهذه الخدمة. يرجى إضافة الخصم أولاً.",
+        "discountSaveFailed": "ما قدرنا نحفظ خصم الطبيب!",
+        "discountSaved": "تم حفظ إعداد خصم الطبيب!",
+        "mapCommissionFailed": "ما قدرنا نربط العمولة.",
+        "mapDiscountFailed": "ما قدرنا نربط الخصم."
+      }
+    },
+    "location": {
+      "config": {
+        "title": "إعداد الموقع",
+        "description": "أدخل معلومات الموقع",
+        "save": "حفظ الموقع"
+      },
+      "list": {
+        "title": "قائمة إعدادات المواقع"
+      },
+      "fields": {
+        "doctor": "الطبيب",
+        "doctorPlaceholder": "أدخل اسم الطبيب",
+        "location": "الموقع",
+        "locationPlaceholder": "أدخل الموقع",
+        "startDateTime": "تاريخ ووقت البداية",
+        "endDateTime": "تاريخ ووقت النهاية"
+      },
+      "columns": {
+        "doctorName": "اسم الطبيب",
+        "locationName": "اسم الموقع",
+        "clinicType": "نوع العيادة",
+        "fromDateTime": "من تاريخ ووقت",
+        "toDateTime": "إلى تاريخ ووقت"
+      }
+    },
+    "discount": {
+      "config": {
+        "title": "إعداد الخصم",
+        "discountCrumb": "الخصم",
+        "description": "أدخل معلومات الخصم",
+        "add": "إضافة خصم",
+        "save": "حفظ الخصم",
+        "update": "تحديث الخصم"
+      },
+      "list": {
+        "title": "جميع الخصومات",
+        "description": "جميع الخصومات المتاحة لهذه الخدمة"
+      },
+      "type": {
+        "percentage": "نسبة مئوية",
+        "fixed": "مبلغ ثابت"
+      },
+      "fields": {
+        "discountType": "نوع الخصم",
+        "discountTypePlaceholder": "اختر نوع الخصم",
+        "selectDiscount": "اختر الخصم",
+        "discountRate": "قيمة نسبة الخصم (%)",
+        "discountRatePlaceholder": "أدخل نسبة الخصم",
+        "discountAmount": "مبلغ الخصم",
+        "discountAmountPlaceholder": "أدخل مبلغ الخصم",
+        "maxDiscount": "الحد الأقصى للخصم",
+        "maxDiscountPlaceholder": "أدخل الحد الأقصى للخصم"
+      },
+      "columns": {
+        "discountName": "اسم الخصم",
+        "discountType": "نوع الخصم",
+        "discountRate": "نسبة الخصم",
+        "maxDiscountAmount": "الحد الأقصى لمبلغ الخصم"
+      }
+    },
+    "resource": {
+      "config": {
+        "title": "إعداد الموارد",
+        "description": "أدخل معلومات الموارد",
+        "save": "حفظ الموارد"
+      },
+      "list": {
+        "title": "قائمة إعدادات الموارد"
+      },
+      "fields": {
+        "resourceType": "نوع المورد",
+        "resourceTypePlaceholder": "اختر نوع المورد",
+        "resourceName": "اسم المورد",
+        "resourceNamePlaceholder": "أدخل اسم المورد",
+        "isMandatory": "إلزامي"
+      },
+      "columns": {
+        "resourceName": "اسم المورد",
+        "resourceCode": "رمز المورد",
+        "resourceType": "نوع المورد",
+        "description": "الوصف"
+      }
+    }
+  },
+  "serviceCreationB": {
+    "common": {
+      "service": "الخدمة"
+    },
+    "options": {
+      "percentage": "نسبة مئوية",
+      "fixed": "مبلغ ثابت",
+      "yes": "نعم",
+      "no": "لا"
+    },
+    "days": {
+      "sunday": "الأحد",
+      "monday": "الاثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة",
+      "saturday": "السبت"
+    },
+    "units": {
+      "durationMins_zero": "{{count}} دقيقة",
+      "durationMins_one": "دقيقة واحدة",
+      "durationMins_two": "دقيقتان",
+      "durationMins_few": "{{count}} دقائق",
+      "durationMins_many": "{{count}} دقيقة",
+      "durationMins_other": "{{count}} دقيقة"
+    },
+    "commission": {
+      "title": "إعداد العمولة",
+      "subtitle": "إعداد معلومات العمولة",
+      "addButton": "إضافة عمولة",
+      "saveButton": "حفظ العمولة",
+      "listTitle": "جميع العمولات",
+      "listDescription": "جميع العمولات المتاحة لهذه الخدمة",
+      "form": {
+        "commissionType": "نوع العمولة",
+        "commissionTypePlaceholder": "اختر نوع العمولة",
+        "commission": "اختر العمولة",
+        "commissionRate": "نسبة العمولة (%)",
+        "commissionAmount": "مبلغ العمولة",
+        "maxCommission": "الحد الأقصى لمبلغ العمولة",
+        "minCommission": "الحد الأدنى لمبلغ العمولة",
+        "fromSelected": "من العمولة المختارة"
+      },
+      "columns": {
+        "name": "اسم العمولة",
+        "type": "نوع العمولة",
+        "rate": "نسبة العمولة",
+        "max": "الحد الأقصى لمبلغ العمولة",
+        "min": "الحد الأدنى لمبلغ العمولة"
+      },
+      "messages": {
+        "mappingFailed": "ما قدرنا نحفظ ربط الخصم.",
+        "validation": "الرجاء تعبئة جميع الحقول المطلوبة في إعداد العمولة",
+        "saveFailed": "ما قدرنا نحفظ العمولة!",
+        "saved": "تم حفظ العمولة!"
+      }
+    },
+    "discount": {
+      "messages": {
+        "mappingFailed": "ما قدرنا نحفظ ربط الخصم.",
+        "validation": "الرجاء تعبئة جميع الحقول المطلوبة في إعداد الخصم",
+        "saveFailed": "ما قدرنا نحفظ الخصم!",
+        "saved": "تم حفظ الخصم!"
+      }
+    },
+    "tax": {
+      "title": "إعداد الضريبة",
+      "subtitle": "إعداد معلومات الضريبة",
+      "listTitle": "قائمة إعدادات الضريبة",
+      "saveButton": "حفظ الضريبة",
+      "form": {
+        "tax": "الضريبة",
+        "taxPlaceholder": "اختر الضريبة",
+        "taxRate": "نسبة الضريبة",
+        "taxRatePlaceholder": "أدخل نسبة الضريبة"
+      },
+      "columns": {
+        "name": "اسم الضريبة",
+        "displayName": "الاسم المعروض للضريبة",
+        "rate": "نسبة الضريبة (%)"
+      },
+      "messages": {
+        "validation": "الرجاء تعبئة جميع الحقول المطلوبة في الضريبة",
+        "saveFailed": "ما قدرنا نحفظ الضريبة!",
+        "saved": "تم حفظ إعداد الضريبة!"
+      }
+    },
+    "inventory": {
+      "title": "المستهلكات المطلوبة",
+      "subtitle": "أضف المستهلكات التي تستخدمها هذه الخدمة في كل زيارة",
+      "listTitle": "المستهلكات المرتبطة",
+      "listDescription": "جميع المستهلكات المرتبطة بهذه الخدمة",
+      "addButton": "إضافة مستهلك",
+      "form": {
+        "consumable": "المستهلك",
+        "consumablePlaceholder": "اختر المستهلك",
+        "quantity": "الكمية",
+        "quantityPlaceholder": "أدخل الكمية"
+      },
+      "columns": {
+        "itemName": "اسم الصنف",
+        "quantity": "الكمية",
+        "isActive": "نشط"
+      },
+      "messages": {
+        "validation": "الرجاء تعبئة جميع الحقول المطلوبة للمستهلك",
+        "saveFailed": "ما قدرنا نحفظ بيانات المخزون!",
+        "added": "تمت إضافة المستهلك إلى الخدمة!",
+        "addFailed": "ما قدرنا نضيف المستهلك!"
+      }
+    },
+    "resource": {
+      "messages": {
+        "validation": "الرجاء تعبئة جميع الحقول المطلوبة في الموارد",
+        "saveFailed": "ما قدرنا نحفظ الموارد!",
+        "saved": "تم حفظ إعداد الموارد!"
+      }
+    },
+    "location": {
+      "messages": {
+        "validation": "الرجاء تعبئة جميع الحقول المطلوبة في الموقع",
+        "invalidDoctor": "الرجاء اختيار طبيب صحيح",
+        "noProviderType": "الطبيب المختار ما له نوع مقدم خدمة (providerTypeId). الرجاء مراجعة إعداد الطبيب.",
+        "saveFailed": "ما قدرنا نحفظ ربط الموقع بمقدم الخدمة والتخصص!",
+        "saved": "تم حفظ إعداد ربط الموقع بمقدم الخدمة والتخصص!"
+      }
+    }
+  },
+  "resourceMapper": {
+    "list": {
+      "title": "بيانات الموارد الرئيسية",
+      "add": "إضافة مورد",
+      "exit": "خروج",
+      "tableName": "الموارد"
+    },
+    "columns": {
+      "resourceCode": "رمز المورد",
+      "resourceName": "اسم المورد",
+      "resourceType": "نوع المورد",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "resourceCode": "رمز المورد",
+      "resourceCodePlaceholder": "أدخل رمز المورد",
+      "resourceName": "اسم المورد",
+      "resourceNamePlaceholder": "أدخل اسم المورد",
+      "resourceType": "نوع المورد",
+      "resourceTypePlaceholder": "اختر نوع المورد",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أدخل الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 10 و500 حرف.",
+      "isActive": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء مورد",
+      "updateTitle": "تعديل المورد",
+      "description": "إعداد بيانات المورد الرئيسية",
+      "saveButton": "حفظ المورد",
+      "updateButton": "تحديث المورد"
+    }
+  },
+  "resourceMappingCreation": {
+    "list": {
+      "title": "ربط الموارد بالخدمات",
+      "add": "إضافة ربط مورد",
+      "exit": "خروج",
+      "tableName": "ربط الموارد"
+    },
+    "columns": {
+      "subService": "الخدمة الفرعية",
+      "resource": "المورد",
+      "resourceType": "نوع المورد",
+      "isMandatory": "إلزامي",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "service": "الخدمة",
+      "servicePlaceholder": "اختر الخدمة",
+      "subService": "الخدمة الفرعية",
+      "subServicePlaceholder": "اختر الخدمة الفرعية",
+      "subServiceSelectFirst": "اختر الخدمة أولاً",
+      "resource": "المورد",
+      "resourcePlaceholder": "اختر المورد",
+      "resourceType": "نوع المورد",
+      "resourceTypePlaceholder": "نوع المورد",
+      "isMandatory": "إلزامي",
+      "isActive": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء ربط مورد",
+      "updateTitle": "تعديل ربط المورد",
+      "description": "ربط الموارد بالخدمات والخدمات الفرعية",
+      "saveButton": "حفظ ربط المورد",
+      "updateButton": "تحديث ربط المورد"
+    }
+  },
+  "resourceTypeCreation": {
+    "list": {
+      "title": "قائمة ربط الموارد",
+      "add": "إضافة مورد",
+      "exit": "خروج",
+      "tableName": "ربط الموارد"
+    },
+    "columns": {
+      "code": "رمز نوع المورد",
+      "name": "اسم نوع المورد",
+      "description": "الوصف",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "name": "اسم نوع المورد",
+      "namePlaceholder": "أدخل اسم نوع المورد",
+      "isActive": "نشط",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أدخل الوصف"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع مورد",
+      "updateTitle": "تحديث نوع المورد",
+      "description": "إعداد البيانات الرئيسية لنوع المورد",
+      "saveButton": "حفظ نوع المورد",
+      "updateButton": "تحديث نوع المورد"
+    }
+  },
+  "commissionCreation": {
+    "list": {
+      "title": "قائمة العمولات",
+      "add": "إضافة عمولة",
+      "exit": "خروج",
+      "tableName": "العمولات"
+    },
+    "columns": {
+      "name": "اسم العمولة",
+      "rate": "نسبة العمولة (%)",
+      "value": "قيمة العمولة",
+      "minAmount": "الحد الأدنى للمبلغ",
+      "maxAmount": "الحد الأقصى للمبلغ",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "name": "اسم العمولة",
+      "type": "نوع العمولة",
+      "typePercentage": "نسبة مئوية",
+      "typeFixed": "مبلغ ثابت",
+      "rate": "نسبة العمولة (%)",
+      "value": "قيمة العمولة",
+      "minAmount": "الحد الأدنى لمبلغ العمولة",
+      "maxAmount": "الحد الأقصى لمبلغ العمولة",
+      "isActive": "نشط"
+    },
+    "create": {
+      "formHeading": "نموذج العمولة",
+      "createTitle": "إنشاء عمولة",
+      "updateTitle": "تحديث العمولة",
+      "description": "إعداد بيانات العمولة",
+      "saveButton": "حفظ العمولة",
+      "updateButton": "تحديث العمولة"
+    }
+  },
+  "commissionMapperCreation": {
+    "list": {
+      "title": "قائمة ربط العمولات",
+      "add": "إضافة ربط عمولة",
+      "exit": "خروج",
+      "tableName": "ربط العمولات"
+    },
+    "columns": {
+      "commissionName": "اسم العمولة",
+      "subServiceName": "اسم الخدمة الفرعية",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "commission": "العمولة",
+      "commissionPlaceholder": "اختر العمولة",
+      "subService": "الخدمة الفرعية",
+      "subServicePlaceholder": "اختر الخدمة الفرعية",
+      "isActive": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء ربط عمولة",
+      "updateTitle": "تحديث ربط العمولة",
+      "description": "إعداد بيانات ربط العمولة",
+      "saveButton": "حفظ ربط العمولة",
+      "updateButton": "تحديث ربط العمولة"
+    }
+  },
+  "discountCreation": {
+    "list": {
+      "title": "قائمة الخصومات",
+      "add": "إضافة خصم",
+      "exit": "خروج",
+      "tableName": "الخصومات"
+    },
+    "columns": {
+      "name": "اسم الخصم",
+      "type": "نوع الخصم",
+      "rate": "نسبة الخصم (%)",
+      "maxAmount": "الحد الأقصى للمبلغ",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "type": {
+      "fixed": "مبلغ ثابت",
+      "percentage": "نسبة مئوية"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "name": "اسم الخصم",
+      "type": "نوع الخصم",
+      "typePercentage": "نسبة مئوية",
+      "typeFixed": "مبلغ ثابت",
+      "rate": "نسبة الخصم (%)",
+      "maxAmount": "الحد الأقصى لمبلغ الخصم",
+      "isActive": "نشط"
+    },
+    "create": {
+      "formHeading": "نموذج الخصم",
+      "createTitle": "إنشاء خصم",
+      "updateTitle": "تحديث الخصم",
+      "description": "إعداد بيانات الخصم",
+      "saveButton": "حفظ الخصم",
+      "updateButton": "تحديث الخصم"
+    }
+  },
+  "discountMapperCreation": {
+    "list": {
+      "title": "قائمة ربط الخصومات",
+      "add": "إضافة ربط خصم",
+      "exit": "خروج",
+      "tableName": "ربط الخصومات"
+    },
+    "columns": {
+      "discountName": "اسم الخصم",
+      "subServiceName": "اسم الخدمة الفرعية",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "discount": "الخصم",
+      "discountPlaceholder": "اختر الخصم",
+      "subService": "الخدمة الفرعية",
+      "subServicePlaceholder": "اختر الخدمة الفرعية",
+      "isActive": "نشط"
+    },
+    "create": {
+      "formHeading": "نموذج ربط الخصم",
+      "createTitle": "إنشاء ربط خصم",
+      "updateTitle": "تحديث ربط الخصم",
+      "description": "إعداد بيانات ربط الخصم",
+      "saveButton": "حفظ ربط الخصم",
+      "updateButton": "تحديث ربط الخصم"
+    }
+  }
+}

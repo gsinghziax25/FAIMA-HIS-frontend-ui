@@ -1,0 +1,199 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "login": {
+    "shared": {
+      "loginImageAlt": "Login illustration",
+      "logoAlt": "Logo",
+      "backToLogin": "Back to Login",
+      "serverError": "Server error. Please try again later!",
+      "networkError": "Network error. Please check your connection!"
+    },
+    "page": {
+      "welcomeBack": "Welcome Back",
+      "subtitle": "Enter your user name and password to access your account.",
+      "username": "User Name",
+      "usernamePlaceholder": "Your username",
+      "password": "Password",
+      "passwordPlaceholder": "Your password",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "forgotPassword": "Forgot Password?",
+      "signIn": "Sign In",
+      "signingIn": "Signing In...",
+      "invalidCredentials": "Invalid username or password"
+    },
+    "forgot": {
+      "title": "Forgot Password",
+      "subtitle": "We’ll send a verification code to your email address",
+      "email": "Email",
+      "emailPlaceholder": "example@mail.com",
+      "sendCode": "Send Verification Code",
+      "sending": "Sending...",
+      "invalidEmail": "Please enter a valid email address",
+      "codeSent": "Password reset code sent to your email successfully.",
+      "emailNotFound": "Email not found in our records."
+    },
+    "otp": {
+      "title": "Verify OTP",
+      "subtitle": "Enter the 6-digit verification code sent to your email",
+      "otpCode": "OTP Code",
+      "verify": "Verify Code",
+      "verifying": "Verifying...",
+      "resend": "Resend OTP",
+      "resending": "Resending...",
+      "invalid": "Invalid OTP. Please try again.",
+      "verified": "OTP Verified Successfully!"
+    },
+    "reset": {
+      "title": "Reset Password",
+      "subtitle": "Enter your new password to reset.",
+      "newPassword": "New Password",
+      "newPasswordPlaceholder": "Enter New Password",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "Enter Confirm Password",
+      "resetBtn": "Reset Password",
+      "resetting": "Resetting...",
+      "passwordRequired": "Please enter your new password",
+      "passwordMismatch": "Passwords do not match",
+      "success": "Your password has been reset successfully."
+    },
+    "role": {
+      "title": "Select Role and Entity",
+      "subtitle": "Select Entity and Role to login.",
+      "entity": "Entity",
+      "role": "Role",
+      "select": "Select",
+      "signIn": "Sign In",
+      "selectRoleError": "Please select a role to login.",
+      "selectEntityError": "Please select an entity.",
+      "termsError": "You must agree to the Terms & Conditions!",
+      "loginSuccess": "Login successful!"
+    }
+  },
+  "superAdmin": {
+    "dashboard": {
+      "welcome": "Welcome, Super Admin!",
+      "subtitle": "Manage all users, system settings, and reports from here.",
+      "totalUsers": "Total Users",
+      "activeSessions": "Active Sessions",
+      "pendingApprovals": "Pending Approvals",
+      "systemLogs": "System Logs",
+      "manageUsers": "Manage Users",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "block": "Block",
+      "addUser": "Add User",
+      "manageRoles": "Manage Roles",
+      "systemSettings": "System Settings",
+      "viewLogs": "View Logs"
+    },
+    "settings": {
+      "title": "Page Coming Soon!",
+      "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+      "goHome": "Go Back Home"
+    }
+  },
+  "opdQueueDisplay": {
+    "patientFallback": "Patient",
+    "logoAlt": "Logo",
+    "notConfigured": {
+      "title": "Display not configured",
+      "message": "This screen isn't linked to a branch yet. Contact your admin to configure it."
+    },
+    "header": {
+      "title": "Queue Status",
+      "subtitle": "Live queue display"
+    },
+    "summary": {
+      "totalPatients": "Total Patients",
+      "waiting": "Waiting",
+      "inConsultation": "In Consultation",
+      "completed": "Completed",
+      "roomed": "Roomed",
+      "onHold": "On Hold"
+    },
+    "nowServing": {
+      "title": "Now Serving",
+      "subtitle": "Currently in consultation",
+      "badge": "OPD",
+      "visit": "Visit",
+      "emptyTitle": "No patient in consultation",
+      "emptyMessage": "All patients are currently in the waiting queue.",
+      "nextTitle": "Next patient to be called",
+      "token": "Token",
+      "nextEmpty": "Patient will be assigned from the waiting queue.",
+      "currentTime": "Current Time",
+      "nextAppointment": "Next Appointment"
+    },
+    "columns": {
+      "token": "Token No.",
+      "patientName": "Patient Name",
+      "visitNo": "Visit No.",
+      "apptTime": "Appt. Time",
+      "waitTime": "Wait Time",
+      "priority": "Priority",
+      "status": "Status",
+      "checkInTime": "Check-In Time"
+    },
+    "waitingQueue": {
+      "title": "Waiting Queue",
+      "subtitle": "Patients waiting for consultation",
+      "searchPlaceholder": "Search by name, token, visit no...",
+      "empty": "No patients in queue"
+    },
+    "recentlyCompleted": {
+      "title": "Recently Completed",
+      "subtitle": "Recently completed patient visits",
+      "empty": "No completed visits yet today"
+    },
+    "footer": {
+      "updated": "Updated <bdi>{{time}}</bdi> — refreshes every 15 seconds",
+      "auto": "Refreshes automatically every 15 seconds"
+    },
+    "status": {
+      "waiting": "Waiting",
+      "in_consultation": "In Consultation",
+      "completed": "Completed",
+      "no_show": "No Show",
+      "cancelled": "Cancelled",
+      "roomed": "Roomed",
+      "on_hold": "On Hold"
+    },
+    "priority": {
+      "high": "High",
+      "normal": "Normal",
+      "low": "Low",
+      "urgent": "Urgent",
+      "emergency": "Emergency",
+      "routine": "Routine"
+    }
+  }
+}

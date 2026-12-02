@@ -1,0 +1,1508 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "quotationRfq": {
+    "list": {
+      "title": "عروض الأسعار ومتابعة طلبات عروض الأسعار",
+      "subtitle": "ردود الموردين على طلبات الصرف المفتوحة، ومقارنة أقل سعر.",
+      "export": "تصدير",
+      "enterQuotation": "إدخال عرض سعر",
+      "exit": "خروج",
+      "tableName": "عروض الأسعار / طلبات عروض الأسعار"
+    },
+    "columns": {
+      "qtnNo": "رقم عرض السعر",
+      "vendor": "المورّد",
+      "indent": "طلب الصرف",
+      "items": "الأصناف",
+      "quoted": "المسعّر",
+      "totalAmount": "إجمالي المبلغ (ر.س)",
+      "submitted": "تاريخ التقديم",
+      "until": "ساري حتى",
+      "status": "الحالة"
+    },
+    "status": {
+      "received": "مستلم",
+      "negotiating": "قيد التفاوض",
+      "pending": "قيد الانتظار"
+    },
+    "form": {
+      "quotationNo": {
+        "label": "رقم عرض السعر",
+        "placeholder": "أدخل رقم عرض السعر"
+      },
+      "quotationDate": {
+        "label": "تاريخ عرض السعر"
+      },
+      "indentId": {
+        "label": "مرجع طلب الصرف",
+        "placeholder": "اختر طلب الصرف"
+      },
+      "vendorId": {
+        "label": "المورّد",
+        "placeholder": "اختر المورّد"
+      },
+      "validUntil": {
+        "label": "عرض السعر ساري حتى"
+      },
+      "paymentTerms": {
+        "label": "شروط الدفع",
+        "placeholder": "اختر شروط الدفع"
+      },
+      "manufacturer": {
+        "label": "الشركة المصنّعة",
+        "placeholder": "اختر الشركة المصنّعة"
+      },
+      "dispatchDate": {
+        "label": "تاريخ الشحن"
+      }
+    },
+    "create": {
+      "title": "إنشاء عرض سعر / طلب عرض سعر",
+      "description": "تسجيل سعر المورّد والضريبة وفترة الصلاحية وتاريخ الانتهاء وتفاصيل الدفعة.",
+      "saveDraft": "حفظ كمسودة",
+      "submit": "إرسال عرض السعر",
+      "paymentTerms": {
+        "advance": "دفعة مقدمة",
+        "cash_on_delivery": "الدفع عند الاستلام",
+        "days_zero": "{{count}} يوم",
+        "days_one": "{{count}} يوم",
+        "days_two": "{{count}} يومين",
+        "days_few": "{{count}} أيام",
+        "days_many": "{{count}} يومًا",
+        "days_other": "{{count}} يوم"
+      },
+      "messages": {
+        "draftSaved": "تم حفظ مسودة عرض السعر",
+        "submitted": "تم إرسال عرض السعر بنجاح"
+      },
+      "validation": {
+        "validUntilBeforeDate": "تاريخ سريان العرض ما يصير يكون قبل تاريخ عرض السعر",
+        "dispatchBeforeDate": "تاريخ الشحن ما يصير يكون قبل تاريخ عرض السعر"
+      }
+    },
+    "generate": {
+      "title": "قائمة أسعار العروض والمتابعة",
+      "exit": "خروج",
+      "itemCols": {
+        "no": "#",
+        "itemName": "اسم الصنف",
+        "indentNo": "رقم طلب الصرف",
+        "indentDate": "تاريخ طلب الصرف",
+        "category": "الفئة",
+        "unit": "الوحدة",
+        "minStock": "الحد الأدنى للمخزون",
+        "available": "المتوفر",
+        "required": "المطلوب",
+        "batchStatus": "حالة الدفعة"
+      },
+      "quoteCols": {
+        "select": "اختيار",
+        "rank": "الترتيب",
+        "vendor": "المورّد",
+        "availableQty": "الكمية المتوفرة",
+        "rate": "السعر",
+        "gst": "الضريبة %",
+        "disc": "الخصم %",
+        "freight": "الشحن (ر.س)",
+        "landedRate": "السعر الواصل",
+        "total": "الإجمالي",
+        "payDays": "أيام السداد",
+        "dispatch": "الشحن",
+        "expiry": "تاريخ الانتهاء",
+        "lastPoRate": "سعر آخر أمر شراء",
+        "action": "الإجراء"
+      },
+      "status": {
+        "critical": "حرج",
+        "low": "منخفض",
+        "ok": "جيد"
+      },
+      "quotedItems": "الأصناف المسعّرة",
+      "negotiate": "تفاوض",
+      "generatePo": "إنشاء أمر شراء",
+      "confirm": {
+        "title": "إنشاء أمر شراء طارئ؟",
+        "description": "سيتم تحويل أمر الشراء الطارئ إلى <b><bdi>{{approver}}</bdi></b> للاعتماد الرقمي الفوري.<br />وسيتم إشعار المورّد برسالة نصية وبريد إلكتروني.",
+        "confirmText": "تأكيد وإنشاء"
+      }
+    },
+    "negotiation": {
+      "title": "التفاوض مع المورّد",
+      "columns": {
+        "round": "الجولة",
+        "date": "التاريخ",
+        "offeredBy": "مقدّم العرض",
+        "rate": "السعر (ر.س)",
+        "remarks": "الملاحظات",
+        "status": "الحالة"
+      },
+      "offeredBy": {
+        "vendor": "المورّد",
+        "buyer": "المشتري"
+      },
+      "status": {
+        "resolved": "تم الاتفاق",
+        "sent": "تم الإرسال"
+      },
+      "vendor": "المورّد",
+      "item": "الصنف",
+      "currentRate": "السعر الحالي (ر.س)",
+      "counterOffer": "العرض المقابل (ر.س)",
+      "remarks": "الملاحظات",
+      "remarksPlaceholder": "نرجو تقديم سعر أفضل من أجل التعاون طويل الأمد",
+      "expectedDelivery": "مدة التوريد المتوقعة (بالأيام)",
+      "paymentTerms": "شروط الدفع",
+      "attachment": "المرفق",
+      "chooseFile": "اختيار ملف",
+      "noFile": "لم يتم اختيار ملف",
+      "removeAttachment": "إزالة المرفق",
+      "history": "سجل التفاوض",
+      "noHistory": "ما لقينا سجل تفاوض",
+      "send": "إرسال العرض المقابل",
+      "days_zero": "{{count}} يوم",
+      "days_one": "{{count}} يوم",
+      "days_two": "{{count}} يومين",
+      "days_few": "{{count}} أيام",
+      "days_many": "{{count}} يومًا",
+      "days_other": "{{count}} يوم"
+    }
+  },
+  "indentLedger": {
+    "list": {
+      "title": "ربط طلبات المواد بالمورّدين",
+      "addLedger": "إضافة سجل",
+      "exit": "خروج",
+      "tableName": "بيانات طلبات المواد"
+    },
+    "columns": {
+      "indentNo": "رقم طلب المواد",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "indentNo": "رقم طلب المواد",
+      "vendorList": "قائمة المورّدين",
+      "isShow": "إظهار",
+      "active": "الحالة"
+    },
+    "create": {
+      "updateTitle": "تعديل ربط طلب المواد بالمورّد",
+      "createTitle": "ربط طلب المواد بالمورّد",
+      "description": "إعداد بيانات سجل طلبات المواد",
+      "update": "تحديث السجل",
+      "save": "حفظ السجل"
+    },
+    "messages": {
+      "created": "تم إنشاء السجل بنجاح",
+      "updated": "تم تحديث السجل بنجاح",
+      "error": "صار خطأ، حاول مرة ثانية"
+    }
+  },
+  "vendorQuotation": {
+    "header": {
+      "rfq": "طلب عرض سعر",
+      "indent": "طلب المواد",
+      "vendor": "المورّد",
+      "deadline": "آخر موعد"
+    },
+    "intro": "أدخل عرضك لكل صنف مطلوب. الحقول المعلَّمة بـ * إلزامية.",
+    "table": {
+      "index": "#",
+      "item": "الصنف",
+      "requiredQty": "الكمية المطلوبة",
+      "make": "الشركة المصنّعة / العلامة التجارية",
+      "unitPrice": "سعر الوحدة *",
+      "taxPercent": "نسبة الضريبة %",
+      "deliveryDays": "مدة التوريد (أيام)",
+      "remarks": "ملاحظات",
+      "itemFallback": "الصنف"
+    },
+    "empty": "ما لقينا أصناف لطلب عرض السعر هذا.",
+    "submit": "إرسال عرض السعر",
+    "submitting": "جارٍ الإرسال...",
+    "success": {
+      "title": "تم إرسال عرض السعر",
+      "message": "شكرًا لك. تم استلام عرض السعر بنجاح."
+    },
+    "errors": {
+      "openFailed": "ما قدرنا نفتح طلب عرض السعر هذا.",
+      "invalidUnitPrice": "فضلاً أدخل سعر وحدة صحيح لكل صنف.",
+      "submitFailed": "ما قدرنا نرسل عرض السعر."
+    }
+  },
+  "directEmergencyPO": {
+    "list": {
+      "title": "أمر شراء طارئ مباشر",
+      "subtitle": "تجاوز مسار عروض الأسعار للمشتريات العاجلة أو المتفاوض عليها مسبقًا",
+      "export": "تصدير",
+      "exit": "خروج",
+      "addPO": "أمر شراء مباشر/طارئ",
+      "tableName": "أمر شراء مباشر/طارئ"
+    },
+    "columns": {
+      "poNumber": "رقم أمر الشراء",
+      "poType": "نوع أمر الشراء",
+      "priority": "الأولوية",
+      "isPrimary": "رئيسي",
+      "action": "الإجراء"
+    },
+    "form": {
+      "poDate": "تاريخ أمر الشراء",
+      "poType": "نوع أمر الشراء",
+      "vendor": "المورّد",
+      "department": "القسم",
+      "priority": "الأولوية",
+      "expectedDelivery": "تاريخ التسليم المتوقع",
+      "paymentTerms": "شروط الدفع",
+      "approvingAuthority": "جهة الاعتماد",
+      "emergencyReason": "سبب الشراء الطارئ",
+      "selectTenant": "اختر الجهة",
+      "enterEntityType": "أدخل نوع المنشأة"
+    },
+    "create": {
+      "title": "إنشاء أمر شراء مباشر/طارئ",
+      "description": "تجاوز مسار عروض الأسعار للمشتريات العاجلة أو المتفاوض عليها مسبقًا",
+      "saveDraft": "حفظ كمسودة",
+      "submitQuotation": "إرسال عرض السعر"
+    }
+  },
+  "indentsA": {
+    "create": {
+      "titleCreate": "إنشاء طلب مواد",
+      "titleEdit": "تحديث بند طلب المواد",
+      "subtitle": "أدخل تفاصيل بنود طلب المواد",
+      "submit": "إرسال طلب المواد",
+      "update": "تحديث",
+      "itemsHeading": "بنود طلب المواد",
+      "itemCount_zero": "{{count}} صنف",
+      "itemCount_one": "صنف واحد",
+      "itemCount_two": "صنفان",
+      "itemCount_few": "{{count}} أصناف",
+      "itemCount_many": "{{count}} صنفًا",
+      "itemCount_other": "{{count}} صنف",
+      "emptyTable": "اختر صنفًا واحدًا أو أكثر من النموذج.",
+      "columns": {
+        "serial": "م",
+        "select": "تحديد",
+        "itemName": "اسم الدواء / الصنف",
+        "quantity": "الكمية",
+        "isShow": "إظهار",
+        "remarks": "الملاحظات"
+      },
+      "placeholders": {
+        "quantity": "الكمية",
+        "remarks": "أدخل الملاحظات"
+      },
+      "selectForVendorAria": "تحديد {{name}} للمورّد",
+      "removeItem": "إزالة الصنف",
+      "toast": {
+        "selectVendorItem": "الرجاء تحديد صنف واحد على الأقل للمورّد",
+        "selectIndentItem": "الرجاء اختيار صنف واحد على الأقل في طلب المواد",
+        "invalidQuantity": "الرجاء إدخال كمية صحيحة لكل صنف",
+        "updated": "تم تحديث طلب المواد بنجاح"
+      }
+    },
+    "rfq": {
+      "title": "إرسال RFQ - طلب عرض سعر",
+      "itemCount_zero": "{{count}} صنف",
+      "itemCount_one": "صنف واحد",
+      "itemCount_two": "صنفان",
+      "itemCount_few": "{{count}} أصناف",
+      "itemCount_many": "{{count}} صنفًا",
+      "itemCount_other": "{{count}} صنف",
+      "subject": "عنوان طلب عرض السعر",
+      "deadline": "آخر موعد لتقديم العرض",
+      "openCalendarAria": "فتح تقويم آخر موعد لتقديم العرض",
+      "openCalendar": "فتح التقويم",
+      "vendorsToNotify": "المورّدون المراد إشعارهم",
+      "rating": "التقييم",
+      "emailTemplate": "قالب البريد الإلكتروني",
+      "emailHelp": "الحقول الرمادية/الحمراء وزر عرض السعر محمية. غيّر الموعد النهائي من حقل «آخر موعد لتقديم العرض» أعلاه فقط، أما بقية نص البريد وبيانات التواصل فيمكن تعديلها هنا.",
+      "editorAria": "قالب بريد طلب عرض السعر",
+      "toolbar": {
+        "bold": "عريض",
+        "italic": "مائل",
+        "underline": "تسطير",
+        "bulletList": "قائمة نقطية",
+        "numberedList": "قائمة مرقمة",
+        "bulletLabel": "• قائمة",
+        "numberedLabel": "1. قائمة"
+      },
+      "sendVia": "الإرسال عبر البريد الإلكتروني · الرسائل النصية · بوابة المورّدين",
+      "saveDraft": "حفظ كمسودة",
+      "sendTo_zero": "إرسال إلى {{count}} مورّد",
+      "sendTo_one": "إرسال إلى مورّد واحد",
+      "sendTo_two": "إرسال إلى مورّدَين",
+      "sendTo_few": "إرسال إلى {{count}} مورّدين",
+      "sendTo_many": "إرسال إلى {{count}} مورّدًا",
+      "sendTo_other": "إرسال إلى {{count}} مورّد",
+      "toast": {
+        "missingIndent": "بيانات طلب المواد غير مكتملة",
+        "selectDeadline": "الرجاء تحديد آخر موعد لتقديم العرض",
+        "deadlinePast": "لا يمكن أن يكون آخر موعد لتقديم العرض في الماضي",
+        "missingEmail": "البريد الإلكتروني غير موجود للمورّد {{name}}",
+        "updated": "تم تحديث طلب المواد بنجاح",
+        "created": "تم إنشاء طلب المواد بنجاح"
+      }
+    },
+    "vendors": {
+      "title": "تحميل المورّدين المؤهلين",
+      "subtitle": "حدّد مسبقًا المورّدين الذين يمكن إرسال طلب عرض سعر لهم عند إرسال طلب المواد",
+      "selectAllAria": "تحديد جميع المورّدين",
+      "selectVendorAria": "تحديد {{name}}",
+      "showItemsAria": "عرض أصناف {{name}}",
+      "hideItemsAria": "إخفاء أصناف {{name}}",
+      "noVendorMapped": "لا يوجد مورّد مرتبط",
+      "columns": {
+        "vendorName": "اسم المورّد",
+        "email": "البريد الإلكتروني",
+        "totalQuantity": "إجمالي الكمية",
+        "phone": "رقم الهاتف",
+        "items": "الأصناف",
+        "itemName": "اسم الصنف",
+        "quantity": "الكمية",
+        "remarks": "الملاحظات"
+      },
+      "addVendors": "إضافة مورّدين",
+      "addVendorsCount_zero": "إضافة {{count}} مورّد",
+      "addVendorsCount_one": "إضافة مورّد واحد",
+      "addVendorsCount_two": "إضافة مورّدَين",
+      "addVendorsCount_few": "إضافة {{count}} مورّدين",
+      "addVendorsCount_many": "إضافة {{count}} مورّدًا",
+      "addVendorsCount_other": "إضافة {{count}} مورّد",
+      "creatingIndent": "جارٍ إنشاء طلب المواد...",
+      "savingVendors": "جارٍ حفظ المورّدين...",
+      "toast": {
+        "selectVendor": "الرجاء اختيار مورّد واحد على الأقل",
+        "noValidVendor": "ما تم اختيار أي مورّد مرتبط صالح",
+        "missingIndent": "بيانات طلب المواد غير مكتملة. الرجاء إنشاء الطلب مرة ثانية.",
+        "created": "تم إنشاء طلب المواد بنجاح",
+        "vendorsAdded_zero": "تمت إضافة {{count}} مورّد إلى طلب المواد",
+        "vendorsAdded_one": "تمت إضافة مورّد واحد إلى طلب المواد",
+        "vendorsAdded_two": "تمت إضافة مورّدَين إلى طلب المواد",
+        "vendorsAdded_few": "تمت إضافة {{count}} مورّدين إلى طلب المواد",
+        "vendorsAdded_many": "تمت إضافة {{count}} مورّدًا إلى طلب المواد",
+        "vendorsAdded_other": "تمت إضافة {{count}} مورّد إلى طلب المواد"
+      }
+    }
+  },
+  "purchaseOrder": {
+    "status": {
+      "draft": "مسودة",
+      "pending": "قيد الانتظار",
+      "approved": "معتمد",
+      "sent": "مُرسل",
+      "partially_received": "مستلم جزئياً",
+      "received": "مستلم",
+      "closed": "مغلق",
+      "cancelled": "ملغي",
+      "rejected": "مرفوض"
+    },
+    "priority": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "emergency": "طارئ"
+    },
+    "type": {
+      "emergency": "طارئ",
+      "direct": "مباشر",
+      "regular": "عادي"
+    },
+    "list": {
+      "title": "أوامر الشراء",
+      "add": "إضافة أمر شراء",
+      "exit": "خروج",
+      "tableName": "أوامر الشراء",
+      "selectRow": "تحديد {{number}}",
+      "viewOrder": "عرض أمر الشراء",
+      "viewOrderNumber": "عرض {{number}}",
+      "stats": {
+        "approved": "الأوامر المعتمدة",
+        "pending": "قيد الانتظار",
+        "received": "الأوامر المستلمة",
+        "cancelled": "ملغاة"
+      },
+      "columns": {
+        "poNumber": "رقم أمر الشراء",
+        "date": "التاريخ",
+        "vendor": "المورّد",
+        "indent": "طلب الصرف",
+        "department": "القسم",
+        "items": "الأصناف",
+        "expected": "التاريخ المتوقع",
+        "amount": "المبلغ (SAR)",
+        "status": "الحالة"
+      }
+    },
+    "create": {
+      "titleCreate": "إنشاء أمر شراء",
+      "titleUpdate": "تعديل أمر شراء",
+      "cardAdd": "إضافة أمر شراء",
+      "description": "أدخل بيانات أمر الشراء",
+      "update": "تحديث",
+      "form": {
+        "poNumber": "رقم أمر الشراء",
+        "poDate": "تاريخ أمر الشراء",
+        "expectedDate": "التاريخ المتوقع",
+        "status": "الحالة",
+        "totalAmount": "المبلغ الإجمالي",
+        "discount": "الخصم",
+        "taxAmount": "مبلغ الضريبة",
+        "netAmount": "المبلغ الصافي",
+        "active": "نشط",
+        "inactive": "غير نشط",
+        "delete": "حذف"
+      },
+      "messages": {
+        "created": "تم إنشاء أمر الشراء بنجاح",
+        "updated": "تم تحديث أمر الشراء بنجاح"
+      }
+    },
+    "view": {
+      "title": "أمر الشراء",
+      "actions": {
+        "exit": "خروج",
+        "export": "تصدير",
+        "emailVendor": "إرسال بريد للمورّد",
+        "cancelPo": "إلغاء أمر الشراء",
+        "receiveItems": "استلام البضائع (GRN)"
+      },
+      "details": {
+        "poNumber": "رقم أمر الشراء",
+        "poDate": "تاريخ أمر الشراء",
+        "type": "النوع",
+        "vendor": "المورّد",
+        "vendorCode": "رمز المورّد",
+        "indentRef": "مرجع طلب الصرف",
+        "department": "القسم",
+        "expectedDelivery": "موعد التسليم المتوقع",
+        "priority": "الأولوية",
+        "status": "الحالة",
+        "paymentTerms": "شروط الدفع",
+        "deliveryAddress": "عنوان التسليم"
+      },
+      "items": {
+        "title": "أصناف الأمر",
+        "columns": {
+          "item": "الصنف",
+          "batch": "الدفعة",
+          "expiry": "تاريخ الانتهاء",
+          "qty": "الكمية",
+          "unit": "الوحدة",
+          "rate": "السعر",
+          "gst": "نسبة GST %",
+          "total": "الإجمالي (SAR)",
+          "received": "المستلم"
+        }
+      },
+      "audit": {
+        "title": "النشاط / سجل التدقيق",
+        "viewFullLog": "عرض السجل كاملاً",
+        "entries": {
+          "approvedByFinance": "تم اعتماد أمر الشراء من المالية",
+          "sentToVendor": "تم إرسال أمر الشراء إلى المورّد (بريد إلكتروني + بوابة)",
+          "generatedFromComparison": "تم إنشاء أمر الشراء من المقارنة",
+          "vendorSelected": "تم اختيار المورّد (L1)"
+        }
+      },
+      "summary": {
+        "title": "الملخص",
+        "discount": "الخصم",
+        "gst": "ضريبة السلع والخدمات (GST)",
+        "freight": "الشحن",
+        "grandTotal": "الإجمالي الكلي"
+      },
+      "receipt": {
+        "title": "حالة الاستلام",
+        "ordered": "المطلوبة",
+        "received": "المستلمة",
+        "pending": "المعلّقة",
+        "units_zero": "{{count}} وحدة",
+        "units_one": "وحدة واحدة",
+        "units_two": "وحدتان",
+        "units_few": "{{count}} وحدات",
+        "units_many": "{{count}} وحدة",
+        "units_other": "{{count}} وحدة",
+        "postGrn": "تسجيل إشعار استلام البضائع (GRN)"
+      },
+      "linked": {
+        "title": "المستندات المرتبطة",
+        "indent": "طلب الصرف",
+        "quotation": "عرض السعر",
+        "rateComparison": "ورقة مقارنة الأسعار",
+        "vendorProfile": "ملف المورّد"
+      }
+    },
+    "grn": {
+      "title": "إشعار استلام البضائع (GRN)",
+      "autoNumber": "{{number}} (تلقائي)",
+      "fields": {
+        "grnNo": "رقم GRN",
+        "receiptDate": "تاريخ الاستلام",
+        "invoiceNo": "رقم الفاتورة",
+        "invoiceDate": "تاريخ الفاتورة",
+        "receivedBy": "استلم بواسطة",
+        "qcStatus": "حالة فحص الجودة",
+        "store": "المستودع",
+        "vehicle": "المركبة / مستند التسليم",
+        "remarks": "الملاحظات"
+      },
+      "columns": {
+        "item": "الصنف",
+        "batch": "الدفعة",
+        "expiry": "تاريخ الانتهاء",
+        "ordered": "المطلوبة",
+        "alreadyReceived": "المستلمة سابقاً",
+        "receivingNow": "المستلمة الآن",
+        "qc": "فحص الجودة"
+      },
+      "qcRow": {
+        "pass": "ناجح",
+        "fail": "فاشل",
+        "hold": "محجوز"
+      },
+      "qcStatus": {
+        "passed": "ناجح",
+        "failed": "فاشل",
+        "pending": "قيد الانتظار"
+      },
+      "remarksPlaceholder": "أي اختلاف أو كسر أو نقص في التوريد أو ملاحظة عن سلسلة التبريد...",
+      "saveDraft": "حفظ كمسودة",
+      "post": "تسجيل GRN"
+    }
+  },
+  "currentStock": {
+    "list": {
+      "title": "المخزون الحالي",
+      "subtitle": "لحظي",
+      "refresh": "تحديث",
+      "export": "تصدير",
+      "exit": "خروج",
+      "stockRegister": "سجل المخزون",
+      "columns": {
+        "date": "التاريخ",
+        "itemName": "اسم الصنف",
+        "category": "الفئة",
+        "price": "السعر",
+        "qty": "الكمية",
+        "status": "الحالة",
+        "action": "الإجراء"
+      },
+      "status": {
+        "in_stock": "متوفر",
+        "low_stock": "منخفض",
+        "out_of_stock": "نفد المخزون"
+      },
+      "actions": {
+        "view": "عرض",
+        "transfer": "تحويل",
+        "adjust": "تسوية",
+        "return": "إرجاع",
+        "barcode": "الباركود"
+      },
+      "stats": {
+        "totalItems": "إجمالي الأصناف",
+        "inventoryValue": "قيمة المخزون",
+        "availableStock": "المخزون المتاح",
+        "reservedStock": "المخزون المحجوز",
+        "nearExpiry": "قريب الانتهاء",
+        "expired": "منتهي الصلاحية",
+        "outOfStock": "نفد المخزون",
+        "lowStock": "مخزون منخفض"
+      }
+    },
+    "quick": {
+      "barcode": {
+        "title": "معاينة الباركود",
+        "ariaLabel": "الباركود"
+      },
+      "transfer": {
+        "title": "تحويل سريع للمخزون"
+      },
+      "adjust": {
+        "title": "تسوية سريعة للمخزون"
+      },
+      "return": {
+        "title": "إرجاع سريع للمخزون"
+      },
+      "fields": {
+        "fromStore": "من مستودع",
+        "toStore": "إلى مستودع",
+        "availableQty": "الكمية المتاحة",
+        "transferQty": "كمية التحويل",
+        "adjustmentType": "نوع التسوية",
+        "currentQty": "الكمية الحالية",
+        "adjustmentQty": "كمية التسوية",
+        "newQty": "الكمية الجديدة",
+        "returnType": "نوع الإرجاع",
+        "vendorDept": "المورّد / القسم",
+        "returnQty": "الكمية المرجعة",
+        "referencePo": "أمر الشراء المرجعي",
+        "reason": "السبب"
+      },
+      "adjustmentTypes": {
+        "damage": "تالف",
+        "expired": "منتهي الصلاحية",
+        "correction": "تصحيح",
+        "stock_count": "جرد المخزون"
+      },
+      "returnTypes": {
+        "vendor_return": "إرجاع للمورّد",
+        "department_return": "إرجاع من قسم"
+      },
+      "goToFullForm": "الانتقال إلى النموذج الكامل"
+    },
+    "view": {
+      "exit": "خروج",
+      "tabs": {
+        "overview": "نظرة عامة",
+        "batchDetails": "تفاصيل الدفعات",
+        "stockMovement": "حركة المخزون",
+        "storeWiseStock": "المخزون حسب المستودع",
+        "auditHistory": "سجل التدقيق"
+      },
+      "movement": {
+        "types": {
+          "in": "وارد",
+          "out": "صادر",
+          "transfer": "تحويل",
+          "adjustment": "تسوية"
+        }
+      },
+      "overview": {
+        "fields": {
+          "itemCode": "رمز الصنف",
+          "category": "الفئة",
+          "unit": "الوحدة",
+          "store": "المستودع",
+          "location": "الموقع",
+          "preferredVendor": "المورّد المفضّل",
+          "currentQty": "الكمية الحالية",
+          "reservedQty": "الكمية المحجوزة",
+          "reorderLevel": "حد إعادة الطلب",
+          "minStock": "الحد الأدنى للمخزون",
+          "maxStock": "الحد الأقصى للمخزون",
+          "status": "الحالة"
+        },
+        "status": {
+          "critical": "حرج",
+          "low": "منخفض",
+          "normal": "طبيعي",
+          "in_stock": "متوفر"
+        }
+      },
+      "batchDetails": {
+        "vendorDetails": "تفاصيل المورّد",
+        "columns": {
+          "batch": "الدفعة",
+          "mfgDate": "تاريخ الإنتاج",
+          "expiry": "تاريخ الانتهاء",
+          "qty": "الكمية",
+          "location": "الموقع",
+          "status": "الحالة"
+        }
+      },
+      "storeWise": {
+        "vendorDetails": "تفاصيل المورّد",
+        "columns": {
+          "store": "المستودع",
+          "available": "المتاح",
+          "reserved": "المحجوز",
+          "min": "الحد الأدنى"
+        }
+      }
+    }
+  },
+  "goodReceiptNote": {
+    "status": {
+      "pending": "قيد الانتظار",
+      "partially_received": "مستلم جزئياً",
+      "completed": "مكتمل",
+      "rejected": "مرفوض",
+      "draft": "مسودة",
+      "verified": "تم التحقق",
+      "approved": "معتمد"
+    },
+    "columns": {
+      "grnNo": "رقم GRN",
+      "poNumber": "رقم أمر الشراء",
+      "vendor": "المورّد",
+      "invoiceChallan": "الفاتورة / إشعار التسليم",
+      "receivedOn": "تاريخ الاستلام",
+      "store": "المستودع",
+      "ordered": "المطلوبة",
+      "received": "المستلمة",
+      "accepted": "المقبولة",
+      "rejected": "المرفوضة",
+      "valueSar": "القيمة (ر.س)",
+      "qc": "فحص الجودة (QC)",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "actions": {
+      "viewDetails": "عرض التفاصيل",
+      "approve": "اعتماد",
+      "reject": "رفض"
+    },
+    "list": {
+      "title": "إشعار استلام البضائع (GRN)",
+      "subtitle": "استلام توريدات المورّدين وتحديث المخزون",
+      "exit": "خروج",
+      "export": "تصدير",
+      "newGrn": "GRN جديد",
+      "currency": "ر.س",
+      "register": "سجل استلام البضائع",
+      "stats": {
+        "total": "إجمالي إشعارات الاستلام",
+        "pendingQc": "بانتظار التحقق من الجودة",
+        "partiallyReceived": "مستلمة جزئياً",
+        "completed": "إشعارات الاستلام المكتملة",
+        "inTransit": "أوامر شراء قيد الشحن",
+        "receiptValue": "قيمة الاستلام (منذ بداية الشهر)"
+      }
+    },
+    "view": {
+      "against": "مقابل أمر الشراء",
+      "received": "استُلم بتاريخ",
+      "export": "تصدير",
+      "postToInventory": "ترحيل إلى المخزون",
+      "paymentProcessing": "معالجة الدفع",
+      "tabs": {
+        "receivedItems": "الأصناف المستلمة",
+        "qcReport": "تقرير فحص الجودة",
+        "inventoryUpdate": "تحديث المخزون",
+        "attachments": "المرفقات",
+        "activityTimeline": "سجل النشاط"
+      },
+      "details": {
+        "grnNo": "رقم GRN",
+        "poReference": "مرجع أمر الشراء",
+        "vendor": "المورّد",
+        "invoiceNoDate": "رقم الفاتورة / التاريخ",
+        "challanNo": "رقم إشعار التسليم",
+        "warehouseStore": "المستودع / المخزن",
+        "transporter": "الناقل",
+        "vehicleDriver": "المركبة / السائق",
+        "receivedBy": "استلم بواسطة",
+        "qcBy": "فحص الجودة بواسطة",
+        "receivedDate": "تاريخ الاستلام",
+        "status": "الحالة"
+      },
+      "summary": {
+        "totalOrdered": "إجمالي المطلوب",
+        "totalReceived": "إجمالي المستلم",
+        "accepted": "المقبول",
+        "rejectedDamaged": "المرفوض / التالف",
+        "shortQty": "الكمية الناقصة",
+        "acceptedValue": "قيمة المقبول"
+      },
+      "actions": {
+        "purchaseShort": "نقص الشراء",
+        "purchaseReturn": "مرتجع المشتريات",
+        "invoiceVerification": "التحقق من الفاتورة"
+      }
+    },
+    "vendorDetails": "بيانات المورّد",
+    "itemColumns": {
+      "itemName": "اسم الصنف",
+      "batchSerial": "الدفعة / الرقم التسلسلي",
+      "mfg": "تاريخ الإنتاج",
+      "expiry": "تاريخ الانتهاء",
+      "ordered": "المطلوبة",
+      "received": "المستلمة",
+      "accepted": "المقبولة",
+      "rejected": "المرفوضة",
+      "damaged": "التالفة",
+      "bin": "الموقع (Bin)",
+      "rate": "السعر",
+      "value": "القيمة",
+      "remarks": "الملاحظات"
+    },
+    "inventoryUpdate": {
+      "columns": {
+        "txnNo": "رقم الحركة",
+        "type": "النوع",
+        "item": "الصنف",
+        "batch": "الدفعة",
+        "qty": "الكمية",
+        "bin": "الموقع (Bin)",
+        "store": "المستودع",
+        "postedAt": "وقت الترحيل"
+      }
+    },
+    "attachments": {
+      "description": "الفاتورة وإشعار التسليم وتقرير فحص الجودة وصور حالة الشحنة.",
+      "upload": "رفع مستند",
+      "download": "تنزيل {{name}}",
+      "types": {
+        "invoice": "فاتورة",
+        "challan": "إشعار تسليم",
+        "qcReport": "تقرير فحص الجودة",
+        "photo": "صورة"
+      }
+    },
+    "activity": {
+      "vendorDispatchConfirmed": "تأكيد شحن المورّد",
+      "grnCreatedDraft": "إنشاء GRN (مسودة)",
+      "qualityCheckPassed": "اجتياز فحص الجودة",
+      "inventoryUpdated": "تحديث المخزون",
+      "purchaseShortAutoCreated": "إنشاء نقص الشراء تلقائياً",
+      "purchaseReturnRaised": "رفع مرتجع المشتريات",
+      "invoiceReceived": "استلام الفاتورة"
+    }
+  },
+  "indentsB": {
+    "state": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "list": {
+      "title": "قائمة جميع طلبات المواد",
+      "addIndent": "إضافة طلب مواد",
+      "exit": "خروج",
+      "tableName": "طلب المواد",
+      "viewIndent": "عرض طلب المواد",
+      "columns": {
+        "indentDate": "تاريخ الطلب",
+        "indentNo": "رقم الطلب",
+        "active": "نشط",
+        "action": "الإجراء"
+      }
+    },
+    "form": {
+      "itemList": "قائمة الأصناف"
+    },
+    "vendorModal": {
+      "columns": {
+        "selectedItems": "الأصناف المحددة",
+        "quantity": "الكمية",
+        "vendorType": "نوع المورّد",
+        "vendorName": "اسم المورّد",
+        "email": "البريد الإلكتروني",
+        "contactPerson": "جهة الاتصال",
+        "mobile": "الجوال",
+        "commercialRegNo": "رقم السجل التجاري"
+      }
+    },
+    "submitPopup": {
+      "title": "تم إرسال طلب المواد بنجاح",
+      "submitted": "تم إرسال طلب المواد <b>{{indentNo}}</b> لطلب عروض الأسعار.",
+      "vendorsNotified_zero": "سيتم إشعار <b>{{count}} مورّد</b>.",
+      "vendorsNotified_one": "سيتم إشعار <b>مورّد واحد</b>.",
+      "vendorsNotified_two": "سيتم إشعار <b>مورّدَين</b>.",
+      "vendorsNotified_few": "سيتم إشعار <b>{{count}} مورّدين</b>.",
+      "vendorsNotified_many": "سيتم إشعار <b>{{count}} مورّدًا</b>.",
+      "vendorsNotified_other": "سيتم إشعار <b>{{count}} مورّد</b>.",
+      "itemsAdded_zero": "لم تتم إضافة أي صنف",
+      "itemsAdded_one": "تمت إضافة صنف واحد",
+      "itemsAdded_two": "تمت إضافة صنفين",
+      "itemsAdded_few": "تمت إضافة {{count}} أصناف",
+      "itemsAdded_many": "تمت إضافة {{count}} صنفًا",
+      "itemsAdded_other": "تمت إضافة {{count}} صنف",
+      "vendorsMapped_zero": "لا يوجد موردون مؤهلون مرتبطون",
+      "vendorsMapped_one": "تم ربط مورّد مؤهل واحد",
+      "vendorsMapped_two": "تم ربط مورّدَين مؤهلَين",
+      "vendorsMapped_few": "تم ربط {{count}} موردين مؤهلين",
+      "vendorsMapped_many": "تم ربط {{count}} مورّدًا مؤهلًا",
+      "vendorsMapped_other": "تم ربط {{count}} مورّد مؤهل",
+      "routed": "تم تحويله إلى قسم المشتريات للمراجعة",
+      "stayHere": "البقاء هنا",
+      "goToList": "الانتقال إلى قائمة طلبات المواد"
+    },
+    "view": {
+      "title": "طلب المواد",
+      "subtitle": "الصيدلية · الأدوية · أنشأه <b>{{creator}}</b> بتاريخ <b>{{date}}</b>",
+      "exit": "خروج",
+      "sendRfq": "إرسال طلب عرض سعر للموردين",
+      "summary": {
+        "status": "الحالة",
+        "priority": "الأولوية",
+        "items": "الأصناف",
+        "estimatedValue": "القيمة التقديرية",
+        "sarAmount": "{{amount}} ر.س",
+        "mappedVendors": "الموردون المرتبطون"
+      },
+      "tabs": {
+        "items": "الأصناف",
+        "vendorDetails": "بيانات الموردين",
+        "quotations": "عروض الأسعار ({{number}})",
+        "timeline": "الخط الزمني"
+      }
+    },
+    "status": {
+      "draft": "مسودة",
+      "pending": "قيد الانتظار",
+      "pending_approval": "بانتظار الاعتماد",
+      "submitted": "تم الإرسال",
+      "approved": "معتمد",
+      "rejected": "مرفوض",
+      "rfq_sent": "تم إرسال طلب عرض السعر",
+      "quotation_received": "تم استلام عرض السعر",
+      "quotations_received": "تم استلام عروض الأسعار",
+      "po_created": "تم إنشاء أمر الشراء",
+      "partially_received": "مستلم جزئيًا",
+      "completed": "مكتمل",
+      "closed": "مغلق",
+      "cancelled": "ملغي"
+    },
+    "priority": {
+      "routine": "روتيني",
+      "normal": "عادي",
+      "urgent": "عاجل",
+      "emergency": "طارئ",
+      "high": "مرتفعة",
+      "low": "منخفضة"
+    },
+    "rfqStatus": {
+      "received": "تم الاستلام",
+      "negotiating": "قيد التفاوض",
+      "pending": "قيد الانتظار",
+      "sent": "تم الإرسال",
+      "accepted": "مقبول",
+      "rejected": "مرفوض",
+      "expired": "منتهي",
+      "submitted": "تم التقديم"
+    },
+    "items": {
+      "tableName": "أصناف الطلب",
+      "noRemarks": "لا توجد ملاحظات",
+      "columns": {
+        "item": "الدواء / الصنف",
+        "type": "النوع",
+        "category": "الفئة",
+        "unit": "الوحدة",
+        "required": "المطلوب",
+        "batchStatus": "حالة الدفعة",
+        "remarks": "الملاحظات"
+      }
+    },
+    "vendors": {
+      "tableName": "بيانات الموردين",
+      "columns": {
+        "vendorName": "اسم المورّد",
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "vatRegistrationNo": "رقم التسجيل في ضريبة القيمة المضافة",
+        "commercialRegNo": "رقم السجل التجاري",
+        "mapping": "الربط",
+        "rfqStatus": "حالة طلب عرض السعر",
+        "action": "الإجراء"
+      }
+    },
+    "quotations": {
+      "tableName": "عروض الأسعار",
+      "columns": {
+        "quotationCode": "رمز عرض السعر",
+        "vendorName": "اسم المورّد",
+        "quotationDate": "تاريخ عرض السعر",
+        "validUntil": "صالح حتى",
+        "items": "الأصناف",
+        "status": "الحالة",
+        "action": "الإجراء"
+      }
+    },
+    "timeline": {
+      "pending": "قيد الانتظار",
+      "actors": {
+        "purchase": "{{name}} (المشتريات)"
+      },
+      "events": {
+        "created": "تم إنشاء طلب المواد",
+        "approvedByHead": "اعتمده رئيس القسم",
+        "rfqSent_zero": "تم إرسال طلب عرض السعر إلى {{count}} مورّد",
+        "rfqSent_one": "تم إرسال طلب عرض السعر إلى مورّد واحد",
+        "rfqSent_two": "تم إرسال طلب عرض السعر إلى مورّدَين",
+        "rfqSent_few": "تم إرسال طلب عرض السعر إلى {{count}} موردين",
+        "rfqSent_many": "تم إرسال طلب عرض السعر إلى {{count}} مورّدًا",
+        "rfqSent_other": "تم إرسال طلب عرض السعر إلى {{count}} مورّد",
+        "quotationsReceived": "تم استلام عروض الأسعار ({{received}} من {{total}})",
+        "rateComparison": "مقارنة الأسعار",
+        "vendorSelection": "اختيار المورّد وأمر الشراء"
+      }
+    }
+  },
+  "stockAdjustment": {
+    "status": {
+      "in_stock": "متوفر",
+      "low_stock": "مخزون منخفض",
+      "out_of_stock": "نفد المخزون",
+      "pending": "قيد الانتظار"
+    },
+    "type": {
+      "stock_correction": "تصحيح المخزون"
+    },
+    "timeline": {
+      "adjustment_created": "تم إنشاء التسوية",
+      "submitted_for_approval": "تم الإرسال للاعتماد",
+      "awaiting_approval": "بانتظار الاعتماد"
+    },
+    "form": {
+      "adjustmentNumber": "رقم التسوية",
+      "date": "التاريخ",
+      "selectTenant": "اختر الجهة",
+      "store": "المستودع",
+      "adjustmentType": "نوع التسوية",
+      "enterEntityType": "أدخل نوع المنشأة",
+      "referenceDocument": "المستند المرجعي",
+      "referenceDocumentPlaceholder": "تالف أثناء المناولة / منتهي الصلاحية وغيرها",
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "title": "إنشاء تسوية مخزون",
+      "description": "تصحيح سجلات المخزون",
+      "saveDraft": "حفظ كمسودة",
+      "submitQuotation": "إرسال عرض السعر"
+    },
+    "view": {
+      "heading": "التسوية",
+      "exit": "خروج",
+      "approve": "اعتماد",
+      "reject": "رفض",
+      "adjustmentNo": "رقم التسوية",
+      "date": "التاريخ",
+      "store": "المستودع",
+      "type": "النوع",
+      "remarks": "ملاحظات",
+      "adjustedBy": "أجرى التسوية",
+      "approvedBy": "اعتمد بواسطة",
+      "status": "الحالة",
+      "adjustedItems": "الأصناف المعدّلة",
+      "adjustedItemsPageName": "الأصناف المعدّلة",
+      "itemCode": "رمز الصنف",
+      "item": "الصنف",
+      "batch": "الدفعة",
+      "qtyBefore": "الكمية قبل",
+      "adjQty": "كمية التسوية",
+      "qtyAfter": "الكمية بعد",
+      "unit": "الوحدة",
+      "timelineHeading": "الخط الزمني للنشاط والتدقيق"
+    },
+    "list": {
+      "title": "تسوية المخزون",
+      "subtitle": "تسوية المخزون للتالف ومنتهي الصلاحية والجرد الفعلي",
+      "exit": "خروج",
+      "export": "تصدير",
+      "newAdjustment": "تسوية جديدة",
+      "adjustmentsHeading": "التسويات",
+      "stats": {
+        "totalAdjustment": "إجمالي التسويات",
+        "damage": "التالف",
+        "expiry": "منتهي الصلاحية",
+        "physicalCount": "الجرد الفعلي",
+        "stockCorrection": "تصحيح المخزون",
+        "pendingApproval": "بانتظار الاعتماد"
+      },
+      "columns": {
+        "adjustmentNo": "رقم التسوية",
+        "date": "التاريخ",
+        "store": "المستودع",
+        "reason": "السبب",
+        "items": "الأصناف",
+        "qty": "الكمية",
+        "status": "الحالة",
+        "action": "الإجراء"
+      },
+      "actions": {
+        "viewDetails": "عرض التفاصيل",
+        "approve": "اعتماد",
+        "reject": "رفض",
+        "adjust": "تسوية"
+      }
+    }
+  },
+  "inventory": {
+    "title": "المخزون",
+    "recentMovements": "آخر حركات المخزون",
+    "addNewItem": "إضافة صنف جديد",
+    "download": "تنزيل",
+    "status": {
+      "in_stock": "متوفر",
+      "low_stock": "مخزون منخفض",
+      "out_of_stock": "نفد المخزون"
+    },
+    "stats": {
+      "inStockItems": {
+        "title": "الأصناف المتوفرة",
+        "subtext": "جميع الأصناف متوفرة"
+      },
+      "lowStockItems": {
+        "title": "أصناف منخفضة المخزون",
+        "subtext": "أعد الطلب قريباً"
+      },
+      "outOfStockItems": {
+        "title": "أصناف نافدة المخزون",
+        "subtext": "تحتاج اهتماماً فورياً"
+      },
+      "totalStockValue": {
+        "title": "إجمالي قيمة المخزون",
+        "subtext": "قيمة جميع الأصناف"
+      }
+    },
+    "columns": {
+      "date": "التاريخ",
+      "itemName": "اسم الصنف",
+      "category": "الفئة",
+      "price": "السعر",
+      "qty": "الكمية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    }
+  },
+  "stockTransfer": {
+    "form": {
+      "transferNumber": "رقم التحويل",
+      "transferDate": "تاريخ التحويل",
+      "selectTenant": "اختر الجهة",
+      "fromStore": "من مستودع",
+      "requestedBy": "طلب بواسطة",
+      "priority": "الأولوية",
+      "transferReason": "سبب التحويل",
+      "enterEntityType": "أدخل نوع المنشأة",
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "list": {
+      "title": "تحويل المخزون",
+      "subtitle": "تحويل المخزون بين المستودعات والمواقع",
+      "exit": "خروج",
+      "export": "تصدير",
+      "newTransfer": "تحويل جديد",
+      "transfers": "التحويلات"
+    },
+    "stats": {
+      "totalTransfers": "إجمالي التحويلات",
+      "draft": "مسودة",
+      "pending": "قيد الانتظار",
+      "approved": "معتمد",
+      "completed": "مكتمل",
+      "cancelled": "ملغي"
+    },
+    "columns": {
+      "date": "التاريخ",
+      "itemName": "اسم الصنف",
+      "category": "الفئة",
+      "price": "السعر",
+      "qty": "الكمية",
+      "status": "الحالة"
+    },
+    "status": {
+      "in_stock": "متوفر",
+      "low_stock": "مخزون منخفض",
+      "out_of_stock": "نفد المخزون",
+      "pending": "قيد الانتظار",
+      "approved": "معتمد",
+      "rejected": "مرفوض"
+    },
+    "priority": {
+      "normal": "عادي"
+    },
+    "actions": {
+      "viewDetails": "عرض التفاصيل",
+      "approve": "اعتماد",
+      "reject": "رفض"
+    },
+    "create": {
+      "title": "إنشاء تحويل مخزون جديد",
+      "subtitle": "تحويل المخزون بين المستودعات",
+      "saveDraft": "حفظ كمسودة",
+      "submitQuotation": "إرسال عرض السعر"
+    },
+    "view": {
+      "title": "التحويل",
+      "exit": "خروج",
+      "transferNumber": "رقم التحويل",
+      "date": "التاريخ",
+      "fromStore": "من مستودع",
+      "toStore": "إلى مستودع",
+      "requestedBy": "طلب بواسطة",
+      "approvedBy": "اعتمد بواسطة",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "transferredItems": "الأصناف المحوَّلة",
+      "activityTimeline": "سجل النشاط",
+      "attachments": "المرفقات",
+      "columns": {
+        "itemCode": "رمز الصنف",
+        "item": "الصنف",
+        "batch": "الدفعة",
+        "expiry": "تاريخ الانتهاء",
+        "qty": "الكمية",
+        "unit": "الوحدة"
+      },
+      "timeline": {
+        "created": "تم إنشاء التحويل",
+        "submitted": "أُرسل للاعتماد",
+        "approved": "تم الاعتماد",
+        "deducted": "تم خصم المخزون من المستودع المصدر",
+        "received": "تم الاستلام في المستودع المستلِم"
+      }
+    },
+    "approveModal": {
+      "title": "اعتماد التحويل",
+      "question": "هل تريد اعتماد <strong>{{number}}</strong> بعدد <strong>{{qty}}</strong> وحدة من <strong>{{from}}</strong> إلى <strong>{{to}}</strong>؟",
+      "remarks": "ملاحظات الاعتماد",
+      "confirm": "تأكيد الاعتماد"
+    },
+    "rejectModal": {
+      "title": "رفض التحويل",
+      "question": "هل تريد رفض <strong>{{number}}</strong>؟ فضلاً اذكر السبب.",
+      "reason": "سبب الرفض",
+      "confirm": "تأكيد الرفض"
+    }
+  },
+  "lowStockAlert": {
+    "list": {
+      "title": "تنبيهات انخفاض المخزون",
+      "subtitle": "أصناف تحت حد إعادة الطلب وتحتاج إجراء شراء",
+      "exit": "خروج",
+      "export": "تصدير",
+      "bulkCreateIndent": "إنشاء طلبات مواد جماعية",
+      "tableTitle": "تنبيهات انخفاض المخزون"
+    },
+    "stats": {
+      "lowStockItems": "أصناف منخفضة المخزون",
+      "criticalStock": "مخزون حرج",
+      "outOfStock": "نفد المخزون",
+      "reorderPending": "إعادة الطلب معلّقة",
+      "purchasePending": "الشراء معلّق"
+    },
+    "columns": {
+      "itemCode": "رمز الصنف",
+      "item": "الصنف",
+      "store": "المستودع",
+      "available": "المتوفر",
+      "min": "الحد الأدنى",
+      "max": "الحد الأقصى",
+      "reorder": "إعادة الطلب",
+      "suggestedPoQty": "الكمية المقترحة لأمر الشراء",
+      "preferredVendor": "المورّد المفضل",
+      "leadDays": "مدة التوريد (أيام)",
+      "status": "الحالة"
+    },
+    "status": {
+      "paid": "مدفوع",
+      "pending": "قيد الانتظار"
+    },
+    "legacy": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "colorCode": "رمز اللون",
+      "duration": "المدة",
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "view": {
+      "exit": "خروج",
+      "transfer": "تحويل",
+      "createIndent": "إنشاء طلب مواد",
+      "status": "الحالة",
+      "critical": "حرج",
+      "purchaseHistory": "سجل المشتريات الأخيرة",
+      "leadDays_zero": "{{count}} يوم",
+      "leadDays_one": "يوم واحد",
+      "leadDays_two": "يومان",
+      "leadDays_few": "{{count}} أيام",
+      "leadDays_many": "{{count}} يومًا",
+      "leadDays_other": "{{count}} يوم",
+      "details": {
+        "code": "الرمز",
+        "store": "المستودع",
+        "available": "المتوفر",
+        "min": "الحد الأدنى",
+        "max": "الحد الأقصى",
+        "reorderLevel": "حد إعادة الطلب",
+        "suggestedQty": "الكمية المقترحة",
+        "preferredVendor": "المورّد المفضل",
+        "leadTime": "مدة التوريد"
+      },
+      "columns": {
+        "poNo": "رقم أمر الشراء",
+        "date": "التاريخ",
+        "vendor": "المورّد",
+        "qty": "الكمية",
+        "rateSar": "السعر (ر.س)"
+      }
+    }
+  },
+  "stockReturn": {
+    "title": "إرجاع المخزون",
+    "subtitle": "إرجاع المخزون إلى الموردين أو استلامه من الأقسام",
+    "exit": "خروج",
+    "export": "تصدير",
+    "newReturn": "إرجاع جديد",
+    "listTitle": "قائمة إرجاع المخزون",
+    "stats": {
+      "totalReturns": "إجمالي المرتجعات",
+      "toVendor": "إلى المورّد",
+      "fromDepartment": "من القسم",
+      "expiredDamaged": "منتهي الصلاحية/تالف",
+      "pendingApproval": "بانتظار الاعتماد"
+    },
+    "columns": {
+      "adjustmentNo": "رقم التسوية",
+      "date": "التاريخ",
+      "store": "المستودع",
+      "reason": "السبب",
+      "items": "الأصناف",
+      "qty": "الكمية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "in_stock": "متوفر",
+      "low_stock": "مخزون منخفض",
+      "out_of_stock": "نفد المخزون"
+    },
+    "actions": {
+      "viewDetails": "عرض التفاصيل",
+      "approve": "اعتماد",
+      "adjust": "تسوية",
+      "reject": "رفض"
+    },
+    "create": {
+      "title": "إنشاء إرجاع مخزون",
+      "subtitle": "تحويل المخزون بين المستودعات",
+      "saveDraft": "حفظ كمسودة",
+      "submitQuotation": "إرسال عرض السعر"
+    },
+    "form": {
+      "returnNumber": "رقم الإرجاع",
+      "returnDate": "تاريخ الإرجاع",
+      "selectTenant": "اختر الجهة",
+      "fromStore": "من مستودع",
+      "requestedBy": "طلب بواسطة",
+      "priority": "الأولوية",
+      "transferReason": "سبب النقل",
+      "enterEntityType": "أدخل نوع المنشأة",
+      "active": "نشط",
+      "inactive": "غير نشط"
+    }
+  },
+  "expiryManagement": {
+    "title": "إدارة الصلاحية",
+    "subtitle": "تتبع الدفعات القريبة من الانتهاء والمخزون منتهي الصلاحية",
+    "exit": "خروج",
+    "export": "تصدير",
+    "newReturn": "إرجاع جديد",
+    "register": "سجل الصلاحية",
+    "empty": "ما لقينا سجلات صلاحية",
+    "selectAll": "تحديد كل الصفوف",
+    "selectBatch": "تحديد الدفعة {{batch}}",
+    "actionsFor": "إجراءات الدفعة {{batch}}",
+    "dayUnit": "يوم",
+    "showing": "عرض 1 إلى {{to}} من {{total}} عنصر",
+    "rows": "الصفوف:",
+    "rowsPerPage": "عدد الصفوف في الصفحة",
+    "tabs": {
+      "all": "الكل",
+      "near30": "قريب الانتهاء (30 يومًا)",
+      "near60": "قريب الانتهاء (60 يومًا)",
+      "expired": "منتهي الصلاحية"
+    },
+    "stats": {
+      "nearExpiryToday": "قريب الانتهاء اليوم",
+      "within7Days": "خلال 7 أيام",
+      "within30Days": "خلال 30 يومًا",
+      "expired": "منتهي الصلاحية",
+      "totalExpiredLoss": "إجمالي خسائر انتهاء الصلاحية"
+    },
+    "columns": {
+      "batch": "الدفعة",
+      "itemCode": "رمز الصنف",
+      "item": "الصنف",
+      "store": "المستودع",
+      "vendor": "المورّد",
+      "mfgDate": "تاريخ الإنتاج",
+      "expiry": "تاريخ الانتهاء",
+      "days": "الأيام",
+      "availableQty": "الكمية المتوفرة",
+      "valueSar": "القيمة (SAR)",
+      "status": "الحالة",
+      "actions": "الإجراءات",
+      "action": "الإجراء"
+    },
+    "status": {
+      "paid": "مدفوع",
+      "pending": "قيد الانتظار",
+      "ok": "سليم",
+      "critical": "حرج",
+      "expiring": "قريب الانتهاء"
+    },
+    "view": {
+      "returnToVendor": "إرجاع إلى المورّد",
+      "dispose": "إتلاف",
+      "batchHistory": "سجل الدفعة",
+      "details": {
+        "batch": "الدفعة",
+        "itemCode": "رمز الصنف",
+        "store": "المستودع",
+        "vendor": "المورّد",
+        "mfgDate": "تاريخ الإنتاج",
+        "expiry": "تاريخ الانتهاء",
+        "daysRemaining": "الأيام المتبقية",
+        "availableQty": "الكمية المتوفرة",
+        "value": "القيمة",
+        "status": "الحالة"
+      },
+      "history": {
+        "grnReceived_zero": "تم استلام GRN - {{count}} وحدة",
+        "grnReceived_one": "تم استلام GRN - {{count}} وحدة",
+        "grnReceived_two": "تم استلام GRN - {{count}} وحدتين",
+        "grnReceived_few": "تم استلام GRN - {{count}} وحدات",
+        "grnReceived_many": "تم استلام GRN - {{count}} وحدة",
+        "grnReceived_other": "تم استلام GRN - {{count}} وحدة",
+        "transferred_zero": "تم نقل {{count}} وحدة إلى {{store}}",
+        "transferred_one": "تم نقل {{count}} وحدة إلى {{store}}",
+        "transferred_two": "تم نقل {{count}} وحدتين إلى {{store}}",
+        "transferred_few": "تم نقل {{count}} وحدات إلى {{store}}",
+        "transferred_many": "تم نقل {{count}} وحدة إلى {{store}}",
+        "transferred_other": "تم نقل {{count}} وحدة إلى {{store}}",
+        "consumption_zero": "الاستهلاك: {{count}} وحدة",
+        "consumption_one": "الاستهلاك: {{count}} وحدة",
+        "consumption_two": "الاستهلاك: {{count}} وحدتين",
+        "consumption_few": "الاستهلاك: {{count}} وحدات",
+        "consumption_many": "الاستهلاك: {{count}} وحدة",
+        "consumption_other": "الاستهلاك: {{count}} وحدة",
+        "flagged": "تم تصنيف الدفعة كقريبة الانتهاء"
+      },
+      "daysValue_zero": "{{count}} يوم",
+      "daysValue_one": "{{count}} يوم",
+      "daysValue_two": "{{count}} يومين",
+      "daysValue_few": "{{count}} أيام",
+      "daysValue_many": "{{count}} يومًا",
+      "daysValue_other": "{{count}} يوم"
+    }
+  }
+}

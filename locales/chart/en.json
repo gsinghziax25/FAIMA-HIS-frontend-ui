@@ -1,0 +1,633 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "chartPage": {
+    "header": {
+      "title": "Patient Chart",
+      "mrn": "MRN",
+      "exit": "Exit",
+      "ageYears_one": "{{count}} yr",
+      "ageYears_other": "{{count}} yrs",
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      }
+    },
+    "picker": {
+      "title": "Select a patient to open their chart",
+      "description": "Search for the patient whose longitudinal chart you want to view."
+    },
+    "source": {
+      "label": "Recorded during: {{source}}",
+      "problems": "diagnoses recorded during OPD visits or IPD admissions.",
+      "opdIntake": "OPD visit intake.",
+      "medications": "the OPD prescription or IPD medication order flows.",
+      "historyTaking": "OPD visit intake / doctor history-taking."
+    },
+    "columns": {
+      "onsetDate": "Onset Date",
+      "severity": "Severity",
+      "date": "Date",
+      "action": "Action",
+      "status": "Status",
+      "type": "Type"
+    },
+    "badges": {
+      "clinicalStatus": {
+        "active": "Active",
+        "resolved": "Resolved",
+        "inactive": "Inactive",
+        "chronic": "Chronic",
+        "remission": "Remission",
+        "ongoing": "Ongoing",
+        "entered_in_error": "Entered in error"
+      },
+      "verification": {
+        "unconfirmed": "Unconfirmed",
+        "provisional": "Provisional",
+        "differential": "Differential",
+        "confirmed": "Confirmed",
+        "refuted": "Refuted",
+        "entered_in_error": "Entered in error"
+      },
+      "medicationSource": {
+        "opd_prescription": "OPD Prescription",
+        "ipd_active_order": "IPD Active Order",
+        "discharge_medication": "Discharge Medication"
+      },
+      "medicationStatus": {
+        "active": "Active",
+        "continue": "Continue",
+        "new": "New",
+        "changed": "Changed",
+        "completed": "Completed",
+        "discontinued": "Discontinued",
+        "stopped": "Stopped",
+        "on_hold": "On hold"
+      },
+      "encounterType": {
+        "opd": "OPD",
+        "ed": "ED",
+        "ipd": "IPD",
+        "ot": "OT"
+      },
+      "encounterStatus": {
+        "active": "Active",
+        "scheduled": "Scheduled",
+        "waiting": "Waiting",
+        "checked_in": "Checked In",
+        "in_consultation": "In Consultation",
+        "on_hold": "On Hold",
+        "in_theatre": "In Theatre",
+        "in_recovery": "In Recovery",
+        "admitted": "Admitted",
+        "discharged": "Discharged",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      },
+      "severity": {
+        "mild": "Mild",
+        "moderate": "Moderate",
+        "severe": "Severe",
+        "critical": "Critical"
+      },
+      "historyType": {
+        "medical": "Medical",
+        "surgical": "Surgical",
+        "other": "Other"
+      }
+    },
+    "toast": {
+      "problemMarked": "Problem marked {{status}}."
+    },
+    "problems": {
+      "title": "Problem List",
+      "pageName": "Problems",
+      "colProblem": "Problem",
+      "colVerification": "Verification",
+      "icd": "ICD:"
+    },
+    "allergies": {
+      "title": "Allergies",
+      "pageName": "Allergies",
+      "colAllergen": "Allergen",
+      "colReaction": "Reaction"
+    },
+    "medications": {
+      "title": "Current Medications",
+      "pageName": "Medications",
+      "scopeActive": "Active",
+      "scopeAll": "All",
+      "colSource": "Source",
+      "colMedicine": "Medicine",
+      "colDose": "Dose",
+      "colFrequency": "Frequency",
+      "colPrescribedBy": "Prescribed By",
+      "colPrescribedDate": "Prescribed Date",
+      "colEncounterRef": "Encounter Ref"
+    },
+    "immunizations": {
+      "title": "Immunizations",
+      "pageName": "Immunizations",
+      "colVaccine": "Vaccine",
+      "colDoseNumber": "Dose #",
+      "colAdministered": "Administered",
+      "colNextDue": "Next Due",
+      "colSiteRoute": "Site / Route",
+      "colManufacturerLot": "Manufacturer / Lot"
+    },
+    "medicalHistory": {
+      "title": "Medical & Surgical History",
+      "pageName": "Medical History",
+      "colConditionProcedure": "Condition / Procedure"
+    },
+    "familyHistory": {
+      "title": "Family History",
+      "pageName": "Family History",
+      "colRelationship": "Relationship",
+      "colCondition": "Condition",
+      "colAgeOfOnset": "Age of Onset",
+      "colDeceased": "Deceased",
+      "yesWithAge": "Yes (age {{age}})"
+    },
+    "socialHistory": {
+      "title": "Social History",
+      "empty": "No social history recorded.",
+      "smoking": "Smoking",
+      "alcohol": "Alcohol",
+      "exercise": "Exercise",
+      "diet": "Diet",
+      "occupation": "Occupation",
+      "maritalStatus": "Marital Status",
+      "livingSituation": "Living Situation"
+    },
+    "ipdNotes": {
+      "admission": "Admission",
+      "surgicalLabel": "Past Surgical History — from IPD Admissions",
+      "familySocialLabel": "Family & Social History — from IPD Admissions (combined note)"
+    },
+    "encounters": {
+      "title": "Encounter History",
+      "pageName": "Encounters",
+      "colEncounterNumber": "Encounter #",
+      "colReasonDiagnosis": "Reason / Diagnosis",
+      "colProvider": "Provider",
+      "viewDetails": "View Details"
+    }
+  },
+  "encPage": {
+    "title": "Encounter Detail",
+    "backToChart": "Back to Patient Chart"
+  },
+  "encShared": {
+    "notCalculated": "Not calculated",
+    "status": {
+      "admitted": "Admitted",
+      "discharged": "Discharged",
+      "transferred": "Transferred",
+      "active": "Active",
+      "inactive": "Inactive",
+      "discontinued": "Discontinued",
+      "stopped": "Stopped",
+      "held": "Held",
+      "on_hold": "On hold",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "canceled": "Canceled",
+      "pending": "Pending",
+      "approved": "Approved",
+      "declined": "Declined",
+      "rejected": "Rejected",
+      "scheduled": "Scheduled",
+      "confirmed": "Confirmed",
+      "checked_in": "Checked in",
+      "waiting": "Waiting",
+      "roomed": "Roomed",
+      "in_consultation": "In consultation",
+      "consultation_completed": "Consultation completed",
+      "in_progress": "In progress",
+      "inprogress": "In progress",
+      "in_theatre": "In theatre",
+      "in_recovery": "In recovery",
+      "no_show": "No show",
+      "ordered": "Ordered",
+      "sample_collected": "Sample collected",
+      "samplecollected": "Sample collected",
+      "received": "Received",
+      "processing": "Processing",
+      "result_entered": "Result entered",
+      "resultentered": "Result entered",
+      "verified": "Verified",
+      "preliminary_report": "Preliminary report",
+      "preliminaryreport": "Preliminary report",
+      "final_report": "Final report",
+      "finalreport": "Final report",
+      "continue": "Continue",
+      "new": "New",
+      "changed": "Changed",
+      "resolved": "Resolved",
+      "expired": "Expired"
+    },
+    "newsRisk": {
+      "low": "Low",
+      "low_medium": "Low-Medium",
+      "medium": "Medium",
+      "high": "High"
+    }
+  },
+  "opdEnc": {
+    "visit": "Visit",
+    "visitDate": "Visit Date",
+    "reason": "Reason",
+    "triageSeverity": "Triage Severity",
+    "chiefComplaints": "Chief Complaints",
+    "chiefComplaintsEmpty": "No chief complaints recorded.",
+    "appointmentNo": "Appointment No.",
+    "appointmentTime": "Appointment Time",
+    "token": "Token",
+    "checkIn": "Check-in",
+    "waitTime": "Wait Time",
+    "duration": "Duration",
+    "severity": "Severity",
+    "informant": "Informant",
+    "normal": "Normal",
+    "abnormal": "Abnormal",
+    "present": "Present",
+    "absent": "Absent",
+    "yes": "Yes",
+    "no": "No",
+    "patient": {
+      "mrn": "MRN",
+      "ageGender": "Age / Gender",
+      "dob": "Date of Birth",
+      "bloodGroup": "Blood Group",
+      "contact": "Contact",
+      "email": "Email",
+      "nationality": "Nationality",
+      "nationalId": "National ID / Passport",
+      "confidential": "Confidential",
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      }
+    },
+    "tabs": {
+      "overview": "Overview",
+      "history": "History & Exam",
+      "assessment": "Assessment",
+      "orders": "Orders",
+      "care": "Care Plan"
+    },
+    "vitals": {
+      "title": "Vitals",
+      "empty": "No vitals recorded during this visit."
+    },
+    "hpi": {
+      "title": "History of Present Illness",
+      "empty": "No HPI documented for this visit.",
+      "description": "Description",
+      "timeline": "Timeline",
+      "onsetType": "Onset",
+      "location": "Location",
+      "character": "Character",
+      "associatedSymptoms": "Associated Symptoms",
+      "aggravatingFactors": "Aggravating Factors",
+      "alleviatingFactors": "Alleviating Factors",
+      "radiation": "Radiation",
+      "timing": "Timing",
+      "severity": "Severity"
+    },
+    "ros": {
+      "title": "Review of Systems",
+      "empty": "No review of systems documented."
+    },
+    "generalExam": {
+      "title": "General Examination",
+      "empty": "No general examination documented.",
+      "pallor": "Pallor",
+      "icterus": "Icterus",
+      "cyanosis": "Cyanosis",
+      "clubbing": "Clubbing",
+      "edema": "Edema"
+    },
+    "physicalExam": {
+      "title": "Physical Examination",
+      "empty": "No physical examination documented."
+    },
+    "systemExam": {
+      "title": "Systemic Examination",
+      "empty": "No systemic examination documented."
+    },
+    "consultation": {
+      "title": "Consultation (SOAP)",
+      "empty": "No consultation documented for this visit.",
+      "subjective": "Subjective",
+      "objective": "Objective",
+      "assessment": "Assessment",
+      "plan": "Plan",
+      "author": "Author",
+      "signedBy": "Signed by {{name}}",
+      "amendment": "Amendment"
+    },
+    "diagnoses": {
+      "title": "Diagnoses",
+      "empty": "No diagnoses recorded during this visit.",
+      "primary": "Primary"
+    },
+    "prescriptions": {
+      "title": "Prescriptions",
+      "empty": "No prescriptions issued during this visit.",
+      "medicine": "Medicine",
+      "dosage": "Dosage",
+      "frequency": "Frequency",
+      "duration": "Duration",
+      "route": "Route",
+      "instructions": "Instructions"
+    },
+    "investigations": {
+      "title": "Investigations",
+      "empty": "No investigations ordered during this visit.",
+      "category": "Category",
+      "orderDate": "Ordered On",
+      "referenceRange": "Reference Range",
+      "indication": "Indication",
+      "results": "Results"
+    },
+    "procedures": {
+      "title": "Procedures",
+      "empty": "No procedures ordered during this visit.",
+      "orderDate": "Ordered On",
+      "performedOn": "Performed On",
+      "laterality": "Laterality",
+      "anesthesia": "Anesthesia",
+      "cancelReason": "Cancellation Reason"
+    },
+    "followUp": {
+      "title": "Follow-up",
+      "empty": "No follow-up scheduled.",
+      "provider": "Provider",
+      "department": "Department",
+      "appointmentDate": "Appointment Date"
+    },
+    "referrals": {
+      "title": "Referrals",
+      "empty": "No referrals made during this visit.",
+      "date": "Referral Date",
+      "expiry": "Expires On",
+      "reason": "Reason"
+    },
+    "carePlan": {
+      "title": "Care Plan Goals",
+      "empty": "No care plan goals defined.",
+      "target": "Target: {{date}}",
+      "goal": "Goal",
+      "measure": "Measure"
+    },
+    "education": {
+      "title": "Patient Education",
+      "empty": "No patient education provided.",
+      "method": "Method",
+      "understanding": "Patient Understanding",
+      "providedAt": "Provided On"
+    },
+    "encounterSummary": {
+      "title": "Encounter Summary",
+      "empty": "No encounter summary documented.",
+      "disposition": "Disposition",
+      "acknowledged": "Patient Acknowledged",
+      "providedAt": "Provided On",
+      "generalInstructions": "General Instructions",
+      "dietInstructions": "Diet Instructions",
+      "activityRestrictions": "Activity Restrictions",
+      "warningSigns": "Warning Signs",
+      "whenToSeekHelp": "When to Seek Help"
+    }
+  },
+  "ipdEnc": {
+    "admission": {
+      "heading": "Admission <num>{{number}}</num>",
+      "admitted": "Admitted",
+      "wardRoomBed": "Ward / Room / Bed",
+      "attendingPhysician": "Attending Physician",
+      "lengthOfStay": "Length of Stay",
+      "lengthOfStayDays_one": "{{count}} day",
+      "lengthOfStayDays_other": "{{count}} days",
+      "admittingDiagnosis": "Admitting Diagnosis"
+    },
+    "hp": {
+      "title": "History & Physical",
+      "empty": "No History & Physical documented for this admission.",
+      "chiefComplaints": "Chief Complaints",
+      "historyOfPresentIllness": "History of Present Illness",
+      "relevantHistory": "Relevant History",
+      "pastSurgicalHistory": "Past Surgical History",
+      "familySocialHistory": "Family & Social History",
+      "homeMedicationHistory": "Home Medication History",
+      "initialExaminationFindings": "Initial Examination Findings"
+    },
+    "vitals": {
+      "title": "Vitals & NEWS2 Trend",
+      "empty": "No vitals recorded during this admission.",
+      "recorded": "Recorded",
+      "by": "By",
+      "keyValues": "Key Values"
+    },
+    "meds": {
+      "title": "Medication Orders",
+      "empty": "No medication orders during this admission.",
+      "status": "Status",
+      "medicine": "Medicine",
+      "doseRouteFrequency": "Dose / Route / Frequency",
+      "ordered": "Ordered",
+      "physician": "Physician"
+    },
+    "notes": {
+      "title": "Nursing Notes (DAR)",
+      "empty": "No nursing notes recorded during this admission.",
+      "noteFallback": "Note",
+      "data": "Data",
+      "action": "Action",
+      "response": "Response"
+    },
+    "io": {
+      "title": "Intake & Output",
+      "empty": "No intake/output entries recorded during this admission.",
+      "totalIntake": "Total Intake",
+      "totalOutput": "Total Output",
+      "balance": "Balance",
+      "category": "Category",
+      "type": "Type",
+      "amount": "Amount",
+      "recorded": "Recorded"
+    },
+    "discharge": {
+      "title": "Discharge Summary",
+      "discharged": "Discharged",
+      "disposition": "Disposition",
+      "condition": "Condition",
+      "dischargingPhysician": "Discharging Physician",
+      "finalDiagnosis": "Final Diagnosis",
+      "proceduresPerformed": "Procedures Performed",
+      "complications": "Complications",
+      "summaryNotes": "Discharge Summary Notes",
+      "dietAdvice": "Diet Advice",
+      "activityRestrictions": "Activity Restrictions",
+      "warningSigns": "Warning Signs",
+      "followUp": "Follow-up: <d>{{date}}</d>",
+      "followUpWith": "Follow-up: <d>{{date}}</d> with <doc>{{doctor}}</doc>",
+      "medications": "Discharge Medications",
+      "action": "Action",
+      "medicine": "Medicine",
+      "doseRouteFrequency": "Dose / Route / Frequency"
+    }
+  },
+  "otEnc": {
+    "title": "OT Summary",
+    "caseLabel": "OT Case",
+    "inpatient": "Inpatient",
+    "outpatient": "Outpatient",
+    "ageYears_one": "{{count}} year",
+    "ageYears_other": "{{count}} years",
+    "durationMinutes_one": "{{count}} minute",
+    "durationMinutes_other": "{{count}} minutes",
+    "priority": {
+      "elective": "Elective",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "sections": {
+      "patient": "Patient Information",
+      "procedure": "Procedure Information",
+      "team": "Surgical Team",
+      "clinical": "Clinical Information",
+      "timeline": "OT Timeline"
+    },
+    "fields": {
+      "patientName": "Patient Name",
+      "mrn": "MRN",
+      "age": "Age",
+      "gender": "Gender",
+      "patientType": "Patient Type",
+      "admissionNumber": "Admission Number",
+      "ward": "Ward",
+      "roomBed": "Room / Bed",
+      "procedure": "Procedure",
+      "theatre": "Operation Theatre",
+      "scheduledDate": "Scheduled Date",
+      "estimatedDuration": "Estimated Duration",
+      "priority": "Priority",
+      "status": "Status",
+      "surgeon": "Surgeon",
+      "assistantSurgeon": "Assistant Surgeon",
+      "anesthesiologist": "Anesthesiologist",
+      "scrubNurse": "Scrub Nurse",
+      "circulatingNurse": "Circulating Nurse",
+      "preOpDiagnosis": "Pre-Operative Diagnosis",
+      "icdCode": "ICD Code",
+      "indication": "Indication for Surgery",
+      "clinicalFindings": "Relevant Clinical Findings",
+      "investigationFindings": "Relevant Investigation Findings",
+      "previousTreatment": "Previous Treatment",
+      "previousSurgery": "Previous Surgery",
+      "patientEnteredOT": "Patient Entered OT",
+      "anesthesiaStart": "Anesthesia Start",
+      "anesthesiaEnd": "Anesthesia End",
+      "actualStart": "Actual Start",
+      "actualEnd": "Actual End",
+      "transferredToRecovery": "Transferred to Recovery",
+      "otExit": "OT Exit",
+      "createdOn": "Created On"
+    }
+  },
+  "chartPicker": {
+    "title": "Select a Patient",
+    "description": "Search by patient name, MRN, or contact number.",
+    "loadError": "Unable to load patients. Please try again.",
+    "active": "Active",
+    "inactive": "Inactive",
+    "ageYears_one": "{{count}} yr",
+    "ageYears_other": "{{count}} yrs",
+    "filters": {
+      "gender": "Gender",
+      "genderPlaceholder": "Select Gender",
+      "maritalStatus": "Marital Status",
+      "maritalStatusPlaceholder": "Select Marital Status",
+      "bloodGroup": "Blood Group",
+      "bloodGroupPlaceholder": "Select Blood Group"
+    },
+    "columns": {
+      "patient": "Patient",
+      "dobAge": "DOB / Age",
+      "gender": "Gender",
+      "contact": "Contact",
+      "email": "Email",
+      "registeredOn": "Registered On",
+      "active": "Active",
+      "action": "Action"
+    },
+    "backToPatientMaster": "Back to Patient Master",
+    "searchPlaceholder": "Search by patient name, MRN, or contact number...",
+    "openFilters": "Open filters",
+    "tableName": "Patients",
+    "emptySearch": "No matching patients found.",
+    "empty": "No patients found.",
+    "emptySearchHint": "Try a different name, MRN, or contact number.",
+    "emptyHint": "Registered patients will appear here."
+  },
+  "chartNav": {
+    "ariaLabel": "Patient chart sections",
+    "sections": {
+      "problems": "Problem List",
+      "medications": "Current Medications",
+      "immunizations": "Immunizations",
+      "medicalHistory": "Medical & Surgical History",
+      "allergies": "Allergies",
+      "familyHistory": "Family History",
+      "socialHistory": "Social History",
+      "encounters": "Encounter History"
+    }
+  },
+  "chartAllergy": {
+    "label": "Allergies:",
+    "none": "No known allergies recorded.",
+    "reaction": "Reaction: {{reaction}}",
+    "severity": {
+      "severe": "Severe",
+      "moderate": "Moderate",
+      "mild": "Mild"
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "deficiencies": {
+    "title": "النواقص في الملفات الطبية",
+    "subtitle": "تتبّع اكتمال السجلات — معيار اللجنة المشتركة IM.02.02.01، مهلة الإكمال 30 يوماً.",
+    "scan": "فحص النواقص",
+    "exit": "خروج",
+    "filter": {
+      "all": "الكل"
+    },
+    "status": {
+      "open": "مفتوح",
+      "completed": "مكتمل",
+      "waived": "تم الإعفاء"
+    },
+    "type": {
+      "missing_discharge_summary": "ملخص الخروج مفقود",
+      "missing_operative_note": "تقرير العملية مفقود",
+      "missing_anesthesia_record": "سجل التخدير مفقود",
+      "missing_pacu_record": "سجل وحدة الإفاقة (PACU) مفقود"
+    },
+    "encounterType": {
+      "ipd": "التنويم",
+      "ot": "غرف العمليات"
+    },
+    "empty": "ما لقينا نواقص ضمن هذه التصفية.",
+    "columns": {
+      "patient": "المريض",
+      "encounter": "الزيارة",
+      "deficiency": "النقص",
+      "assignedTo": "مسند إلى",
+      "dueDate": "تاريخ الاستحقاق",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "mrn": "رقم الملف الطبي:",
+    "overdue": "متأخر",
+    "complete": "إكمال",
+    "waive": "إعفاء",
+    "waiveDialog": {
+      "title": "الإعفاء من النقص",
+      "reasonPlaceholder": "سبب الإعفاء...",
+      "confirm": "تأكيد الإعفاء"
+    },
+    "toast": {
+      "scanComplete_zero": "اكتمل الفحص — ما لقينا أي نواقص جديدة.",
+      "scanComplete_one": "اكتمل الفحص — لقينا نقص جديد واحد.",
+      "scanComplete_two": "اكتمل الفحص — لقينا نقصين جديدين.",
+      "scanComplete_few": "اكتمل الفحص — لقينا {{count}} نواقص جديدة.",
+      "scanComplete_many": "اكتمل الفحص — لقينا {{count}} نقصاً جديداً.",
+      "scanComplete_other": "اكتمل الفحص — لقينا {{count}} نقص جديد.",
+      "completed": "تم تسجيل النقص كمكتمل.",
+      "waived": "تم الإعفاء من النقص."
+    }
+  },
+  "roi": {
+    "title": "الإفصاح عن المعلومات",
+    "subtitle": "HIPAA 45 CFR 164.524 — مهلة الرد 30 يوماً.",
+    "newRequest": "طلب جديد",
+    "exit": "خروج",
+    "filter": {
+      "all": "الكل"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "inprogress": "قيد التنفيذ",
+      "fulfilled": "تم التنفيذ",
+      "denied": "مرفوض"
+    },
+    "requestorType": {
+      "patient": "المريض",
+      "provider": "مقدّم خدمة صحية",
+      "insurance": "شركة التأمين",
+      "legal": "جهة قانونية",
+      "other": "أخرى"
+    },
+    "deliveryMethod": {
+      "mail": "البريد",
+      "email": "البريد الإلكتروني",
+      "pickup": "استلام شخصي",
+      "fax": "الفاكس",
+      "secureportal": "بوابة آمنة"
+    },
+    "empty": "ما لقينا طلبات إفصاح.",
+    "columns": {
+      "patient": "المريض",
+      "requestor": "مقدّم الطلب",
+      "purpose": "الغرض",
+      "requested": "تاريخ الطلب",
+      "due": "تاريخ الاستحقاق",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "mrn": "رقم الملف الطبي:",
+    "fulfill": "تنفيذ",
+    "deny": "رفض",
+    "via": "عبر {{method}}",
+    "create": {
+      "title": "طلب إفصاح عن معلومات جديد",
+      "patient": "المريض",
+      "patientSearch": "ابحث عن مريض...",
+      "selectPatient": "-- اختر المريض --",
+      "requestorName": "اسم مقدّم الطلب",
+      "requestorType": "نوع مقدّم الطلب",
+      "purpose": "الغرض من الإفصاح",
+      "purposePlaceholder": "مثال: استمرارية الرعاية، طلب المريض، مطالبة تأمينية",
+      "recordsFrom": "السجلات من",
+      "recordsTo": "السجلات إلى",
+      "recordsRequested": "السجلات المطلوبة",
+      "recordsPlaceholder": "مثال: الملف الكامل، ملخص الخروج فقط، نتائج المختبر",
+      "authorizationOnFile": "يوجد تفويض موقّع محفوظ في الملف",
+      "submit": "إرسال الطلب"
+    },
+    "fulfillDialog": {
+      "title": "تنفيذ طلب الإفصاح",
+      "deliveryMethod": "طريقة التسليم",
+      "confirm": "تأكيد التنفيذ"
+    },
+    "denyDialog": {
+      "title": "رفض طلب الإفصاح",
+      "reasonPlaceholder": "سبب الرفض...",
+      "confirm": "تأكيد الرفض"
+    },
+    "validation": {
+      "patient": "الرجاء اختيار المريض.",
+      "requestorName": "اسم مقدّم الطلب مطلوب.",
+      "purpose": "الغرض من الإفصاح مطلوب.",
+      "records": "الرجاء وصف السجلات المطلوبة."
+    },
+    "toast": {
+      "submitted": "تم إرسال طلب الإفصاح.",
+      "fulfilled": "تم تنفيذ طلب الإفصاح.",
+      "denied": "تم رفض طلب الإفصاح."
+    }
+  },
+  "patientMerge": {
+    "title": "دمج ملفات المرضى (MPI)",
+    "subtitle": "اكتشاف التكرار في الفهرس الرئيسي للمرضى واعتماد طلبات الدمج. يتم دمج بيانات الملفات فعلياً بشكل منفصل وخارج هذه الشاشة بعد الموافقة.",
+    "exit": "خروج",
+    "action": "الإجراء",
+    "status": {
+      "pending": "قيد الانتظار",
+      "approved": "تمت الموافقة",
+      "rejected": "مرفوض",
+      "completed": "مكتمل"
+    },
+    "matchReasons": {
+      "name": "الاسم",
+      "phone": "رقم الهاتف"
+    },
+    "duplicates": {
+      "title": "التكرارات المحتملة",
+      "scanning": "جارٍ الفحص...",
+      "empty": "ما لقينا تكرارات محتملة.",
+      "patient1": "المريض 1",
+      "patient2": "المريض 2",
+      "dob": "تاريخ الميلاد",
+      "matchReason": "سبب التطابق",
+      "requestMerge": "طلب دمج"
+    },
+    "requests": {
+      "title": "طلبات الدمج",
+      "empty": "ما فيه طلبات دمج للحين.",
+      "surviving": "الملف المعتمد",
+      "merged": "الملف المدموج",
+      "reason": "السبب",
+      "requestedBy": "مقدّم الطلب",
+      "status": "الحالة",
+      "approve": "موافقة",
+      "reject": "رفض",
+      "markDone": "تأكيد اكتمال الدمج"
+    },
+    "requestDialog": {
+      "title": "طلب دمج",
+      "matchInfo": "سبب التطابق: {{reason}} · تاريخ الميلاد {{dob}}",
+      "keep": "اعتماد ملف <strong>{{name}}</strong> (<bdi>{{mrn}}</bdi>) — ودمج الملف الآخر فيه",
+      "notesPlaceholder": "ملاحظات (اختياري)",
+      "submit": "إرسال الطلب"
+    },
+    "rejectDialog": {
+      "title": "رفض طلب الدمج",
+      "reasonPlaceholder": "سبب الرفض...",
+      "confirm": "تأكيد الرفض"
+    },
+    "validation": {
+      "surviving": "الرجاء اختيار الملف الذي سيتم اعتماده."
+    },
+    "toast": {
+      "submitted": "تم إرسال طلب الدمج.",
+      "approved": "تمت الموافقة على طلب الدمج.",
+      "rejected": "تم رفض طلب الدمج.",
+      "completed": "تم تسجيل طلب الدمج كمكتمل."
+    }
+  }
+}

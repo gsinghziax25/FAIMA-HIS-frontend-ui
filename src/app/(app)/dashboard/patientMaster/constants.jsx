@@ -1,0 +1,173 @@
+// `t` = useT("dashboard")
+export const getPatientInfoFields = (t) => [
+  {
+    name: "title",
+    label: t("patientMaster.fields.title.label"),
+    type: "text",
+    placeholder: t("patientMaster.fields.title.placeholder"),
+    required: true,
+    gridCols: 1,
+  },
+  {
+    name: "patientName",
+    label: t("patientMaster.fields.patientName.label"),
+    type: "text",
+    placeholder: t("patientMaster.fields.patientName.placeholder"),
+    required: true,
+    gridCols: 1,
+  },
+  {
+    name: "patientMiddleName",
+    label: t("patientMaster.fields.patientMiddleName.label"),
+    type: "text",
+    placeholder: t("patientMaster.fields.patientMiddleName.placeholder"),
+    gridCols: 1,
+  },
+  {
+    name: "patientLastName",
+    label: t("patientMaster.fields.patientLastName.label"),
+    type: "text",
+    placeholder: t("patientMaster.fields.patientLastName.placeholder"),
+    gridCols: 1,
+  },
+  {
+    name: "dob",
+    label: t("patientMaster.fields.dob.label"),
+    type: "date",
+    placeholder: t("patientMaster.fields.dob.placeholder"),
+    required: true,
+    gridCols: 1,
+  },
+  {
+    name: "age",
+    label: t("patientMaster.fields.age.label"),
+    type: "number",
+    placeholder: t("patientMaster.fields.age.placeholder"),
+    required: true,
+    gridCols: 1,
+  },
+  {
+    name: "gender",
+    label: t("patientMaster.fields.gender.label"),
+    type: "select",
+    required: true,
+    placeholder: t("patientMaster.fields.gender.placeholder"),
+    gridCols: 1,
+    options: [
+      { label: t("patientMaster.fields.gender.options.male"), value: 0 },
+      { label: t("patientMaster.fields.gender.options.female"), value: 1 },
+      { label: t("patientMaster.fields.gender.options.other"), value: 2 },
+    ],
+  },
+  {
+    name: "maritalStatus",
+    label: t("patientMaster.fields.maritalStatus.label"),
+    type: "select",
+    placeholder: t("patientMaster.fields.maritalStatus.placeholder"),
+    gridCols: 1,
+    options: [
+      { label: t("patientMaster.fields.maritalStatus.options.single"), value: 0 },
+      { label: t("patientMaster.fields.maritalStatus.options.married"), value: 1 },
+      { label: t("patientMaster.fields.maritalStatus.options.divorced"), value: 2 },
+      { label: t("patientMaster.fields.maritalStatus.options.widowed"), value: 3 },
+    ],
+  },
+  {
+    name: "contactNumber",
+    label: t("patientMaster.fields.contactNumber.label"),
+    type: "number",
+    placeholder: t("patientMaster.fields.contactNumber.placeholder"),
+    required: true,
+    gridCols: 1,
+  },
+  {
+    name: "emailId",
+    label: t("patientMaster.fields.emailId.label"),
+    type: "email",
+    placeholder: t("patientMaster.fields.emailId.placeholder"),
+    gridCols: 1,
+  },
+  {
+    name: "religion",
+    label: t("patientMaster.fields.religion.label"),
+    type: "text",
+    placeholder: t("patientMaster.fields.religion.placeholder"),
+    gridCols: 1,
+  },
+  {
+    name: "cityLocal",
+    label: t("patientMaster.fields.cityLocal.label"),
+    type: "text",
+    placeholder: t("patientMaster.fields.cityLocal.placeholder"),
+    gridCols: 1,
+  },
+];
+
+export const getAddressFields = (t) => [
+  {
+    name: "address1",
+    label: t("patientMaster.address.address1.label"),
+    type: "text",
+    placeholder: t("patientMaster.address.address1.placeholder"),
+    gridCols: 2,
+  },
+  {
+    name: "address2",
+    label: t("patientMaster.address.address2.label"),
+    type: "text",
+    placeholder: t("patientMaster.address.address2.placeholder"),
+    gridCols: 2,
+  },
+  {
+    name: "postCode",
+    label: t("patientMaster.address.postCode.label"),
+    type: "number",
+    placeholder: t("patientMaster.address.postCode.placeholder"),
+    gridCols: 1,
+  },
+  {
+    name: "contactNumber1",
+    label: t("patientMaster.address.contactNumber1.label"),
+    type: "number",
+    placeholder: t("patientMaster.address.contactNumber1.placeholder"),
+    gridCols: 1,
+  },
+  {
+    name: "emailId1",
+    label: t("patientMaster.address.emailId1.label"),
+    type: "email",
+    placeholder: t("patientMaster.address.emailId1.placeholder"),
+    gridCols: 2,
+  },
+];
+
+const formatDate = (date) => (date ? date.split("T")[0] : "");
+
+export const pickPatientFormValues = (patient = {}) => ({
+  title: patient.title || "",
+  patientName: patient.patientName || "",
+  patientMiddleName: patient.patientMiddleName || "",
+  patientLastName: patient.patientLastName || "",
+  dob: formatDate(patient.dob),
+  age: patient.age || 0,
+  gender: patient.gender || 0,
+  maritalStatus: patient.maritalStatus || 0,
+  nationalityId: patient.nationalityId || "",
+  residencyId: patient.residencyId || "",
+  contactNumber: patient.contactNumber || 0,
+  emailId: patient.emailId || "",
+  religion: patient.religion || "",
+  cityLocal: patient.cityLocal || "",
+});
+
+export const pickAddressFormValues = (address = {}) => ({
+  address1: address.address1 || "",
+  address2: address.address2 || "",
+  countryId: address.countryId || "",
+  stateId: address.stateId || "",
+  cityId: address.cityId || "",
+  areaId: address.areaId || "",
+  postCode: address.postCode || 0,
+  contactNumber1: address.contactNumber1 || 0,
+  emailId1: address.emailId1 || "",
+});

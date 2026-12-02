@@ -1,0 +1,348 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "financialCreation": {
+    "list": {
+      "title": "Financial Creation",
+      "add": "Add Financial",
+      "exit": "Exit",
+      "tableName": "Financial"
+    },
+    "columns": {
+      "financialName": "Financial Name",
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "yearName": "Year Name",
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "active": "Active",
+      "delete": "Delete"
+    },
+    "create": {
+      "createTitle": "Financial Creation",
+      "updateTitle": "Update Financial",
+      "description": "Set up financial information",
+      "saveButton": "Save Financial",
+      "updateButton": "Update Financial"
+    },
+    "messages": {
+      "created": "Financial created successfully",
+      "updated": "Financial updated successfully",
+      "dateRange": "From Date cannot be greater than To Date. To Date cannot be smaller than From Date."
+    }
+  },
+  "invoiceformatCreation": {
+    "list": {
+      "title": "Invoice Format",
+      "add": "Add Invoice Format",
+      "exit": "Exit",
+      "tableName": "Invoice"
+    },
+    "columns": {
+      "invoiceType": "Invoice Type",
+      "invoiceFormatName": "Invoice Format Name",
+      "prefix": "Prefix",
+      "beginFrom": "Begin From",
+      "codeLength": "Code Length",
+      "active": "Active",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "invoiceType": "Invoice Type",
+      "invoiceFormat": "Invoice Format",
+      "displayName": "Display Name",
+      "prefix": "Prefix",
+      "sufix": "Sufix",
+      "beginFrom": "Begin From",
+      "codeLength": "Code Length",
+      "prefillWithZero": "Prefill With Zero",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "active": "Active",
+      "delete": "Delete",
+      "description": "Description",
+      "descriptionLength": "Description must be between 10 and 500 characters."
+    },
+    "create": {
+      "heading": "Invoice Type Creation Form",
+      "createTitle": "Invoice Type Creation",
+      "updateTitle": "Update Invoice Type",
+      "description": "Set up invoice type information",
+      "saveButton": "Save Invoice Format",
+      "updateButton": "Update Invoice Format"
+    },
+    "messages": {
+      "created": "Invoice Format created successfully",
+      "updated": "Invoice Format updated successfully",
+      "dateRange": "From Date cannot be greater than To Date. To Date cannot be smaller than From Date."
+    }
+  },
+  "invoiceSequenceCreation": {
+    "list": {
+      "title": "Invoice Sequence Creation",
+      "add": "Add Invoice Sequence",
+      "exit": "Exit",
+      "tableName": "Invoice Sequence"
+    },
+    "columns": {
+      "invoiceSeqNo": "Invoice Seq No.",
+      "invoiceNo": "Invoice No.",
+      "invoiceType": "Invoice Type",
+      "invoiceFormat": "Invoice Format",
+      "action": "Action"
+    },
+    "form": {
+      "invoiceType": "Invoice Type",
+      "invoiceFormat": "Invoice Format",
+      "invoiceNo": "Invoice No",
+      "invoiceSeqNo": "Invoice Seq No",
+      "prefix": "Prefix",
+      "sufix": "Sufix",
+      "active": "Active",
+      "delete": "Delete"
+    },
+    "create": {
+      "createTitle": "Invoice Sequence Creation",
+      "updateTitle": "Update Invoice Sequence",
+      "description": "Set up invoice sequence information",
+      "saveButton": "Save Invoice Sequence",
+      "updateButton": "Update Invoice Sequence"
+    },
+    "messages": {
+      "created": "Invoice Sequence created successfully",
+      "updated": "Invoice Sequence updated successfully"
+    }
+  },
+  "invoiceTypeCreation": {
+    "list": {
+      "title": "Invoice Type Creation",
+      "add": "Add Invoice Type",
+      "exit": "Exit",
+      "tableName": "Invoice Type"
+    },
+    "columns": {
+      "invoiceType": "Invoice Type",
+      "name": "Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "invoiceType": "Invoice Type",
+      "displayName": "Display Name",
+      "active": "Active",
+      "delete": "Delete",
+      "description": "Description",
+      "descriptionLength": "Description must be between 10 and 500 characters."
+    },
+    "create": {
+      "heading": "Invoice Type Creation Form",
+      "createTitle": "Invoice Type Creation",
+      "updateTitle": "Update Invoice Type",
+      "description": "Set up invoice type information",
+      "saveButton": "Save Invoice Type",
+      "updateButton": "Update Invoice Type"
+    },
+    "messages": {
+      "created": "Invoice Type created successfully",
+      "updated": "Invoice Type updated successfully"
+    }
+  },
+  "invoiceTypeReasons": {
+    "list": {
+      "title": "Invoice Return Reasons List",
+      "add": "Add Invoice Reason",
+      "exit": "Exit",
+      "tableName": "Invoice Type Reason"
+    },
+    "columns": {
+      "reason": "Reason",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "reason": "Reason",
+      "displayName": "Display Name",
+      "active": "Active",
+      "description": "Description",
+      "descriptionLength": "Description must be between 10 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Invoice Return Reason",
+      "updateTitle": "Update Invoice Return Reason",
+      "description": "Set up invoice return reason information",
+      "saveButton": "Save Invoice Reason",
+      "updateButton": "Update Invoice Reason"
+    },
+    "messages": {
+      "created": "Invoice reason created successfully",
+      "updated": "Invoice reason updated successfully",
+      "error": "Something went wrong"
+    }
+  },
+  "voucherTypeCreation": {
+    "list": {
+      "title": "Voucher Type Creation",
+      "add": "Add Voucher Type",
+      "exit": "Exit",
+      "tableName": "Voucher Type"
+    },
+    "columns": {
+      "voucherTypeName": "Voucher Type Name",
+      "voucherTypeDisplayName": "Voucher Type Display Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "voucherType": "Voucher Type",
+      "displayName": "Display Name",
+      "active": "Active",
+      "delete": "Delete",
+      "description": "Description",
+      "descriptionLength": "Description must be between 250 and 500 characters."
+    },
+    "create": {
+      "heading": "Voucher Type Creation Form",
+      "createTitle": "Voucher Type Creation",
+      "updateTitle": "Update Voucher Type",
+      "description": "Set up voucher type information",
+      "saveButton": "Save Voucher Type",
+      "updateButton": "Update Voucher Type"
+    },
+    "messages": {
+      "created": "Voucher Type created successfully",
+      "updated": "Voucher Type updated successfully"
+    }
+  },
+  "policyCreation": {
+    "list": {
+      "title": "Policy Master List",
+      "add": "Add Policy",
+      "exit": "Exit",
+      "tableName": "Policy"
+    },
+    "columns": {
+      "policyCode": "Policy Code",
+      "policyName": "Policy Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "policyName": "Policy Name",
+      "effectiveFrom": "Effective From",
+      "effectiveTo": "Effective To",
+      "active": "Active",
+      "delete": "Delete",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Policy Creation",
+      "updateTitle": "Update Policy",
+      "description": "Set up policy information",
+      "saveButton": "Save Policy",
+      "updateButton": "Update Policy"
+    },
+    "messages": {
+      "created": "Policy created successfully",
+      "updated": "Policy updated successfully"
+    }
+  },
+  "taxCreation": {
+    "list": {
+      "title": "Tax List",
+      "add": "Add Tax",
+      "exit": "Exit",
+      "tableName": "Tax"
+    },
+    "columns": {
+      "taxName": "Tax Name",
+      "taxDisplayName": "Tax Display Name",
+      "taxRate": "Tax Rate",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "taxName": "Tax Name",
+      "taxDisplayName": "Display Name",
+      "taxRate": "Rate (%)",
+      "country": "Country",
+      "active": "Active",
+      "delete": "Delete"
+    },
+    "create": {
+      "createTitle": "Tax Creation",
+      "updateTitle": "Update Tax",
+      "description": "Set up tax information",
+      "saveButton": "Save Tax",
+      "updateButton": "Update Tax"
+    },
+    "messages": {
+      "created": "Tax created successfully",
+      "updated": "Tax updated successfully"
+    }
+  }
+}

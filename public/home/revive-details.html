@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REVIVE - Patient Recovery & Rehabilitation Platform | Faima</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #152B40;
+            --secondary: #e63946;
+            --accent: #06b6d4;
+            --dark: #0a1929;
+            --light: #f0fdfa;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --info: #3b82f6;
+            --card-bg: rgba(255, 255, 255, 0.98);
+        }
+
+        body {
+            font-family: 'Sora', sans-serif;
+            background: var(--dark);
+            color: var(--light);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Animated Background */
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(125deg, #152B40 0%, #0a1929 50%, #1a3a52 100%);
+        }
+
+        .background::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            top: -50%;
+            left: -50%;
+            background: radial-gradient(circle, rgba(21, 43, 64, 0.3) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: moveGrid 20s linear infinite;
+        }
+
+        @keyframes moveGrid {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid rgba(230, 57, 70, 0.2);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            height: 50px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 100%;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .back-btn {
+            padding: 0.75rem 2rem;
+            border: 2px solid #e63946;
+            border-radius: 50px;
+            background: transparent;
+            color: #152B40;
+            font-family: 'Sora', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .back-btn:hover {
+            background: #e63946;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(230, 57, 70, 0.4);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10rem 5% 4rem;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #152B40 0%, #e63946 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            color: rgba(248, 250, 252, 0.8);
+            margin-bottom: 2rem;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: var(--success);
+            color: white;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            margin-top: 1rem;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 5%;
+        }
+
+        .content-section {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            border: 2px solid rgba(230, 57, 70, 0.2);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(135deg, #152B40 0%, #e63946 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        .subsection-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            margin: 2rem 0 1rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .module-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--secondary);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .module-card:hover {
+            transform: translateX(5px);
+        }
+
+        .module-card.info {
+            border-left-color: var(--info);
+        }
+
+        .module-card.warning {
+            border-left-color: var(--warning);
+        }
+
+        .module-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .module-title::before {
+            content: '✓';
+            color: var(--success);
+            font-size: 1.8rem;
+            font-weight: 900;
+        }
+
+        .module-title.pending::before {
+            content: '⏳';
+            color: var(--warning);
+        }
+
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .feature-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            color: #334155;
+            position: relative;
+        }
+
+        .feature-list li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .status-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .status-card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            border: 2px solid rgba(230, 57, 70, 0.2);
+        }
+
+        .status-card.completed {
+            border-left: 4px solid var(--success);
+        }
+
+        .status-card.pending {
+            border-left: 4px solid var(--warning);
+        }
+
+        .status-card.in-progress {
+            border-left: 4px solid var(--info);
+        }
+
+        .status-card h4 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .status-card p {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+
+        .overview-box {
+            background: linear-gradient(135deg, #152B40 0%, #e63946 100%);
+            color: white;
+            border-radius: 20px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .overview-box h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .overview-box p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        .conclusion-box {
+            background: linear-gradient(135deg, #152B40 0%, #e63946 100%);
+            color: white;
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .conclusion-box h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .conclusion-box p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        .highlight-box {
+            background: #f0fdfa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--success);
+        }
+
+        .highlight-box p {
+            color: #334155;
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .content-section {
+                padding: 2rem 1.5rem;
+            }
+
+            .status-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background"></div>
+
+    <header>
+        <div class="logo">
+            <img src="https://res.cloudinary.com/dl3i0btfe/image/upload/v1767163872/image_4_bb1epa.png" alt="Faima Logo">
+        </div>
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>REVIVE</h1>
+            <p>PREMIUM IN-HOME HEALTHCARE</p>
+            <!-- <span class="status-badge">MVP Ready for Pilot Usage</span> -->
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="content-section">
+            <h2 class="section-title">REVIVE iOS & Android App – Detailed MVP Status</h2>
+            
+            <div class="overview-box">
+                <h3>Current Status</h3>
+                <p>
+                    The Revive application has reached a stable and functional MVP stage with multiple user roles 
+                    fully implemented. Patient, Doctor, Nurse, and Clinic modules are fully implemented including 
+                    booking, reviews, gallery, and tracking features, Education content list.
+                </p>
+            </div>
+
+            <h3 class="subsection-title">Completed Scope</h3>
+
+            <div class="module-card">
+                <h4 class="module-title">Patient Module</h4>
+                <ul class="feature-list">
+                    <li>Secure registration using email address and mobile number</li>
+                    <li>Basic AI implemented</li>
+                    <li>Education module</li>
+                    <li>Patient profile creation and management</li>
+                    <li>Service booking workflow with date and time selection</li>
+                    <li>Nearby specialists listing based on availability and location</li>
+                    <li>View and manage current and past bookings</li>
+                    <li>Submit and view reviews and ratings for completed services</li>
+                </ul>
+            </div>
+
+            <div class="module-card">
+                <h4 class="module-title">Doctor Module</h4>
+                <ul class="feature-list">
+                    <li>Secure registration using email address and mobile number</li>
+                    <li>Doctor profile setup including professional details</li>
+                    <li>Appointments list with real-time booking visibility</li>
+                    <li>Detailed booking information view for each appointment</li>
+                    <li>Manage and track active and completed bookings</li>
+                    <li>Ability to receive and manage patient reviews</li>
+                    <li>Gallery management for profile and service images</li>
+                    <li>Tracking functionality to monitor appointment/service status</li>
+                </ul>
+            </div>
+
+            <div class="module-card">
+                <h4 class="module-title">Nurse Module</h4>
+                <ul class="feature-list">
+                    <li>Secure registration using email address and mobile number</li>
+                    <li>Nurse profile creation and management</li>
+                    <li>Appointments list for assigned patient bookings</li>
+                    <li>Detailed view of booking and service information</li>
+                    <li>Manage and track booking status (upcoming and completed)</li>
+                    <li>Review and rating management</li>
+                    <li>Gallery management for credentials and service-related images</li>
+                    <li>Tracking functionality to monitor service progress</li>
+                </ul>
+            </div>
+
+            <div class="module-card">
+                <h4 class="module-title">Service Provider Module</h4>
+                <ul class="feature-list">
+                    <li>Secure registration using email address and mobile number</li>
+                    <li>Clinic profile setup and management</li>
+                    <li>View detailed booking information and booking history</li>
+                    <li>Manage and track all clinic bookings</li>
+                    <li>Review and rating management</li>
+                    <li>Gallery management for clinic images and services</li>
+                    <li>Tracking functionality for clinic-level services</li>
+                    <li>Assign doctors to clinics</li>
+                    <li>Assign nurses to clinics and manage availability</li>
+                </ul>
+            </div>
+
+            <h3 class="subsection-title">REVIVE Admin Panel – Detailed MVP Status</h3>
+
+            <div class="highlight-box">
+                <p><strong>Completed Work:</strong> All admin panel modules are fully implemented and operational.</p>
+            </div>
+
+            <div class="status-grid">
+                <div class="status-card completed">
+                    <h4>Dashboard Module</h4>
+                    <p>All features completed</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Doctor Management</h4>
+                    <p>Full management capabilities</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Nurse Management</h4>
+                    <p>Complete nurse administration</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Clinic Management</h4>
+                    <p>Full clinic administration</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Patient Management</h4>
+                    <p>Comprehensive patient administration</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Appointment Management</h4>
+                    <p>Complete appointment tracking and management</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Payment History</h4>
+                    <p>Full payment tracking and history</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Withdraw Requests</h4>
+                    <p>Manage withdrawal requests</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Ad Campaign Management</h4>
+                    <p>Complete campaign administration</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Speciality Management</h4>
+                    <p>Manage medical specialities</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Licence Alert List</h4>
+                    <p>Track and manage license alerts</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Notification Management</h4>
+                    <p>Complete notification system</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Education Hub</h4>
+                    <p>Educational content management</p>
+                </div>
+                <div class="status-card completed">
+                    <h4>Settings Module</h4>
+                    <p>System configuration and settings</p>
+                </div>
+            </div>
+
+            <h3 class="subsection-title">Pending Scope</h3>
+
+            <div class="status-grid">
+                <div class="status-card pending">
+                    <h4>Education Hub on Provider Side</h4>
+                    <p>Provider-side education features pending</p>
+                </div>
+                <div class="status-card in-progress">
+                    <h4>Caregiver Role</h4>
+                    <p>Currently working - introduced by Dr. Essam in December</p>
+                </div>
+                <div class="status-card in-progress">
+                    <h4>Technical Role</h4>
+                    <p>Currently working - introduced by Dr. Essam in December</p>
+                </div>
+                <div class="status-card in-progress">
+                    <h4>Telemedicine Module</h4>
+                    <p>Currently working - introduced by Dr. Essam in December</p>
+                </div>
+                <div class="status-card pending">
+                    <h4>Advanced AI</h4>
+                    <p>GPU server needed for the model</p>
+                </div>
+                <div class="status-card pending">
+                    <h4>Payment Gateway</h4>
+                    <p>Dependency on the payment gateway company</p>
+                </div>
+                <div class="status-card pending">
+                    <h4>SMS Gateway</h4>
+                    <p>For now using free service, later we can buy it</p>
+                </div>
+                <div class="status-card pending">
+                    <h4>Provider Verification</h4>
+                    <p>For now doing manually from Govt site, later we need API's</p>
+                </div>
+            </div>
+
+            <div class="conclusion-box">
+                <h3>Conclusion</h3>
+                <p>
+                    Revive is MVP-ready and suitable for pilot usage. All core modules are fully implemented 
+                    and functional. New roles and features introduced by Dr. Essam are currently in development.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer style="background: rgba(21, 43, 64, 0.95); padding: 3rem 5%; text-align: center; margin-top: 4rem; border-top: 1px solid rgba(230, 57, 70, 0.3);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="font-family: 'Orbitron', sans-serif; font-size: 2rem; font-weight: 900; background: linear-gradient(135deg, #152B40 0%, #e63946 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem;">Faima</div>
+            <p style="color: rgba(248, 250, 252, 0.6); margin-bottom: 2rem;">Transforming Healthcare with Advanced Medical Technology</p>
+            <div style="color: rgba(248, 250, 252, 0.4); font-size: 0.9rem; padding-top: 2rem; border-top: 1px solid rgba(230, 57, 70, 0.2);">
+                © 2024 Faima. All rights reserved. | Empowering Healthcare Through Innovation
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

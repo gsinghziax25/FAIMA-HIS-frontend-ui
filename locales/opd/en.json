@@ -1,0 +1,3811 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "consultAdd": {
+    "completion": {
+      "missing": "Complete and save these sections before proceeding: {{sections}}.",
+      "verifyFailed": "Could not verify the saved consultation sections. Please try again."
+    },
+    "header": {
+      "opdAppointment": "OPD Appointment",
+      "nextConsultation": "Next Consultation",
+      "alreadySigned": "Already Signed",
+      "alreadySignedTitle": "This consultation is already signed",
+      "continueToAvs": "Continue to After Visit Summary"
+    },
+    "stage": {
+      "checked_in": "Checked In",
+      "vitals_recorded": "Vitals Recorded",
+      "triaged": "Triaged",
+      "roomed": "Roomed",
+      "in_consultation": "In Consultation",
+      "on_hold": "On Hold",
+      "consultation_completed": "Consultation Completed",
+      "completed": "Completed",
+      "lwbs": "Left Without Being Seen",
+      "left_before_completion": "Left Before Completion",
+      "cancelled": "Cancelled",
+      "arrived": "Arrived"
+    },
+    "tabs": {
+      "history": "History",
+      "examination": "Examination",
+      "assessment": "Assessment",
+      "investigations": "Investigations",
+      "procedures": "Procedures",
+      "treatmentPlan": "Treatment Plan",
+      "prescription": "Prescription",
+      "referral": "Referral",
+      "admission": "Request IPD Admission",
+      "followUp": "Follow-up",
+      "patientEducation": "Patient Education",
+      "diagnosis": "Diagnosis"
+    },
+    "quickLinks": {
+      "title": "Jump to a section"
+    },
+    "soap": {
+      "title": "SOAP NOTES",
+      "applyTemplate": "Apply template...",
+      "applyTemplateTitle": "Apply a saved SOAP template",
+      "saveAsTemplate": "Save as Template",
+      "signedOn": "✓ Signed on <d>{{date}}</d> — this note is locked",
+      "signed": "✓ Signed — this note is locked",
+      "addAmendment": "Add Amendment",
+      "amendments": "Amendments",
+      "subjective": "Subjective",
+      "objective": "Objective",
+      "assessment": "Assessment",
+      "plan": "Plan",
+      "subjectivePlaceholder": "Enter the patient's symptoms, complaints, history of present illness, and relevant patient-reported information...",
+      "objectivePlaceholder": "Enter examination findings, vital signs, physical assessment, and other observable clinical data...",
+      "assessmentPlaceholder": "Enter clinical impression, diagnosis, differential diagnosis, and overall patient assessment...",
+      "planPlaceholder": "Enter treatment plan, medications, investigations, follow-up instructions, and patient education...",
+      "signedByOn": "✓ Signed by <n>{{name}}</n> on <d>{{date}}</d> — this note is locked",
+      "signedBy": "✓ Signed by <n>{{name}}</n> — this note is locked",
+      "notDocumented": "Not documented",
+      "amendedBadge": "Amended",
+      "blankError": "Document at least one SOAP section (Subjective, Objective, Assessment or Plan) before signing.",
+      "lockedTitle": "This note is signed and locked"
+    },
+    "amendment": {
+      "title": "Add Amendment",
+      "placeholder": "What is being corrected and why...",
+      "save": "Save Amendment",
+      "required": "Please enter the amendment text",
+      "recorded": "Amendment recorded.",
+      "failed": "Failed to record amendment",
+      "badge": "Amendment",
+      "explain": "The signed note stays unchanged. Your correction is added below it with your name and the time.",
+      "reasonPlaceholder": "Reason for the amendment (optional)",
+      "reason": "Reason: {{reason}}"
+    },
+    "template": {
+      "saveTitle": "Save as template",
+      "nameLabel": "Template name",
+      "namePlaceholder": "e.g. Migraine follow-up",
+      "nameRequired": "Please enter a name",
+      "saved": "Template saved",
+      "failed": "Failed to save template"
+    },
+    "saveFailed": {
+      "title": "Save Failed",
+      "text": "Unable to record consultation notes. Please try again."
+    },
+    "systems": {
+      "constitutional": "Constitutional",
+      "eyes": "Eyes",
+      "ears_nose_mouth_throat": "Ears, Nose, Mouth, Throat",
+      "neck": "Neck",
+      "respiratory": "Respiratory",
+      "cardiovascular": "Cardiovascular",
+      "chest_breasts": "Chest (Breasts)",
+      "gastrointestinal": "Gastrointestinal",
+      "genitourinary": "Genitourinary",
+      "lymphatic": "Lymphatic",
+      "musculoskeletal": "Musculoskeletal",
+      "skin": "Skin",
+      "integumentary": "Integumentary",
+      "neurologic": "Neurologic",
+      "neurological": "Neurological",
+      "psychiatric": "Psychiatric",
+      "endocrine": "Endocrine",
+      "hematologic_lymphatic": "Hematologic/Lymphatic",
+      "allergic_immunologic": "Allergic/Immunologic"
+    },
+    "symptoms": {
+      "fever": "Fever",
+      "chills": "Chills",
+      "night_sweats": "Night sweats",
+      "weight_loss": "Weight loss",
+      "fatigue": "Fatigue",
+      "vision_changes": "Vision changes",
+      "eye_pain": "Eye pain",
+      "redness": "Redness",
+      "double_vision": "Double vision",
+      "hearing_loss": "Hearing loss",
+      "ear_pain": "Ear pain",
+      "sore_throat": "Sore throat",
+      "nasal_congestion": "Nasal congestion",
+      "nosebleeds": "Nosebleeds",
+      "chest_pain": "Chest pain",
+      "palpitations": "Palpitations",
+      "edema": "Edema",
+      "orthopnea": "Orthopnea",
+      "exertional_dyspnea": "Exertional dyspnea",
+      "cough": "Cough",
+      "shortness_of_breath": "Shortness of breath",
+      "wheezing": "Wheezing",
+      "hemoptysis": "Hemoptysis",
+      "sputum": "Sputum",
+      "nausea": "Nausea",
+      "vomiting": "Vomiting",
+      "diarrhea": "Diarrhea",
+      "constipation": "Constipation",
+      "abdominal_pain": "Abdominal pain",
+      "blood_in_stool": "Blood in stool",
+      "heartburn": "Heartburn",
+      "dysuria": "Dysuria",
+      "urinary_frequency": "Urinary frequency",
+      "urinary_urgency": "Urinary urgency",
+      "hematuria": "Hematuria",
+      "flank_pain": "Flank pain",
+      "joint_pain": "Joint pain",
+      "muscle_pain": "Muscle pain",
+      "back_pain": "Back pain",
+      "stiffness": "Stiffness",
+      "swelling": "Swelling",
+      "rash": "Rash",
+      "itching": "Itching",
+      "lesions": "Lesions",
+      "dryness": "Dryness",
+      "headache": "Headache",
+      "dizziness": "Dizziness",
+      "numbness": "Numbness",
+      "tingling": "Tingling",
+      "weakness": "Weakness",
+      "seizures": "Seizures",
+      "depressed_mood": "Depressed mood",
+      "anxiety": "Anxiety",
+      "sleep_disturbance": "Sleep disturbance",
+      "heat_intolerance": "Heat intolerance",
+      "cold_intolerance": "Cold intolerance",
+      "excessive_thirst": "Excessive thirst",
+      "excessive_urination": "Excessive urination",
+      "unexplained_weight_change": "Unexplained weight change",
+      "easy_bruising": "Easy bruising",
+      "excessive_bleeding": "Excessive bleeding",
+      "swollen_glands": "Swollen glands",
+      "seasonal_allergies": "Seasonal allergies",
+      "frequent_infections": "Frequent infections",
+      "hives": "Hives"
+    }
+  },
+  "discharge": {
+    "title": "Discharge Summary",
+    "afterVisitSummary": "After Visit Summary",
+    "token": "Token {{value}}",
+    "doctorName": "Dr {{name}}",
+    "priority": "Priority: {{value}}",
+    "attendingPhysician": "Attending / Discharging Physician",
+    "generatingPdf": "Generating PDF...",
+    "confirmDischarge": "Confirm Discharge",
+    "confirmed": "Discharge confirmed successfully.",
+    "retryAppointmentCompletion": "Retry Appointment Completion",
+    "errors": {
+      "appointmentCompletion": "Discharge was saved. Retry to mark the appointment complete.",
+      "noDoctor": "Could not identify the logged-in doctor. Please sign in again before confirming discharge.",
+      "pdfFailed": "Unable to generate the discharge summary PDF"
+    },
+    "fallback": {
+      "vital": "Vital",
+      "referral": "Referral",
+      "admissionRequested": "Admission requested",
+      "followUp": "Follow-up"
+    },
+    "sections": {
+      "reason": "Reason for Visit",
+      "diagnoses": "Diagnoses",
+      "vitals": "Vital Signs",
+      "procedures": "Procedures Performed",
+      "results": "Results / Investigations",
+      "medications": "Medications",
+      "allergies": "Allergies",
+      "referrals": "Referrals",
+      "admissionRequests": "Admission Requests",
+      "patientEducation": "Patient Education",
+      "followUp": "Follow-Up",
+      "careTeam": "Care Team"
+    },
+    "empty": {
+      "notDocumented": "Not documented",
+      "noneRecorded": "None recorded",
+      "notRecorded": "Not recorded",
+      "nonePrescribed": "None prescribed",
+      "noAllergies": "No known allergies",
+      "noFollowUp": "No follow-up scheduled"
+    },
+    "instructions": {
+      "title": "Your Instructions",
+      "subtitle": "Entered by the doctor and printed on the After Visit Summary the patient takes home.",
+      "general": "General Instructions",
+      "generalPlaceholder": "Enter general instructions...",
+      "diet": "Diet Recommendations",
+      "dietPlaceholder": "Enter diet recommendations...",
+      "activity": "Activity Restrictions",
+      "activityPlaceholder": "Enter activity restrictions...",
+      "warningSigns": "Warning Signs",
+      "warningSignsPlaceholder": "Enter warning signs...",
+      "whenToSeekHelp": "When to Seek Help",
+      "whenToSeekHelpPlaceholder": "E.g. return to the clinic or ER if symptoms worsen, contact number to call...",
+      "disposition": "Discharge Disposition",
+      "acknowledge": "I confirm that discharge instructions, medicines, investigations and follow-up details have been explained to the patient.",
+      "providerSignature": "Provider Signature"
+    },
+    "disposition": {
+      "routine": "Routine",
+      "referred": "Referred to Specialist",
+      "followUpScheduled": "Follow-up Scheduled",
+      "leftAgainstMedicalAdvice": "Left Against Medical Advice"
+    },
+    "enum": {
+      "pending": "Pending",
+      "ordered": "Ordered",
+      "planned": "Planned",
+      "active": "Active",
+      "scheduled": "Scheduled",
+      "samplecollected": "Sample Collected",
+      "sample_collected": "Sample Collected",
+      "inprogress": "In Progress",
+      "in_progress": "In Progress",
+      "received": "Received",
+      "processing": "Processing",
+      "resultentered": "Result Entered",
+      "result_entered": "Result Entered",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "canceled": "Cancelled",
+      "confirmed": "Confirmed",
+      "provisional": "Provisional",
+      "accepted": "Accepted",
+      "declined": "Declined",
+      "rejected": "Rejected",
+      "admitted": "Admitted",
+      "resolved": "Resolved",
+      "inactive": "Inactive",
+      "chronic": "Chronic",
+      "abnormal": "Abnormal",
+      "normal": "Normal",
+      "critical": "Critical",
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "mild": "Mild",
+      "moderate": "Moderate",
+      "severe": "Severe",
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency",
+      "stat": "STAT",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    }
+  },
+  "careDialogs": {
+    "adding": "Adding...",
+    "goal": {
+      "title": "New Goal",
+      "goal": "Goal",
+      "goalHint": "patient-centered, specific",
+      "goalPlaceholder": "e.g. Achieve HbA1c below 7% within 3 months",
+      "measure": "Measure",
+      "measureHint": "how progress is tracked",
+      "measurePlaceholder": "e.g. HbA1c lab value",
+      "targetDate": "Target date",
+      "required": "Please enter the goal",
+      "submit": "Add Goal"
+    },
+    "intervention": {
+      "title": "New Intervention",
+      "label": "Intervention",
+      "placeholder": "e.g. Start metformin 500mg BID",
+      "type": "Type",
+      "required": "Please enter the intervention",
+      "submit": "Add Intervention",
+      "types": {
+        "medication": "Medication",
+        "education": "Education",
+        "referral": "Referral",
+        "monitoring": "Monitoring",
+        "lifestyle": "Lifestyle",
+        "other": "Other"
+      }
+    },
+    "procedure": {
+      "title": "Add Procedure",
+      "indication": "Indication (why this procedure is needed)",
+      "indicationPlaceholder": "e.g. Suspicious lesion for biopsy",
+      "diagnosis": "Diagnosis related to procedure (optional)",
+      "none": "- None -",
+      "laterality": "Laterality",
+      "submit": "Add Procedure",
+      "lateralityOptions": {
+        "left": "Left",
+        "right": "Right",
+        "bilateral": "Bilateral",
+        "not_applicable": "Not Applicable"
+      }
+    }
+  },
+  "history": {
+    "title": "Clinical History",
+    "subtitleEmpty": "Document and track patient's medical history",
+    "subtitleFilled": "Comprehensive view of patient's medical history",
+    "showAll": "Show all at once",
+    "loading": "Loading clinical history...",
+    "sections": {
+      "complaint": "Chief Complaint",
+      "pih": "Present Illness",
+      "ros": "Review of Systems",
+      "medical": "Medical",
+      "surgical": "Surgical",
+      "family": "Family",
+      "social": "Social",
+      "obgyn": "Obstetric/Gyn",
+      "immunization": "Immunization"
+    },
+    "common": {
+      "addHistory": "Add History",
+      "searchCondition": "Search condition...",
+      "searchProcedure": "Search procedure...",
+      "allStatus": "All Status",
+      "allRelationships": "All Relationships",
+      "noMatchFilters": "No records match your filters.",
+      "noMatchSearch": "No records match your search.",
+      "showing": "Showing {{shown}} of {{total}}",
+      "clickToEdit": "Click to edit",
+      "condition": "Condition",
+      "status": "Status",
+      "added": "Added",
+      "date": "Date",
+      "duration": "Duration",
+      "onset": "Onset",
+      "severity": "Severity",
+      "severityRange": "Severity (0-10)",
+      "selectPlaceholder": "Select...",
+      "optionalNotes": "Optional notes",
+      "update": "Update"
+    },
+    "options": {
+      "historyType": {
+        "medical": "Medical",
+        "hospitalization": "Hospitalization"
+      },
+      "laterality": {
+        "left": "Left",
+        "right": "Right",
+        "bilateral": "Bilateral",
+        "not_applicable": "Not Applicable"
+      },
+      "cycleRegularity": {
+        "regular": "Regular",
+        "irregular": "Irregular"
+      },
+      "menstrualFlow": {
+        "light": "Light",
+        "moderate": "Moderate",
+        "heavy": "Heavy"
+      },
+      "status": {
+        "active": "Active",
+        "resolved": "Resolved",
+        "chronic": "Chronic"
+      },
+      "relationship": {
+        "father": "Father",
+        "mother": "Mother",
+        "brother": "Brother",
+        "sister": "Sister",
+        "grandfather": "Grandfather",
+        "grandmother": "Grandmother",
+        "son": "Son",
+        "daughter": "Daughter"
+      },
+      "onset": {
+        "sudden": "Sudden",
+        "gradual": "Gradual",
+        "chronic": "Chronic"
+      },
+      "informant": {
+        "self": "Self",
+        "familymember": "Family Member",
+        "other": "Other"
+      },
+      "informantOption": {
+        "self": "Patient (Self)",
+        "familyMember": "Family Member",
+        "other": "Other"
+      }
+    },
+    "systems": {
+      "constitutional": "Constitutional",
+      "eyes": "Eyes",
+      "ears_nose_mouth_throat": "Ears, Nose, Mouth, Throat",
+      "cardiovascular": "Cardiovascular",
+      "respiratory": "Respiratory",
+      "gastrointestinal": "Gastrointestinal",
+      "genitourinary": "Genitourinary",
+      "musculoskeletal": "Musculoskeletal",
+      "integumentary": "Integumentary",
+      "neurological": "Neurological",
+      "psychiatric": "Psychiatric",
+      "endocrine": "Endocrine",
+      "hematologic_lymphatic": "Hematologic/Lymphatic",
+      "allergic_immunologic": "Allergic/Immunologic"
+    },
+    "symptoms": {
+      "fever": "Fever",
+      "chills": "Chills",
+      "night_sweats": "Night sweats",
+      "weight_loss": "Weight loss",
+      "fatigue": "Fatigue",
+      "vision_changes": "Vision changes",
+      "eye_pain": "Eye pain",
+      "redness": "Redness",
+      "double_vision": "Double vision",
+      "hearing_loss": "Hearing loss",
+      "ear_pain": "Ear pain",
+      "sore_throat": "Sore throat",
+      "nasal_congestion": "Nasal congestion",
+      "nosebleeds": "Nosebleeds",
+      "chest_pain": "Chest pain",
+      "palpitations": "Palpitations",
+      "edema": "Edema",
+      "orthopnea": "Orthopnea",
+      "exertional_dyspnea": "Exertional dyspnea",
+      "cough": "Cough",
+      "shortness_of_breath": "Shortness of breath",
+      "wheezing": "Wheezing",
+      "hemoptysis": "Hemoptysis",
+      "sputum": "Sputum",
+      "nausea": "Nausea",
+      "vomiting": "Vomiting",
+      "diarrhea": "Diarrhea",
+      "constipation": "Constipation",
+      "abdominal_pain": "Abdominal pain",
+      "blood_in_stool": "Blood in stool",
+      "heartburn": "Heartburn",
+      "dysuria": "Dysuria",
+      "urinary_frequency": "Urinary frequency",
+      "urinary_urgency": "Urinary urgency",
+      "hematuria": "Hematuria",
+      "flank_pain": "Flank pain",
+      "joint_pain": "Joint pain",
+      "muscle_pain": "Muscle pain",
+      "back_pain": "Back pain",
+      "stiffness": "Stiffness",
+      "swelling": "Swelling",
+      "rash": "Rash",
+      "itching": "Itching",
+      "lesions": "Lesions",
+      "dryness": "Dryness",
+      "headache": "Headache",
+      "dizziness": "Dizziness",
+      "numbness": "Numbness",
+      "tingling": "Tingling",
+      "weakness": "Weakness",
+      "seizures": "Seizures",
+      "depressed_mood": "Depressed mood",
+      "anxiety": "Anxiety",
+      "sleep_disturbance": "Sleep disturbance",
+      "heat_intolerance": "Heat intolerance",
+      "cold_intolerance": "Cold intolerance",
+      "excessive_thirst": "Excessive thirst",
+      "excessive_urination": "Excessive urination",
+      "unexplained_weight_change": "Unexplained weight change",
+      "easy_bruising": "Easy bruising",
+      "excessive_bleeding": "Excessive bleeding",
+      "swollen_glands": "Swollen glands",
+      "seasonal_allergies": "Seasonal allergies",
+      "frequent_infections": "Frequent infections",
+      "hives": "Hives"
+    },
+    "ros": {
+      "progress": "Systems reviewed: {{done}}/{{total}}",
+      "complete": "complete",
+      "markRemainingTitle": "Mark the {{count}} not-yet-reviewed system(s) as negative",
+      "markRemaining": "Mark Remaining {{count}} Negative",
+      "addReview": "Add Review",
+      "negative": "Negative",
+      "markSystemNegativeTitle": "Mark {{system}} negative",
+      "documentSymptomsTitle": "Document symptoms for {{system}}",
+      "symptomsClickEdit": "{{symptoms}} — click to edit",
+      "negativeClickEdit": "Reviewed — negative — click to edit",
+      "loading": "Loading review of systems...",
+      "emptyHint": "No systems reviewed yet — use the grid above to mark systems negative, or Add Review to document symptoms.",
+      "note": "Note: {{note}}",
+      "drawerAdd": "Add Review of Systems",
+      "drawerEdit": "Edit Review of Systems",
+      "drawerSubtitle": "Patient-reported symptoms, by body system",
+      "saveBtn": "Save Review",
+      "updateBtn": "Update Review",
+      "system": "System",
+      "systemLocked": "System can't be changed while editing — cancel and add a new entry instead",
+      "symptomStatus": "Symptom Status",
+      "symptomatic": "Symptomatic",
+      "noSymptomsReported": "No symptoms reported",
+      "commonSymptoms": "Common Symptoms",
+      "symptoms": "Symptoms",
+      "symptomsPlaceholder": "Pick from Common Symptoms above, or describe here",
+      "noneReported": "None reported",
+      "validation": "Please describe the symptoms",
+      "updated": "Review of systems updated",
+      "saved": "Review of systems saved",
+      "saveFailed": "Failed to save review of systems",
+      "markedNegative_one": "{{count}} system marked negative",
+      "markedNegative_other": "{{count}} systems marked negative",
+      "markRemainingFailed": "Failed to mark remaining systems negative",
+      "systemMarkedNegative": "{{system}} marked negative",
+      "markSystemFailed": "Failed to mark system negative"
+    },
+    "complaint": {
+      "subtitle": "Recorded at triage or added during consult",
+      "emptyTitle": "No chief complaint recorded",
+      "emptyDesc": "Add the complaint the patient presented with.",
+      "add": "Add Chief Complaint",
+      "reportedBy": "Reported by",
+      "drawerSubtitle": "Record a complaint the patient presented with",
+      "saveBtn": "Save Chief Complaint",
+      "complaint": "Complaint",
+      "reportedByField": "Reported By",
+      "durationPlaceholder": "e.g. 2 days",
+      "validation": "Please select a complaint",
+      "added": "Chief complaint added",
+      "addFailed": "Failed to add chief complaint"
+    },
+    "pih": {
+      "subtitle": "Current visit documentation",
+      "emptyTitle": "No present illness recorded",
+      "emptyDesc": "Document the chief complaint for this visit.",
+      "add": "Add Present Illness",
+      "edit": "Edit Present Illness",
+      "labels": {
+        "onset": "Onset",
+        "location": "Location",
+        "character": "Character",
+        "aggravating": "Aggravating",
+        "alleviating": "Alleviating",
+        "radiation": "Radiation",
+        "timing": "Timing",
+        "severity": "Severity"
+      },
+      "addedOn": "Added {{date}}",
+      "justNow": "just now",
+      "current": "Current",
+      "drawerSubtitle": "OLDCARTS: Onset, Location, Duration, Character, Aggravating/Alleviating, Radiation, Timing, Severity",
+      "saveBtn": "Save Present Illness",
+      "updateBtn": "Update Present Illness",
+      "description": "Description",
+      "descriptionPlaceholder": "Narrative summary of the presenting illness...",
+      "durationPlaceholder": "e.g. 3 days",
+      "location": "Location",
+      "locationPlaceholder": "e.g. Right upper quadrant",
+      "character": "Character",
+      "characterPlaceholder": "e.g. Sharp, dull, burning, throbbing",
+      "aggravatingFactors": "Aggravating Factors",
+      "aggravatingPlaceholder": "e.g. Movement, eating",
+      "alleviatingFactors": "Alleviating Factors",
+      "alleviatingPlaceholder": "e.g. Rest, analgesics",
+      "radiation": "Radiation",
+      "radiationPlaceholder": "e.g. Radiates to left arm",
+      "timing": "Timing",
+      "timingPlaceholder": "e.g. Constant, intermittent",
+      "associatedSymptoms": "Associated Symptoms",
+      "associatedPlaceholder": "e.g. nausea, photophobia",
+      "validation": "Please describe the present illness",
+      "updated": "Present illness updated",
+      "saved": "Present illness saved",
+      "saveFailed": "Failed to save present illness history"
+    },
+    "medical": {
+      "title": "Past Medical History",
+      "emptyTitle": "No past medical history",
+      "emptyDesc": "Add patient's past medical conditions, illnesses or diagnoses.",
+      "drawerAdd": "Add Medical History",
+      "drawerEdit": "Edit Medical History",
+      "drawerSubtitle": "Record a past medical condition or event",
+      "saveBtn": "Save Medical History",
+      "updateBtn": "Update Medical History",
+      "type": "Type",
+      "conditionPlaceholder": "e.g. Type 2 Diabetes",
+      "diagnosedDate": "Diagnosed Date",
+      "validation": "Please enter the condition",
+      "updated": "Medical history updated",
+      "saved": "Medical history saved",
+      "saveFailed": "Failed to save medical history"
+    },
+    "surgical": {
+      "title": "Past Surgical History",
+      "emptyTitle": "No past surgical history",
+      "emptyDesc": "Add prior surgeries or procedures.",
+      "procedure": "Procedure",
+      "surgeon": "Surgeon",
+      "laterality": "Laterality",
+      "cpt": "CPT {{code}}",
+      "drawerAdd": "Add Surgical History",
+      "drawerEdit": "Edit Surgical History",
+      "drawerSubtitle": "Procedure, surgeon, laterality — not Condition/Status",
+      "saveBtn": "Save Surgical History",
+      "updateBtn": "Update Surgical History",
+      "procedurePlaceholder": "e.g. Appendectomy",
+      "cptCode": "CPT Code",
+      "notesPlaceholder": "Complications, findings, optional",
+      "validation": "Please enter the procedure",
+      "updated": "Surgical history updated",
+      "saved": "Surgical history saved",
+      "saveFailed": "Failed to save surgical history"
+    },
+    "family": {
+      "title": "Family History",
+      "relationship": "Relationship",
+      "onsetAge": "Onset Age",
+      "deceased": "Deceased",
+      "living": "Living",
+      "ageAtDeathTitle": "Age at death: {{age}}",
+      "causeTitle": "Cause: {{cause}}",
+      "emptyTitle": "No family history",
+      "emptyDesc": "Add relevant family medical history and genetic risk factors.",
+      "add": "Add Family History",
+      "edit": "Edit Family History",
+      "drawerSubtitle": "Record a family member's medical condition",
+      "saveBtn": "Save Family History",
+      "updateBtn": "Update Family History",
+      "conditionPlaceholder": "e.g. Hypertension",
+      "ageOfOnset": "Age of Onset",
+      "livingStatus": "Living Status",
+      "ageAtDeath": "Age at Death",
+      "causeOfDeath": "Cause of Death",
+      "causePlaceholder": "e.g. Myocardial infarction",
+      "validation": "Please enter the condition",
+      "updated": "Family history updated",
+      "saved": "Family history saved",
+      "saveFailed": "Failed to save family history"
+    },
+    "obgyn": {
+      "title": "Obstetric / Gynecologic History",
+      "subtitle": "GTPAL, LMP & menstrual history",
+      "notRecorded": "No obstetric/gynecologic history recorded.",
+      "lmpShort": "LMP:",
+      "menarche": "Menarche:",
+      "cycle": "Cycle:",
+      "flow": "Flow:",
+      "yearsShort": "{{value}} yrs",
+      "daysShort": "{{value}}d",
+      "dysmenorrhea": "Dysmenorrhea",
+      "drawerAdd": "Add Obstetric/Gynecologic History",
+      "drawerEdit": "Edit Obstetric/Gynecologic History",
+      "lmp": "LMP (Last Menstrual Period)",
+      "gtpal": "GTPAL (Gravida / Term / Preterm / Abortions / Living)",
+      "gravida": "Gravida",
+      "termBirths": "Term Births",
+      "pretermBirths": "Preterm Births",
+      "abortions": "Abortions",
+      "livingChildren": "Living Children",
+      "menarcheAge": "Menarche Age",
+      "years": "Years",
+      "cycleLength": "Cycle Length",
+      "days": "Days",
+      "cycleRegularity": "Cycle Regularity",
+      "menstrualFlow": "Menstrual Flow",
+      "updated": "Obstetric/Gynecologic history updated",
+      "recorded": "Obstetric/Gynecologic history recorded",
+      "saveFailed": "Failed to save obstetric/gynecologic history"
+    },
+    "immunization": {
+      "title": "Immunization History",
+      "add": "Add Immunization",
+      "edit": "Edit Immunization",
+      "emptyTitle": "No immunizations recorded",
+      "emptyDesc": "Add the patient's vaccination history.",
+      "vaccine": "Vaccine",
+      "dose": "Dose",
+      "administered": "Administered",
+      "nextDue": "Next Due",
+      "lot": "Lot {{lot}}",
+      "drawerSubtitle": "Record a vaccination",
+      "saveBtn": "Save Immunization",
+      "updateBtn": "Update Immunization",
+      "vaccinePlaceholder": "e.g. Influenza, Tdap, Hepatitis B",
+      "doseNumber": "Dose Number",
+      "doseNumberRequired": "Enter the dose number.",
+      "routeRequired": "Enter the administration route.",
+      "siteRequired": "Enter the administration site.",
+      "administeredDateRequired": "Select the administered date.",
+      "manufacturerRequired": "Enter the manufacturer.",
+      "lotNumberRequired": "Enter the lot number.",
+      "doseNumberInvalid": "Enter a whole dose number of 1 or higher.",
+      "administeredDateFuture": "The administered date cannot be in the future.",
+      "doseNumberPlaceholder": "e.g. 1",
+      "route": "Route",
+      "routePlaceholder": "e.g. Intramuscular",
+      "administeredDate": "Administered Date",
+      "nextDueDate": "Next Due Date",
+      "site": "Site",
+      "sitePlaceholder": "e.g. Left deltoid",
+      "manufacturer": "Manufacturer",
+      "lotNumber": "Lot Number",
+      "validation": "Please enter the vaccine name",
+      "updated": "Immunization updated",
+      "recorded": "Immunization recorded",
+      "saveFailed": "Failed to save immunization"
+    }
+  },
+  "historyTab": {
+    "condition": "Condition",
+    "validation": {
+      "describeIllness": "Please describe the present illness",
+      "enterCondition": "Please enter the condition"
+    },
+    "toast": {
+      "illnessSaved": "Present illness history saved",
+      "illnessSaveFailed": "Failed to save present illness history",
+      "medicalSaved": "Medical history saved",
+      "medicalSaveFailed": "Failed to save medical history",
+      "familySaved": "Family history saved",
+      "familySaveFailed": "Failed to save family history"
+    },
+    "presentIllness": {
+      "title": "History of Present Illness",
+      "description": "Description",
+      "descriptionPlaceholder": "Onset, character, progression...",
+      "timeline": "Timeline",
+      "timelinePlaceholder": "e.g. 3 days",
+      "associatedSymptoms": "Associated Symptoms",
+      "symptomsPlaceholder": "e.g. nausea, photophobia",
+      "save": "Save Present Illness"
+    },
+    "medical": {
+      "title": "Past Medical History",
+      "type": "Type",
+      "conditionPlaceholder": "e.g. Type 2 Diabetes",
+      "status": "Status",
+      "notesPlaceholder": "Optional notes",
+      "save": "Save Medical History"
+    },
+    "family": {
+      "title": "Family History",
+      "relationship": "Relationship",
+      "conditionPlaceholder": "e.g. Hypertension",
+      "ageOfOnset": "Age of Onset",
+      "save": "Save Family History"
+    },
+    "types": {
+      "medical": "Medical",
+      "surgical": "Surgical",
+      "hospitalization": "Hospitalization",
+      "obstetric": "Obstetric"
+    },
+    "statuses": {
+      "active": "Active",
+      "resolved": "Resolved",
+      "chronic": "Chronic"
+    },
+    "relationships": {
+      "father": "Father",
+      "mother": "Mother",
+      "brother": "Brother",
+      "sister": "Sister",
+      "grandfather": "Grandfather",
+      "grandmother": "Grandmother",
+      "son": "Son",
+      "daughter": "Daughter"
+    }
+  },
+  "examinationTab": {
+    "system": "System",
+    "normal": "Normal",
+    "abnormal": "Abnormal",
+    "validation": {
+      "describeSymptoms": "Please describe the symptoms",
+      "enterFindings": "Please enter the examination findings"
+    },
+    "toast": {
+      "rosSaved": "Review of systems saved",
+      "rosSaveFailed": "Failed to save review of systems",
+      "findingsSaved": "Examination findings saved",
+      "findingsSaveFailed": "Failed to save examination findings"
+    },
+    "ros": {
+      "title": "Review of Systems",
+      "hasSymptoms": "Has symptoms",
+      "symptoms": "Symptoms",
+      "describeSymptoms": "Describe symptoms",
+      "notesPlaceholder": "Optional notes",
+      "save": "Save Review",
+      "symptomsQuestion": "Symptoms?",
+      "details": "Details"
+    },
+    "systemic": {
+      "title": "Systemic Examination",
+      "findings": "Findings",
+      "findingsPlaceholder": "e.g. S1 S2 heard, no murmurs",
+      "save": "Save Findings",
+      "status": "Status"
+    },
+    "systems": {
+      "general": "General",
+      "cardiovascular": "Cardiovascular",
+      "respiratory": "Respiratory",
+      "gastrointestinal": "Gastrointestinal",
+      "genitourinary": "Genitourinary",
+      "neurological": "Neurological",
+      "musculoskeletal": "Musculoskeletal",
+      "skin": "Skin",
+      "ent": "ENT",
+      "psychiatric": "Psychiatric"
+    }
+  },
+  "examTabs": {
+    "title": "Examination",
+    "subtitle": "Systemic examination findings, by body system",
+    "system": "System",
+    "status": "Status",
+    "normal": "Normal",
+    "abnormal": "Abnormal",
+    "present": "Present",
+    "absent": "Absent",
+    "allSystems": "All Systems",
+    "searchPlaceholder": "Search findings...",
+    "noMatches": "No records match your filters.",
+    "clickToEdit": "Click to edit",
+    "showAll": "Show all at once",
+    "loading": "Loading examination data...",
+    "toast": {
+      "generalUpdated": "General examination updated",
+      "generalRecorded": "General examination recorded",
+      "generalSaveFailed": "Failed to save general examination",
+      "findingsUpdated": "Examination findings updated",
+      "findingsSaved": "Examination findings saved",
+      "findingsSaveFailed": "Failed to save examination findings"
+    },
+    "validation": {
+      "enterFindings": "Please enter the examination findings"
+    },
+    "sections": {
+      "systemic": "Systemic Examination",
+      "general": "General Examination"
+    },
+    "systemic": {
+      "title": "Systemic Examination",
+      "editTitle": "Edit Systemic Examination",
+      "addTitle": "Add Systemic Examination",
+      "findings": "Findings",
+      "findingsPlaceholder": "e.g. S1 S2 heard, no murmurs",
+      "prefillHint": "Pre-filled with the standard normal finding — edit freely.",
+      "update": "Update Findings",
+      "save": "Save Findings",
+      "recorded_one": "{{count}} finding recorded",
+      "recorded_other": "{{count}} findings recorded",
+      "addTooltip": "Add examination"
+    },
+    "empty": {
+      "title": "No examination data recorded yet",
+      "description": "Start by documenting systemic examination findings for this visit.",
+      "add": "Add Examination"
+    },
+    "summary": {
+      "systemsCovered": "Systems Covered",
+      "abnormalFindings": "Abnormal Findings"
+    },
+    "noFindings": {
+      "title": "No examination findings",
+      "description": "Add systemic examination findings to get started."
+    },
+    "general": {
+      "title": "General Examination",
+      "subtitle": "Pallor, Icterus, Cyanosis, Clubbing, Edema",
+      "none": "No general examination recorded.",
+      "editTitle": "Edit General Examination",
+      "addTitle": "Add General Examination",
+      "detailPlaceholder": "Optional detail, e.g. site, grade",
+      "update": "Update"
+    },
+    "piccle": {
+      "pallor": "Pallor",
+      "icterus": "Icterus",
+      "cyanosis": "Cyanosis",
+      "clubbing": "Clubbing",
+      "edema": "Edema"
+    },
+    "systems": {
+      "constitutional": "Constitutional",
+      "eyes": "Eyes",
+      "ears_nose_mouth_throat": "Ears, Nose, Mouth, Throat",
+      "neck": "Neck",
+      "respiratory": "Respiratory",
+      "cardiovascular": "Cardiovascular",
+      "chest_breasts": "Chest (Breasts)",
+      "gastrointestinal": "Gastrointestinal",
+      "genitourinary": "Genitourinary",
+      "lymphatic": "Lymphatic",
+      "musculoskeletal": "Musculoskeletal",
+      "skin": "Skin",
+      "neurologic": "Neurologic",
+      "psychiatric": "Psychiatric"
+    }
+  },
+  "physicalTab": {
+    "title": "Physical Examination",
+    "recordCount_one": "{{count}} record",
+    "recordCount_other": "{{count}} records",
+    "add": "Add Physical Examination",
+    "newTitle": "New Physical Examination",
+    "assessmentType": "Assessment Type",
+    "assessmentTypePlaceholder": "Select assessment type...",
+    "assessmentTypeSearch": "Search assessment types...",
+    "findings": "Findings",
+    "findingsPlaceholder": "Example: Heart sounds normal, no murmur",
+    "isNormal": "Is Normal",
+    "abnormalFindings": "Abnormal Findings",
+    "abnormalPlaceholder": "Describe any abnormal findings",
+    "normal": "Normal",
+    "abnormal": "Abnormal",
+    "validation": {
+      "assessmentTypeRequired": "Assessment type is required",
+      "findingsRequired": "Findings are required",
+      "abnormalRequired": "Please describe the abnormal findings"
+    },
+    "toast": {
+      "saved": "Physical examination saved successfully!",
+      "saveFailed": "Failed to save physical examination"
+    },
+    "empty": {
+      "title": "No physical examinations yet",
+      "description": "Examinations for this visit will appear here once you add one."
+    }
+  },
+  "rxTab": {
+    "formulary": {
+      "formulary": "Formulary",
+      "nonFormulary": "Non-Formulary",
+      "restricted": "Restricted"
+    },
+    "management": "Management",
+    "pdfFailed": "Unable to generate the e-prescription PDF",
+    "cols": {
+      "medicine": "Medicine",
+      "dose": "Dose",
+      "freq": "Freq",
+      "duration": "Duration",
+      "instruction": "Instruction",
+      "print": "Print"
+    },
+    "printTooltip": "Print e-prescription",
+    "medicineUnavailable": "This medicine is no longer available in the master",
+    "selectAtLeastOne": "Please select at least one medicine to save",
+    "safetyUnavailableTitle": "Safety check unavailable",
+    "safetyUnavailableText": "The drug-safety check could not be completed. Save the prescription without it?",
+    "saveAnyway": "Save anyway",
+    "blockedTitle": "Prescription blocked",
+    "blockedText": "Contraindicated or life-threatening conflicts were found:",
+    "alertsTitle": "Safety alerts detected",
+    "alertsProceedText": "Do you want to proceed despite these alerts?",
+    "proceed": "Proceed",
+    "saved": "Prescription saved successfully!",
+    "saveFailed": "Failed to save prescription",
+    "allergiesBanner": "Patient allergies: {{allergies}}. Safety check runs on submit.",
+    "listSeparator": ", ",
+    "favourites": "Favourites",
+    "searchPlaceholder": "Search medicine name...",
+    "contraindications": "Contraindications",
+    "warnings": "Warnings",
+    "recommended": "Rec:",
+    "maximum": "Max:",
+    "instructionsPlaceholder": "Instructions",
+    "removeTooltip": "Remove medicine",
+    "loadingMedicines": "Loading medicines...",
+    "loadMedicinesError": "Unable to load medicines.",
+    "noMedicines": "No medicines found.",
+    "savePrescription": "Save Prescription"
+  },
+  "dxTab": {
+    "verification": {
+      "unconfirmed": "Unconfirmed",
+      "provisional": "Provisional",
+      "differential": "Differential",
+      "confirmed": "Confirmed",
+      "refuted": "Refuted"
+    },
+    "severityLevels": {
+      "mild": "Mild",
+      "moderate": "Moderate",
+      "severe": "Severe"
+    },
+    "cols": {
+      "diagnosisName": "Diagnosis Name",
+      "primary": "Primary",
+      "verification": "Verification",
+      "severity": "Severity"
+    },
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "verificationUpdateFailed": "Failed to update verification status",
+    "severityUpdateFailed": "Failed to update severity",
+    "problemListFailed": "Failed to add \"{{name}}\" to Problem List",
+    "saved": "Diagnosis saved successfully!",
+    "saveFailed": "Failed to save diagnosis",
+    "title": "Add Diagnosis",
+    "subtitle": "Select the diagnoses relevant to this patient and specify their clinical status and severity.",
+    "selectPlaceholder": "Search by ICD-10 code or diagnosis name to add a diagnosis...",
+    "searchPlaceholder": "Search ICD-10 code or diagnosis...",
+    "addToProblemList": "Add to Problem List",
+    "removeTooltip": "Remove diagnosis",
+    "severityNone": "Severity: -",
+    "saveDiagnosis": "Save Diagnosis"
+  },
+  "invTab": {
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "Stat"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "samplecollected": "Sample Collected",
+      "received": "Received",
+      "processing": "Processing",
+      "resultentered": "Result Entered",
+      "verified": "Verified",
+      "completed": "Completed",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "ordered": "Investigation(s) ordered.",
+    "saveFailed": "Failed to save investigation(s)",
+    "priorityLabel": "Priority",
+    "indicationLabel": "Indication",
+    "diagnosisLabel": "Diagnosis",
+    "statusLabel": "Status",
+    "result": "Result",
+    "referenceRange": "Reference Range",
+    "abnormal": "Abnormal",
+    "critical": "Critical",
+    "resultStatus": "Result Status",
+    "resultNotEntered": "Result not yet entered.",
+    "cols": {
+      "testName": "Investigation name",
+      "priority": "Priority",
+      "indication": "Indication",
+      "diagnosis": "Diagnosis",
+      "status": "Status",
+      "action": "Action"
+    },
+    "viewResult": "View Result",
+    "pendingInLab": "Pending in Lab",
+    "title": "Order Investigations",
+    "subtitle": "Select the laboratory tests required for this patient and provide the relevant clinical details.",
+    "selectPlaceholder": "Search by test name or test code to add an investigation....",
+    "searchPlaceholder": "Search lab test code or name...",
+    "removeTooltip": "Remove test",
+    "indicationPlaceholder": "Clinical indication (why this test is needed)",
+    "diagnosisNone": "Diagnosis: none",
+    "saveInvestigation": "Save Investigation"
+  },
+  "followUp": {
+    "title": "Follow-ups",
+    "count_one": "{{count}} follow-up",
+    "count_other": "{{count}} follow-ups",
+    "add": "Add Follow-up",
+    "newTitle": "New Follow-up",
+    "fields": {
+      "date": "Follow-up Date",
+      "method": "Method",
+      "reason": "Reason for Follow-up",
+      "instructions": "Instructions",
+      "visitNumber": "Visit Number"
+    },
+    "placeholders": {
+      "reason": "Clinical reason for the follow-up",
+      "instructions": "Instructions for the patient (optional)"
+    },
+    "methods": {
+      "in_person": "In-Person",
+      "telehealth": "Telehealth",
+      "phone": "Phone"
+    },
+    "status": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "save": "Save Follow-up",
+    "reasonLabel": "Reason",
+    "appointmentLinked": "Appointment Linked",
+    "empty": {
+      "title": "No follow-ups yet",
+      "body": "Follow-ups for this visit will appear here once you create one."
+    },
+    "toast": {
+      "reasonRequired": "Please enter a follow-up reason",
+      "saved": "Follow-up saved successfully!",
+      "saveFailed": "Failed to save follow-up"
+    }
+  },
+  "referral": {
+    "title": "Referrals",
+    "count_one": "{{count}} referral",
+    "count_other": "{{count}} referrals",
+    "add": "Add Referral",
+    "newTitle": "New Referral",
+    "mode": {
+      "internal": "Another Doctor",
+      "external": "External Facility"
+    },
+    "fields": {
+      "specialty": "Specialty",
+      "referToDoctor": "Refer To (Doctor)",
+      "facility": "Facility",
+      "referralType": "Referral Type",
+      "priority": "Priority",
+      "reason": "Reason",
+      "appointmentSlot": "Appointment slot",
+      "appointmentType": "Appointment Type",
+      "dateSlot": "Available Date & Slot"
+    },
+    "placeholders": {
+      "specialty": "Select specialty...",
+      "searchSpecialty": "Search specialty...",
+      "doctor": "Select doctor...",
+      "searchDoctors": "Search doctors...",
+      "facility": "e.g. City Cardiac Centre",
+      "referralType": "Enter referral type",
+      "priority": "Select priority...",
+      "reason": "Clinical reason for the referral",
+      "appointmentType": "Select appointment type..."
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "status": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "completed": "Completed",
+      "rejected": "Rejected"
+    },
+    "kind": {
+      "facility": "Facility",
+      "provider": "Provider"
+    },
+    "assignedDoctor": "Assigned Doctor",
+    "unnamedProvider": "Unnamed provider",
+    "send": "Send Referral",
+    "sending": "Sending...",
+    "printLetter": "Print referral letter",
+    "empty": {
+      "title": "No referrals yet",
+      "body": "Referrals for this visit will appear here once you create one."
+    },
+    "card": {
+      "referralType": "Referral Type",
+      "referredTo": "Referred To",
+      "specialty": "Specialty",
+      "reason": "Reason",
+      "referralDate": "Referral Date",
+      "expiryDate": "Expiry Date",
+      "appointment": "Appointment"
+    },
+    "validation": {
+      "typeRequired": "Referral type is required",
+      "doctorRequired": "Please select the doctor to refer to",
+      "facilityRequired": "Please enter the facility to refer to",
+      "priorityRequired": "Priority is required",
+      "reasonRequired": "Reason is required",
+      "slotRequired": "Pick the doctor's appointment date and time slot.",
+      "appointmentTypeRequired": "Please select an appointment type",
+      "specialtyRequired": "Please select a specialty"
+    },
+    "toast": {
+      "sent": "Referral sent successfully",
+      "createFailed": "Failed to create referral",
+      "letterFailed": "Unable to generate the referral letter",
+      "sentAndBooked": "Referral sent and appointment booked",
+      "sentAndBookedWithNo": "Referral sent and appointment booked ({{appointmentNo}})",
+      "bookFailedAfterRefer": "Referral sent, but the appointment could not be booked. Please book it from the Referral Desk."
+    },
+    "apptStatus": {
+      "s1": "Scheduled",
+      "s2": "Confirmed",
+      "s3": "Checked in",
+      "s4": "In progress",
+      "s5": "Completed",
+      "s7": "Rescheduled"
+    },
+    "action": {
+      "referOnly": "Refer Only",
+      "referAndBook": "Refer & Book"
+    },
+    "loadingAvailability": "Loading doctor availability...",
+    "noAvailability": "This doctor has no availability configured.",
+    "loadingSlots": "Loading slots..."
+  },
+  "admission": {
+    "types": {
+      "elective": "Elective",
+      "emergency": "Emergency",
+      "transfer_in": "Transfer-in"
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "declined": "Declined",
+      "cancelled": "Cancelled",
+      "draft": "Draft"
+    },
+    "columns": {
+      "diagnosis": "Diagnosis",
+      "type": "Type",
+      "priority": "Priority",
+      "status": "Status",
+      "reviewedBy": "Reviewed By",
+      "comments": "Comments"
+    },
+    "icdTitle": "ICD: {{code}}",
+    "pendingBanner": "An admission request for this visit is already pending review — no need to submit another.",
+    "fields": {
+      "admissionType": "Admission Type",
+      "priority": "Priority",
+      "preferredWard": "Preferred Ward (optional)",
+      "codedDiagnosis": "Diagnosis (coded, optional)",
+      "admittingDiagnosis": "Admitting Diagnosis",
+      "clinicalReason": "Clinical Reason / Notes (optional)",
+      "admittingReason": "Admitting Reason"
+    },
+    "selectType": "Select type...",
+    "noPreference": "No preference...",
+    "noneOption": "- None -",
+    "placeholders": {
+      "admittingDiagnosis": "Reason the patient needs to be admitted",
+      "clinicalReason": "Additional clinical justification for bed management"
+    },
+    "submit": "Request Admission",
+    "submitting": "Submitting...",
+    "toast": {
+      "noProfile": "Could not determine your provider profile",
+      "typeRequired": "Please select an admission type",
+      "diagnosisRequired": "Please enter the admitting diagnosis",
+      "requested": "Admission requested — awaiting bed management approval",
+      "requestFailed": "Failed to request admission",
+      "cancelled": "Admission request cancelled",
+      "cancelFailed": "Failed to cancel admission request"
+    }
+  },
+  "education": {
+    "topics": {
+      "diagnosis": "Diagnosis",
+      "medication": "Medication",
+      "diet_lifestyle": "Diet / Lifestyle",
+      "follow_up_care": "Follow-up Care",
+      "procedure": "Procedure",
+      "other": "Other"
+    },
+    "methods": {
+      "verbal": "Verbal",
+      "written_material": "Written Material",
+      "demonstration": "Demonstration",
+      "teach_back": "Teach-Back"
+    },
+    "understanding": {
+      "verbalizes_understanding": "Verbalizes Understanding",
+      "return_demonstration": "Return Demonstration",
+      "needs_reinforcement": "Needs Reinforcement",
+      "unable_to_assess": "Unable to Assess"
+    },
+    "fields": {
+      "topic": "Topic",
+      "method": "Method",
+      "understanding": "Patient Understanding",
+      "notes": "Notes"
+    },
+    "placeholders": {
+      "notes": "What was explained to the patient..."
+    },
+    "columns": {
+      "topic": "Topic",
+      "method": "Method",
+      "understanding": "Patient Understanding",
+      "notes": "Notes",
+      "providedBy": "Provided By",
+      "date": "Date",
+      "actions": "Actions"
+    },
+    "record": "Record Education",
+    "toast": {
+      "noDoctor": "Could not identify the logged-in doctor. Please sign in again.",
+      "recorded": "Patient education recorded",
+      "recordFailed": "Failed to record patient education",
+      "updated": "Education record updated",
+      "updateFailed": "Failed to update the education record",
+      "deleted": "Education record deleted",
+      "deleteFailed": "Failed to delete the education record"
+    },
+    "badge": {
+      "library": "Library"
+    },
+    "sections": {
+      "teachBack": "Record Teaching (Teach-Back)",
+      "given": "Education Given This Visit"
+    },
+    "actions": {
+      "viewMaterial": "View material"
+    },
+    "edit": {
+      "title": "Edit Education Record"
+    },
+    "delete": {
+      "title": "Delete this education record?",
+      "text": "It will no longer appear for this visit."
+    }
+  },
+  "procTab": {
+    "title": "Add Procedure",
+    "subtitle": "Select a procedure to add to this patient's visit and provide the required clinical details.",
+    "searchPlaceholder": "Search by procedure name or code to find and add a procedure...",
+    "searchInputPlaceholder": "Search procedure name or code...",
+    "columns": {
+      "procedure": "Procedure",
+      "laterality": "Laterality",
+      "diagnosis": "Diagnosis",
+      "consent": "Consent",
+      "status": "Status",
+      "performedBy": "Performed By",
+      "attachments": "Attachments",
+      "action": "Action"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "laterality": {
+      "left": "Left",
+      "right": "Right",
+      "bilateral": "Bilateral",
+      "not_applicable": "Not Applicable"
+    },
+    "actions": {
+      "viewNote": "View Note",
+      "complete": "Complete",
+      "execute": "Execute",
+      "cancelRequest": "Cancel request"
+    },
+    "toast": {
+      "added": "{{name}} added to this visit.",
+      "addFailed": "Failed to add procedure",
+      "consentFailed": "Failed to record consent",
+      "completed": "Procedure marked completed.",
+      "completeFailed": "Failed to complete procedure",
+      "attachmentUploaded": "Attachment uploaded.",
+      "attachmentFailed": "Failed to upload attachment",
+      "requested": "{{name}} requested from the {{station}} station.",
+      "started": "{{name}} started.",
+      "startFailed": "Failed to start procedure",
+      "requestCancelled": "Procedure request cancelled.",
+      "cancelFailed": "Failed to cancel procedure request"
+    },
+    "consent": {
+      "notRequired": "Not required",
+      "signed": "Signed",
+      "pending": "Pending",
+      "title": "Procedure Consent",
+      "body": "{{name}} requires the patient's signed consent before it can be marked completed.",
+      "patientConsented": "Patient has consented to this procedure",
+      "notesPlaceholder": "Consent notes (risks/benefits/alternatives discussed, optional)",
+      "witnessPlaceholder": "Witness name (person present, if any)",
+      "signature": "Patient / guardian signature",
+      "clear": "Clear",
+      "save": "Save Consent",
+      "mustConsent": "The patient must consent before proceeding"
+    },
+    "attachments": {
+      "title": "Attachments — {{name}}",
+      "empty": "No attachments yet.",
+      "upload": "Upload",
+      "fileCount_one": "{{count}} file",
+      "fileCount_other": "{{count}} files"
+    },
+    "note": {
+      "status": "Status",
+      "laterality": "Laterality",
+      "indication": "Indication",
+      "diagnosis": "Diagnosis",
+      "allergiesChecked": "Allergies checked",
+      "vitalsReviewed": "Vitals reviewed",
+      "fitnessConfirmed": "Fitness confirmed",
+      "anticoagulantUse": "Anticoagulant use",
+      "pregnancyStatus": "Pregnancy status",
+      "timeOut": "Time-out",
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "anesthesia": "Anesthesia",
+      "technique": "Technique / Findings",
+      "specimen": "Specimen",
+      "sent": "Sent",
+      "complications": "Complications",
+      "recoveryVitalsStable": "Recovery — vitals stable",
+      "recoveryPainScore": "Recovery — pain score",
+      "recoveryStatus": "Recovery status",
+      "patientCondition": "Patient condition",
+      "woundCare": "Wound care advice",
+      "activityRestrictions": "Activity restrictions",
+      "medicationAdvice": "Medication advice",
+      "followUpDate": "Follow-up date",
+      "performedBy": "Performed by",
+      "attachments": "Attachments"
+    },
+    "cancelPrompt": {
+      "title": "Cancel procedure request",
+      "body": "Withdraw the request for {{name}}?",
+      "placeholder": "Reason for cancelling",
+      "confirm": "Cancel request",
+      "keep": "Keep request",
+      "reasonRequired": "Please enter a reason"
+    }
+  },
+  "planTab": {
+    "title": "Care Plan",
+    "subtitle": "Problem → Goal → Intervention — goals persist across visits, same as the Problem List.",
+    "emptyProblems": "No problems on this patient's Problem List yet — add a diagnosis in the Assessment tab and promote it, or add a general goal below.",
+    "addGoal": "+ Add Goal",
+    "noGoalsForProblem": "No goals set for this problem yet.",
+    "generalGoals": "General Goals",
+    "noGeneralGoals": "No general (non-problem-linked) goals yet.",
+    "goal": {
+      "measure": "Measure",
+      "target": "Target",
+      "addIntervention": "+ Add Intervention"
+    },
+    "goalStatus": {
+      "active": "Active",
+      "achieved": "Achieved",
+      "notachieved": "Not Achieved",
+      "discontinued": "Discontinued"
+    },
+    "interventionStatus": {
+      "planned": "Planned",
+      "inprogress": "In Progress",
+      "completed": "Completed",
+      "discontinued": "Discontinued"
+    },
+    "interventionType": {
+      "medication": "Medication",
+      "education": "Education",
+      "referral": "Referral",
+      "monitoring": "Monitoring",
+      "lifestyle": "Lifestyle",
+      "other": "Other"
+    },
+    "toast": {
+      "interventionStatusFailed": "Failed to update intervention status",
+      "goalStatusFailed": "Failed to update goal status",
+      "goalAdded": "Goal added to care plan.",
+      "goalAddFailed": "Failed to add goal",
+      "interventionAdded": "Intervention added.",
+      "interventionAddFailed": "Failed to add intervention"
+    }
+  },
+  "completeProc": {
+    "title": "Complete Procedure",
+    "timeOutRequired": "Time-out must be confirmed before completing this procedure",
+    "timeOutConfirmed": "Time-out confirmed — patient, procedure, and site verified immediately before starting",
+    "safetyChecklist": "Pre-procedure safety checklist",
+    "allergiesChecked": "Allergies checked",
+    "vitalsReviewed": "Vitals reviewed",
+    "fitnessConfirmed": "Patient assessed fit for procedure",
+    "anticoagulantUse": "Patient on anticoagulants",
+    "anticoagulantDetailsPlaceholder": "Drug / last dose / held or continued",
+    "anesthesiaLabel": "Anesthesia",
+    "routeDose": "Route / dose (optional)",
+    "technique": "Technique / Findings",
+    "techniquePlaceholder": "What was done, what was found...",
+    "specimenSent": "Specimen sent (e.g. biopsy to pathology)",
+    "specimenDetailsPlaceholder": "Specimen description / destination",
+    "complications": "Complications (optional)",
+    "complicationsPlaceholder": "None, unless noted here...",
+    "recoveryTitle": "Post-procedure recovery (sedation)",
+    "vitalsStable": "Vitals stable",
+    "painScorePlaceholder": "Pain score (0-10)",
+    "patientConditionPlaceholder": "Patient condition on recovery",
+    "instructionsTitle": "Post-procedure instructions",
+    "woundCare": "Wound care advice",
+    "activityRestrictions": "Activity restrictions",
+    "medicationAdvice": "Medication advice",
+    "followUpDate": "Follow-up date",
+    "markCompleted": "Mark Completed",
+    "pregnancy": {
+      "not_applicable": "Not Applicable",
+      "not_pregnant": "Not Pregnant",
+      "pregnant": "Pregnant",
+      "unknown": "Unknown"
+    },
+    "anesthesia": {
+      "none": "None",
+      "local": "Local",
+      "topical": "Topical",
+      "regional": "Regional",
+      "sedation": "Sedation"
+    },
+    "recovery": {
+      "discharged": "Discharged",
+      "observation": "Observation",
+      "transferred": "Transferred"
+    }
+  },
+  "doctorCards": {
+    "allergy": {
+      "loading": "Loading allergies...",
+      "title": "Allergy Information",
+      "subtitle": "Known patient allergies",
+      "count_one": "{{count}} Allergy",
+      "count_other": "{{count}} Allergies",
+      "addTitle": "Add allergy",
+      "addButton": "Add Allergy",
+      "emptyTitle": "No allergies recorded",
+      "emptyDescription": "Patient has no documented allergies.",
+      "clickToEdit": "Click to edit",
+      "reaction": "Reaction",
+      "onset": "Onset",
+      "allergen": "Allergen",
+      "allergenPlaceholder": "e.g. Penicillin",
+      "allergenType": "Allergen Type",
+      "severity": "Severity",
+      "onsetDate": "Onset Date",
+      "select": "Select...",
+      "update": "Update Allergy",
+      "save": "Save Allergy",
+      "drawer": {
+        "addTitle": "Add Allergy",
+        "editTitle": "Edit Allergy",
+        "subtitle": "Any clinician can document or amend an allergy — not nursing-exclusive."
+      },
+      "validation": {
+        "required": "Allergen, type, reaction and severity are required"
+      },
+      "toast": {
+        "updated": "Allergy updated",
+        "recorded": "Allergy recorded",
+        "saveFailed": "Failed to save allergy"
+      }
+    },
+    "handoff": {
+      "button": "Handoff",
+      "title": "Hand Off Patient",
+      "description": "Use SBAR to brief the receiving doctor.",
+      "receivingDoctor": "Receiving doctor",
+      "doctorPlaceholder": "Select receiving doctor...",
+      "searchDoctors": "Search doctors...",
+      "unnamed": "Unnamed",
+      "situation": "Situation",
+      "situationPlaceholder": "What's happening right now",
+      "background": "Background",
+      "backgroundPlaceholder": "Relevant history/context",
+      "assessment": "Assessment",
+      "assessmentPlaceholder": "Your clinical impression",
+      "recommendation": "Recommendation",
+      "recommendationPlaceholder": "What the next doctor should do",
+      "send": "Send Handoff",
+      "sending": "Sending...",
+      "noProfile": "Could not determine your provider profile",
+      "validation": {
+        "doctor": "Please select a receiving doctor",
+        "situation": "Please describe the situation"
+      },
+      "toast": {
+        "sent": "Handoff sent to the receiving doctor.",
+        "failed": "Failed to send handoff"
+      }
+    },
+    "medRecon": {
+      "title": "Medication Reconciliation",
+      "subtitle": "Review current medications before prescribing",
+      "show": "Show",
+      "hide": "Hide",
+      "loading": "Loading medications...",
+      "empty": "No prior medications on record.",
+      "col": {
+        "medicine": "Medicine",
+        "status": "Status",
+        "source": "Source",
+        "dose": "Dose",
+        "frequency": "Frequency"
+      },
+      "status": {
+        "active": "Active",
+        "continue": "Continue",
+        "new": "New",
+        "changed": "Changed",
+        "completed": "Completed",
+        "discontinued": "Discontinued",
+        "stopped": "Stopped"
+      },
+      "source": {
+        "opd_prescription": "OPD Prescription",
+        "ipd_active_order": "IPD Active Order",
+        "discharge_medication": "Discharge Medication"
+      },
+      "reportedTitle": "Patient-Reported / OTC Medications (this visit)",
+      "namePlaceholder": "Medication name",
+      "dosePlaceholder": "Dose",
+      "frequencyPlaceholder": "Frequency",
+      "notesPlaceholder": "Notes (optional)",
+      "validation": {
+        "name": "Please enter a medication name"
+      },
+      "toast": {
+        "recorded": "Patient-reported medication recorded",
+        "failed": "Failed to record medication"
+      }
+    },
+    "profile": {
+      "loading": "Loading patient...",
+      "fullChart": "Full Chart",
+      "openChartTitle": "Open full patient chart in a new tab",
+      "vip": "VIP",
+      "confidential": "Confidential",
+      "flagsTitle": "Patient flags",
+      "markVip": "Mark as VIP",
+      "unmarkVip": "Unmark VIP",
+      "markConfidential": "Mark as Confidential",
+      "unmarkConfidential": "Unmark Confidential",
+      "basicInfo": "Basic Information",
+      "mrn": "MRN",
+      "dob": "DOB",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "bloodGroup": "Blood Group",
+      "phone": "Phone",
+      "email": "Email",
+      "addressInfo": "Address Information",
+      "showAddress": "Show Address",
+      "hideAddress": "Hide Address",
+      "correspondenceAddress": "Correspondence Address",
+      "permanentAddress": "Permanent Address"
+    },
+    "social": {
+      "loading": "Loading social history...",
+      "title": "Social History",
+      "subtitle": "Lifestyle & personal background",
+      "addTitle": "Add social history",
+      "editTitle": "Edit social history",
+      "empty": "No social history available.",
+      "smoking": "Smoking",
+      "smokingYes": "Yes ({{status}})",
+      "packYears": "Pack Years",
+      "years_one": "{{count}} yr",
+      "years_other": "{{count}} yrs",
+      "alcohol": "Alcohol",
+      "exercise": "Exercise",
+      "diet": "Diet",
+      "occupation": "Occupation",
+      "occupationPlaceholder": "e.g. Teacher",
+      "maritalStatus": "Marital Status",
+      "livingSituation": "Living Situation",
+      "status": "Status",
+      "frequency": "Frequency",
+      "smoker": "Smoker",
+      "nonSmoker": "Non-Smoker",
+      "drinksAlcohol": "Drinks Alcohol",
+      "doesNotDrink": "Does Not Drink",
+      "select": "Select...",
+      "update": "Update",
+      "drawer": {
+        "addTitle": "Add Social History",
+        "editTitle": "Edit Social History"
+      },
+      "options": {
+        "smokingStatus": {
+          "never": "Never",
+          "current": "Current",
+          "former": "Former"
+        },
+        "alcoholFrequency": {
+          "none": "None",
+          "daily": "Daily",
+          "weekly": "Weekly",
+          "monthly": "Monthly"
+        },
+        "exercise": {
+          "none": "None",
+          "occasional": "Occasional",
+          "daily": "Daily",
+          "regular": "Regular"
+        },
+        "diet": {
+          "vegetarian": "Vegetarian",
+          "non_vegetarian": "Non Vegetarian"
+        },
+        "maritalStatus": {
+          "single": "Single",
+          "married": "Married",
+          "widowed": "Widowed"
+        },
+        "livingSituation": {
+          "with_family": "With Family",
+          "alone": "Alone",
+          "hostel": "Hostel"
+        }
+      },
+      "toast": {
+        "updated": "Social history updated",
+        "recorded": "Social history recorded",
+        "saveFailed": "Failed to save social history"
+      }
+    },
+    "vitalSession": {
+      "loading": "Loading vitals...",
+      "title": "Vital Information",
+      "recorded": "Recorded",
+      "addTitle": "Add vitals",
+      "drawerTitle": "Add Vitals",
+      "empty": "No vitals recorded.",
+      "range": "Range",
+      "aboveNormal": "Above normal",
+      "belowNormal": "Below normal"
+    }
+  },
+  "doctorList": {
+    "title": "Doctor OP Station",
+    "tabs": {
+      "appointments": "Appointments",
+      "referrals": "Referrals"
+    },
+    "searchPlaceholder": "Search patient, provider...",
+    "dateRangePlaceholder": "Select date range",
+    "openFilters": "Open filters",
+    "tableName": "Patients",
+    "filters": {
+      "provider": "Provider",
+      "selectProvider": "Select Provider",
+      "status": "Status",
+      "selectStatus": "Select Status"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "checked_in": "Checked In",
+      "in_progress": "In Progress",
+      "completed": "Completed"
+    },
+    "columns": {
+      "aptNo": "Apt No.",
+      "patientName": "Patient Name",
+      "provider": "Provider",
+      "appointmentType": "Appointment Type",
+      "dateTime": "Date & Time",
+      "time": "Time",
+      "status": "Status",
+      "action": "Action",
+      "walkIn": "Walk-In",
+      "vip": "VIP",
+      "confidential": "Confidential"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "others": "Others"
+    },
+    "forms": {
+      "diagnosis": {
+        "name": "Diagnosis Name",
+        "namePlaceholder": "Search or enter diagnosis...",
+        "type": "Diagnosis Type"
+      },
+      "prescription": {
+        "medicineName": "Medicine Name",
+        "medicinePlaceholder": "e.g. Ibuprofen 400mg",
+        "dosage": "Dosage",
+        "dosagePlaceholder": "e.g. 1-0-1",
+        "frequency": "Frequency",
+        "frequencyPlaceholder": "e.g. Daily / BD / PRN",
+        "duration": "Duration",
+        "durationPlaceholder": "e.g. 5 Days",
+        "instructions": "Instructions",
+        "notes": "Instructions / Notes",
+        "notesPlaceholder": "Take after food, avoid alcohol..."
+      },
+      "investigation": {
+        "name": "Investigations Name"
+      }
+    }
+  },
+  "incoming": {
+    "referrals": {
+      "title": "Incoming Referrals",
+      "columns": {
+        "patient": "Patient",
+        "from": "From",
+        "specialty": "Specialty",
+        "reason": "Reason",
+        "priority": "Priority",
+        "status": "Status",
+        "appointment": "Appointment",
+        "action": "Action"
+      },
+      "priority": {
+        "emergency": "Emergency",
+        "urgent": "Urgent",
+        "routine": "Routine"
+      },
+      "status": {
+        "pending": "Pending",
+        "accepted": "Accepted",
+        "completed": "Completed",
+        "rejected": "Rejected",
+        "cancelled": "Cancelled",
+        "expired": "Expired"
+      },
+      "notBooked": "Not booked",
+      "accept": "Accept",
+      "reject": "Reject",
+      "completeFeedback": "Complete + Feedback",
+      "swal": {
+        "completeTitle": "Complete referral",
+        "rejectTitle": "Reject referral",
+        "feedbackLabel": "Feedback for the referring doctor",
+        "completePlaceholder": "Findings, treatment given, recommendations...",
+        "rejectPlaceholder": "Reason for rejecting the referral...",
+        "completeConfirm": "Complete",
+        "rejectConfirm": "Reject"
+      },
+      "toast": {
+        "accepted": "Referral accepted",
+        "rejected": "Referral rejected",
+        "completed": "Referral completed",
+        "failed": "Failed to update referral"
+      }
+    },
+    "handoffs": {
+      "title": "Incoming Handoffs",
+      "columns": {
+        "patient": "Patient",
+        "from": "From",
+        "situation": "Situation",
+        "recommendation": "Recommendation",
+        "action": "Action"
+      },
+      "acknowledge": "Acknowledge & Take Over",
+      "toast": {
+        "acknowledged": "Handoff acknowledged — you now own this visit.",
+        "failed": "Failed to acknowledge handoff"
+      }
+    }
+  },
+  "queue": {
+    "title": "Patient Queue",
+    "tableName": "patient queue",
+    "stats": {
+      "total": "Total patients",
+      "waiting": "Waiting",
+      "inConsultation": "In consultation",
+      "roomed": "Roomed",
+      "completed": "Completed",
+      "onHold": "On hold"
+    },
+    "columns": {
+      "token": "Token No",
+      "patient": "Patient",
+      "appointmentTime": "Appointment Time",
+      "checkInTime": "Check In Time",
+      "room": "Room",
+      "status": "Status",
+      "priority": "Priority",
+      "waitTime": "Wait Time"
+    },
+    "status": {
+      "waiting": "WAITING",
+      "in_consultation": "IN CONSULTATION",
+      "roomed": "ROOMED",
+      "completed": "COMPLETED",
+      "on_hold": "ON HOLD"
+    },
+    "priority": {
+      "urgent": "Urgent",
+      "high": "High",
+      "normal": "Normal"
+    },
+    "wait": {
+      "minutes": "{{minutes}} min",
+      "hours": "{{hours}}h",
+      "hoursMinutes": "{{hours}}h {{minutes}}m"
+    },
+    "pagination": {
+      "showing": "Showing <strong>{{page}}</strong> of <strong>{{total}}</strong> page(s)",
+      "rows": "Rows:",
+      "rowsPlaceholder": "Rows"
+    }
+  },
+  "consultView": {
+    "page": {
+      "title": "Patient Details",
+      "lastVisited": "Last visited: {{date}}",
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "others": "Others"
+      },
+      "basic": {
+        "dob": "DOB",
+        "bloodGroup": "Blood Group",
+        "gender": "Gender",
+        "email": "Email"
+      },
+      "vitals": {
+        "title": "Vital Signs",
+        "bloodPressure": "Blood Pressure",
+        "heartRate": "Heart Rate",
+        "spo2": "SPO2",
+        "temperature": "Temperature",
+        "respiratoryRate": "Respiratory Rate",
+        "weight": "Weight"
+      },
+      "social": {
+        "title": "Social History",
+        "smoking": "Smoking",
+        "smokingStatus": "Smoking Status",
+        "alcohol": "Alcohol",
+        "alcoholFrequency": "Alcohol Frequency",
+        "exercise": "Exercise",
+        "diet": "Diet",
+        "occupation": "Occupation",
+        "maritalStatus": "Marital Status",
+        "livingSituation": "Living Situation",
+        "packYears": "Pack Years"
+      },
+      "exam": {
+        "title": "Physical Examination",
+        "assessmentType": "Assessment Type",
+        "findings": "Findings",
+        "isNormal": "Is Normal",
+        "abnormalFindings": "Abnormal Findings",
+        "examinedBy": "Examined By",
+        "examinationTime": "Examination Time",
+        "isActive": "Is Active"
+      },
+      "allergy": {
+        "title": "Allergy",
+        "allergenName": "Allergen Name",
+        "allergenType": "Allergen Type",
+        "reaction": "Reaction",
+        "severity": "Severity",
+        "onsetDate": "Onset Date",
+        "verificationStatus": "Verification Status",
+        "isActive": "Is Active"
+      },
+      "history": {
+        "title": "Medical History",
+        "proceduresSurgeries": "Procedures & Surgeries",
+        "allergies": "Allergies",
+        "medications": "Medications"
+      },
+      "presentness": "Presentness",
+      "diagnosed": "Diagnosed",
+      "prescription": "Prescription",
+      "investigation": "Investigation",
+      "lab": "Lab",
+      "radiology": "Radiology",
+      "xray": "X-Ray",
+      "usg": "USG",
+      "followUp": {
+        "title": "Follow-up",
+        "reason": "Reason",
+        "date": "Date",
+        "instructions": "Instructions",
+        "status": "Status"
+      },
+      "modalTitles": {
+        "medicalHistory": "M History - {{item}}",
+        "presentness": "Presentness - {{item}}",
+        "diagnosed": "Diagnosed - {{item}}",
+        "prescription": "Prescription - {{item}}",
+        "lab": "Lab - {{item}}",
+        "radiology": "Radiology - {{item}}",
+        "followUp": "Follow - {{item}}"
+      }
+    },
+    "diagnosed": {
+      "type": "Type",
+      "isActive": "Is Active"
+    },
+    "followUp": {
+      "reason": "Reason",
+      "date": "Date",
+      "instructions": "Instructions",
+      "status": "Status",
+      "isActive": "Is Active"
+    },
+    "investigation": {
+      "testName": "Test Name",
+      "priority": "Priority",
+      "sampleType": "Sample Type",
+      "date": "Date"
+    },
+    "medicalHistory": {
+      "historyType": "History Type",
+      "condition": "Condition",
+      "diagnosedDate": "Diagnosed Date",
+      "status": "Status"
+    },
+    "prescription": {
+      "medicineName": "Medicine Name",
+      "dosage": "Dosage",
+      "frequency": "Frequency",
+      "duration": "Duration",
+      "isActive": "Is Active"
+    },
+    "presentness": {
+      "symptoms": "Symptoms",
+      "timeline": "Time-line",
+      "isActive": "Is Active",
+      "description": "Description"
+    },
+    "radiology": {
+      "testName": "Test Name",
+      "bodyPart": "Body Part",
+      "contrast": "Contrast",
+      "date": "Date"
+    }
+  },
+  "roomMaster": {
+    "list": {
+      "title": "Room Master",
+      "add": "Add Room",
+      "exit": "Exit",
+      "tableName": "Room"
+    },
+    "columns": {
+      "roomNumber": "Room Number",
+      "roomName": "Room Name",
+      "department": "Department",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "roomNumber": "Room Number",
+      "roomName": "Room Name",
+      "department": "Department",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Room Creation",
+      "updateTitle": "Update Room",
+      "description": "Set up OPD room information",
+      "saveButton": "Save Room",
+      "updateButton": "Update Room"
+    },
+    "messages": {
+      "created": "Room created successfully",
+      "updated": "Room updated successfully"
+    }
+  },
+  "opVisit": {
+    "list": {
+      "title": "OP Visit List",
+      "create": "Create OP Visit",
+      "tableName": "OP Visit"
+    },
+    "columns": {
+      "patient": "Patient",
+      "appointment": "Appointment",
+      "visitNumber": "Visit Number",
+      "visitDate": "Visit Date",
+      "visitStatus": "Visit Status",
+      "notes": "Notes",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "patient": "Patient",
+      "appointment": "Appointment",
+      "visitNumber": "Visit Number",
+      "visitDate": "Visit Date",
+      "provider": "Provider",
+      "department": "Department",
+      "visitStatus": "Visit Status",
+      "reasonForVisit": "Reason For Visit",
+      "isActive": "Is Active",
+      "isDelete": "Is Delete",
+      "notes": "Notes"
+    },
+    "options": {
+      "patient": "Patient",
+      "guest": "Guest",
+      "appointment": "Appointment",
+      "walkIn": "Walk-in",
+      "department": "Department",
+      "new": "New",
+      "old": "Old"
+    },
+    "create": {
+      "formTitle": "OP Visit Form",
+      "createTitle": "OP Visit Creation",
+      "updateTitle": "Update OP Visit",
+      "description": "Set up OP Visit information",
+      "saveButton": "Save OP Visit",
+      "updateButton": "Update OP Visit"
+    }
+  },
+  "visitStatus": {
+    "list": {
+      "title": "Visit Status Creation",
+      "add": "Add Visit Status",
+      "exit": "Exit",
+      "tableName": "Visit Status"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "createdOn": "Created On",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Visit Status Creation",
+      "updateTitle": "Update Visit Status",
+      "description": "Set up visit status information",
+      "saveButton": "Save Visit Status",
+      "updateButton": "Update Visit Status"
+    },
+    "messages": {
+      "created": "Visit Status created successfully",
+      "updated": "Visit Status updated successfully"
+    }
+  },
+  "triageCategory": {
+    "list": {
+      "title": "Triage Category Master",
+      "add": "Add Triage Category",
+      "exit": "Exit",
+      "tableName": "Triage Category"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "level": "Level",
+      "colorCode": "Color Code",
+      "active": "Active",
+      "createdOn": "Created On",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "severity": {
+      "critical": "Critical",
+      "high": "High",
+      "moderate": "Moderate",
+      "low": "Low",
+      "normal": "Normal"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "level": "Severity Level",
+      "colorCode": "Color Code",
+      "maxWaitTime": "Max Wait Time (Minutes)",
+      "priority": "Priority",
+      "requiresImmediateAttention": "Requires Immediate Attention",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Triage Category Creation",
+      "updateTitle": "Update Triage Category",
+      "description": "Set up triage category information",
+      "saveButton": "Save Triage Category",
+      "updateButton": "Update Triage Category"
+    },
+    "messages": {
+      "created": "Triage Category created successfully",
+      "updated": "Triage Category updated successfully"
+    }
+  },
+  "referralType": {
+    "list": {
+      "title": "Referral Type Master",
+      "add": "Add Referral Type",
+      "exit": "Exit"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "createdOn": "Created On",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Referral Type Creation",
+      "updateTitle": "Update Referral Type",
+      "description": "Set up referral type information",
+      "saveButton": "Save Referral Type",
+      "updateButton": "Update Referral Type"
+    },
+    "messages": {
+      "created": "Referral Type created successfully",
+      "updated": "Referral Type updated successfully"
+    }
+  },
+  "opdHome": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "nurseList": {
+    "title": "Nurse OP Station",
+    "searchPlaceholder": "Search patient, provider...",
+    "dateRangePlaceholder": "Select date range",
+    "openFilters": "Open filters",
+    "unknownPatient": "Unknown Patient",
+    "na": "N/A",
+    "columns": {
+      "aptNo": "Apt No.",
+      "patientName": "Patient Name",
+      "provider": "Provider",
+      "department": "Department",
+      "dateTime": "Date & Time",
+      "time": "Time:",
+      "status": "Status",
+      "walkIn": "Walk-In",
+      "vip": "VIP",
+      "confidential": "Confidential"
+    },
+    "filters": {
+      "providerPlaceholder": "All Providers",
+      "statusPlaceholder": "All Statuses",
+      "appointmentTypePlaceholder": "All Appointment Types",
+      "clearSearch": "Clear search"
+    },
+    "statusOptions": {
+      "confirmed": "Confirmed",
+      "checked_in": "Checked In",
+      "in_progress": "In Progress",
+      "completed": "Completed"
+    },
+    "empty": {
+      "title": "No appointments scheduled",
+      "body": "There are no patient appointments scheduled for today. Newly booked appointments will appear here automatically.",
+      "today": "Today"
+    },
+    "actions": {
+      "viewDetails": "View Details",
+      "checkIn": "Check In",
+      "recordVitals": "Record Vitals",
+      "patientJourney": "Patient Journey",
+      "assignRoom": "Assign Room",
+      "hold": "Hold",
+      "resume": "Resume",
+      "markLwbs": "Mark Left Without Being Seen",
+      "markLeftBeforeCompletion": "Mark Left Before Completion",
+      "cancelVisit": "Cancel Visit"
+    },
+    "swal": {
+      "ok": "OK",
+      "updateFailed": "Failed to update visit.",
+      "checkIn": {
+        "success": "Checked In — Token #{{token}}",
+        "created": "Visit created. Estimated wait: {{wait}}",
+        "failed": "Check-in failed. Please try again."
+      },
+      "noShow": {
+        "notApplicable": "No-show isn't applicable for walk-in visits.",
+        "title": "Mark as No-Show?",
+        "text": "Mark {{name}} as no-show for this appointment?",
+        "confirm": "Yes, mark no-show",
+        "success": "Appointment marked as no-show.",
+        "failed": "Failed to mark no-show."
+      },
+      "walkIn": {
+        "success": "Walk-In Checked In — Token #{{token}}",
+        "failedTitle": "Check-in Failed",
+        "failedFallback": "Walk-in check-in failed."
+      },
+      "reason": {
+        "placeholder": "Enter a reason",
+        "required": "A reason is required"
+      },
+      "assignRoom": {
+        "title": "Assign Room",
+        "placeholder": "Select a room",
+        "confirm": "Assign",
+        "success": "Room assigned.",
+        "failed": "Failed to assign room."
+      },
+      "hold": {
+        "title": "Place Visit On Hold",
+        "confirm": "Hold",
+        "success": "Visit placed on hold.",
+        "failed": "Failed to place visit on hold."
+      },
+      "resume": {
+        "title": "Resume Visit?",
+        "text": "Resume this visit from hold and return it to its prior queue status.",
+        "confirm": "Resume",
+        "success": "Visit resumed.",
+        "failed": "Failed to resume visit."
+      },
+      "lwbs": {
+        "title": "Mark Left Without Being Seen",
+        "success": "Visit marked as Left Without Being Seen."
+      },
+      "leftBeforeCompletion": {
+        "title": "Mark Left Before Completion",
+        "success": "Visit marked as Left Before Completion."
+      },
+      "cancelVisit": {
+        "title": "Cancel Visit",
+        "confirm": "Cancel Visit",
+        "success": "Visit cancelled.",
+        "failed": "Failed to cancel visit."
+      }
+    },
+    "subtitle": "Check in patients, record vitals, and complete triage and patient history.",
+    "stats": {
+      "total": "Total Patients",
+      "waiting": "Waiting",
+      "inRoom": "In Room",
+      "onHold": "On Hold",
+      "inConsultation": "In Consultation",
+      "completed": "Completed",
+      "today": "Today",
+      "ofToday": "{{percent}}% of today"
+    }
+  },
+  "walkIn": {
+    "title": "Book Walk-In Appointment",
+    "description": "Search for an existing patient or create a new patient before booking the appointment.",
+    "patient": {
+      "title": "Patient Information",
+      "hint": "Search by patient name, phone number or MRN.",
+      "required": "Please select a patient.",
+      "placeholder": "Search and select patient...",
+      "searchPlaceholder": "Search patient...",
+      "typeMore": "Type at least 2 characters",
+      "notFound": "No patient found",
+      "createPrompt": "Create a new patient to continue.",
+      "createButton": "+ Create Patient"
+    },
+    "newPatient": {
+      "title": "Create New Patient",
+      "hint": "Fill in the minimum required patient details.",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter first name",
+      "firstNameRequired": "First name is required.",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter last name",
+      "dob": "Date of Birth",
+      "dobRequired": "Date of birth is required.",
+      "gender": "Gender",
+      "genderRequired": "Gender is required.",
+      "genderSelect": "Select gender",
+      "genderMale": "Male",
+      "genderFemale": "Female",
+      "genderOther": "Other",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter phone number",
+      "phoneRequired": "Phone number is required.",
+      "nationality": "Nationality",
+      "nationalityRequired": "Nationality is required.",
+      "nationalityPlaceholder": "Select nationality",
+      "countrySearch": "Search country...",
+      "nationalId": "National ID / Passport Number",
+      "nationalIdPlaceholder": "Enter National ID / Passport Number",
+      "residency": "Residency",
+      "residencyRequired": "Residency is required.",
+      "residencyPlaceholder": "Select residency",
+      "residencySearch": "Search residency...",
+      "creating": "Creating...",
+      "createAndSelect": "Create & Select Patient",
+      "created": "Patient created successfully!"
+    },
+    "appointmentType": {
+      "label": "Appointment Type",
+      "required": "Please select an appointment type.",
+      "placeholder": "Select appointment type",
+      "search": "Search appointment type..."
+    },
+    "details": {
+      "title": "Appointment Details",
+      "hint": "Select the speciality and doctor for this visit.",
+      "specialityRequired": "Please select a speciality.",
+      "specialityPlaceholder": "Select speciality",
+      "specialitySearch": "Search speciality...",
+      "doctorRequired": "Please select a doctor.",
+      "doctorPlaceholder": "Select doctor",
+      "doctorFirst": "Select speciality first",
+      "doctorSearch": "Search doctor...",
+      "doctorNotFound": "No doctor found"
+    },
+    "reason": {
+      "label": "Reason for Visit",
+      "required": "Reason for visit is required.",
+      "minLength": "Please enter a valid reason.",
+      "placeholder": "Enter chief complaint or reason for visit..."
+    },
+    "actions": {
+      "booking": "Booking...",
+      "submit": "Book Walk-In Appointment"
+    }
+  },
+  "referralDesk": {
+    "title": "Referral Desk",
+    "searchPlaceholder": "Search patient or visit number...",
+    "subtitle": "Open referrals waiting for the patient to request an appointment. Booked and completed referrals leave this list automatically.",
+    "columns": {
+      "letter": "Letter",
+      "patient": "Patient",
+      "referredBy": "Referred By",
+      "referTo": "Refer To",
+      "specialty": "Specialty",
+      "priority": "Priority",
+      "status": "Status",
+      "validTill": "Valid Till",
+      "appointment": "Appointment"
+    },
+    "printLetter": "Print referral letter",
+    "letterError": "Unable to generate the referral letter",
+    "booked": "Booked:",
+    "bookAppointment": "Book Appointment",
+    "status": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "completed": "Completed",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled",
+      "expired": "Expired"
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "dialog": {
+      "title": "Book appointment",
+      "referredDoctor": "referred doctor",
+      "appointmentType": "Appointment Type",
+      "appointmentTypePlaceholder": "Select appointment type",
+      "loadingAvailability": "Loading doctor availability...",
+      "noAvailability": "This doctor has no availability configured.",
+      "loadingSlots": "Loading slots...",
+      "booking": "Booking...",
+      "submit": "Book Appointment",
+      "typeRequired": "Please select an appointment type",
+      "dateSlotRequired": "Please pick a date and time slot",
+      "invalidSlot": "Please select a valid slot",
+      "bookFailed": "Failed to book the appointment",
+      "booked": "Appointment booked",
+      "bookedWithNo": "Appointment booked ({{appointmentNo}})"
+    }
+  },
+  "triage": {
+    "page": {
+      "title": "Triage & Vital Signs",
+      "tabs": {
+        "vitalSession": "Vital Session",
+        "triageAssessment": "Triage Assessment",
+        "socialHistory": "Social History",
+        "physicalExamination": "Physical Examination",
+        "generalExamination": "General Examination",
+        "allergy": "Allergy",
+        "immunization": "Immunization"
+      }
+    },
+    "toast": {
+      "selectSeverity": "Select a triage severity.",
+      "triaged": "Patient Triaged — Priority: {{priority}}",
+      "triageFailed": "Failed to save triage.",
+      "formNotInitialized": "Form not initialized",
+      "validationUnavailable": "Form validation not available",
+      "socialSaved": "Social history saved.",
+      "socialFailed": "Failed to save social history.",
+      "physicalNotInQueue": "ERROR: Patient not found in queue. Patient ID: {{patientId}}. Please check if the patient has been checked in.",
+      "physicalSaved": "Physical examination saved.",
+      "physicalFailed": "Failed to save physical examination.",
+      "allergySaved": "Allergy recorded.",
+      "allergyFailed": "Failed to save allergy.",
+      "vitalsNotInQueue": "Patient not found in queue. Patient ID: {{patientId}}. Please verify check-in.",
+      "vitalsRecorded": "Vitals recorded successfully.",
+      "vitalsFailed": "Failed to save vitals. Please try again.",
+      "abnormalVitalsTitle": "Abnormal Vitals Detected",
+      "complaintsRequired": "Please select at least one chief complaint"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Others"
+    },
+    "header": {
+      "vip": "VIP",
+      "confidential": "Confidential",
+      "mrn": "MRN",
+      "na": "N/A",
+      "queue": "Queue",
+      "dob": "DOB",
+      "bloodGroup": "Blood Group",
+      "lastVisit": "Last Visit",
+      "email": "Email",
+      "phone": "Phone",
+      "years_one": "{{count}} Year",
+      "years_other": "{{count}} Years"
+    },
+    "assessment": {
+      "title": "Triage Assessment",
+      "subtitle": "Select severity and record chief complaints.",
+      "complaintsPlaceholder": "Search and select complaints",
+      "complaintsLabel": "Chief Complaints",
+      "complaintDetails": "Complaint Details",
+      "complaintFallback": "Complaint",
+      "durationPlaceholder": "Duration (e.g. 2 days)",
+      "severityPlaceholder": "Severity (0-10)",
+      "onsetPlaceholder": "Onset...",
+      "onset": {
+        "sudden": "Sudden",
+        "gradual": "Gradual",
+        "chronic": "Chronic"
+      },
+      "reportedByPlaceholder": "Select who reported the complaint",
+      "reportedByRequired": "Please select who reported the complaint.",
+      "reportedBy": "Reported By",
+      "informant": {
+        "self": "Patient (Self)",
+        "familyMember": "Family Member",
+        "other": "Other"
+      },
+      "notesPlaceholder": "Additional triage notes...",
+      "recording": "Recording...",
+      "submit": "Submit Triage"
+    },
+    "history": {
+      "title": "Triage History",
+      "records_one": "{{count}} Record",
+      "records_other": "{{count}} Records",
+      "chiefComplaints": "Chief Complaints",
+      "clinicalNotes": "Clinical Notes",
+      "noNotes": "No clinical notes available.",
+      "severityLevel": "Severity Level {{level}}"
+    },
+    "allergy": {
+      "title": "Allergy",
+      "subtitle": "Allergy information for safe care.",
+      "fields": {
+        "allergenType": "Allergen Type",
+        "reaction": "Reaction",
+        "severity": "Severity",
+        "onsetDate": "Onset Date",
+        "allergenName": "Allergen Name",
+        "allergenNamePlaceholder": "e.g. Penicillin"
+      },
+      "columns": {
+        "allergen": "Allergen",
+        "allergyType": "Allergy Type",
+        "severity": "Severity",
+        "reaction": "Reaction",
+        "onsetDate": "Onset Date"
+      },
+      "banner": {
+        "title": "Allergy Alert:"
+      }
+    },
+    "social": {
+      "title": "Social History",
+      "subtitle": "Patient lifestyle and social habits.",
+      "fields": {
+        "smoking": {
+          "label": "Smoking",
+          "placeholder": "Yes/No"
+        },
+        "smokingStatus": {
+          "label": "Smoking Status",
+          "placeholder": "Never/Current/Former"
+        },
+        "alcohol": {
+          "label": "Alcohol",
+          "placeholder": "Yes/No"
+        },
+        "alcoholFrequency": {
+          "label": "Alcohol Frequency",
+          "placeholder": "None/Daily/Weekly/Monthly"
+        },
+        "exercise": {
+          "label": "Exercise",
+          "placeholder": "None/Occasional/Daily"
+        },
+        "diet": {
+          "label": "Diet",
+          "placeholder": "Veg/Non-Veg"
+        },
+        "occupation": {
+          "label": "Occupation",
+          "placeholder": "Business/Labour/Farmer"
+        },
+        "maritalStatus": {
+          "label": "Marital Status",
+          "placeholder": "Single/Married/Widowed"
+        },
+        "livingSituation": {
+          "label": "Living Situation",
+          "placeholder": "With-family/Alone"
+        },
+        "packYears": {
+          "label": "Pack Years",
+          "placeholder": "5,10,20"
+        }
+      },
+      "options": {
+        "smokingStatus": {
+          "never": "Never",
+          "current": "Current",
+          "former": "Former"
+        },
+        "alcoholFrequency": {
+          "none": "None",
+          "daily": "Daily",
+          "weekly": "Weekly",
+          "monthly": "Monthly"
+        },
+        "exercise": {
+          "none": "None",
+          "occasional": "Occasional",
+          "daily": "Daily",
+          "regular": "Regular"
+        },
+        "diet": {
+          "vegetarian": "Vegetarian",
+          "non_vegetarian": "Non-Vegetarian"
+        },
+        "occupation": {
+          "business": "Business",
+          "labour": "Labour",
+          "farmer": "Farmer"
+        },
+        "maritalStatus": {
+          "single": "Single",
+          "married": "Married",
+          "widowed": "Widowed"
+        },
+        "livingSituation": {
+          "with_family": "With family",
+          "alone": "Alone",
+          "hostel": "Hostel"
+        }
+      }
+    },
+    "critical": {
+      "title": "CRITICAL VITALS — Notify Doctor Immediately",
+      "defaultSeverity": "Critical",
+      "acknowledge": "Acknowledge",
+      "closeContinue": "Close & Continue"
+    },
+    "vitals": {
+      "bmi": {
+        "underweight": "Underweight",
+        "normal": "Normal",
+        "overweight": "Overweight",
+        "obese": "Obese"
+      }
+    },
+    "constants": {
+      "patientColumns": {
+        "patientName": "Patient Name",
+        "providerName": "Provider Name",
+        "gender": "Gender",
+        "dateTime": "Date & Time",
+        "reasonForVisit": "Reason For visit",
+        "status": "Status",
+        "action": "Action",
+        "viewPatient": "View Patient",
+        "addVitals": "Add Vitals"
+      },
+      "vitalColumns": {
+        "serialNo": "Sr.No.",
+        "vitalType": "Vital Type",
+        "vitalValue": "Vital Value"
+      }
+    }
+  },
+  "vitals": {
+    "title": "Record Vitals",
+    "subtitle": "Record patient vital signs.",
+    "bmi": {
+      "label": "BMI:",
+      "note": "({{classification}}) — auto-calculated, recorded with vitals",
+      "classification": {
+        "underweight": "Underweight",
+        "normal": "Normal",
+        "overweight": "Overweight",
+        "obese": "Obese"
+      }
+    },
+    "record": "Record Vitals",
+    "recording": "Recording…",
+    "incompleteHint": "Please fill in all mandatory vital values to enable submission.",
+    "abnormalBanner": "Abnormal readings detected",
+    "columns": {
+      "index": "#",
+      "vitalType": "Vital Type",
+      "value": "Value",
+      "referenceRange": "Reference Range",
+      "unit": "Unit",
+      "status": "Status",
+      "action": "Action"
+    },
+    "mandatory": {
+      "title": "Mandatory Vitals",
+      "subtitle": "All mandatory vitals are listed below. Please enter the values.",
+      "empty": "No mandatory vitals configured.",
+      "valueRequired": "{{name}} is required",
+      "placeholderExample": "e.g. {{value}}",
+      "placeholderEnter": "Enter value",
+      "valueEntered": "Value entered",
+      "awaitingValue": "Awaiting value"
+    },
+    "additional": {
+      "title": "Additional Vitals",
+      "subtitle": "Add any additional / non-mandatory vitals as required.",
+      "addMore": "Add More Vital",
+      "empty": "No additional vitals added. Click \"+ Add More Vital\" to add optional vitals.",
+      "footerNote": "Note: Units and Reference Range are auto-populated from Vital Master when a vital type is selected.",
+      "vitalTypeRequired": "Vital type is required",
+      "valueRequired": "Value is required",
+      "selectVitalType": "Select vital type",
+      "searchVitals": "Search vitals...",
+      "removeRow": "Remove row"
+    },
+    "sessions": {
+      "title": "Recorded Vital Sessions",
+      "aboveRange": "Above normal range",
+      "belowRange": "Below normal range",
+      "columns": {
+        "vitalType": "Vital Type",
+        "value": "Value",
+        "normalRange": "Normal Range",
+        "recordedAt": "Recorded At"
+      }
+    }
+  },
+  "exam": {
+    "general": {
+      "title": "General Examination",
+      "subtitle": "Pallor, Icterus, Cyanosis, Clubbing, Edema",
+      "items": {
+        "pallor": "Pallor",
+        "icterus": "Icterus",
+        "cyanosis": "Cyanosis",
+        "clubbing": "Clubbing",
+        "edema": "Edema"
+      },
+      "absent": "Absent",
+      "present": "Present",
+      "detailPlaceholder": "Optional detail, e.g. site, grade",
+      "save": "Save General Examination",
+      "update": "Update General Examination",
+      "saved": "General examination saved",
+      "saveFailed": "Failed to save general examination"
+    },
+    "physical": {
+      "title": "Physical Examination (Assessment)",
+      "subtitle": "Physical findings and observations.",
+      "normal": "Normal",
+      "abnormal": "Abnormal",
+      "form": {
+        "assessmentType": "Assessment Type",
+        "isNormal": "Is Normal?",
+        "findings": "Findings",
+        "findingsPlaceholder": "Example: Heart sounds normal, no murmur",
+        "abnormalFindings": "Abnormal Findings",
+        "abnormalPlaceholder": "Example: Crepitations present in bilateral lung bases"
+      },
+      "columns": {
+        "assessmentType": "Assessment Type",
+        "findings": "Findings",
+        "status": "Status",
+        "abnormalFindings": "Abnormal Findings",
+        "examinedAt": "Examined At",
+        "action": "Action"
+      }
+    },
+    "modal": {
+      "title": "Physical Assessment",
+      "assessmentType": "Assessment Type",
+      "status": "Status",
+      "examinedBy": "Examined By",
+      "examinationTime": "Examination Time",
+      "clinicalFindings": "Clinical Findings",
+      "noFindings": "No findings available.",
+      "abnormalFindings": "Abnormal Findings",
+      "noAbnormal": "No abnormal findings."
+    }
+  },
+  "nurseVisit": {
+    "page": {
+      "title": "Patient Details",
+      "subtitle": "View and manage patient information, medical history, and clinical records.",
+      "tabs": {
+        "overview": "Overview",
+        "vitals": "Vitals",
+        "allergies": "Allergies",
+        "prescriptions": "Prescriptions",
+        "immunizations": "Immunizations",
+        "pastVisits": "Past Visits"
+      },
+      "toast": {
+        "vaccineRequired": "Please enter the vaccine name",
+        "immunizationRecorded": "Immunization recorded",
+        "immunizationFailed": "Failed to record immunization"
+      },
+      "allergies": {
+        "empty": "No allergies recorded.",
+        "allergen": "Allergen",
+        "type": "Type",
+        "reaction": "Reaction",
+        "severity": "Severity",
+        "onsetDate": "Onset Date",
+        "verification": "Verification",
+        "severityValues": {
+          "mild": "Mild",
+          "moderate": "Moderate",
+          "severe": "Severe"
+        },
+        "verificationValues": {
+          "unconfirmed": "Unconfirmed",
+          "provisional": "Provisional",
+          "differential": "Differential",
+          "confirmed": "Confirmed",
+          "refuted": "Refuted",
+          "entered_in_error": "Entered in Error"
+        }
+      },
+      "immunizations": {
+        "recordTitle": "Record Immunization",
+        "vaccineNamePlaceholder": "Vaccine name*",
+        "doseNumberPlaceholder": "Dose #",
+        "administeredDate": "Administered date",
+        "nextDueDate": "Next due date",
+        "sitePlaceholder": "Site (e.g. Left arm)",
+        "routePlaceholder": "Route (e.g. IM)",
+        "manufacturerPlaceholder": "Manufacturer",
+        "lotNumberPlaceholder": "Lot number",
+        "save": "Save Immunization",
+        "empty": "No immunizations recorded.",
+        "vaccine": "Vaccine",
+        "doseSuffix": "(Dose {{number}})",
+        "administered": "Administered",
+        "nextDue": "Next Due",
+        "siteRoute": "Site / Route"
+      },
+      "pastVisits": {
+        "empty": "No past visits found.",
+        "date": "Date",
+        "visitNumber": "Visit #",
+        "provider": "Provider",
+        "diagnoses": "Diagnoses",
+        "status": "Status"
+      }
+    },
+    "vitals": {
+      "vitalType": "Vital Type",
+      "value": "Value",
+      "normalRange": "Normal Range",
+      "recordedAt": "Recorded At",
+      "emptyTitle": "No Vital Records Available",
+      "emptyDescription": "This patient has no recorded vital signs for this visit. Vital measurements will appear here once they are documented.",
+      "title": "Recorded Vital Sessions",
+      "subtitle": "Patient's recorded vital signs and measurements",
+      "totalSessions": "Total Sessions",
+      "noSessions": "No sessions",
+      "sessionsCount_one": "{{count}} Session",
+      "sessionsCount_other": "{{count}} Sessions"
+    },
+    "social": {
+      "title": "Social History",
+      "emptyTitle": "No Social History Recorded",
+      "emptyDescription": "Patient has no documented social history information available.",
+      "smoking": "Smoking",
+      "packYears": "Pack Years",
+      "alcohol": "Alcohol",
+      "exercise": "Exercise",
+      "diet": "Diet",
+      "occupation": "Occupation",
+      "maritalStatus": "Marital Status",
+      "livingSituation": "Living Situation",
+      "neverSmoked": "Never Smoked",
+      "doesNotDrink": "Does Not Drink",
+      "packYearsValue": "{{years}} Pack Years",
+      "values": {
+        "smokingStatus": {
+          "never": "Never",
+          "current": "Current",
+          "former": "Former"
+        },
+        "alcoholFrequency": {
+          "none": "None",
+          "daily": "Daily",
+          "weekly": "Weekly",
+          "monthly": "Monthly"
+        },
+        "exercise": {
+          "none": "None",
+          "occasional": "Occasional",
+          "daily": "Daily",
+          "regular": "Regular"
+        },
+        "diet": {
+          "vegetarian": "Vegetarian",
+          "non_vegetarian": "Non-Vegetarian"
+        },
+        "occupation": {
+          "business": "Business",
+          "labour": "Labour",
+          "farmer": "Farmer"
+        },
+        "maritalStatus": {
+          "single": "Single",
+          "married": "Married",
+          "widowed": "Widowed"
+        },
+        "livingSituation": {
+          "with_family": "With Family",
+          "alone": "Alone",
+          "hostel": "Hostel"
+        }
+      }
+    },
+    "visits": {
+      "title": "Visit History",
+      "subtitle": "Patient's prior OPD encounters",
+      "totalVisits": "Total Visits",
+      "noVisits": "No visits",
+      "visitsCount_one": "{{count}} Visit",
+      "visitsCount_other": "{{count}} Visits",
+      "visitDate": "Visit Date",
+      "visitNumber": "Visit Number",
+      "provider": "Provider",
+      "statusHeader": "Status",
+      "status": {
+        "scheduled": "Scheduled",
+        "confirmed": "Confirmed",
+        "rescheduled": "Rescheduled",
+        "checked_in": "Checked In",
+        "waiting": "Waiting",
+        "vitals_recorded": "Vitals Recorded",
+        "triaged": "Triaged",
+        "roomed": "Roomed",
+        "on_hold": "On Hold",
+        "in_progress": "In Progress",
+        "in_consultation": "In Consultation",
+        "consultation_completed": "Consultation Completed",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "no_show": "No Show",
+        "left_without_being_seen": "Left Without Being Seen",
+        "left_before_completion": "Left Before Completion"
+      }
+    },
+    "prescriptions": {
+      "title": "Active Prescriptions",
+      "subtitle": "Current medications prescribed to the patient",
+      "total": "Total",
+      "prescribed": "Prescribed:",
+      "validTill": "Valid till:",
+      "remaining": "Remaining",
+      "daysCount_one": "{{count}} day",
+      "daysCount_other": "{{count}} days",
+      "dosage": "Dosage",
+      "frequency": "Frequency",
+      "duration": "Duration",
+      "route": "Route",
+      "instructions": "Instructions",
+      "emptyTitle": "No Active Prescriptions",
+      "emptyDescription": "This patient has no active medications recorded. New prescriptions will appear here once they are issued."
+    }
+  },
+  "eduLibrary": {
+    "title": "Education Library",
+    "subtitle": "Search the library and attach materials to this visit. They appear in the patient's after-visit summary.",
+    "search": "Search",
+    "searchPlaceholder": "Topic, diagnosis, medication or ICD-10 code",
+    "category": "Category",
+    "allCategories": "All categories",
+    "language": "Language",
+    "languages": {
+      "all": "All",
+      "en": "English",
+      "ar": "Arabic"
+    },
+    "empty": "No education materials match your search.",
+    "suggested": "Suggested for this visit",
+    "attached": "Attached",
+    "preview": "Preview",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "Applies to every material attached now...",
+    "attachSelected_one": "Attach to visit ({{count}})",
+    "attachSelected_other": "Attach to visit ({{count}})",
+    "noContent": "This material has no content.",
+    "openLink": "Open link",
+    "contentTypes": {
+      "text": "Text",
+      "link": "Link"
+    },
+    "toast": {
+      "attached_one": "{{count}} education material attached to the visit",
+      "attached_other": "{{count}} education materials attached to the visit",
+      "duplicate": "\"{{title}}\" is already attached to this visit",
+      "attachFailed": "Failed to attach the education material"
+    }
+  },
+  "patientEducationMaterial": {
+    "list": {
+      "title": "Patient Education Materials",
+      "add": "Add Material",
+      "exit": "Exit",
+      "tableName": "Education Materials"
+    },
+    "columns": {
+      "title": "Title",
+      "titleArabic": "Title (Arabic)",
+      "category": "Category",
+      "language": "Language",
+      "contentType": "Content Type",
+      "icd10Code": "ICD-10",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "contentTypes": {
+      "text": "Text",
+      "link": "Link"
+    },
+    "form": {
+      "title": "Title",
+      "titleArabic": "Title (Arabic)",
+      "category": "Category",
+      "language": "Language",
+      "contentType": "Content Type",
+      "summary": "Short Summary",
+      "icd10Code": "ICD-10 Code (optional)",
+      "drugKeyword": "Medication Keyword (optional)",
+      "contentUrl": "Link URL",
+      "contentUrlPlaceholder": "https://",
+      "contentText": "Content",
+      "contentTextPlaceholder": "Plain-language points, one per line...",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Add Education Material",
+      "updateTitle": "Update Education Material",
+      "description": "Materials added here become searchable from the doctor station and can be attached to a visit.",
+      "saveButton": "Save Material",
+      "updateButton": "Update Material"
+    },
+    "messages": {
+      "created": "Education material created successfully",
+      "updated": "Education material updated successfully",
+      "deleted": "Education material deleted",
+      "contentRequired": "Please enter the content text for this material",
+      "urlRequired": "Please enter the link URL for this material",
+      "saveFailed": "Failed to save the education material"
+    },
+    "delete": {
+      "title": "Delete this material?",
+      "text": "\"{{title}}\" will be removed from the library. Records already attached to visits keep their saved title."
+    }
+  },
+  "doctorInbox": {
+    "title": "Doctor Inbox",
+    "subtitle": "Results, alerts, referrals and follow-ups that need your attention",
+    "refresh": "Refresh",
+    "updatedAt": "Updated {{time}}",
+    "noProvider": "No provider profile is linked to your account, so there is no inbox to show.",
+    "unknownPatient": "Unknown patient",
+    "mrn": "MRN",
+    "openInbox": "Inbox",
+    "foldersLabel": "Inbox folders",
+    "loadError": "We could not load this folder. Please try again.",
+    "retry": "Retry",
+    "orderNo": "Order",
+    "referenceRange": "Reference range",
+    "from": "From",
+    "specialty": "Specialty",
+    "dueDate": "Due",
+    "phone": "Phone",
+    "handoffHint": "Acknowledging this handoff transfers ongoing care of the visit to you.",
+    "overdueBy_one": "{{count}} day overdue",
+    "overdueBy_other": "{{count}} days overdue",
+    "folders": {
+      "results": "Results to review",
+      "critical": "Critical alerts",
+      "referrals": "Referrals",
+      "handoffs": "Handoffs",
+      "followUps": "Follow-ups due",
+      "overdue": "Overdue follow-ups"
+    },
+    "results": {
+      "pending": "To review",
+      "reviewed": "Reviewed",
+      "reviewedBy": "Reviewed by {{name}} on {{date}}"
+    },
+    "empty": {
+      "results": "No results are waiting for your review.",
+      "resultsReviewed": "You have not reviewed any results in this period.",
+      "critical": "No critical alerts are waiting for acknowledgement.",
+      "referrals": "No referrals need your action.",
+      "handoffs": "No handoffs are waiting for you.",
+      "followUps": "No follow-ups are due in the next 7 days.",
+      "overdue": "No overdue follow-ups."
+    },
+    "source": {
+      "lab": "Lab",
+      "radiology": "Radiology"
+    },
+    "badge": {
+      "critical": "Critical",
+      "abnormal": "Abnormal",
+      "escalated": "Escalated"
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT",
+      "emergency": "Emergency"
+    },
+    "encounter": {
+      "opd": "Outpatient",
+      "ipd": "Inpatient"
+    },
+    "severity": {
+      "critical": "Critical",
+      "delta": "Delta check",
+      "high": "High"
+    },
+    "referralStatus": {
+      "pending": "Pending",
+      "accepted": "Accepted"
+    },
+    "sbar": {
+      "situation": "Situation",
+      "background": "Background",
+      "assessment": "Assessment",
+      "recommendation": "Recommendation"
+    },
+    "actions": {
+      "openChart": "Open chart",
+      "markReviewed": "Mark reviewed",
+      "acknowledge": "Acknowledge",
+      "accept": "Accept",
+      "decline": "Decline",
+      "completeWithFeedback": "Complete with feedback",
+      "markDone": "Mark done",
+      "markMissed": "Mark missed"
+    },
+    "toast": {
+      "reviewed": "Result marked as reviewed",
+      "acknowledged": "Critical alert acknowledged",
+      "handoffAcknowledged": "Handoff acknowledged — care transferred to you",
+      "followUpDone": "Follow-up marked as done",
+      "followUpMissed": "Follow-up marked as missed",
+      "failed": "Something went wrong. Please try again.",
+      "referral": {
+        "accepted": "Referral accepted",
+        "rejected": "Referral declined",
+        "completed": "Referral completed"
+      }
+    },
+    "dialog": {
+      "review": {
+        "title": "Mark result as reviewed",
+        "commentLabel": "Comment",
+        "commentPlaceholder": "Add a note, e.g. plan or patient to be informed"
+      },
+      "acknowledge": {
+        "title": "Acknowledge critical alert",
+        "commentLabel": "Action taken",
+        "commentPlaceholder": "Document the action taken, e.g. patient contacted, treatment adjusted"
+      },
+      "referral": {
+        "rejected": {
+          "title": "Decline referral",
+          "commentLabel": "Reason for declining",
+          "commentPlaceholder": "Tell the referring doctor why this referral is declined",
+          "confirm": "Decline referral"
+        },
+        "completed": {
+          "title": "Complete referral",
+          "commentLabel": "Feedback to the referring doctor",
+          "commentPlaceholder": "Summarise findings and the plan for the referring doctor",
+          "confirm": "Complete referral"
+        }
+      },
+      "followUp": {
+        "done": {
+          "title": "Mark follow-up as done"
+        },
+        "missed": {
+          "title": "Mark follow-up as missed"
+        },
+        "commentLabel": "Notes",
+        "commentPlaceholder": "Add completion notes or the reason it was missed"
+      }
+    },
+    "proxy": {
+      "subtitle": "Results, referrals, handoffs and follow-ups for the selected doctor",
+      "dialogTitle": "Select a doctor",
+      "dialogDescription": "You are not logged in as a doctor. Select a doctor to view and manage their inbox.",
+      "doctorLabel": "Doctor",
+      "doctorPlaceholder": "Search by name or code",
+      "searchPlaceholder": "Search doctors...",
+      "emptyHint": "Select a doctor to see their profile before opening the inbox.",
+      "profileError": "We could not load this doctor's profile.",
+      "confirm": "View inbox",
+      "qualification": "Qualification",
+      "experience": "Experience",
+      "years_one": "{{count}} year",
+      "years_other": "{{count}} years",
+      "registration": "Registration no.",
+      "languages": "Languages",
+      "email": "Email",
+      "active": "Active",
+      "inactive": "Inactive",
+      "viewingAs": "Viewing inbox of",
+      "change": "Change doctor",
+      "noDoctorTitle": "No doctor selected",
+      "noDoctorBody": "Select a doctor to view their results, referrals, handoffs and follow-ups.",
+      "selectDoctor": "Select doctor"
+    }
+  },
+  "procWorkflow": {
+    "status": {
+      "ordered": "Ordered",
+      "requested": "Requested",
+      "scheduled": "Scheduled",
+      "inprogress": "In Progress",
+      "recovery": "Recovery",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "station": {
+      "ot": "OT",
+      "endoscopy": "Endoscopy"
+    },
+    "badge": {
+      "station": "Station: {{station}}",
+      "progress": "Procedure progress"
+    },
+    "chip": {
+      "minor": "Minor — can be performed here",
+      "major": "Major — will be requested from the {{station}} station"
+    },
+    "actions": {
+      "awaiting": "Awaiting {{station}} station"
+    },
+    "requestSubmit": "Request Procedure",
+    "master": {
+      "class": "Procedure Class",
+      "station": "Performing Station",
+      "classOptions": {
+        "minor": "Minor",
+        "major": "Major"
+      },
+      "classWithStation": "Major — {{station}}",
+      "columns": {
+        "class": "Class"
+      }
+    }
+  },
+  "endoscopy": {
+    "common": {
+      "back": "Back",
+      "loading": "Loading...",
+      "mrn": "MRN",
+      "notRecorded": "Not recorded",
+      "select": "Select"
+    },
+    "status": {
+      "requested": "Requested",
+      "scheduled": "Scheduled",
+      "inprogress": "In progress",
+      "recovery": "In recovery",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "elective": "Elective",
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency",
+      "stat": "STAT"
+    },
+    "procedureType": {
+      "gastroscopy": "Gastroscopy",
+      "colonoscopy": "Colonoscopy",
+      "bronchoscopy": "Bronchoscopy",
+      "cystoscopy": "Cystoscopy",
+      "ercp": "ERCP",
+      "other": "Other"
+    },
+    "sedation": {
+      "none": "None",
+      "topical": "Topical",
+      "conscious": "Conscious sedation",
+      "deep": "Deep sedation",
+      "ga": "General anaesthesia"
+    },
+    "laterality": {
+      "left": "Left",
+      "right": "Right",
+      "bilateral": "Bilateral",
+      "not_applicable": "Not applicable"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "list": {
+      "title": "Endoscopy Unit",
+      "exit": "Exit",
+      "tabs": {
+        "requests": "Requests",
+        "scheduled": "Scheduled",
+        "inProgress": "In progress",
+        "recovery": "Recovery",
+        "completed": "Completed"
+      },
+      "completedWindow": "Showing cases completed in the last {{days}} days.",
+      "toast": {
+        "cancelled": "Case cancelled."
+      }
+    },
+    "requests": {
+      "columns": {
+        "patient": "Patient",
+        "procedure": "Procedure",
+        "indication": "Indication",
+        "requestedBy": "Requested by",
+        "requestedAt": "Requested on",
+        "priority": "Priority",
+        "action": "Action"
+      },
+      "schedule": "Schedule"
+    },
+    "cases": {
+      "columns": {
+        "caseNumber": "Case #",
+        "patient": "Patient",
+        "procedure": "Procedure",
+        "scheduled": "Scheduled",
+        "room": "Room",
+        "endoscopist": "Endoscopist",
+        "priority": "Priority",
+        "status": "Status",
+        "action": "Action"
+      },
+      "actions": {
+        "open": "Open",
+        "view": "View",
+        "cancel": "Cancel"
+      }
+    },
+    "schedule": {
+      "title": "Schedule endoscopy procedure",
+      "dateTime": "Date & time",
+      "room": "Room",
+      "roomPlaceholder": "e.g. Endoscopy Room 1",
+      "endoscopist": "Endoscopist",
+      "endoscopistPlaceholder": "Select endoscopist",
+      "procedureType": "Procedure type",
+      "priority": "Priority",
+      "assistantNotes": "Assistant / nursing notes",
+      "submit": "Schedule",
+      "errors": {
+        "dateRequired": "Date and time are required.",
+        "endoscopistRequired": "Select an endoscopist."
+      },
+      "toast": {
+        "scheduled": "Procedure scheduled."
+      }
+    },
+    "cancelDialog": {
+      "title": "Cancel endoscopy case",
+      "requestReturns": "The OPD request will return to the Requests tab so it can be scheduled again.",
+      "reasonPlaceholder": "Reason for cancellation...",
+      "confirm": "Confirm cancellation"
+    },
+    "completeDialog": {
+      "title": "Complete & discharge from recovery",
+      "scoreLine": "Aldrete score: {{score}} / 10",
+      "noScore": "No Aldrete score has been recorded.",
+      "fit": "The patient meets the discharge criteria.",
+      "overrideWarning": "The Aldrete score is below {{threshold}}. Give a reason to complete the case anyway.",
+      "overridePlaceholder": "Reason for discharging below the threshold...",
+      "confirm": "Complete case"
+    },
+    "detail": {
+      "title": "Endoscopy case",
+      "exit": "Exit",
+      "stepperLabel": "Case progress",
+      "save": "Save",
+      "start": "Start procedure",
+      "moveToRecovery": "Move to recovery",
+      "complete": "Complete & discharge",
+      "cancelCase": "Cancel case",
+      "startBlocked": "To start: assign an endoscopist, verify consent and record the time-out.",
+      "recoveryBlocked": "Record the procedure findings before moving the patient to recovery.",
+      "toast": {
+        "saved": "Saved.",
+        "timeOutRecorded": "Time-out recorded.",
+        "started": "Procedure started.",
+        "recoveryStarted": "Patient moved to recovery.",
+        "completed": "Case completed."
+      }
+    },
+    "summary": {
+      "title": "Case summary",
+      "caseNumber": "Case #",
+      "status": "Status",
+      "priority": "Priority",
+      "patient": "Patient",
+      "mrn": "MRN",
+      "ageGender": "Age / Gender",
+      "ageYears_one": "{{count}} yr",
+      "ageYears_other": "{{count}} yrs",
+      "procedure": "Procedure",
+      "procedureType": "Procedure type",
+      "scheduled": "Scheduled",
+      "room": "Room",
+      "endoscopist": "Endoscopist",
+      "source": "Source",
+      "sourceOpd": "OPD Doctor Station request",
+      "sourceDirect": "Booked at the unit",
+      "indication": "Indication",
+      "startedAt": "Started",
+      "completedAt": "Completed",
+      "cancellationReason": "Cancellation reason"
+    },
+    "pre": {
+      "title": "Pre-procedure",
+      "endoscopist": "Endoscopist",
+      "endoscopistPlaceholder": "Select endoscopist",
+      "room": "Room",
+      "assistantNotes": "Assistant / nursing notes",
+      "checklistTitle": "Pre-procedure safety checklist",
+      "checklist": {
+        "consentVerified": "Informed consent verified",
+        "npoConfirmed": "Fasting (NPO) status confirmed",
+        "allergiesChecked": "Allergies checked",
+        "anticoagulantReviewed": "Anticoagulant / antiplatelet use reviewed"
+      },
+      "timeOutTitle": "Time-out (Universal Protocol)",
+      "timeOutHint": "Pause immediately before the procedure: confirm patient identity, procedure and site, consent, allergies and that equipment is ready.",
+      "recordTimeOut": "Record time-out",
+      "timeOutDoneAt": "Time-out completed",
+      "requirements": {
+        "endoscopist": "Endoscopist assigned",
+        "consent": "Consent verified",
+        "timeOut": "Time-out recorded"
+      }
+    },
+    "doc": {
+      "title": "Procedure documentation",
+      "availableAfterStart": "Findings and interventions can be documented once the procedure has started.",
+      "sedationTitle": "Sedation",
+      "sedation": "Sedation / anaesthesia",
+      "sedationDrugs": "Drugs & doses",
+      "sedationDrugsPlaceholder": "e.g. Midazolam 2 mg, Fentanyl 50 mcg",
+      "scopeTitle": "Scope & preparation",
+      "scopeUsed": "Scope used",
+      "scopeUsedPlaceholder": "Scope ID / serial number",
+      "extentReached": "Extent reached",
+      "extentPlaceholder": "e.g. Caecum, terminal ileum, D2",
+      "bowelPrep": "Boston Bowel Preparation Scale (0-9)",
+      "bowelPrepHint": "Total of the three colon segments, each scored 0-3.",
+      "bowelPrepAdequate": "Adequate preparation.",
+      "bowelPrepInadequate": "Preparation may be inadequate.",
+      "findings": "Findings",
+      "findingsPlaceholder": "Describe the findings by segment / location",
+      "interventions": "Interventions",
+      "interventionsPlaceholder": "e.g. polypectomy, haemostasis, dilatation, stent",
+      "biopsyTaken": "Biopsy taken",
+      "specimenSent": "Specimen sent to laboratory",
+      "biopsyDetails": "Biopsy / specimen details",
+      "biopsyDetailsPlaceholder": "Site, number of samples, containers",
+      "complications": "Complications",
+      "complicationsPlaceholder": "Leave empty if none"
+    },
+    "recovery": {
+      "title": "Recovery & discharge",
+      "availableInRecovery": "Recovery assessment is available once the patient has been moved to recovery.",
+      "startedAt": "Recovery started",
+      "aldreteTitle": "Modified Aldrete score",
+      "aldreteHint": "Score each criterion 0-2. A total of {{threshold}} or more means the patient can be discharged from recovery.",
+      "aldreteScore": "Total score (0-10)",
+      "fitForDischarge": "Meets the discharge criteria.",
+      "notFitForDischarge": "Below {{threshold}}: an override reason is needed to discharge.",
+      "criteria": {
+        "activity": {
+          "label": "Activity",
+          "points2": "Moves all four limbs on command",
+          "points1": "Moves two limbs",
+          "points0": "Cannot move"
+        },
+        "respiration": {
+          "label": "Respiration",
+          "points2": "Breathes deeply and coughs freely",
+          "points1": "Shortness of breath or limited breathing",
+          "points0": "Not breathing"
+        },
+        "circulation": {
+          "label": "Circulation (BP vs. pre-procedure)",
+          "points2": "Within 20% of baseline",
+          "points1": "20-50% from baseline",
+          "points0": "More than 50% from baseline"
+        },
+        "consciousness": {
+          "label": "Consciousness",
+          "points2": "Fully awake",
+          "points1": "Rousable on calling",
+          "points0": "Not responding"
+        },
+        "oxygenSaturation": {
+          "label": "Oxygen saturation",
+          "points2": "Above 92% on room air",
+          "points1": "Needs oxygen to stay above 90%",
+          "points0": "Below 90% even with oxygen"
+        }
+      },
+      "notes": "Recovery notes",
+      "dischargeAdvice": "Discharge advice",
+      "dischargeAdvicePlaceholder": "Diet, activity, driving, warning signs to return for",
+      "followUpAdvice": "Follow-up advice",
+      "followUpPlaceholder": "e.g. Review with histology results in 2 weeks",
+      "overrideRecorded": "Completed below the discharge threshold. Reason:"
+    }
+  },
+  "otRequests": {
+    "tabs": {
+      "cases": "OT cases",
+      "requests": "Requests from OPD",
+      "ipdRequests": "Requests from IPD"
+    },
+    "tableName": "OPD procedure requests",
+    "columns": {
+      "patient": "Patient",
+      "mrn": "MRN",
+      "procedure": "Procedure",
+      "indication": "Indication",
+      "requestedBy": "Requested by",
+      "requestedAt": "Requested on",
+      "priority": "Priority",
+      "action": "Action"
+    },
+    "schedule": "Schedule",
+    "priority": {
+      "elective": "Elective",
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency",
+      "stat": "STAT"
+    },
+    "laterality": {
+      "left": "Left",
+      "right": "Right",
+      "bilateral": "Bilateral",
+      "not_applicable": "Not applicable"
+    },
+    "scheduleBanner": {
+      "title": "Scheduling an OPD procedure request",
+      "hint": "Choose the matching surgical procedure, theatre, surgeon and date to book this request.",
+      "loading": "Loading the request...",
+      "missing": "This request is no longer open (it may already be scheduled or cancelled). Go back to the requests list."
+    }
+  },
+  "rxDuration": {
+    "typeAria": "Duration type",
+    "valueAria": "Duration value",
+    "valuePlaceholder": "No.",
+    "unitAria": "Duration unit",
+    "quickPickAria": "Duration quick pick",
+    "quickPick": "Quick pick...",
+    "chooseHint": "Choose a duration for this medicine",
+    "types": {
+      "fixed": "Fixed",
+      "untilfinished": "Until finished",
+      "ongoing": "Ongoing",
+      "prn": "PRN / As needed"
+    },
+    "units": {
+      "days": "Days",
+      "weeks": "Weeks",
+      "months": "Months"
+    },
+    "fmt": {
+      "days_one": "{{count}} day",
+      "days_other": "{{count}} days",
+      "weeks_one": "{{count}} week",
+      "weeks_other": "{{count}} weeks",
+      "months_one": "{{count}} month",
+      "months_other": "{{count}} months"
+    },
+    "errors": {
+      "required": "Select or enter a duration",
+      "invalid": "Enter a whole number greater than zero",
+      "tooLong": "Maximum {{max}} days. Use Ongoing for long-term therapy"
+    },
+    "requiredToast": "Please set a valid duration for every selected medicine",
+    "cols": {
+      "qty": "Qty",
+      "refills": "Refills"
+    },
+    "dispense": "Dispense",
+    "quantity": "Dispense quantity",
+    "quantityPlaceholder": "Qty",
+    "quantityAuto": "Suggested: {{perDay}}/day x {{dose}} x {{days}} days. You can edit it.",
+    "refills": "Refills",
+    "refillsTitle": "Number of refills (0-{{max}})",
+    "master": {
+      "value": "Duration value",
+      "unit": "Unit"
+    }
+  },
+  "avsPreview": {
+    "button": "Preview AVS",
+    "buttonTitle": "Preview the After Visit Summary without signing or discharging",
+    "generating": "Preparing preview...",
+    "failed": "Could not generate the After Visit Summary preview",
+    "hint": "Preview AVS is a review copy only, marked NOT FINAL. The patient copy is released when you confirm discharge."
+  },
+  "procBilling": {
+    "master": {
+      "price": "Price",
+      "cpt": "CPT / HCPCS",
+      "cptPlaceholder": "5 letters/digits, e.g. 12002",
+      "notPriced": "Not priced",
+      "invalidCpt": "CPT / HCPCS code must be exactly 5 letters or digits.",
+      "invalidPrice": "Enter a valid price (0 or more)."
+    },
+    "doctor": {
+      "billed": "Billed",
+      "voided": "Charge voided",
+      "noPrice": "No price",
+      "unbilled": "Unbilled · {{amount}}",
+      "indicatorHint": "Billing status of this procedure's charge (billed by the billing desk)",
+      "estimatedCharge": "Estimated charge:",
+      "priceNotSet": "Price not set",
+      "awaitingPayment": "Awaiting payment · {{amount}}",
+      "awaitingPaymentHint": "This procedure has not been billed. It cannot be started until the charge is settled at billing.",
+      "holdNoPrice": "Payment hold · no price",
+      "holdNoPriceHint": "This procedure has no price on the chargemaster, so it cannot be billed. Price it in Diagnostic Pricing.",
+      "holdOverridden": "Hold overridden",
+      "holdNote": "Payment required before this can proceed",
+      "overrideHold": "Override hold",
+      "prepayNote": "Billed when ordered — payment is settled at billing before the procedure can start.",
+      "overridePrompt": {
+        "title": "Override the payment hold?",
+        "body": "{{name}} has not been billed. Overriding lets it proceed without payment and is recorded against your name.",
+        "placeholder": "Reason for the override (required)",
+        "confirm": "Override hold",
+        "keep": "Keep hold",
+        "reasonRequired": "Enter a reason of at least 5 characters.",
+        "done": "Payment hold overridden for {{name}}.",
+        "failed": "Could not override the payment hold."
+      },
+      "invoicedUnpaid": "Invoiced · payment pending · {{amount}}",
+      "invoicedUnpaidHint": "An invoice has been issued but not paid. The procedure cannot start until the payment is collected at billing.",
+      "paid": "Paid",
+      "billedUnpaid": "Billed · unpaid"
+    }
+  },
+  "procItems": {
+    "action": "Items used",
+    "title": "Items used - {{name}}",
+    "description": "Record the items and consumables used in this procedure. They are charged on use and deducted from stock.",
+    "billingTitle": "Pending charges for this visit"
+  },
+  "procKit": {
+    "title": "Default items (kit)",
+    "description": "Items normally used in this procedure. Default kit items pre-fill the Items used list; optional add-ons are only suggested there. Items marked bundled are included in the procedure fee and are not charged separately.",
+    "loading": "Loading kit…",
+    "empty": "No default items yet. Search above to add the items this procedure normally uses.",
+    "qtyInvalid": "Every default quantity must be greater than zero.",
+    "saved": "Default items saved.",
+    "saveFailed": "Could not save the default items.",
+    "cols": {
+      "item": "Item",
+      "defaultQty": "Default qty",
+      "price": "Price",
+      "bundled": "Charging",
+      "order": "Order",
+      "role": "Role"
+    },
+    "notPriced": "Not priced",
+    "bundledToggle": "Bundled in fee",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "remove": "Remove",
+    "estimated": "Items charged on top of the fee:",
+    "estimatedHint": "Bundled items and optional add-ons are excluded.",
+    "discard": "Discard changes",
+    "saving": "Saving…",
+    "save": "Save default items",
+    "sharedNote": "These items are shared with the Service Master consumable mapping — changes made here appear there, and the other way round.",
+    "role": {
+      "Default": "Default kit item",
+      "AddOn": "Optional add-on"
+    },
+    "group": {
+      "default": "Default kit",
+      "defaultHint": "Applied automatically with \"Apply default kit\".",
+      "addOn": "Optional add-ons",
+      "addOnHint": "Only suggested when recording items — never applied automatically."
+    }
+  }
+}

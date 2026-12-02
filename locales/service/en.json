@@ -1,0 +1,736 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "specialityCreation": {
+    "list": {
+      "title": "Speciality List",
+      "add": "Add Speciality",
+      "exit": "Exit",
+      "tableName": "Speciality"
+    },
+    "columns": {
+      "specialityCode": "Speciality Code",
+      "specialityName": "Speciality Name",
+      "description": "Description",
+      "isClinical": "Is Clinical",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "specialityName": "Speciality Name",
+      "isClinical": "Is Clinical",
+      "isActive": "Is Active",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Speciality Creation",
+      "updateTitle": "Update Speciality",
+      "description": "Set up speciality information",
+      "saveButton": "Save Speciality",
+      "updateButton": "Update Speciality"
+    }
+  },
+  "serviceTypeCreation": {
+    "list": {
+      "title": "Service Type List",
+      "add": "Add Service Type",
+      "exit": "Exit",
+      "tableName": "Service Type"
+    },
+    "columns": {
+      "serviceCode": "Service Code",
+      "speciality": "Speciality",
+      "serviceName": "Service Name",
+      "estimatedDuration": "Estimated Duration",
+      "durationValue": "{{value}} min",
+      "isAppointmentRequired": "Is Appointment Required",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "speciality": "Speciality",
+      "serviceName": "Service Name",
+      "estimatedDurationMin": "Estimated Duration (min)",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "isAppointmentRequired": "Appointment Required",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Service Type Creation",
+      "updateTitle": "Update Service Type",
+      "description": "Set up service type information",
+      "saveButton": "Save Service Type",
+      "updateButton": "Update Service Type"
+    }
+  },
+  "serviceCreationA": {
+    "list": {
+      "title": "Service Creation",
+      "create": "Create Service",
+      "exit": "Exit",
+      "tableName": "Service",
+      "minutes": "{{value}} min",
+      "priceValue": "{{value}} SAR"
+    },
+    "columns": {
+      "serviceCode": "Service Code",
+      "serviceName": "Service Name",
+      "serviceType": "Service Type",
+      "speciality": "Speciality",
+      "serviceDuration": "Service Duration",
+      "price": "Price",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "breadcrumb": {
+      "service": "Service"
+    },
+    "create": {
+      "createTitle": "Service Creation",
+      "updateTitle": "Update Service",
+      "createDescription": "Create and configure a new Sub-Service by providing its details, duration, pricing.",
+      "updateDescription": "Edit the service details and manage all associated configurations in one place.",
+      "detailsTitle": "Service Details",
+      "detailsDescription": "Set up service information",
+      "createButton": "Create Service",
+      "updateButton": "Update Service"
+    },
+    "tabs": {
+      "config": "Service Config",
+      "discount": "Discount",
+      "commission": "Commission",
+      "doctor": "Doctor",
+      "location": "Location",
+      "resource": "Resource",
+      "tax": "Tax",
+      "consumables": "Consumables"
+    },
+    "form": {
+      "serviceCode": "Service Code",
+      "serviceCodePlaceholder": "Enter Service Code",
+      "serviceName": "Service Name",
+      "serviceNamePlaceholder": "Enter Service Name",
+      "duration": "Service Duration (min)",
+      "durationPlaceholder": "Service Duration",
+      "price": "Price",
+      "pricePlaceholder": "Enter Price",
+      "speciality": "Speciality",
+      "serviceType": "Service Type",
+      "serviceActive": "Service Active",
+      "description": "Service Description",
+      "descriptionPlaceholder": "Enter message..."
+    },
+    "messages": {
+      "fillRequired": "Please fill all required fields in Service Created",
+      "saveFailed": "Service Save Failed!",
+      "updated": "Service Updated!",
+      "created": "Service Created!",
+      "idMissing": "Service created, but SubService ID was not returned."
+    },
+    "doctor": {
+      "selectFirst": "Please Select Doctor First:",
+      "unknownDoctor": "Unknown Doctor",
+      "config": {
+        "title": "Doctor Configuration",
+        "description": "Set up doctor information",
+        "addDoctor": "Add Doctor",
+        "saveDoctor": "Save Doctor",
+        "updateDoctor": "Update Doctor"
+      },
+      "configList": {
+        "title": "Doctor Configuration List"
+      },
+      "commissionConfig": {
+        "title": "Commission Doctor Configuration",
+        "description": "Set up commission doctor information",
+        "save": "Save Doctor Commission"
+      },
+      "commissionList": {
+        "title": "Doctor Commission",
+        "description": "All Commission Available for this Service"
+      },
+      "discountConfig": {
+        "title": "Discount Doctor Configuration",
+        "description": "Set up discount doctor information",
+        "save": "Save Doctor Discount"
+      },
+      "discountList": {
+        "title": "Doctor Discount",
+        "description": "All Discount Available for this Service"
+      },
+      "fields": {
+        "startDateTime": "Start Date & Time",
+        "endDateTime": "End Date & Time",
+        "duration": "Service Duration (min)",
+        "durationPlaceholder": "Service Duration",
+        "dayOfWeek": "Day of Week",
+        "dayOfWeekPlaceholder": "Select Day of Week",
+        "doctor": "Doctor",
+        "doctorPlaceholder": "Select Doctor",
+        "serviceCommission": "Service Commission",
+        "commissionRate": "Commission Rate (%)",
+        "commissionValue": "Commission Value",
+        "maxCommissionAmount": "Max Commission Amount",
+        "minCommissionAmount": "Min Commission Amount",
+        "selectDiscount": "Select Discount",
+        "selectDiscountPlaceholder": "Select Discount",
+        "discountAmount": "Discount Amount",
+        "discountAmountPlaceholder": "Discount Amount",
+        "discountRate": "Discount Rate",
+        "discountRatePlaceholder": "Discount Rate"
+      },
+      "columns": {
+        "doctorName": "Doctor Name",
+        "daysOfWeek": "Days Of Week",
+        "startDateTime": "Start Date & Time",
+        "endDateTime": "End Date & Time",
+        "duration": "Duration",
+        "doctor": "Doctor",
+        "commissionName": "Commission Name",
+        "commissionRate": "Commission Rate",
+        "maxCommissionAmount": "Max Commission Amount",
+        "minCommissionAmount": "Min Commission Amount",
+        "discount": "Discount",
+        "type": "Type",
+        "amount": "Amount"
+      },
+      "discountType": {
+        "percentage": "Percentage",
+        "fixed": "Fixed"
+      },
+      "days": {
+        "sunday": "Sunday",
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday"
+      },
+      "messages": {
+        "fillRequiredAppointment": "Please fill all required fields in Doc Appointment",
+        "selectDoctor": "Please select a doctor",
+        "endAfterStart": "End time must be greater than start time",
+        "availabilitySaveFailed": "Doctor Availability Save Failed!",
+        "availabilitySaved": "Doc Appointment Configuration Saved!",
+        "appointmentSaveFailed": "Doc Appointment Save Failed!",
+        "fillRequiredCommission": "Please fill all required fields in Doc Commission",
+        "noCommissionMapping": "No commission mapping found for this service. Please add commission first.",
+        "commissionSaveFailed": "Doc Commission Save Failed!",
+        "commissionSaved": "Doc Commission Configuration Saved!",
+        "fillRequiredDiscount": "Please fill all required fields in Doc Discount",
+        "noDiscountMapping": "No discount mapping found for this service. Please add discount first.",
+        "discountSaveFailed": "Doc Discount Save Failed!",
+        "discountSaved": "Doc Discount Configuration Saved!",
+        "mapCommissionFailed": "Failed to map commission.",
+        "mapDiscountFailed": "Failed to map discount."
+      }
+    },
+    "location": {
+      "config": {
+        "title": "Location Configuration",
+        "description": "Set up location information",
+        "save": "Save Location"
+      },
+      "list": {
+        "title": "Location Configuration List"
+      },
+      "fields": {
+        "doctor": "Doctor",
+        "doctorPlaceholder": "Enter Doctor Name",
+        "location": "Location",
+        "locationPlaceholder": "Enter Location",
+        "startDateTime": "Start Date & Time",
+        "endDateTime": "End Date & Time"
+      },
+      "columns": {
+        "doctorName": "Doctor Name",
+        "locationName": "Location Name",
+        "clinicType": "Clinic Type",
+        "fromDateTime": "From Date & Time",
+        "toDateTime": "To Date & Time"
+      }
+    },
+    "discount": {
+      "config": {
+        "title": "Discount Configuration",
+        "discountCrumb": "Discount",
+        "description": "Set up discount information",
+        "add": "Add Discount",
+        "save": "Save Discount",
+        "update": "Update Discount"
+      },
+      "list": {
+        "title": "All Discounts",
+        "description": "All Discounts Available for this Service"
+      },
+      "type": {
+        "percentage": "Percentage",
+        "fixed": "Fixed"
+      },
+      "fields": {
+        "discountType": "Discount Type",
+        "discountTypePlaceholder": "Select Discount Type",
+        "selectDiscount": "Select Discount",
+        "discountRate": "Discount Rate(%) value",
+        "discountRatePlaceholder": "Enter Discount rate",
+        "discountAmount": "Discount Amount",
+        "discountAmountPlaceholder": "Enter Discount amount",
+        "maxDiscount": "Max Discount",
+        "maxDiscountPlaceholder": "Enter Max Discount"
+      },
+      "columns": {
+        "discountName": "Discount Name",
+        "discountType": "Discount Type",
+        "discountRate": "Discount Rate",
+        "maxDiscountAmount": "Max Discount Amount"
+      }
+    },
+    "resource": {
+      "config": {
+        "title": "Resources Configuration",
+        "description": "Set up resources information",
+        "save": "Save Resources"
+      },
+      "list": {
+        "title": "Resources Configuration List"
+      },
+      "fields": {
+        "resourceType": "Resource Type",
+        "resourceTypePlaceholder": "Select Resource Type",
+        "resourceName": "Resource Name",
+        "resourceNamePlaceholder": "Enter Resource Name",
+        "isMandatory": "Is Mandatory"
+      },
+      "columns": {
+        "resourceName": "Resource Name",
+        "resourceCode": "Resource Code",
+        "resourceType": "Resource Type",
+        "description": "Description"
+      }
+    }
+  },
+  "serviceCreationB": {
+    "common": {
+      "service": "Service"
+    },
+    "options": {
+      "percentage": "Percentage",
+      "fixed": "Fixed",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "days": {
+      "sunday": "Sunday",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday"
+    },
+    "units": {
+      "durationMins_one": "{{count}} mins",
+      "durationMins_other": "{{count}} mins"
+    },
+    "commission": {
+      "title": "Commission Configuration",
+      "subtitle": "Set up commission information",
+      "addButton": "Add Commission",
+      "saveButton": "Save Commission",
+      "listTitle": "All Commission",
+      "listDescription": "All Commission Available for this Service",
+      "form": {
+        "commissionType": "Commission Type",
+        "commissionTypePlaceholder": "Select Commission Type",
+        "commission": "Select Commission",
+        "commissionRate": "Commission Rate(%) value",
+        "commissionAmount": "Commission Amount",
+        "maxCommission": "Max Commission Amount",
+        "minCommission": "Min Commission Amount",
+        "fromSelected": "From selected commission"
+      },
+      "columns": {
+        "name": "Commission Name",
+        "type": "Commission Type",
+        "rate": "Commission Rate",
+        "max": "Max Commission Amount",
+        "min": "Min Commission Amount"
+      },
+      "messages": {
+        "mappingFailed": "Failed to save discount mapping.",
+        "validation": "Please fill all required fields in commission Configuration",
+        "saveFailed": "Commission Save Failed!",
+        "saved": "Commission Saved!"
+      }
+    },
+    "discount": {
+      "messages": {
+        "mappingFailed": "Failed to save discount mapping.",
+        "validation": "Please fill all required fields in Discount Configuration",
+        "saveFailed": "Discount Save Failed!",
+        "saved": "Discount Saved!"
+      }
+    },
+    "tax": {
+      "title": "Tax Configuration",
+      "subtitle": "Set up tax information",
+      "listTitle": "Tax Configuration List",
+      "saveButton": "Save Tax",
+      "form": {
+        "tax": "Tax",
+        "taxPlaceholder": "Enter Tax",
+        "taxRate": "Tax Rate",
+        "taxRatePlaceholder": "Enter Tax Rate"
+      },
+      "columns": {
+        "name": "Tax Name",
+        "displayName": "Tax Display Name",
+        "rate": "Tax Rate (%)"
+      },
+      "messages": {
+        "validation": "Please fill all required fields in tax",
+        "saveFailed": "Tax Save Failed!",
+        "saved": "Tax Configuration Saved!"
+      }
+    },
+    "inventory": {
+      "title": "Consumables Required",
+      "subtitle": "Add the consumables this service uses per encounter",
+      "listTitle": "Mapped Consumables",
+      "listDescription": "All consumables mapped to this service",
+      "addButton": "Add Consumable",
+      "form": {
+        "consumable": "Consumable",
+        "consumablePlaceholder": "Select Consumable",
+        "quantity": "Quantity",
+        "quantityPlaceholder": "Enter Quantity"
+      },
+      "columns": {
+        "itemName": "Item Name",
+        "quantity": "Quantity",
+        "isActive": "Is Active"
+      },
+      "messages": {
+        "validation": "Please fill all required fields for the consumable",
+        "saveFailed": "Inventory Save Failed!",
+        "added": "Consumable added to service!",
+        "addFailed": "Failed to add consumable!"
+      }
+    },
+    "resource": {
+      "messages": {
+        "validation": "Please fill all required fields in resources",
+        "saveFailed": "Resources Save Failed!",
+        "saved": "Resources Configuration Saved!"
+      }
+    },
+    "location": {
+      "messages": {
+        "validation": "Please fill all required fields in location",
+        "invalidDoctor": "Please select a valid doctor",
+        "noProviderType": "Selected doctor has no providerTypeId. Please check doctor configuration.",
+        "saveFailed": "Location Provider Speciality Save Failed!",
+        "saved": "Location Provider Speciality Configuration Saved!"
+      }
+    }
+  },
+  "resourceMapper": {
+    "list": {
+      "title": "Resource Master",
+      "add": "Add Resource",
+      "exit": "Exit",
+      "tableName": "Resource"
+    },
+    "columns": {
+      "resourceCode": "Resource Code",
+      "resourceName": "Resource Name",
+      "resourceType": "Resource Type",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "resourceCode": "Resource Code",
+      "resourceCodePlaceholder": "Enter resource code",
+      "resourceName": "Resource Name",
+      "resourceNamePlaceholder": "Enter resource name",
+      "resourceType": "Resource Type",
+      "resourceTypePlaceholder": "Select Resource Type",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Resource Creation",
+      "updateTitle": "Update Resource",
+      "description": "Set up resource master information",
+      "saveButton": "Save Resource",
+      "updateButton": "Update Resource"
+    }
+  },
+  "resourceMappingCreation": {
+    "list": {
+      "title": "Service Resource Mapping",
+      "add": "Add Resource Mapping",
+      "exit": "Exit",
+      "tableName": "resource mapping"
+    },
+    "columns": {
+      "subService": "Sub Service",
+      "resource": "Resource",
+      "resourceType": "Resource Type",
+      "isMandatory": "Is Mandatory",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "service": "Service",
+      "servicePlaceholder": "Select Service",
+      "subService": "Sub Service",
+      "subServicePlaceholder": "Select Sub Service",
+      "subServiceSelectFirst": "Select Service First",
+      "resource": "Resource",
+      "resourcePlaceholder": "Select Resource",
+      "resourceType": "Resource Type",
+      "resourceTypePlaceholder": "Enter resource type",
+      "isMandatory": "Is Mandatory",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Resource Mapping Creation",
+      "updateTitle": "Update Resource Mapping",
+      "description": "Map resources to services and sub-services",
+      "saveButton": "Save Resource Mapping",
+      "updateButton": "Update Resource Mapping"
+    }
+  },
+  "resourceTypeCreation": {
+    "list": {
+      "title": "Resource Mapping List",
+      "add": "Add Resource",
+      "exit": "Exit",
+      "tableName": "resource mapping"
+    },
+    "columns": {
+      "code": "Resource Type Code",
+      "name": "Resource Type Name",
+      "description": "Description",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "name": "Resource Type Name",
+      "namePlaceholder": "Enter resource type name",
+      "isActive": "Is Active",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description"
+    },
+    "create": {
+      "createTitle": "Resource Type Creation",
+      "updateTitle": "Update Resource Type",
+      "description": "Set up resource type master information",
+      "saveButton": "Save Resource Type",
+      "updateButton": "Update Resource Type"
+    }
+  },
+  "commissionCreation": {
+    "list": {
+      "title": "Commission List",
+      "add": "Add Commission",
+      "exit": "Exit",
+      "tableName": "commission"
+    },
+    "columns": {
+      "name": "Commission Name",
+      "rate": "Commission Rate (%)",
+      "value": "Commission Value",
+      "minAmount": "Min Amount",
+      "maxAmount": "Max Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "name": "Commission Name",
+      "type": "Commission Type",
+      "typePercentage": "Percentage",
+      "typeFixed": "Fixed",
+      "rate": "Commission Rate (%)",
+      "value": "Commission Value",
+      "minAmount": "Min Commission Amount",
+      "maxAmount": "Max Commission Amount",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "formHeading": "Commission Form",
+      "createTitle": "Commission Creation",
+      "updateTitle": "Update Commission",
+      "description": "Set up commission information",
+      "saveButton": "Save Commission",
+      "updateButton": "Update Commission"
+    }
+  },
+  "commissionMapperCreation": {
+    "list": {
+      "title": "Commission Mapper List",
+      "add": "Add Commission Mapper",
+      "exit": "Exit",
+      "tableName": "commission mapper"
+    },
+    "columns": {
+      "commissionName": "Commission Name",
+      "subServiceName": "Sub Service Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "commission": "Commission",
+      "commissionPlaceholder": "Select Commission",
+      "subService": "Sub Service",
+      "subServicePlaceholder": "Select Sub Service",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "createTitle": "Commission Mapper Creation",
+      "updateTitle": "Update Commission Mapper",
+      "description": "Set up commission mapper information",
+      "saveButton": "Save Commission Mapper",
+      "updateButton": "Update Commission Mapper"
+    }
+  },
+  "discountCreation": {
+    "list": {
+      "title": "Discount List",
+      "add": "Add Discount",
+      "exit": "Exit",
+      "tableName": "Discount"
+    },
+    "columns": {
+      "name": "Discount Name",
+      "type": "Discount Type",
+      "rate": "Discount Rate (%)",
+      "maxAmount": "Max Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "type": {
+      "fixed": "Fixed",
+      "percentage": "Percentage"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "name": "Discount Name",
+      "type": "Discount Type",
+      "typePercentage": "Percentage",
+      "typeFixed": "Fixed",
+      "rate": "Discount Rate (%)",
+      "maxAmount": "Max Discount Amount",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "formHeading": "Discount Form",
+      "createTitle": "Discount Creation",
+      "updateTitle": "Update Discount",
+      "description": "Set up discount information",
+      "saveButton": "Save Discount",
+      "updateButton": "Update Discount"
+    }
+  },
+  "discountMapperCreation": {
+    "list": {
+      "title": "Discount Mapper List",
+      "add": "Add Discount Mapper",
+      "exit": "Exit",
+      "tableName": "discount mapper"
+    },
+    "columns": {
+      "discountName": "Discount Name",
+      "subServiceName": "Sub Service Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "discount": "Discount",
+      "discountPlaceholder": "Select Discount",
+      "subService": "Sub Service",
+      "subServicePlaceholder": "Select Sub Service",
+      "isActive": "Is Active"
+    },
+    "create": {
+      "formHeading": "Discount Mapper Form",
+      "createTitle": "Discount Mapper Creation",
+      "updateTitle": "Update Discount Mapper",
+      "description": "Set up discount mapper information",
+      "saveButton": "Save Discount Mapper",
+      "updateButton": "Update Discount Mapper"
+    }
+  }
+}

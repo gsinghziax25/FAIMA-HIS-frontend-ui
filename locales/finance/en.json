@@ -1,0 +1,2228 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "financeVouchersA": {
+    "recFlag": {
+      "payment": "Payment",
+      "receipt": "Receipt"
+    },
+    "drCr": {
+      "dr": "Dr",
+      "cr": "Cr"
+    },
+    "category": {
+      "cashbank": "Cash/Bank",
+      "purchase": "Purchase",
+      "sales": "Sales",
+      "journal": "Journal",
+      "creditnote": "Credit Note",
+      "debitnote": "Debit Note"
+    },
+    "detail": {
+      "title": "Voucher Details",
+      "autoPostedFrom": "Auto-posted from {{module}}",
+      "viewSourceInvoice": "View source invoice",
+      "reversedNote": "This voucher has been reversed.",
+      "reversalNote": "This is a reversal voucher, auto-generated and auto-posted.",
+      "fields": {
+        "controlNumber": "Control Number",
+        "voucherNumber": "Voucher Number",
+        "dayBookType": "Day-Book Type",
+        "category": "Category",
+        "accountingPeriod": "Accounting Period",
+        "voucherDate": "Voucher Date",
+        "paymentReceipt": "Payment / Receipt",
+        "partyAccount": "Party Account",
+        "payTo": "Pay To",
+        "billNo": "Bill No",
+        "billDate": "Bill Date",
+        "billAmount": "Bill Amount",
+        "totalDebit": "Total Debit",
+        "totalCredit": "Total Credit",
+        "amount": "Amount",
+        "narration": "Narration"
+      },
+      "lines": {
+        "title": "Lines",
+        "cols": {
+          "account": "Account",
+          "drCr": "Dr/Cr",
+          "amount": "Amount",
+          "narration": "Narration",
+          "costCentre": "Cost Centre",
+          "analysisCode": "Analysis Code",
+          "cashAllocation": "Cash Allocation",
+          "otherDimensions": "Other Dimensions"
+        }
+      },
+      "cheques": {
+        "title": "Cheques",
+        "note": "Bank reconciliation is independent of the voucher workflow — a cheque can be marked cleared any time after it's recorded.",
+        "cols": {
+          "line": "Line",
+          "type": "Type",
+          "number": "Number",
+          "date": "Date",
+          "drawnOn": "Drawn On",
+          "amount": "Amount",
+          "status": "Status"
+        },
+        "cleared": "Cleared {{date}} ({{reconNo}})",
+        "pending": "Pending",
+        "markCleared": "Mark Cleared"
+      },
+      "audit": {
+        "title": "Audit Trail",
+        "submittedOn": "Submitted On",
+        "approvedOn": "Approved On",
+        "postedOn": "Posted On",
+        "returnedOn": "Returned On",
+        "returnReason": "Return Reason",
+        "cancelledOn": "Cancelled On",
+        "cancelReason": "Cancel Reason"
+      },
+      "actions": {
+        "return": "Return",
+        "approve": "Approve",
+        "post": "Post",
+        "cancelReverse": "Cancel (Reverse)"
+      },
+      "prompts": {
+        "reasonPlaceholder": "Reason...",
+        "reasonRequired": "A reason is required",
+        "returnTitle": "Return voucher",
+        "cancelTitle": "Cancel voucher (creates a reversal)",
+        "clearChequeTitle": "Mark cheque cleared",
+        "clearedOn": "Cleared On",
+        "reconciliationNo": "Reconciliation No.",
+        "reconciliationPlaceholder": "Bank statement reconciliation number",
+        "clearChequeRequired": "Both a clear date and a reconciliation number are required"
+      },
+      "messages": {
+        "submitted": "Voucher submitted for approval",
+        "approved": "Voucher approved",
+        "posted": "Voucher posted",
+        "returned": "Voucher returned",
+        "cancelled": "Voucher cancelled — reversal posted",
+        "chequeCleared": "Cheque marked cleared"
+      }
+    },
+    "print": {
+      "voucher": "Voucher",
+      "titleByFlag": {
+        "payment": "Payment Voucher",
+        "receipt": "Receipt Voucher"
+      },
+      "controlNo": "Control No.",
+      "voucherNo": "Voucher No.",
+      "date": "Date",
+      "payee": "Payee",
+      "book": "Book",
+      "chequeNo": "Cheque / Instrument No.",
+      "billNo": "Bill No.",
+      "billAmount": "Bill Amount",
+      "narration": "Narration",
+      "account": "Account",
+      "lineNarration": "Narration",
+      "debit": "Debit",
+      "credit": "Credit",
+      "total": "Total",
+      "preparedBy": "Prepared By",
+      "approvedBy": "Approved By",
+      "receivedBy": "Received By",
+      "printedOn": "Printed on"
+    },
+    "drawer": {
+      "none": "None",
+      "lineDetails": "Line details",
+      "amount": "Amount",
+      "done": "Done",
+      "tabs": {
+        "costCentre": "Cost Centre",
+        "analysisCode": "Analysis Code",
+        "cashAllocation": "Cash Allocation",
+        "cheque": "Cheques",
+        "vat": "VAT",
+        "other": "Other"
+      },
+      "vat": {
+        "note": "Set this only on the tax line itself — the line posting to this code's Input or Output VAT account.",
+        "code": "VAT code",
+        "noVat": "No VAT",
+        "taxableBase": "Taxable base (net amount VAT was charged on)",
+        "rate": "Rate",
+        "expected": "Expected VAT at that rate",
+        "thisLineAmount": "This line's amount",
+        "drift": "Differs from the expected figure by <bdi>{{drift}}</bdi>. That is allowed — the declared amount is what gets filed — but worth a second look."
+      },
+      "budget": {
+        "title": "Budget",
+        "yearToDate": "(year to date)",
+        "wholeYear": "(whole year)",
+        "alreadySpent": "Already spent",
+        "over": "This line takes it <bdi>{{amount}}</bdi> over.",
+        "refused": "Submitting will be refused.",
+        "recorded": "It will go through, and the overspend will be recorded.",
+        "leftAfter": "Left after this line"
+      },
+      "breakup": {
+        "single": "Single",
+        "split": "Split",
+        "addRow": "+ Add row"
+      },
+      "cheque": {
+        "type": "Type",
+        "number": "No.",
+        "drawnOnBank": "Drawn on bank",
+        "addCheque": "+ Add cheque"
+      }
+    },
+    "edit": {
+      "none": "None",
+      "title": "Edit Voucher",
+      "saveChanges": "Save Changes",
+      "additionalDetails": "Additional Details",
+      "additionalHint": "(Party / Pay To / Bill)",
+      "lines": "Lines",
+      "cashBankHint": "Cash/Bank: the cash/bank side is implicit via the day-book's control account — enter only the other side(s).",
+      "balanceHint": "Total Debit must equal Total Credit.",
+      "form": {
+        "dayBookType": "Day-Book Type",
+        "voucherDate": "Voucher Date",
+        "paymentReceipt": "Payment / Receipt",
+        "narration": "Narration",
+        "partyAccount": "Party Account",
+        "payTo": "Pay To",
+        "billNo": "Bill No",
+        "billDate": "Bill Date",
+        "billAmount": "Bill Amount"
+      },
+      "messages": {
+        "addLine": "Add at least one voucher line with an account and amount.",
+        "updated": "Voucher updated successfully"
+      }
+    }
+  },
+  "financeDayBookTypes": {
+    "list": {
+      "title": "Day-Book Types",
+      "add": "Add Day-Book Type",
+      "exit": "Exit",
+      "tableName": "Day-Book Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "controlAccount": "Control Account",
+      "numbering": "Numbering",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "category": {
+      "cashbank": "Cash/Bank",
+      "purchase": "Purchase",
+      "sales": "Sales",
+      "journal": "Journal",
+      "creditnote": "Credit Note",
+      "debitnote": "Debit Note"
+    },
+    "numbering": {
+      "manual": "Manual",
+      "daily": "Daily",
+      "monthly": "Monthly",
+      "periodwise": "Period-wise",
+      "yearly": "Yearly"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "numberingPattern": "Numbering Pattern",
+      "controlAccount": "Control Account",
+      "isCashBook": "Is Cash Book",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Day-Book Type",
+      "createTitle": "Create Day-Book Type",
+      "updateTitle": "Update Day-Book Type",
+      "description": "The control account can never be posted to directly by a voucher line.",
+      "updateButton": "Update",
+      "saveButton": "Save"
+    },
+    "messages": {
+      "created": "Day-book type created successfully",
+      "updated": "Day-book type updated successfully"
+    }
+  },
+  "financeVouchersB": {
+    "list": {
+      "title": "Vouchers",
+      "new": "New Voucher",
+      "exit": "Exit",
+      "tableName": "Voucher"
+    },
+    "columns": {
+      "controlNo": "Control No.",
+      "voucherNo": "Voucher No.",
+      "dayBook": "Day-Book",
+      "date": "Date",
+      "narration": "Narration",
+      "amount": "Amount",
+      "source": "Source",
+      "status": "Status",
+      "action": "Action"
+    },
+    "source": {
+      "auto": "Auto",
+      "manual": "Manual"
+    },
+    "status": {
+      "draft": "Draft",
+      "submitted": "Submitted",
+      "approved": "Approved",
+      "posted": "Posted",
+      "returned": "Returned",
+      "cancelled": "Cancelled"
+    },
+    "create": {
+      "title": "New Voucher",
+      "saveVoucher": "Save Voucher",
+      "none": "None",
+      "dayBookType": "Day-Book Type",
+      "voucherDate": "Voucher Date",
+      "paymentReceipt": "Payment / Receipt",
+      "payment": "Payment",
+      "receipt": "Receipt",
+      "narration": "Narration",
+      "partyAccount": "Party Account",
+      "payTo": "Pay To",
+      "billNo": "Bill No",
+      "billDate": "Bill Date",
+      "billAmount": "Bill Amount",
+      "additionalDetails": "Additional Details",
+      "additionalDetailsHint": "Party / Pay To / Bill",
+      "lines": "Lines",
+      "hintCashBank": "Cash/Bank: the cash/bank side is implicit via the day-book's control account — enter only the other side(s).",
+      "hintBalanced": "Total Debit must equal Total Credit.",
+      "messages": {
+        "noLines": "Add at least one voucher line with an account and amount.",
+        "created": "Voucher created successfully"
+      }
+    },
+    "grid": {
+      "account": "Account",
+      "drCr": "Dr/Cr",
+      "dr": "Dr",
+      "cr": "Cr",
+      "amount": "Amount",
+      "narration": "Narration",
+      "details": "Details",
+      "selectAccount": "Select account",
+      "searchAccount": "Search by code or name...",
+      "optionalPlaceholder": "(optional)",
+      "detailsTitle": "Cost Centre / Analysis / Cash Allocation / Cheques",
+      "removeLine": "Remove line",
+      "addLine": "Add line",
+      "debit": "Debit",
+      "credit": "Credit",
+      "balance": "Balance",
+      "lineN": "Line {{n}}"
+    },
+    "attachments": {
+      "title": "Supporting Documents",
+      "empty": "Nothing attached yet.",
+      "download": "Download",
+      "descriptionPlaceholder": "Description (optional)",
+      "attach": "Attach",
+      "uploading": "Uploading…",
+      "fileHint": "PDF, image, Office or text files up to 10 MB.",
+      "postedLocked": "Documents on a Posted voucher can't be removed.",
+      "chooseFile": "Choose a file first.",
+      "attached": "Document attached",
+      "removed": "Document removed",
+      "downloadFailed": "Could not download this document."
+    }
+  },
+  "financeAccountGroups": {
+    "list": {
+      "title": "Account Groups",
+      "add": "Add Account Group",
+      "exit": "Exit",
+      "tableName": "Account Group"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "classification": "Classification",
+      "subGroups": "Sub-Groups",
+      "active": "Active",
+      "action": "Action"
+    },
+    "classification": {
+      "asset": "Asset",
+      "liability": "Liability",
+      "equity": "Equity",
+      "income": "Income",
+      "expense": "Expense"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "classification": "Classification",
+      "active": "Active"
+    },
+    "messages": {
+      "created": "Account group created successfully",
+      "updated": "Account group updated successfully"
+    },
+    "create": {
+      "heading": "Account Group",
+      "createTitle": "Create Account Group",
+      "updateTitle": "Update Account Group",
+      "description": "Top of the Chart-of-Accounts hierarchy — every sub-group belongs to one of these.",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "subGroups": {
+      "backToGroups": "Back to Account Groups",
+      "list": {
+        "title": "Sub-Groups",
+        "add": "Add Sub-Group",
+        "tableName": "Sub-Group"
+      },
+      "create": {
+        "heading": "Sub-Group",
+        "headingUnder": "Sub-Group — under <bdi>{{code}}</bdi> {{name}}",
+        "createTitle": "Create Sub-Group",
+        "updateTitle": "Update Sub-Group",
+        "description": "Belongs to the account group above.",
+        "saveButton": "Save",
+        "updateButton": "Update"
+      },
+      "messages": {
+        "created": "Sub-group created successfully",
+        "updated": "Sub-group updated successfully"
+      }
+    }
+  },
+  "financeBudgets": {
+    "list": {
+      "title": "Budgets",
+      "importFromExcel": "Import from Excel",
+      "newBudget": "New Budget",
+      "exit": "Exit",
+      "tableName": "Budget"
+    },
+    "columns": {
+      "account": "Account",
+      "accountingPeriod": "Accounting Period",
+      "annualAmount": "Annual Amount",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "draft": "Draft",
+      "approved": "Approved"
+    },
+    "months": {
+      "full": {
+        "jan": "January",
+        "feb": "February",
+        "mar": "March",
+        "apr": "April",
+        "may": "May",
+        "jun": "June",
+        "jul": "July",
+        "aug": "August",
+        "sep": "September",
+        "oct": "October",
+        "nov": "November",
+        "dec": "December"
+      },
+      "short": {
+        "jan": "Jan",
+        "feb": "Feb",
+        "mar": "Mar",
+        "apr": "Apr",
+        "may": "May",
+        "jun": "Jun",
+        "jul": "Jul",
+        "aug": "Aug",
+        "sep": "Sep",
+        "oct": "Oct",
+        "nov": "Nov",
+        "dec": "Dec"
+      }
+    },
+    "importDialog": {
+      "title": "Import Budgets from Excel",
+      "accountingPeriod": "Accounting Period",
+      "selectPeriod": "Select period...",
+      "selectPeriodShort": "select period",
+      "downloadTemplate": "Download Template",
+      "filledTemplate": "Filled Template",
+      "created": "{{n}} created",
+      "updated": "{{n}} updated",
+      "skipped": "{{n}} skipped",
+      "row": "Row",
+      "importing": "Importing...",
+      "import": "Import",
+      "selectPeriodFirst": "Select an accounting period first.",
+      "chooseFile": "Choose a file to import.",
+      "importSuccess": "Imported successfully: {{created}} created, {{updated}} updated."
+    },
+    "create": {
+      "title": "New Budget",
+      "save": "Save Budget",
+      "form": {
+        "account": "Account",
+        "accountingPeriod": "Accounting Period",
+        "annualAmount": "Annual Budget Amount"
+      },
+      "monthlyBreakdown": "Monthly Breakdown",
+      "monthlyBreakdownTitle": "Monthly breakdown",
+      "resetSpread": "Reset to even spread",
+      "total": "Total",
+      "matchesAnnual": "Matches annual amount",
+      "mustMatchAnnual": "Must match annual amount",
+      "matchesAllocated": "Matches allocated amount",
+      "mustMatchAllocated": "Must match allocated amount",
+      "allocationTitle": "Allocation by Dimension",
+      "allocationHint": "Optional — split the annual amount across Department, Branch, Cost Centre, Business Unit, Division, etc.",
+      "addRow": "Add Row",
+      "selectDimension": "Select dimension...",
+      "selectValue": "Select value...",
+      "amount": "Amount",
+      "messages": {
+        "monthsMustSum": "The 12-month breakdown ({{total}}) must sum to the annual amount ({{annual}}).",
+        "selectDimensionType": "Select a dimension type for every allocation row.",
+        "selectValue": "Select a value for the '{{dimension}}' allocation row.",
+        "enterAmount": "Enter an amount greater than zero for the '{{dimension}}' allocation row.",
+        "allocationMonthsMustSum": "The monthly breakdown for '{{dimension}}' ({{total}}) must sum to its allocated amount ({{amount}}).",
+        "allocationMustSum": "The dimension allocation ({{total}}) must sum to the annual amount ({{annual}}).",
+        "created": "Budget created successfully"
+      }
+    },
+    "detail": {
+      "approve": "Approve",
+      "approved": "Budget approved",
+      "budgetDetails": "Budget Details",
+      "account": "Account",
+      "accountingPeriod": "Accounting Period",
+      "annualAmount": "Annual Amount",
+      "approvedOn": "Approved On",
+      "monthlyBreakdown": "Monthly Breakdown",
+      "allocationTitle": "Allocation by Dimension",
+      "dimension": "Dimension",
+      "value": "Value",
+      "amount": "Amount"
+    }
+  },
+  "financeRecurringJournals": {
+    "list": {
+      "title": "Recurring Journals",
+      "subtitle": "Saved journal shapes generated on a schedule. Nothing posts on a timer — you generate, review, then post.",
+      "asOf": "As of",
+      "newTemplate": "New Template",
+      "exit": "Exit",
+      "templates": "Templates",
+      "generateDue": "Generate due",
+      "empty": "No templates yet. Create one for a journal you key every month.",
+      "due": "Due",
+      "afterDays_one": "after {{count}} day",
+      "afterDays_other": "after {{count}} days",
+      "generateNow": "Generate now",
+      "accruals": "Accruals due to reverse",
+      "accrualsHint": "Posted vouchers whose auto-reverse date has arrived and that haven't been reversed yet.",
+      "runReversals": "Run auto-reversals",
+      "nothingToReverse": "Nothing is due to reverse."
+    },
+    "columns": {
+      "name": "Name",
+      "dayBook": "Day-Book",
+      "frequency": "Frequency",
+      "nextRun": "Next Run",
+      "amount": "Amount",
+      "autoReverse": "Auto-Reverse",
+      "generated": "Generated",
+      "voucher": "Voucher",
+      "dated": "Dated",
+      "reversesOn": "Reverses On",
+      "narration": "Narration"
+    },
+    "frequency": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly"
+    },
+    "generateDueConfirm": {
+      "title_one": "Generate {{count}} due journal?",
+      "title_other": "Generate {{count}} due journals?",
+      "text": "Each becomes a Draft voucher for you to review, approve and post.",
+      "confirm": "Generate"
+    },
+    "reverseConfirm": {
+      "title_one": "Reverse {{count}} accrual?",
+      "title_other": "Reverse {{count}} accruals?",
+      "text": "A mirrored Draft voucher is created for each. Nothing is posted automatically.",
+      "confirm": "Create reversals"
+    },
+    "deleteConfirm": {
+      "title": "Delete \"{{name}}\"?",
+      "text": "Vouchers already generated from it are not affected."
+    },
+    "run": {
+      "created": "created",
+      "failed": "failed",
+      "nothingDue": "Nothing was due.",
+      "generationComplete": "Generation complete",
+      "reversalsComplete": "Auto-reversals complete"
+    },
+    "messages": {
+      "generatedDraft": "{{voucher}} created as Draft",
+      "generationFailed": "Generation failed.",
+      "deleted": "Template deleted"
+    },
+    "create": {
+      "newTitle": "New Recurring Journal",
+      "editTitle": "Edit Recurring Journal",
+      "save": "Save Template",
+      "form": {
+        "name": "Name",
+        "namePlaceholder": "e.g. Monthly rent accrual",
+        "dayBook": "Day-Book",
+        "select": "Select…",
+        "frequency": "Frequency",
+        "nextRunDate": "Next run date",
+        "endDate": "End date (optional)",
+        "autoReverseAfterDays": "Auto-reverse after (days)",
+        "autoReversePlaceholder": "blank = no reversal",
+        "narration": "Narration"
+      },
+      "lines": "Lines",
+      "addLine": "Add Line",
+      "selectAccount": "Select account…",
+      "dr": "Dr",
+      "cr": "Cr",
+      "amount": "Amount",
+      "costCentre": "Cost centre…",
+      "analysis": "Analysis…",
+      "minLines": "A journal needs at least two lines",
+      "removeLine": "Remove line",
+      "balanced": "Balanced",
+      "mustBalance": "Must balance",
+      "messages": {
+        "nameRequired": "Give the template a name.",
+        "dayBookRequired": "Pick a day-book.",
+        "nextRunRequired": "Pick the next run date.",
+        "lineAccountRequired": "Every line needs an account.",
+        "lineAmountRequired": "Every line needs an amount greater than zero.",
+        "mustBalance": "The template must balance — debits {{debit}} vs credits {{credit}}.",
+        "created": "Template created",
+        "updated": "Template updated"
+      }
+    }
+  },
+  "financePostingTriggerSettings": {
+    "title": "Posting Trigger Settings",
+    "subtitle": "Every source screen always has a \"Generate Voucher\" button regardless of this setting. Only turn on auto-fire once the module's Posting Rules / Category Account Mappings are configured — a mistakenly-created bill should never be able to spawn a voucher on its own.",
+    "exit": "Exit",
+    "sourceModules": "Source Modules",
+    "sourceModulesHint": "Defaults to \"Manual only\" for every module until explicitly changed here.",
+    "modules": {
+      "invoice": {
+        "label": "Invoice",
+        "description": "Patient billing / invoices"
+      },
+      "invoicereturn": {
+        "label": "Invoice Return",
+        "description": "Bill cancellations / item returns"
+      },
+      "purchaseorder": {
+        "label": "Purchase Order",
+        "description": "Supplier purchase orders"
+      },
+      "purchasereturn": {
+        "label": "Purchase Return",
+        "description": "Returned goods to a supplier"
+      }
+    },
+    "triggerModes": {
+      "manual": "Manual only — Generate Voucher button",
+      "onconfirm": "Auto-fire on Confirm",
+      "onpaid": "Auto-fire on Paid"
+    },
+    "messages": {
+      "updated": "{{module}} posting trigger set to \"{{mode}}\""
+    }
+  },
+  "financeTargets": {
+    "list": {
+      "title": "Targets",
+      "add": "New Target",
+      "exit": "Exit",
+      "tableName": "Target"
+    },
+    "columns": {
+      "account": "Account",
+      "accountingPeriod": "Accounting Period",
+      "annualAmount": "Annual Amount",
+      "annualQuantity": "Annual Quantity",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "draft": "Draft",
+      "approved": "Approved"
+    },
+    "create": {
+      "title": "New Target",
+      "save": "Save Target",
+      "monthlyBreakdown": "Monthly Breakdown",
+      "resetSpread": "Reset to even spread",
+      "month": "Month",
+      "amount": "Amount",
+      "quantity": "Quantity",
+      "amountTotal": "Amount Total",
+      "quantityTotal": "Quantity Total",
+      "notAnnual": "≠ annual",
+      "fields": {
+        "account": "Account",
+        "accountingPeriod": "Accounting Period",
+        "annualAmount": "Annual Target Amount",
+        "annualQuantity": "Annual Target Quantity"
+      },
+      "errors": {
+        "amountMismatch": "The 12-month amount breakdown ({{breakdown}}) must sum to the annual amount ({{annual}}).",
+        "quantityMismatch": "The 12-month quantity breakdown ({{breakdown}}) must sum to the annual quantity ({{annual}})."
+      },
+      "messages": {
+        "created": "Target created successfully"
+      }
+    },
+    "detail": {
+      "approve": "Approve",
+      "details": "Target Details",
+      "breakdownAmount": "Monthly Breakdown — Amount",
+      "breakdownQuantity": "Monthly Breakdown — Quantity",
+      "fields": {
+        "account": "Account",
+        "accountingPeriod": "Accounting Period",
+        "annualAmount": "Annual Amount",
+        "annualQuantity": "Annual Quantity",
+        "approvedOn": "Approved On"
+      },
+      "messages": {
+        "approved": "Target approved"
+      }
+    },
+    "months": {
+      "long": {
+        "january": "January",
+        "february": "February",
+        "march": "March",
+        "april": "April",
+        "may": "May",
+        "june": "June",
+        "july": "July",
+        "august": "August",
+        "september": "September",
+        "october": "October",
+        "november": "November",
+        "december": "December"
+      },
+      "short": {
+        "jan": "Jan",
+        "feb": "Feb",
+        "mar": "Mar",
+        "apr": "Apr",
+        "may": "May",
+        "jun": "Jun",
+        "jul": "Jul",
+        "aug": "Aug",
+        "sep": "Sep",
+        "oct": "Oct",
+        "nov": "Nov",
+        "dec": "Dec"
+      }
+    }
+  },
+  "financeFixedAssets": {
+    "list": {
+      "title": "Fixed Assets",
+      "showDisposed": "Show disposed",
+      "add": "Add Fixed Asset",
+      "exit": "Exit",
+      "tableName": "Fixed Asset"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "assetClass": "Asset Class",
+      "costCentre": "Cost Centre",
+      "capitalizationDate": "Capitalization Date",
+      "cost": "Cost",
+      "accumulatedDepreciation": "Accum. Depreciation",
+      "netBookValue": "Net Book Value",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "fullydepreciated": "Fully Depreciated",
+      "disposed": "Disposed"
+    },
+    "form": {
+      "name": "Name",
+      "assetClass": "Asset Class",
+      "costCentre": "Cost Centre",
+      "purchaseDate": "Purchase Date",
+      "capitalizationDate": "Capitalization Date",
+      "cost": "Cost",
+      "residualValue": "Residual Value",
+      "usefulLifeMonths": "Useful Life (Months) — leave blank to use class default"
+    },
+    "create": {
+      "heading": "Fixed Asset",
+      "title": "Create Fixed Asset",
+      "description": "Depreciation begins the month of the Capitalization Date and runs monthly on a straight-line basis.",
+      "messages": {
+        "created": "Fixed asset created successfully"
+      }
+    },
+    "detail": {
+      "requestDisposal": "Request Disposal",
+      "approveDisposal": "Approve Disposal",
+      "disposalPending": "Disposal requested for <bdi>{{date}}</bdi> at <bdi>{{amount}}</bdi> — awaiting Finance approval.",
+      "assetDetails": "Asset Details",
+      "disposal": "Disposal",
+      "fields": {
+        "assetClass": "Asset Class",
+        "costCentre": "Cost Centre",
+        "purchaseDate": "Purchase Date",
+        "capitalizationDate": "Capitalization Date",
+        "cost": "Cost",
+        "residualValue": "Residual Value",
+        "usefulLifeMonths": "Useful Life (Months)",
+        "accumulatedDepreciation": "Accumulated Depreciation",
+        "netBookValue": "Net Book Value",
+        "lastReviewed": "Last Reviewed",
+        "disposalDate": "Disposal Date",
+        "disposalValue": "Disposal Value",
+        "reason": "Reason",
+        "requestedOn": "Requested On",
+        "approvedOn": "Approved On"
+      },
+      "messages": {
+        "disposalRequested": "Disposal requested",
+        "disposalApproved": "Disposal approved"
+      },
+      "disposalPrompt": {
+        "title": "Request Disposal",
+        "disposalDate": "Disposal Date",
+        "disposalValue": "Disposal Value",
+        "reason": "Reason",
+        "reasonPlaceholder": "Reason...",
+        "allRequired": "All fields are required"
+      },
+      "proceedsPrompt": {
+        "title": "Proceeds Day-Book",
+        "question": "This disposal has a value of {{amount}} — which Cash/Bank book received the proceeds?",
+        "select": "Select...",
+        "required": "A day-book is required"
+      },
+      "approveConfirm": {
+        "title": "Approve disposal?",
+        "text": "This will remove the asset from the active register."
+      }
+    }
+  },
+  "financeBankReconciliation": {
+    "title": "Bank Reconciliation",
+    "selectAccount": "Select bank / cash account",
+    "searchAccount": "Search by code or name...",
+    "till": "Till",
+    "load": "Load",
+    "exit": "Exit",
+    "print": {
+      "bankStatement": "Bank Statement",
+      "asOn": "As on"
+    },
+    "emptyState": "Select a bank / cash account and click <strong>Load</strong> to see its unmatched and matched entries.",
+    "addStatementLine": "Add Statement Line",
+    "autoMatch": "Auto Match",
+    "matchSelected": "Match Selected",
+    "form": {
+      "statementDate": "Statement Date",
+      "instrumentType": "Instrument Type",
+      "instrumentNumber": "Instrument / Ref No.",
+      "amount": "Amount",
+      "type": "Type",
+      "description": "Description"
+    },
+    "entryType": {
+      "payment": "Payment",
+      "deposit": "Deposit"
+    },
+    "sections": {
+      "unmatchedBook": "Unmatched — Book (Vouchers)",
+      "unmatchedStatement": "Unmatched — Statement",
+      "matched": "Matched"
+    },
+    "unmatch": "Unmatch",
+    "noEntries": "No entries.",
+    "table": {
+      "date": "Date",
+      "type": "Type",
+      "refVoucherNo": "Ref / Voucher No.",
+      "description": "Description",
+      "amount": "Amount"
+    },
+    "messages": {
+      "lineRequired": "Instrument/reference number and amount are required.",
+      "lineAdded": "Statement line added",
+      "autoMatchComplete": "Auto-match complete",
+      "matched": "Matched successfully",
+      "unmatched": "Unmatched successfully"
+    }
+  },
+  "financeAccountingPeriods": {
+    "list": {
+      "title": "Accounting Periods",
+      "add": "Add Accounting Period",
+      "exit": "Exit",
+      "tableName": "Accounting Period"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "locked": "Locked",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "locked": "Locked",
+      "unlocked": "Unlocked",
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "locked": "Locked",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Accounting Period",
+      "createTitle": "Create Accounting Period",
+      "updateTitle": "Update Accounting Period",
+      "description": "Defines the date range vouchers post into, and whether it's locked for further changes.",
+      "update": "Update",
+      "messages": {
+        "created": "Accounting period created successfully",
+        "updated": "Accounting period updated successfully"
+      }
+    }
+  },
+  "financeCategoryAccountMappings": {
+    "list": {
+      "title": "Category Account Mappings",
+      "subtitle": "Which GL account a service/item category posts to — e.g. Consultation vs. Pharmacy vs. Radiology each need their own revenue account.",
+      "add": "Add Mapping",
+      "exit": "Exit",
+      "tableName": "Category Account Mapping"
+    },
+    "columns": {
+      "sourceModule": "Source Module",
+      "category": "Category",
+      "glAccount": "GL Account",
+      "costCentre": "Cost Centre",
+      "analysisCode": "Analysis Code",
+      "fallback": "Fallback?",
+      "fallbackDefault": "Default",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "sourceModule": {
+      "invoice": "Invoice",
+      "invoicereturn": "Invoice Return",
+      "purchaseorder": "Purchase Order",
+      "purchasereturn": "Purchase Return"
+    },
+    "mappingType": {
+      "specific": "Specific Category",
+      "fallback": "Default Fallback (used when a category has no mapping yet)"
+    },
+    "form": {
+      "sourceModule": "Source Module",
+      "mappingType": "Mapping Type",
+      "service": "Service",
+      "servicePlaceholder": "Search a service by name or code… (leave blank for the default fallback row)",
+      "categoryId": "Category ID (from the source module — e.g. the Item Category ID)",
+      "categoryIdPlaceholder": "Leave blank for the default fallback row",
+      "categoryIdPlaceholderPurchase": "No live Purchase category master exists yet — paste the ID manually, or leave blank for the default fallback row",
+      "categoryName": "Category Name (for display only)",
+      "glAccount": "GL Account",
+      "costCentre": "Default Cost Centre (optional)",
+      "analysisCode": "Default Analysis Code (optional)",
+      "none": "None",
+      "active": "Active"
+    },
+    "create": {
+      "pageTitle": "Category Account Mapping",
+      "createTitle": "Create Mapping",
+      "updateTitle": "Update Mapping",
+      "description": "Mark exactly one row per Source Module as the default fallback, used when a category has no specific mapping yet.",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Mapping created successfully",
+      "updated": "Mapping updated successfully"
+    }
+  },
+  "financeChartOfAccounts": {
+    "list": {
+      "title": "Chart of Accounts",
+      "add": "Add Account",
+      "exit": "Exit",
+      "tableName": "Account"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "group": "Group",
+      "subGroup": "Sub-Group",
+      "balance": "Balance",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "balance": {
+      "debit": "Debit",
+      "credit": "Credit",
+      "dr": "Dr",
+      "cr": "Cr"
+    },
+    "form": {
+      "prefix": "Code Prefix",
+      "name": "Name",
+      "shortName": "Short Name",
+      "fullName": "Full Name",
+      "accountGroup": "Account Group",
+      "accountSubGroup": "Account Sub-Group",
+      "subLedgerType": "Sub-Ledger Type (optional)",
+      "costCentre": "Cost Centre (optional)",
+      "normalBalance": "Normal Balance",
+      "relatedAccountCode": "Related Account Code (optional)",
+      "notes": "Notes (optional)",
+      "requiresAnalysisCode": "Requires Analysis Code on posting?",
+      "requiresCostCentre": "Requires Cost Centre on posting?",
+      "isExpenseAccount": "Expense Account?",
+      "allowInterUnit": "Allow Inter-Unit Transactions?",
+      "isDisplayInReports": "Display in Reports?",
+      "isTransactionLocked": "Transaction Locked?",
+      "isPaymentStopped": "Payment Stopped?",
+      "active": "Active",
+      "none": "None"
+    },
+    "create": {
+      "pageTitle": "Account",
+      "createTitle": "Create Account",
+      "updateTitle": "Update Account",
+      "codeHint": "Code is generated automatically from the prefix you choose.",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Account created successfully",
+      "updated": "Account updated successfully",
+      "selectSubGroup": "Select an account sub-group."
+    }
+  },
+  "financeBudgetControl": {
+    "title": "Budget Control",
+    "subtitle": "Checks a voucher against its approved budget when it is submitted — warning or refusing.",
+    "newRule": "New rule",
+    "budgets": "Budgets",
+    "exit": "Exit",
+    "mode": {
+      "warn": {
+        "label": "Warn",
+        "help": "The voucher goes through, and the overspend is recorded against whoever submitted it."
+      },
+      "block": {
+        "label": "Block",
+        "help": "The submit is refused outright, with a message saying how much budget is left."
+      }
+    },
+    "basis": {
+      "annual": {
+        "label": "Whole year",
+        "help": "Full-year actuals against the annual budget. Right when the budget is a yearly envelope and timing within the year doesn't matter."
+      },
+      "cumulative": {
+        "label": "Year to date",
+        "help": "January through the voucher's month, on both sides. An underspent month leaves room for the next one, so a tight July can't block a legitimate August."
+      }
+    },
+    "form": {
+      "newTitle": "New rule",
+      "editTitle": "Edit rule",
+      "account": "Account",
+      "selectAccount": "Select account…",
+      "noApprovedBudgetWarning": "This account has no approved budget for the current period, so the rule won't check anything until one is approved.",
+      "whenOverBudget": "When over budget",
+      "measuredOver": "Measured over",
+      "tolerance": "Tolerance (%)",
+      "toleranceHelp": "How far past the budget is tolerated before the rule bites. 0 makes the budget a hard line."
+    },
+    "rules": {
+      "title": "Controlled accounts",
+      "empty": "No accounts are controlled. Budgets are reported on but nothing is enforced until you add a rule.",
+      "columns": {
+        "account": "Account",
+        "whenOver": "When over",
+        "measuredOver": "Measured over",
+        "tolerance": "Tolerance",
+        "actions": "Actions"
+      },
+      "limitedTo": "Limited to one {{dimension}} value",
+      "noApprovedBudget": "No approved budget — not enforcing",
+      "toleranceNone": "None"
+    },
+    "overrides": {
+      "title": "Overspends allowed through",
+      "subtitle": "Every voucher a Warn rule let through over budget, with the figures as they stood at the time.",
+      "empty": "Nothing has gone over budget.",
+      "columns": {
+        "date": "Date",
+        "voucher": "Voucher",
+        "account": "Account",
+        "budget": "Budget",
+        "spentBefore": "Spent before",
+        "thisVoucher": "This voucher",
+        "overBy": "Over by"
+      }
+    },
+    "confirmDelete": {
+      "title": "Stop controlling {{code}}?",
+      "text": "Vouchers already submitted are unaffected, and the record of past overrides is kept. New vouchers on this account will no longer be checked.",
+      "confirm": "Remove rule"
+    },
+    "messages": {
+      "chooseAccount": "Choose the account to control.",
+      "created": "Control rule created",
+      "updated": "Control rule updated",
+      "removed": "Control rule removed"
+    }
+  },
+  "financeReceivables": {
+    "title": "Accounts Receivable",
+    "subtitle": "What each payer still owes, built from posted debits to the receivable control accounts.",
+    "showSettled": "Show settled",
+    "syncOpenItems": "Sync open items",
+    "aging": "Aging",
+    "exit": "Exit",
+    "daysShort": "{{days}}d",
+    "openItems": {
+      "title": "Open items",
+      "outstanding": "Outstanding",
+      "empty": "Nothing outstanding. Click <strong>Sync open items</strong> to pick up newly posted receivables."
+    },
+    "columns": {
+      "document": "Document",
+      "payer": "Payer",
+      "date": "Date",
+      "original": "Original",
+      "received": "Received",
+      "balance": "Balance",
+      "overdue": "Overdue",
+      "status": "Status",
+      "apply": "Apply"
+    },
+    "status": {
+      "open": "Open",
+      "partiallypaid": "Part paid",
+      "settled": "Settled"
+    },
+    "sourceModule": {
+      "invoice": "Invoice",
+      "invoicereturn": "Invoice Return"
+    },
+    "record": {
+      "title": "Record a receipt",
+      "book": "Cash / Bank book",
+      "selectBook": "Select…",
+      "bookHelp": "The cash debit comes from this book's own receipt leg.",
+      "receiptDate": "Receipt date",
+      "narration": "Narration",
+      "selected_one": "{{count}} invoice selected",
+      "selected_other": "{{count}} invoices selected",
+      "button": "Record receipt",
+      "footnote": "This creates a Draft receipt voucher for approval. The invoices show as paid straight away; if the voucher is later cancelled or deleted, Sync puts the balances back."
+    },
+    "sync": {
+      "created_one": "{{count}} new open item",
+      "created_other": "{{count}} new open items",
+      "alreadyPresent_one": "{{count}} already tracked",
+      "alreadyPresent_other": "{{count}} already tracked",
+      "reopened_one": "{{count}} re-opened after a cancelled receipt",
+      "reopened_other": "{{count}} re-opened after a cancelled receipt",
+      "joiner": ", "
+    },
+    "confirm": {
+      "title": "Record a receipt of {{amount}}?",
+      "text_one": "It will be applied to {{count}} invoice and created as a Draft voucher for approval.",
+      "text_other": "It will be applied across {{count}} invoices and created as a Draft voucher for approval.",
+      "confirm": "Record receipt"
+    },
+    "messages": {
+      "chooseBook": "Choose the cash or bank book the money landed in.",
+      "selectInvoice": "Select at least one invoice to apply the receipt to.",
+      "receiptCreated_one": "Receipt {{voucher}} created for {{amount}} — {{count}} invoice settled. It stays a Draft until approved and posted.",
+      "receiptCreated_other": "Receipt {{voucher}} created for {{amount}} — {{count}} invoices settled. It stays a Draft until approved and posted."
+    }
+  },
+  "financePayerRules": {
+    "list": {
+      "title": "Receivable Payer Rules",
+      "subtitle": "Which control account each payer's invoices land in, and how long they have to pay.",
+      "newRule": "New rule",
+      "receivables": "Receivables",
+      "exit": "Exit",
+      "noDefaultWarning": "No rule is marked as the default. An invoice from a payer that matches nothing will fall back to the generic Posting Rule account instead.",
+      "empty": "No payer rules yet. Without one, every invoice uses the generic Posting Rule account and is due on the day it is raised."
+    },
+    "payerType": {
+      "selfpay": {
+        "label": "Self-paying patients",
+        "help": "The patient settles their own bill, usually at the counter — so terms are normally 0 days."
+      },
+      "insurance": {
+        "label": "Insurance company",
+        "help": "Billed against a policy and paid on agreed terms, typically 30-90 days."
+      },
+      "corporate": {
+        "label": "Corporate / employer",
+        "help": "An organisation billed under a contract."
+      }
+    },
+    "form": {
+      "newTitle": "New rule",
+      "editTitle": "Edit rule",
+      "payerType": "Payer type",
+      "select": "Select…",
+      "label": "Label",
+      "labelPlaceholder": "e.g. Self-paying patients",
+      "labelHelp": "Shown on this screen only — it doesn't affect posting.",
+      "controlAccount": "Receivable control account",
+      "selectAccount": "Select account…",
+      "controlAccountHelp": "Must be an account whose Sub-Ledger Type nature is \"Receivable\", otherwise its invoices would never appear in AR.",
+      "creditTerms": "Credit terms (days)",
+      "creditTermsHelp": "Days from invoice date to due date. Aging buckets count from the due date, so 0 means an invoice is overdue the day after it is raised.",
+      "useAsDefault": "Use as the default",
+      "useAsDefaultHelp": "Applied when a payer matches no other rule. Only one rule can be the default; marking this one clears any other."
+    },
+    "columns": {
+      "payer": "Payer",
+      "controlAccount": "Control account",
+      "terms": "Terms",
+      "default": "Default",
+      "specificPayer": "Specific payer",
+      "dueOnIssue": "Due on issue",
+      "days_one": "{{count}} day",
+      "days_other": "{{count}} days"
+    },
+    "delete": {
+      "title": "Delete the {{type}} rule?",
+      "text": "Invoices already raised keep the account and due date they were posted with. New ones fall back to the next matching rule."
+    },
+    "messages": {
+      "choosePayerType": "Choose the payer type.",
+      "chooseAccount": "Choose the receivable control account.",
+      "created": "Payer rule created",
+      "updated": "Payer rule updated",
+      "deleted": "Payer rule deleted"
+    }
+  },
+  "financeYearEndClose": {
+    "title": "Year-End Close",
+    "subtitle": "Zero out the year's income and expense accounts into Retained Earnings, then lock the period.",
+    "fiscalYear": "Fiscal year",
+    "exit": "Exit",
+    "pickYear": "Pick a fiscal year to begin.",
+    "dateRange": "{{from}} to {{to}}",
+    "state": {
+      "closed": "Closed",
+      "locked": "Locked",
+      "open": "Open"
+    },
+    "stats": {
+      "totalIncome": "Total Income",
+      "totalExpense": "Total Expense",
+      "netProfit": "Net Profit",
+      "netLoss": "Net Loss",
+      "unpostedVouchers": "Unposted Vouchers"
+    },
+    "retainedEarnings": {
+      "label": "Retained Earnings account",
+      "notConfigured": "Not configured",
+      "setUp": "set it up"
+    },
+    "checklist": {
+      "title": "Pre-close checklist",
+      "ready": "Everything is ready — the year can be closed."
+    },
+    "closingEntry": {
+      "title": "Closing entry",
+      "viewVoucher": "View voucher",
+      "status": "Status",
+      "prepared": "Prepared {{date}}",
+      "closedOn": "Closed {{date}}",
+      "approveHint": "Approve and post this voucher, then come back here to finalize."
+    },
+    "voucherStatus": {
+      "draft": "Draft",
+      "pending": "Pending",
+      "pending_approval": "Pending approval",
+      "approved": "Approved",
+      "posted": "Posted",
+      "reversed": "Reversed",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "dayBook": {
+      "label": "Closing journal day-book",
+      "none": "No Journal day-book found"
+    },
+    "prepare": {
+      "title": "Close {{period}}?",
+      "htmlProfit": "This creates the closing journal — every income and expense account is zeroed and the net <b><bdi>{{amount}}</bdi></b> profit moves to Retained Earnings.<br/><br/>It still has to be approved and posted before the year locks.",
+      "htmlLoss": "This creates the closing journal — every income and expense account is zeroed and the net <b><bdi>{{amount}}</bdi></b> loss moves to Retained Earnings.<br/><br/>It still has to be approved and posted before the year locks.",
+      "confirm": "Prepare closing entry"
+    },
+    "finalize": {
+      "title": "Finalize {{period}}?",
+      "text": "This locks the period. No further vouchers can be posted into it.",
+      "confirm": "Lock the year",
+      "button": "Finalize & lock year"
+    },
+    "cancelClose": {
+      "title": "Cancel the prepared close?",
+      "text": "The closing journal will be discarded. You can prepare it again afterwards.",
+      "confirm": "Discard it",
+      "button": "Cancel prepared close"
+    },
+    "messages": {
+      "pickDayBook": "Pick a Journal day-book for the closing entry.",
+      "prepared": "Closing entry prepared and sent for approval",
+      "closed": "Fiscal year closed",
+      "cancelled": "Prepared close cancelled"
+    }
+  },
+  "financeOpeningBalances": {
+    "list": {
+      "title": "Opening Balances",
+      "add": "New Opening Balance",
+      "exit": "Exit",
+      "tableName": "Opening Balance"
+    },
+    "columns": {
+      "account": "Account",
+      "period": "Period",
+      "amount": "Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "drCr": {
+      "dr": "Dr",
+      "cr": "Cr",
+      "debit": "Debit",
+      "credit": "Credit"
+    },
+    "form": {
+      "account": "Account",
+      "period": "Accounting Period",
+      "type": "Type",
+      "amount": "Amount",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "New Opening Balance",
+      "updateTitle": "Update Opening Balance",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Opening balance created successfully",
+      "updated": "Opening balance updated successfully"
+    }
+  },
+  "financeAssetClasses": {
+    "list": {
+      "title": "Asset Classes",
+      "add": "Add Asset Class",
+      "exit": "Exit",
+      "tableName": "Asset Class"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "usefulLife": "Useful Life (Months)",
+      "assetAccount": "Asset Account",
+      "accumDepAccount": "Accum. Depreciation Account",
+      "depExpenseAccount": "Depreciation Expense Account",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "usefulLife": "Default Useful Life (Months)",
+      "assetAccount": "Asset Account",
+      "accumDepAccount": "Accumulated Depreciation Account",
+      "depExpenseAccount": "Depreciation Expense Account",
+      "gainAccount": "Gain on Disposal Account (required before any disposal)",
+      "lossAccount": "Loss on Disposal Account (required before any disposal)",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Asset Class",
+      "createTitle": "Create Asset Class",
+      "updateTitle": "Update Asset Class",
+      "description": "Defines the default useful life and GL accounts used when depreciating a group of fixed assets.",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Asset class created successfully",
+      "updated": "Asset class updated successfully"
+    }
+  },
+  "financeVatMasters": {
+    "list": {
+      "title": "VAT Masters",
+      "add": "Add VAT Master",
+      "exit": "Exit",
+      "tableName": "VAT Master"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "rate": "Rate (%)",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "rate": "Rate (%)",
+      "inputAccount": "Input VAT Account (purchases)",
+      "outputAccount": "Output VAT Account (sales)",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "VAT Master",
+      "createTitle": "Create VAT Master",
+      "updateTitle": "Update VAT Master",
+      "description": "Rate applied per expense/invoice line at bill entry time.",
+      "saveButton": "Save",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "VAT master created successfully",
+      "updated": "VAT master updated successfully"
+    }
+  },
+  "financeApprovalRoutes": {
+    "list": {
+      "title": "Approval Routes",
+      "add": "Add Approval Route",
+      "exit": "Exit",
+      "tableName": "Approval Route"
+    },
+    "columns": {
+      "dayBookType": "Day-Book Type",
+      "sequence": "Sequence",
+      "ceilingAmount": "Ceiling Amount",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "dayBookType": "Day-Book Type",
+      "sequenceNo": "Sequence No",
+      "approver": "Approver",
+      "ceilingAmount": "Ceiling Amount",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Approval Route",
+      "createTitle": "Create Approval Route",
+      "updateTitle": "Update Approval Route",
+      "description": "On submit, a voucher routes to the first sequence whose ceiling covers its amount, else the highest sequence.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Approval route created successfully",
+      "updated": "Approval route updated successfully"
+    }
+  },
+  "financeDimensionTypes": {
+    "list": {
+      "title": "Dimension Types",
+      "add": "Add Dimension Type",
+      "exit": "Exit",
+      "tableName": "Dimension Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "valueSource": "Value Source",
+      "split": "Split?",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "codePlaceholder": "e.g. BRANCH, PATIENT, DOCTOR",
+      "name": "Name",
+      "valueSource": "Value Source",
+      "splitBehaviour": "Split Behaviour",
+      "sourceModule": "Source Module (informational, e.g. Invoice/OPD — external types only)",
+      "active": "Active"
+    },
+    "valueSourceOptions": {
+      "v0": "Finance-owned (value list maintained here)",
+      "v1": "External (value supplied by the source module at posting time)"
+    },
+    "splitOptions": {
+      "v0": "Single value per line",
+      "v1": "Splittable across multiple values on one line"
+    },
+    "table": {
+      "external": "External ({{source}})",
+      "sourceModuleFallback": "source module",
+      "financeOwned": "Finance-owned",
+      "splittable": "Splittable",
+      "singleValue": "Single value"
+    },
+    "create": {
+      "heading": "Dimension Type",
+      "createTitle": "Create Dimension Type",
+      "updateTitle": "Update Dimension Type",
+      "description": "Defines one GL dimension (e.g. Cost Centre, Branch, Patient) that voucher lines can be tagged with — matches Oracle/D365 Financial Dimension segments.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Dimension type created successfully",
+      "updated": "Dimension type updated successfully"
+    }
+  },
+  "financePostingRules": {
+    "list": {
+      "title": "Posting Rules",
+      "subtitle": "The fixed GL lines every auto-posted voucher from another module (Invoice, Purchase Order, ...) always has — e.g. Invoice always debits Accounts Receivable.",
+      "add": "Add Posting Rule",
+      "exit": "Exit",
+      "tableName": "Posting Rule"
+    },
+    "columns": {
+      "sourceModule": "Source Module",
+      "lineRole": "Line Role",
+      "drCr": "Dr/Cr",
+      "glAccount": "GL Account",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "sourceModule": "Source Module",
+      "lineRole": "Line Role",
+      "lineRolePlaceholder": "e.g. Receivable, Tax, Payable",
+      "drCr": "Dr / Cr",
+      "glAccount": "GL Account",
+      "active": "Active"
+    },
+    "sourceModule": {
+      "invoice": "Invoice",
+      "invoicereturn": "Invoice Return",
+      "purchaseorder": "Purchase Order",
+      "purchasereturn": "Purchase Return"
+    },
+    "drCrOptions": {
+      "dr": "Debit",
+      "cr": "Credit"
+    },
+    "drCrShort": {
+      "dr": "Dr",
+      "cr": "Cr"
+    },
+    "create": {
+      "heading": "Posting Rule",
+      "createTitle": "Create Posting Rule",
+      "updateTitle": "Update Posting Rule",
+      "description": "One row per (Source Module, Line Role) — e.g. Invoice / Receivable always debits Accounts Receivable.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Posting rule created successfully",
+      "updated": "Posting rule updated successfully"
+    }
+  },
+  "financeSystemAccounts": {
+    "title": "System Accounts",
+    "subtitle": "Points the accounts the Finance engine posts to automatically at your own chart of accounts.",
+    "exit": "Exit",
+    "empty": "No system accounts are defined.",
+    "configured": "Configured",
+    "notConfigured": "Not configured",
+    "selectAccount": "Select account…",
+    "keys": {
+      "retained_earnings": {
+        "label": "Retained Earnings",
+        "help": "Where each fiscal year's net profit or loss is posted when the year is closed."
+      }
+    },
+    "messages": {
+      "pickAccount": "Pick an account first.",
+      "saved": "{{name}} account saved"
+    }
+  },
+  "financeLedger": {
+    "title": "Ledger",
+    "selectAccount": "Select account",
+    "searchAccount": "Search by code or name...",
+    "from": "From",
+    "till": "Till",
+    "getReport": "Get Report",
+    "exit": "Exit",
+    "prompt": "Select an account and date range, then click <strong>Get Report</strong> to generate the ledger.",
+    "dateRange": "{{from}} to {{to}}",
+    "columns": {
+      "date": "Date",
+      "voucherNo": "Voucher No.",
+      "type": "Type",
+      "narration": "Narration",
+      "debit": "Debit",
+      "credit": "Credit",
+      "balance": "Balance"
+    },
+    "openingBalance": "Opening Balance",
+    "closingBalance": "Closing Balance",
+    "periodTotal": "Period Total",
+    "noTransactions": "No posted transactions in this period.",
+    "printedOn": "Printed on",
+    "dr": "Dr",
+    "cr": "Cr"
+  },
+  "financeVatReturn": {
+    "title": "VAT Return",
+    "subtitle": "Output VAT charged against input VAT recoverable, from Posted vouchers only.",
+    "from": "From",
+    "to": "To",
+    "getReport": "Get Report",
+    "exit": "Exit",
+    "prompt": "Pick the filing period and click <strong>Get Report</strong>.",
+    "forPeriod": "For the period {{from}} to {{to}}",
+    "noTransactions": "No VAT-tagged transactions in this period.",
+    "columns": {
+      "vatCode": "VAT Code",
+      "rate": "Rate",
+      "salesNet": "Sales (net)",
+      "outputVat": "Output VAT",
+      "purchasesNet": "Purchases (net)",
+      "inputVat": "Input VAT"
+    },
+    "total": "Total",
+    "netPayable": "Net VAT payable to the authority",
+    "netRefundable": "Net VAT refundable",
+    "supportingTransactions": "Supporting transactions",
+    "details": {
+      "date": "Date",
+      "voucher": "Voucher",
+      "source": "Source",
+      "vatCode": "VAT Code",
+      "direction": "Direction",
+      "account": "Account",
+      "net": "Net",
+      "vat": "VAT"
+    },
+    "manual": "Manual",
+    "direction": {
+      "output": "Output",
+      "input": "Input"
+    },
+    "printedOn": "Printed on"
+  },
+  "financeGLByDimension": {
+    "title": "GL by Dimension",
+    "dimensions": {
+      "costCentre": "Cost Centre",
+      "analysisCode": "Analysis Code",
+      "cashAllocation": "Cash Allocation"
+    },
+    "dimension": "Dimension",
+    "selectDimension": "Select {{dimension}}",
+    "from": "From",
+    "till": "Till",
+    "getReport": "Get Report",
+    "exit": "Exit",
+    "prompt": "Pick a dimension and value, then click <strong>Get Report</strong> to generate the GL breakdown.",
+    "reportTitle": "GL by {{dimension}}",
+    "dateRange": "{{from}} to {{to}}",
+    "noTransactions": "No posted transactions for this selection.",
+    "columns": {
+      "accountCode": "Account Code",
+      "accountName": "Account Name",
+      "debit": "Debit",
+      "credit": "Credit"
+    },
+    "total": "Total",
+    "balanced": "Balanced",
+    "outOfBalance": "Out of balance",
+    "printedOn": "Printed on"
+  },
+  "financeBanks": {
+    "list": {
+      "title": "Banks",
+      "add": "Add Bank",
+      "exit": "Exit",
+      "tableName": "Bank"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "branch": "Branch",
+      "accountNumber": "Account #",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Bank Name",
+      "branchName": "Branch Name",
+      "accountNumber": "Account Number",
+      "ifscCode": "IFSC / Routing Code",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Bank",
+      "createTitle": "Create Bank",
+      "updateTitle": "Update Bank",
+      "description": "Used for bank reconciliation and payment/receipt vouchers.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Bank created successfully",
+      "updated": "Bank updated successfully"
+    }
+  },
+  "financeSubLedgerTypes": {
+    "list": {
+      "title": "Sub-Ledger Types",
+      "add": "Add Sub-Ledger Type",
+      "exit": "Exit",
+      "tableName": "Sub-Ledger Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "normalBalance": "Normal Balance",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "crDrType": {
+      "dr": "Debit",
+      "cr": "Credit"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "normalBalance": "Normal Balance",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Sub-Ledger Type",
+      "createTitle": "Create Sub-Ledger Type",
+      "updateTitle": "Update Sub-Ledger Type",
+      "description": "Records whether this sub-ledger normally carries a debit or credit balance.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Sub-ledger type created successfully",
+      "updated": "Sub-ledger type updated successfully"
+    }
+  },
+  "financeTdsMasters": {
+    "list": {
+      "title": "TDS Masters",
+      "add": "Add TDS Master",
+      "exit": "Exit",
+      "tableName": "TDS Master"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "rate": "Rate (%)",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "rate": "Rate (%)",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "TDS Master",
+      "createTitle": "Create TDS Master",
+      "updateTitle": "Update TDS Master",
+      "description": "Withholding-tax rate applied at vendor bill entry time.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "TDS master created successfully",
+      "updated": "TDS master updated successfully"
+    }
+  },
+  "financeDimensionValues": {
+    "list": {
+      "title": "Dimension Values",
+      "add": "Add Dimension Value",
+      "exit": "Exit",
+      "tableName": "Dimension Value"
+    },
+    "columns": {
+      "dimensionType": "Dimension Type",
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "dimensionType": "Dimension Type",
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Dimension Value",
+      "createTitle": "Create Dimension Value",
+      "updateTitle": "Update Dimension Value",
+      "description": "A selectable value for a Finance-owned dimension (e.g. a specific Cost Centre or Branch code).",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Dimension value created successfully",
+      "updated": "Dimension value updated successfully"
+    }
+  },
+  "financeCashAllocationCodes": {
+    "list": {
+      "title": "Cash Allocation Codes",
+      "add": "Add Cash Allocation Code",
+      "exit": "Exit",
+      "tableName": "Cash Allocation Code"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Cash Allocation Code",
+      "createTitle": "Create Cash Allocation Code",
+      "updateTitle": "Update Cash Allocation Code",
+      "description": "Used to break a Cash/Bank voucher line's amount down by classification (e.g. petty cash fund, till, safe).",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Cash allocation code created successfully",
+      "updated": "Cash allocation code updated successfully"
+    }
+  },
+  "financeCostCentres": {
+    "list": {
+      "title": "Cost Centres",
+      "add": "Add Cost Centre",
+      "exit": "Exit",
+      "tableName": "Cost Centre"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Cost Centre",
+      "createTitle": "Create Cost Centre",
+      "updateTitle": "Update Cost Centre",
+      "description": "Used to track expenses/revenue by department or unit.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Cost centre created successfully",
+      "updated": "Cost centre updated successfully"
+    }
+  },
+  "financeAnalysisCodes": {
+    "list": {
+      "title": "Analysis Codes",
+      "add": "Add Analysis Code",
+      "exit": "Exit",
+      "tableName": "Analysis Code"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Analysis Code",
+      "createTitle": "Create Analysis Code",
+      "updateTitle": "Update Analysis Code",
+      "description": "Used to tag/analyze transactions across an extra dimension.",
+      "updateButton": "Update"
+    },
+    "messages": {
+      "created": "Analysis code created successfully",
+      "updated": "Analysis code updated successfully"
+    }
+  },
+  "financeUnitOfMeasures": {
+    "list": {
+      "title": "Units of Measure",
+      "add": "Add Unit of Measure",
+      "exit": "Exit",
+      "tableName": "Unit of Measure"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "active": "Active"
+    },
+    "create": {
+      "heading": "Unit of Measure",
+      "createTitle": "Create Unit of Measure",
+      "updateTitle": "Update Unit of Measure",
+      "description": "Reference data used across Finance quantity-based entries.",
+      "update": "Update"
+    },
+    "messages": {
+      "created": "Unit of measure created successfully",
+      "updated": "Unit of measure updated successfully"
+    }
+  },
+  "financeBudgetVariance": {
+    "title": "Budget Variance",
+    "selectAccount": "Select account",
+    "searchAccount": "Search by code or name...",
+    "selectPeriod": "Select accounting period",
+    "getReport": "Get Report",
+    "exit": "Exit",
+    "prompt": "Select an account and accounting period, then click <b>Get Report</b> to generate the variance report.",
+    "noBudget": "No budget has been entered for this account/period — showing actuals only.",
+    "columns": {
+      "month": "Month",
+      "budget": "Budget",
+      "actual": "Actual",
+      "variance": "Variance",
+      "consumption": "Consumption"
+    },
+    "annualTotal": "Annual Total",
+    "printedOn": "Printed on"
+  },
+  "financeTrialBalance": {
+    "title": "Trial Balance",
+    "asOf": "As of",
+    "getReport": "Get Report",
+    "exit": "Exit",
+    "prompt": "Set the \"as of\" date and click <b>Get Report</b> to generate the trial balance.",
+    "asOn": "As on",
+    "empty": "No posted transactions as of this date.",
+    "ungrouped": "Ungrouped",
+    "columns": {
+      "accountCode": "Account Code",
+      "accountName": "Account Name",
+      "debit": "Debit",
+      "credit": "Credit"
+    },
+    "subtotal": "Subtotal",
+    "grandTotal": "Grand Total",
+    "balanced": "Balanced",
+    "outOfBalance": "Out of balance",
+    "printedOn": "Printed on"
+  },
+  "financeArAging": {
+    "title": "AR Aging",
+    "subtitle": "Outstanding balances per payer, bucketed by how far past due they are.",
+    "asOf": "As of",
+    "getReport": "Get Report",
+    "openItems": "Open items",
+    "exit": "Exit",
+    "prompt": "Pick the as-of date and click <b>Get Report</b>.",
+    "reportTitle": "Accounts Receivable Aging",
+    "asOfLabel": "As of",
+    "empty": "Nothing outstanding as of this date.",
+    "columns": {
+      "payer": "Payer",
+      "total": "Total"
+    },
+    "buckets": {
+      "current": "Not yet due",
+      "days1To30": "1-30 days",
+      "days31To60": "31-60 days",
+      "days61To90": "61-90 days",
+      "over90": "Over 90 days"
+    },
+    "printedOn": "Printed on"
+  },
+  "financeJournalImport": {
+    "title": "Journal Import",
+    "subtitle": "Key a month's journals in a spreadsheet and load them all at once.",
+    "exit": "Exit",
+    "steps": {
+      "download": "Download the template — it comes pre-filled with a worked example and your own day-book and account codes.",
+      "rows": "One row per voucher <b>line</b>. Rows sharing a <b>Voucher Ref</b> become a single voucher.",
+      "firstRow": "Put the date, day-book and narration on the <b>first row of each group</b> only.",
+      "balance": "Each group must balance — total Dr equals total Cr.",
+      "draft": "Everything arrives as <b>Draft</b>; submit, approve and post as usual afterwards."
+    },
+    "downloadTemplate": "Download template",
+    "import": "Import",
+    "importing": "Importing…",
+    "result": {
+      "created": "Created",
+      "skipped": "Skipped"
+    },
+    "columns": {
+      "voucherRef": "Voucher Ref",
+      "lines": "Lines",
+      "result": "Result"
+    },
+    "blank": "(blank)",
+    "messages": {
+      "downloadFailed": "Could not download the template.",
+      "chooseFile": "Choose a file first.",
+      "created_one": "{{count}} voucher created as Draft",
+      "created_other": "{{count}} vouchers created as Draft",
+      "nothingImported": "Nothing was imported — see the results below."
+    }
+  },
+  "financeProfitLoss": {
+    "title": "Income Statement",
+    "from": "From",
+    "to": "To",
+    "getReport": "Get Report",
+    "exit": "Exit",
+    "prompt": "Pick a date range and click <b>Get Report</b> to generate the income statement.",
+    "periodFrom": "For the period",
+    "periodTo": "to",
+    "sections": {
+      "income": {
+        "title": "Income",
+        "empty": "No income in this period.",
+        "total": "Total Income"
+      },
+      "expense": {
+        "title": "Expenses",
+        "empty": "No expenses in this period.",
+        "total": "Total Expenses"
+      }
+    },
+    "groupTotal": "{{name}} total",
+    "netProfit": "Net Profit for the period",
+    "netLoss": "Net Loss for the period",
+    "printedOn": "Printed on"
+  },
+  "financeBalanceSheet": {
+    "title": "Balance Sheet",
+    "asOf": "As of",
+    "getReport": "Get Report",
+    "exit": "Exit",
+    "prompt": "Set the \"as of\" date and click <b>Get Report</b> to generate the balance sheet.",
+    "asOn": "As on",
+    "noAccounts": "No accounts.",
+    "sections": {
+      "assets": {
+        "title": "Assets",
+        "total": "Total Assets"
+      },
+      "liabilities": {
+        "title": "Liabilities",
+        "total": "Total Liabilities"
+      },
+      "equity": {
+        "title": "Equity",
+        "total": "Total Equity"
+      }
+    },
+    "currentEarnings": "Current Earnings",
+    "balanced": "Balanced",
+    "outOfBalanceBy": "Out of balance by",
+    "printedOn": "Printed on"
+  },
+  "financeDepreciation": {
+    "title": "Run Depreciation",
+    "monthlyRun": "Monthly Run",
+    "year": "Year",
+    "month": "Month",
+    "running": "Running...",
+    "financeOnly": "Only Finance users can run depreciation.",
+    "noEligibleFor": "No eligible assets were found for {{month}} {{year}}.",
+    "assetsProcessed": "Assets Processed",
+    "totalDepreciation": "Total Depreciation",
+    "history": "Depreciation History",
+    "historyEmpty": "No depreciation entries yet.",
+    "columns": {
+      "asset": "Asset",
+      "period": "Period",
+      "openingNbv": "Opening NBV",
+      "depreciation": "Depreciation",
+      "closingNbv": "Closing NBV",
+      "voucher": "Voucher"
+    },
+    "voucherStatus": {
+      "draft": "Draft",
+      "submitted": "Submitted",
+      "approved": "Approved",
+      "posted": "Posted",
+      "returned": "Returned",
+      "cancelled": "Cancelled"
+    },
+    "messages": {
+      "noEligible": "No eligible assets to depreciate this month.",
+      "runComplete_one": "Depreciation run complete — {{count}} asset, {{total}} total.",
+      "runComplete_other": "Depreciation run complete — {{count}} assets, {{total}} total."
+    }
+  }
+}

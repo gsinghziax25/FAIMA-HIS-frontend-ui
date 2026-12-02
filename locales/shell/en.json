@@ -1,0 +1,195 @@
+{
+  "common": {
+    "goBack": "Go back",
+    "close": "Close",
+    "cancel": "Cancel"
+  },
+  "form": {
+    "title": "Form",
+    "required": "{{label}} is required",
+    "thisField": "This field",
+    "minChars": "{{label}} must be at least {{min}} characters",
+    "maxChars": "{{label}} cannot exceed {{max}} characters",
+    "minDigits": "{{label}} must be at least {{min}} digits",
+    "maxDigits": "{{label}} cannot exceed {{max}} digits",
+    "minimum": "Minimum: {{min}}",
+    "maximum": "Maximum: {{max}}",
+    "minValue": "{{label}} must be at least {{min}}",
+    "maxValue": "{{label}} cannot exceed {{max}}",
+    "cannotBeLess": "Cannot be less than {{min}}",
+    "cannotExceed": "Cannot exceed {{max}}",
+    "invalidDate": "Invalid date format",
+    "monthRange": "Month must be 01-12",
+    "dayRange": "Day must be 01-{{max}}",
+    "notBefore": "{{label}} cannot be before {{date}}",
+    "notAfter": "{{label}} cannot be after {{date}}",
+    "invalidDateTime": "Invalid date & time",
+    "notEarlier": "{{label}} cannot be earlier than {{date}}",
+    "notLater": "{{label}} cannot be later than {{date}}",
+    "decimalOnly": "Only valid decimal numbers allowed",
+    "selectDays": "Select days...",
+    "enterHere": "Enter here...",
+    "select": "Select...",
+    "chooseFile": "Choose file...",
+    "viewDocument": "View document",
+    "preview": "Preview",
+    "noImage": "No Image Uploaded",
+    "errorTitle": "Error",
+    "errorText": "Something went wrong!"
+  },
+  "table": {
+    "search": "Search {{name}}...",
+    "filter": "Filter",
+    "filterSort": "Filter & Sort",
+    "sortBy": "Sort By",
+    "selectColumn": "Select column",
+    "asc": "Asc",
+    "desc": "Desc",
+    "filterColumns": "Filter Columns",
+    "all": "All",
+    "clearAll": "Clear All",
+    "searchBtn": "Search",
+    "filterDataColumns": "Filter Data Columns",
+    "enterSearchTerm": "Enter search term",
+    "apply": "Apply",
+    "noData": "No Data Found",
+    "noDataHint": "We couldn't find any records matching your current criteria. Try changing your search or filters.",
+    "noResults": "No results match your search or filters."
+  },
+  "pagination": {
+    "showingNone": "Showing 0 of 0 records",
+    "showing": "Showing {{from}}–{{to}} of {{total}} records",
+    "rowsPerPage": "Rows per page",
+    "rows": "Rows",
+    "previous": "Previous",
+    "next": "Next",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "label": "Pagination"
+  },
+  "filter": {
+    "title": "Filter",
+    "apply": "Search",
+    "reset": "Clear All"
+  },
+  "select": {
+    "placeholder": "Select...",
+    "placeholderOption": "Select an option",
+    "noResults": "No results found",
+    "noOptions": "No options found",
+    "searchPlaceholder": "Search...",
+    "openDropdown": "Open dropdown",
+    "closeDropdown": "Close dropdown",
+    "loadFailed": "Failed to load options",
+    "remove": "Remove {{label}}",
+    "clearSelected": "Clear all selected",
+    "clearSelection": "Clear selection",
+    "loading": "Loading options...",
+    "loadingMore": "Loading more..."
+  },
+  "navbar": {
+    "dashboard": "Dashboard",
+    "adminDashboard": "Admin Dashboard",
+    "login": "Login",
+    "logout": "Log out",
+    "logoutTitle": "Logout?",
+    "logoutConfirm": "Are you sure you want to logout?",
+    "logoutSuccess": "Logout successful!",
+    "invalidDate": "Invalid Date",
+    "autoLogout": "Auto logout in {{seconds}}s",
+    "lastLogin": "Last Login Time",
+    "entity": "Entity:",
+    "tenant": "Tenant:",
+    "role": "Role:",
+    "avatarAlt": "User Avatar"
+  },
+  "calendar": {
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "selectedDate": "Selected Date:",
+    "availableSlots": "Available Slots",
+    "noSlots": "No slots available for this day",
+    "legend": {
+      "available": "Available",
+      "selected": "Selected",
+      "unavailable": "Unavailable"
+    }
+  },
+  "dateRange": {
+    "placeholder": "Select date range",
+    "select": "Select Date Range",
+    "from": "From",
+    "to": "To",
+    "quickSelect": "Quick Select",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "clear": "Clear",
+    "apply": "Apply",
+    "endBeforeStart": "End time cannot be before start time.",
+    "presets": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "last7": "Last 7 Days",
+      "last30": "Last 30 Days",
+      "thisMonth": "This Month",
+      "prevMonth": "Previous Month"
+    }
+  },
+  "alerts": {
+    "success": "Success!",
+    "error": "Error!",
+    "warning": "Warning!",
+    "info": "Info!",
+    "confirm": "Are you sure?",
+    "cancel": "Cancel",
+    "confirmAction": "Yes, confirm!",
+    "deleteConfirm": "Are you sure you want to delete this?",
+    "deleteConfirmText": "This action cannot be undone!",
+    "deleteSuccess": "Deleted successfully!",
+    "inactiveConfirm": "Are you sure you want to inactivate this?",
+    "inactiveConfirmText": "This action can be reversed later.",
+    "inactiveSuccess": "Inactivated successfully!",
+    "activateSuccess": "Activated successfully!",
+    "addSuccess": "Added successfully!",
+    "invalidInput": "Please check your input!",
+    "networkError": "Network error. Please check your connection!",
+    "serverError": "Server error. Please try again later!",
+    "activateConfirm": "Are you sure you want to activate this user?",
+    "activateConfirmText": "This action can be reversed later."
+  },
+  "phoneInput": {
+    "label": "Phone",
+    "countryRequired": "Country code required",
+    "placeholder": "Enter {{digits}} digit number",
+    "mustBeExact": "{{label}} must be exactly {{digits}} digits for {{country}}",
+    "countries": {
+      "c91": "India",
+      "c966": "Saudi Arabia",
+      "c1": "USA",
+      "c44": "UK"
+    }
+  },
+  "datePicker": {
+    "placeholder": "Select date",
+    "clear": "Clear",
+    "today": "Today",
+    "hours": "Hours",
+    "minutes": "Minutes"
+  },
+  "ui": {
+    "sidebar": "Sidebar",
+    "sidebarDescription": "Displays the mobile sidebar.",
+    "toggleSidebar": "Toggle Sidebar"
+  },
+  "editor": {
+    "placeholder": "Write your content..."
+  },
+  "voice": {
+    "toggle": "Click to start/stop voice commands",
+    "stop": "Stop Listening",
+    "start": "Start Voice Command",
+    "youSaid": "You said:",
+    "error": "Error:",
+    "listening": "Listening... Say your command"
+  }
+}

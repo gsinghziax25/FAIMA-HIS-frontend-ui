@@ -1,0 +1,348 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "financialCreation": {
+    "list": {
+      "title": "إنشاء السنة المالية",
+      "add": "إضافة سنة مالية",
+      "exit": "خروج",
+      "tableName": "السنة المالية"
+    },
+    "columns": {
+      "financialName": "اسم السنة المالية",
+      "fromDate": "من تاريخ",
+      "toDate": "إلى تاريخ",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "yearName": "اسم السنة",
+      "fromDate": "من تاريخ",
+      "toDate": "إلى تاريخ",
+      "active": "الحالة",
+      "delete": "حذف"
+    },
+    "create": {
+      "createTitle": "إنشاء سنة مالية",
+      "updateTitle": "تعديل السنة المالية",
+      "description": "إعداد بيانات السنة المالية",
+      "saveButton": "حفظ السنة المالية",
+      "updateButton": "تحديث السنة المالية"
+    },
+    "messages": {
+      "created": "تم إنشاء السنة المالية بنجاح",
+      "updated": "تم تحديث السنة المالية بنجاح",
+      "dateRange": "لا يمكن أن يكون «من تاريخ» بعد «إلى تاريخ»، ولا يمكن أن يكون «إلى تاريخ» قبل «من تاريخ»."
+    }
+  },
+  "invoiceformatCreation": {
+    "list": {
+      "title": "تنسيق الفاتورة",
+      "add": "إضافة تنسيق فاتورة",
+      "exit": "خروج",
+      "tableName": "الفواتير"
+    },
+    "columns": {
+      "invoiceType": "نوع الفاتورة",
+      "invoiceFormatName": "اسم تنسيق الفاتورة",
+      "prefix": "البادئة",
+      "beginFrom": "يبدأ من",
+      "codeLength": "طول الرمز",
+      "active": "نشط",
+      "startDate": "تاريخ البداية",
+      "endDate": "تاريخ النهاية",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "invoiceType": "نوع الفاتورة",
+      "invoiceFormat": "تنسيق الفاتورة",
+      "displayName": "الاسم المعروض",
+      "prefix": "البادئة",
+      "sufix": "اللاحقة",
+      "beginFrom": "يبدأ من",
+      "codeLength": "طول الرمز",
+      "prefillWithZero": "تعبئة بالأصفار",
+      "startDate": "تاريخ البداية",
+      "endDate": "تاريخ النهاية",
+      "active": "نشط",
+      "delete": "حذف",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يكون الوصف بين 10 و500 حرفاً."
+    },
+    "create": {
+      "heading": "نموذج إنشاء نوع الفاتورة",
+      "createTitle": "إنشاء نوع فاتورة",
+      "updateTitle": "تعديل نوع الفاتورة",
+      "description": "إعداد بيانات نوع الفاتورة",
+      "saveButton": "حفظ تنسيق الفاتورة",
+      "updateButton": "تحديث تنسيق الفاتورة"
+    },
+    "messages": {
+      "created": "تم إنشاء تنسيق الفاتورة بنجاح",
+      "updated": "تم تحديث تنسيق الفاتورة بنجاح",
+      "dateRange": "لا يمكن أن يكون «تاريخ البداية» بعد «تاريخ النهاية»، ولا يمكن أن يكون «تاريخ النهاية» قبل «تاريخ البداية»."
+    }
+  },
+  "invoiceSequenceCreation": {
+    "list": {
+      "title": "إنشاء تسلسل الفاتورة",
+      "add": "إضافة تسلسل فاتورة",
+      "exit": "خروج",
+      "tableName": "تسلسل الفاتورة"
+    },
+    "columns": {
+      "invoiceSeqNo": "الرقم التسلسلي للفاتورة",
+      "invoiceNo": "رقم الفاتورة",
+      "invoiceType": "نوع الفاتورة",
+      "invoiceFormat": "تنسيق الفاتورة",
+      "action": "الإجراء"
+    },
+    "form": {
+      "invoiceType": "نوع الفاتورة",
+      "invoiceFormat": "تنسيق الفاتورة",
+      "invoiceNo": "رقم الفاتورة",
+      "invoiceSeqNo": "الرقم التسلسلي للفاتورة",
+      "prefix": "البادئة",
+      "sufix": "اللاحقة",
+      "active": "نشط",
+      "delete": "حذف"
+    },
+    "create": {
+      "createTitle": "إنشاء تسلسل فاتورة",
+      "updateTitle": "تعديل تسلسل الفاتورة",
+      "description": "إعداد بيانات تسلسل الفاتورة",
+      "saveButton": "حفظ تسلسل الفاتورة",
+      "updateButton": "تحديث تسلسل الفاتورة"
+    },
+    "messages": {
+      "created": "تم إنشاء تسلسل الفاتورة بنجاح",
+      "updated": "تم تحديث تسلسل الفاتورة بنجاح"
+    }
+  },
+  "invoiceTypeCreation": {
+    "list": {
+      "title": "إنشاء نوع الفاتورة",
+      "add": "إضافة نوع فاتورة",
+      "exit": "خروج",
+      "tableName": "نوع الفاتورة"
+    },
+    "columns": {
+      "invoiceType": "نوع الفاتورة",
+      "name": "الاسم",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "invoiceType": "نوع الفاتورة",
+      "displayName": "الاسم المعروض",
+      "active": "نشط",
+      "delete": "حذف",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يكون الوصف بين 10 و500 حرفاً."
+    },
+    "create": {
+      "heading": "نموذج إنشاء نوع الفاتورة",
+      "createTitle": "إنشاء نوع فاتورة",
+      "updateTitle": "تعديل نوع الفاتورة",
+      "description": "إعداد بيانات نوع الفاتورة",
+      "saveButton": "حفظ نوع الفاتورة",
+      "updateButton": "تحديث نوع الفاتورة"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع الفاتورة بنجاح",
+      "updated": "تم تحديث نوع الفاتورة بنجاح"
+    }
+  },
+  "invoiceTypeReasons": {
+    "list": {
+      "title": "قائمة أسباب إرجاع الفاتورة",
+      "add": "إضافة سبب",
+      "exit": "خروج",
+      "tableName": "سبب نوع الفاتورة"
+    },
+    "columns": {
+      "reason": "السبب",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "reason": "السبب",
+      "displayName": "الاسم المعروض",
+      "active": "الحالة",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يكون الوصف بين 10 و500 حرفاً."
+    },
+    "create": {
+      "createTitle": "سبب إرجاع الفاتورة",
+      "updateTitle": "تعديل سبب إرجاع الفاتورة",
+      "description": "إعداد بيانات سبب إرجاع الفاتورة",
+      "saveButton": "حفظ السبب",
+      "updateButton": "تحديث السبب"
+    },
+    "messages": {
+      "created": "تم إنشاء السبب بنجاح",
+      "updated": "تم تحديث السبب بنجاح",
+      "error": "صار خطأ، حاول مرة ثانية"
+    }
+  },
+  "voucherTypeCreation": {
+    "list": {
+      "title": "إنشاء نوع السند",
+      "add": "إضافة نوع سند",
+      "exit": "خروج",
+      "tableName": "نوع السند"
+    },
+    "columns": {
+      "voucherTypeName": "اسم نوع السند",
+      "voucherTypeDisplayName": "الاسم المعروض لنوع السند",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "voucherType": "نوع السند",
+      "displayName": "الاسم المعروض",
+      "active": "نشط",
+      "delete": "حذف",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يكون الوصف بين 250 و500 حرفاً."
+    },
+    "create": {
+      "heading": "نموذج إنشاء نوع السند",
+      "createTitle": "إنشاء نوع سند",
+      "updateTitle": "تعديل نوع السند",
+      "description": "إعداد بيانات نوع السند",
+      "saveButton": "حفظ نوع السند",
+      "updateButton": "تحديث نوع السند"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع السند بنجاح",
+      "updated": "تم تحديث نوع السند بنجاح"
+    }
+  },
+  "policyCreation": {
+    "list": {
+      "title": "قائمة البيانات الرئيسية للبوالص",
+      "add": "إضافة بوليصة",
+      "exit": "خروج",
+      "tableName": "البوليصة"
+    },
+    "columns": {
+      "policyCode": "رمز البوليصة",
+      "policyName": "اسم البوليصة",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "policyName": "اسم البوليصة",
+      "effectiveFrom": "ساري من",
+      "effectiveTo": "ساري إلى",
+      "active": "نشط",
+      "delete": "حذف",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يتراوح طول الوصف بين 10 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء بوليصة",
+      "updateTitle": "تحديث البوليصة",
+      "description": "إعداد بيانات البوليصة",
+      "saveButton": "حفظ البوليصة",
+      "updateButton": "تحديث البوليصة"
+    },
+    "messages": {
+      "created": "تم إنشاء البوليصة بنجاح",
+      "updated": "تم تحديث البوليصة بنجاح"
+    }
+  },
+  "taxCreation": {
+    "list": {
+      "title": "قائمة الضرائب",
+      "add": "إضافة ضريبة",
+      "exit": "خروج",
+      "tableName": "الضريبة"
+    },
+    "columns": {
+      "taxName": "اسم الضريبة",
+      "taxDisplayName": "اسم العرض للضريبة",
+      "taxRate": "معدل الضريبة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "taxName": "اسم الضريبة",
+      "taxDisplayName": "اسم العرض",
+      "taxRate": "المعدل (%)",
+      "country": "الدولة",
+      "active": "نشط",
+      "delete": "حذف"
+    },
+    "create": {
+      "createTitle": "إنشاء ضريبة",
+      "updateTitle": "تحديث الضريبة",
+      "description": "إعداد بيانات الضريبة",
+      "saveButton": "حفظ الضريبة",
+      "updateButton": "تحديث الضريبة"
+    },
+    "messages": {
+      "created": "تم إنشاء الضريبة بنجاح",
+      "updated": "تم تحديث الضريبة بنجاح"
+    }
+  }
+}

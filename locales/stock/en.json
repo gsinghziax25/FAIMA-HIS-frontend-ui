@@ -1,0 +1,1440 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "quotationRfq": {
+    "list": {
+      "title": "Quotations & RFQ Follow-up",
+      "subtitle": "Vendor responses against open indents . minimum rate Comparision.",
+      "export": "Export",
+      "enterQuotation": "Enter Quotation",
+      "exit": "Exit",
+      "tableName": "Quotation/RFQ"
+    },
+    "columns": {
+      "qtnNo": "Qtn No.",
+      "vendor": "Vendor",
+      "indent": "Indent",
+      "items": "Items",
+      "quoted": "Quoted",
+      "totalAmount": "Total Amount(SAR)",
+      "submitted": "Submitted",
+      "until": "Until",
+      "status": "Status"
+    },
+    "status": {
+      "received": "Received",
+      "negotiating": "Negotiating",
+      "pending": "Pending"
+    },
+    "form": {
+      "quotationNo": {
+        "label": "Quotation No",
+        "placeholder": "Enter quotation number"
+      },
+      "quotationDate": {
+        "label": "Quotation Date"
+      },
+      "indentId": {
+        "label": "Indent Reference",
+        "placeholder": "Select indent"
+      },
+      "vendorId": {
+        "label": "Vendor",
+        "placeholder": "Select vendor"
+      },
+      "validUntil": {
+        "label": "Quotation Valid Upto"
+      },
+      "paymentTerms": {
+        "label": "Payment Terms",
+        "placeholder": "Select payment terms"
+      },
+      "manufacturer": {
+        "label": "Manufacturer",
+        "placeholder": "Select manufacturer"
+      },
+      "dispatchDate": {
+        "label": "Dispatch Date"
+      }
+    },
+    "create": {
+      "title": "Quotation/RFQ Creation",
+      "description": "Capture vendor rate, GST, validity, expiry and batch details.",
+      "saveDraft": "Save Draft",
+      "submit": "Submit Quotation",
+      "paymentTerms": {
+        "advance": "Advance",
+        "cash_on_delivery": "Cash on Delivery",
+        "days_one": "{{count}} Day",
+        "days_other": "{{count}} Days"
+      },
+      "messages": {
+        "draftSaved": "Quotation draft saved",
+        "submitted": "Quotation submitted successfully"
+      },
+      "validation": {
+        "validUntilBeforeDate": "Valid upto date cannot be before quotation date",
+        "dispatchBeforeDate": "Dispatch date cannot be before quotation date"
+      }
+    },
+    "generate": {
+      "title": "Quotation Rate List And Followup",
+      "exit": "Exit",
+      "itemCols": {
+        "no": "#",
+        "itemName": "Item Name",
+        "indentNo": "Indent No.",
+        "indentDate": "Indent Date",
+        "category": "Category",
+        "unit": "Unit",
+        "minStock": "Min Stock",
+        "available": "Available",
+        "required": "Required",
+        "batchStatus": "Batch Status"
+      },
+      "quoteCols": {
+        "select": "Select",
+        "rank": "Rank",
+        "vendor": "Vendor",
+        "availableQty": "Available Qty",
+        "rate": "Rate",
+        "gst": "GST%",
+        "disc": "Disc%",
+        "freight": "Freight (SAR)",
+        "landedRate": "Landed Rate",
+        "total": "Total",
+        "payDays": "Pay Days",
+        "dispatch": "Dispatch",
+        "expiry": "Expiry",
+        "lastPoRate": "Last PO Rate",
+        "action": "Action"
+      },
+      "status": {
+        "critical": "Critical",
+        "low": "Low",
+        "ok": "OK"
+      },
+      "quotedItems": "Quoted Items",
+      "negotiate": "Negotiate",
+      "generatePo": "Generate PO",
+      "confirm": {
+        "title": "Generate Emergency PO?",
+        "description": "Emergency PO will be routed to <b><bdi>{{approver}}</bdi></b> for immediate digital approval.<br />Vendor will be notified by SMS + Email.",
+        "confirmText": "Confirm & Generate"
+      }
+    },
+    "negotiation": {
+      "title": "Vendor Negotiation",
+      "columns": {
+        "round": "Round",
+        "date": "Date",
+        "offeredBy": "Offered By",
+        "rate": "Rate (SAR)",
+        "remarks": "Remarks",
+        "status": "Status"
+      },
+      "offeredBy": {
+        "vendor": "Vendor",
+        "buyer": "Buyer"
+      },
+      "status": {
+        "resolved": "Resolved",
+        "sent": "Sent"
+      },
+      "vendor": "Vendor",
+      "item": "Item",
+      "currentRate": "Current Rate (SAR)",
+      "counterOffer": "Counter Offer (SAR)",
+      "remarks": "Remarks",
+      "remarksPlaceholder": "Please provide better price for long term collaboration",
+      "expectedDelivery": "Expected Delivery (Days)",
+      "paymentTerms": "Payment Terms",
+      "days_one": "{{count}} Day",
+      "days_other": "{{count}} Days",
+      "attachment": "Attachment",
+      "chooseFile": "Choose File",
+      "noFile": "No file chosen",
+      "removeAttachment": "Remove attachment",
+      "history": "Negotiation History",
+      "noHistory": "No negotiation history found",
+      "send": "Send Counter Offer"
+    }
+  },
+  "indentLedger": {
+    "list": {
+      "title": "Indent Vendor Mapping",
+      "addLedger": "Add Ledger",
+      "exit": "Exit",
+      "tableName": "Indent Master"
+    },
+    "columns": {
+      "indentNo": "Indent No",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "indentNo": "Indent No",
+      "vendorList": "Vendor List",
+      "isShow": "Is Show",
+      "active": "Active"
+    },
+    "create": {
+      "updateTitle": "Update Indent Vendor Mapping",
+      "createTitle": "Indent Vendor Mapping",
+      "description": "Set up indent ledger information",
+      "update": "Update Indent Ledger",
+      "save": "Save Indent Ledger"
+    },
+    "messages": {
+      "created": "Indent Ledger created successfully",
+      "updated": "Indent Ledger updated successfully",
+      "error": "Error occurred"
+    }
+  },
+  "vendorQuotation": {
+    "header": {
+      "rfq": "Request for Quotation",
+      "indent": "Indent",
+      "vendor": "Vendor",
+      "deadline": "Deadline"
+    },
+    "intro": "Enter your offer against every requested item. Fields marked with * are required.",
+    "table": {
+      "index": "#",
+      "item": "Item",
+      "requiredQty": "Required Qty",
+      "make": "Make / Brand",
+      "unitPrice": "Unit Price *",
+      "taxPercent": "Tax %",
+      "deliveryDays": "Delivery (days)",
+      "remarks": "Remarks",
+      "itemFallback": "Item"
+    },
+    "empty": "No items were found for this quotation request.",
+    "submit": "Submit Quotation",
+    "submitting": "Submitting...",
+    "success": {
+      "title": "Quotation submitted",
+      "message": "Thank you. Your quotation has been received successfully."
+    },
+    "errors": {
+      "openFailed": "Unable to open this quotation request.",
+      "invalidUnitPrice": "Please enter a valid unit price for every item.",
+      "submitFailed": "Quotation could not be submitted."
+    }
+  },
+  "directEmergencyPO": {
+    "list": {
+      "title": "Direct Emergency PO Order",
+      "subtitle": "Bypass quotation flow for urgent or pre-negotiated procurement",
+      "export": "Export",
+      "exit": "Exit",
+      "addPO": "Direct/Emergency PO",
+      "tableName": "Direct/Emergency PO"
+    },
+    "columns": {
+      "poNumber": "PO Number",
+      "poType": "PO Type",
+      "priority": "Priority",
+      "isPrimary": "Is Primary",
+      "action": "Action"
+    },
+    "form": {
+      "poDate": "PO Date",
+      "poType": "PO Type",
+      "vendor": "Vendor",
+      "department": "Department",
+      "priority": "Priority",
+      "expectedDelivery": "Expected Delivery",
+      "paymentTerms": "Payment Terms",
+      "approvingAuthority": "Approving Authority",
+      "emergencyReason": "Reason for emergency purchase",
+      "selectTenant": "Select Tenant",
+      "enterEntityType": "Enter Entity Type"
+    },
+    "create": {
+      "title": "Direct/Emergency PO Order Creation",
+      "description": "Bypass quotation flow for urgent or pre-negotiated procurement",
+      "saveDraft": "Save Draft",
+      "submitQuotation": "Submit Quotation"
+    }
+  },
+  "indentsA": {
+    "create": {
+      "titleCreate": "Create Indent",
+      "titleEdit": "Update Indent Item",
+      "subtitle": "Fill indent item details",
+      "submit": "Submit Indent",
+      "update": "Update",
+      "itemsHeading": "Indent Items",
+      "itemCount_one": "{{count}} item",
+      "itemCount_other": "{{count}} items",
+      "emptyTable": "Select one or more items from the form.",
+      "columns": {
+        "serial": "S.No",
+        "select": "Select",
+        "itemName": "Medicine / Item Name",
+        "quantity": "Quantity",
+        "isShow": "Is Show",
+        "remarks": "Remarks"
+      },
+      "placeholders": {
+        "quantity": "Quantity",
+        "remarks": "Enter remarks"
+      },
+      "selectForVendorAria": "Select {{name}} for vendor",
+      "removeItem": "Remove item",
+      "toast": {
+        "selectVendorItem": "Please select at least one item for vendor",
+        "selectIndentItem": "Please select at least one indent item",
+        "invalidQuantity": "Please enter a valid quantity for every item",
+        "updated": "Indent updated successfully"
+      }
+    },
+    "rfq": {
+      "title": "Send RFQ - Request for Quotation",
+      "itemCount_one": "{{count}} item",
+      "itemCount_other": "{{count}} items",
+      "subject": "RFQ Subject",
+      "deadline": "Quotation Deadline",
+      "openCalendarAria": "Open quotation deadline calendar",
+      "openCalendar": "Open calendar",
+      "vendorsToNotify": "Vendors to notify",
+      "rating": "Rating",
+      "emailTemplate": "Email template",
+      "emailHelp": "Gray/red fields and the quotation button are protected. Change the deadline only from the Quotation Deadline field above; other email text and contact details can be edited here.",
+      "editorAria": "RFQ email template",
+      "toolbar": {
+        "bold": "Bold",
+        "italic": "Italic",
+        "underline": "Underline",
+        "bulletList": "Bullet list",
+        "numberedList": "Numbered list",
+        "bulletLabel": "• List",
+        "numberedLabel": "1. List"
+      },
+      "sendVia": "Send via Email · SMS · Vendor Portal",
+      "saveDraft": "Save as Draft",
+      "sendTo_one": "Send to {{count}} Vendor",
+      "sendTo_other": "Send to {{count}} Vendors",
+      "toast": {
+        "missingIndent": "Indent details are missing",
+        "selectDeadline": "Please select a quotation deadline",
+        "deadlinePast": "Quotation deadline cannot be in the past",
+        "missingEmail": "Email address is missing for {{name}}",
+        "updated": "Indent updated successfully",
+        "created": "Indent created successfully"
+      }
+    },
+    "vendors": {
+      "title": "Load Eligible Vendors",
+      "subtitle": "Pre-select vendors who can be sent RFQ when this Indent is submitted",
+      "selectAllAria": "Select all vendors",
+      "selectVendorAria": "Select {{name}}",
+      "showItemsAria": "Show {{name}} items",
+      "hideItemsAria": "Hide {{name}} items",
+      "noVendorMapped": "No vendor mapped",
+      "columns": {
+        "vendorName": "Vendor Name",
+        "email": "Email",
+        "totalQuantity": "Total Quantity",
+        "phone": "Phone Number",
+        "items": "Items",
+        "itemName": "Item Name",
+        "quantity": "Quantity",
+        "remarks": "Remarks"
+      },
+      "addVendors": "Add Vendors",
+      "addVendorsCount_one": "Add {{count}} Vendor",
+      "addVendorsCount_other": "Add {{count}} Vendors",
+      "creatingIndent": "Creating Indent...",
+      "savingVendors": "Saving Vendors...",
+      "toast": {
+        "selectVendor": "Please select at least one vendor",
+        "noValidVendor": "No valid mapped vendor was selected",
+        "missingIndent": "Indent details are missing. Please create the indent again.",
+        "created": "Indent created successfully",
+        "vendorsAdded_one": "{{count}} vendor added to the indent",
+        "vendorsAdded_other": "{{count}} vendors added to the indent"
+      }
+    }
+  },
+  "purchaseOrder": {
+    "status": {
+      "draft": "Draft",
+      "pending": "Pending",
+      "approved": "Approved",
+      "sent": "Sent",
+      "partially_received": "Partially Received",
+      "received": "Received",
+      "closed": "Closed",
+      "cancelled": "Cancelled",
+      "rejected": "Rejected"
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "type": {
+      "emergency": "Emergency",
+      "direct": "Direct",
+      "regular": "Regular"
+    },
+    "list": {
+      "title": "Purchase Orders",
+      "add": "Add Purchase Order",
+      "exit": "Exit",
+      "tableName": "Purchase Orders",
+      "selectRow": "Select {{number}}",
+      "viewOrder": "View purchase order",
+      "viewOrderNumber": "View {{number}}",
+      "stats": {
+        "approved": "Approved Orders",
+        "pending": "Pending",
+        "received": "Received Orders",
+        "cancelled": "Cancelled"
+      },
+      "columns": {
+        "poNumber": "PO No.",
+        "date": "Date",
+        "vendor": "Vendor",
+        "indent": "Indent",
+        "department": "Department",
+        "items": "Items",
+        "expected": "Expected",
+        "amount": "Amount (SAR)",
+        "status": "Status"
+      }
+    },
+    "create": {
+      "titleCreate": "Create Purchase Order",
+      "titleUpdate": "Update Purchase Order",
+      "cardAdd": "Add Purchase Order",
+      "description": "Enter purchase order details",
+      "update": "Update",
+      "form": {
+        "poNumber": "PO Number",
+        "poDate": "PO Date",
+        "expectedDate": "Expected Date",
+        "status": "Status",
+        "totalAmount": "Total Amount",
+        "discount": "Discount",
+        "taxAmount": "Tax Amount",
+        "netAmount": "Net Amount",
+        "active": "Active",
+        "inactive": "Inactive",
+        "delete": "Delete"
+      },
+      "messages": {
+        "created": "Purchase Order created successfully",
+        "updated": "Purchase Order updated successfully"
+      }
+    },
+    "view": {
+      "title": "Purchase Order",
+      "actions": {
+        "exit": "Exit",
+        "export": "Export",
+        "emailVendor": "Email Vendor",
+        "cancelPo": "Cancel PO",
+        "receiveItems": "Receive Items (GRN)"
+      },
+      "details": {
+        "poNumber": "PO Number",
+        "poDate": "PO Date",
+        "type": "Type",
+        "vendor": "Vendor",
+        "vendorCode": "Vendor Code",
+        "indentRef": "Indent Ref.",
+        "department": "Department",
+        "expectedDelivery": "Expected Delivery",
+        "priority": "Priority",
+        "status": "Status",
+        "paymentTerms": "Payment Terms",
+        "deliveryAddress": "Delivery Address"
+      },
+      "items": {
+        "title": "Order Items",
+        "columns": {
+          "item": "Item",
+          "batch": "Batch",
+          "expiry": "Expiry",
+          "qty": "Qty",
+          "unit": "Unit",
+          "rate": "Rate",
+          "gst": "GST%",
+          "total": "Total (SAR)",
+          "received": "Received"
+        }
+      },
+      "audit": {
+        "title": "Activity / Audit Trail",
+        "viewFullLog": "View Full Log",
+        "entries": {
+          "approvedByFinance": "PO Approved by Finance",
+          "sentToVendor": "PO Sent to Vendor (Email + Portal)",
+          "generatedFromComparison": "PO Generated from Comparison",
+          "vendorSelected": "Vendor Selected (L1)"
+        }
+      },
+      "summary": {
+        "title": "Summary",
+        "discount": "Discount",
+        "gst": "GST",
+        "freight": "Freight",
+        "grandTotal": "Grand Total"
+      },
+      "receipt": {
+        "title": "Receipt Status",
+        "ordered": "Ordered",
+        "received": "Received",
+        "pending": "Pending",
+        "units_one": "{{count}} unit",
+        "units_other": "{{count}} units",
+        "postGrn": "Post Goods Receipt Note (GRN)"
+      },
+      "linked": {
+        "title": "Linked Documents",
+        "indent": "Indent",
+        "quotation": "Quotation",
+        "rateComparison": "Rate Comparison Sheet",
+        "vendorProfile": "Vendor Profile"
+      }
+    },
+    "grn": {
+      "title": "Goods Receipt Note (GRN)",
+      "autoNumber": "{{number}} (auto)",
+      "fields": {
+        "grnNo": "GRN No.",
+        "receiptDate": "Receipt Date",
+        "invoiceNo": "Invoice No.",
+        "invoiceDate": "Invoice Date",
+        "receivedBy": "Received By",
+        "qcStatus": "QC Status",
+        "store": "Store",
+        "vehicle": "Vehicle / Challan",
+        "remarks": "Remarks"
+      },
+      "columns": {
+        "item": "Item",
+        "batch": "Batch",
+        "expiry": "Expiry",
+        "ordered": "Ordered",
+        "alreadyReceived": "Already Received",
+        "receivingNow": "Receiving Now",
+        "qc": "QC"
+      },
+      "qcRow": {
+        "pass": "Pass",
+        "fail": "Fail",
+        "hold": "Hold"
+      },
+      "qcStatus": {
+        "passed": "Passed",
+        "failed": "Failed",
+        "pending": "Pending"
+      },
+      "remarksPlaceholder": "Any discrepancy, breakage, short supply, cold-chain note...",
+      "saveDraft": "Save Draft",
+      "post": "Post GRN"
+    }
+  },
+  "currentStock": {
+    "list": {
+      "title": "Current Stock",
+      "subtitle": "Real-time",
+      "refresh": "Refresh",
+      "export": "Export",
+      "exit": "Exit",
+      "stockRegister": "Stock Register",
+      "columns": {
+        "date": "Date",
+        "itemName": "Item Name",
+        "category": "Category",
+        "price": "Price",
+        "qty": "Qty",
+        "status": "Status",
+        "action": "Action"
+      },
+      "status": {
+        "in_stock": "In Stock",
+        "low_stock": "Low Stock",
+        "out_of_stock": "Out of Stock"
+      },
+      "actions": {
+        "view": "View",
+        "transfer": "Transfer",
+        "adjust": "Adjust",
+        "return": "Return",
+        "barcode": "Barcode"
+      },
+      "stats": {
+        "totalItems": "Total Items",
+        "inventoryValue": "Inventory Value",
+        "availableStock": "Available Stock",
+        "reservedStock": "Reserved Stock",
+        "nearExpiry": "Near Expiry",
+        "expired": "Expired",
+        "outOfStock": "Out of Stock",
+        "lowStock": "Low Stock"
+      }
+    },
+    "quick": {
+      "barcode": {
+        "title": "Barcode Preview",
+        "ariaLabel": "Barcode"
+      },
+      "transfer": {
+        "title": "Quick Stock Transfer"
+      },
+      "adjust": {
+        "title": "Quick Stock Adjustment"
+      },
+      "return": {
+        "title": "Quick Stock Return"
+      },
+      "fields": {
+        "fromStore": "From Store",
+        "toStore": "To Store",
+        "availableQty": "Available Qty",
+        "transferQty": "Transfer Qty",
+        "adjustmentType": "Adjustment Type",
+        "currentQty": "Current Qty",
+        "adjustmentQty": "Adjustment Qty",
+        "newQty": "New Qty",
+        "returnType": "Return Type",
+        "vendorDept": "Vendor / Dept",
+        "returnQty": "Return Qty",
+        "referencePo": "Reference PO",
+        "reason": "Reason"
+      },
+      "adjustmentTypes": {
+        "damage": "Damage",
+        "expired": "Expired",
+        "correction": "Correction",
+        "stock_count": "Stock Count"
+      },
+      "returnTypes": {
+        "vendor_return": "Vendor Return",
+        "department_return": "Department Return"
+      },
+      "goToFullForm": "Go to Full Form"
+    },
+    "view": {
+      "exit": "Exit",
+      "tabs": {
+        "overview": "Overview",
+        "batchDetails": "Batch Details",
+        "stockMovement": "Stock Movement",
+        "storeWiseStock": "Store Wise Stock",
+        "auditHistory": "Audit History"
+      },
+      "movement": {
+        "types": {
+          "in": "IN",
+          "out": "OUT",
+          "transfer": "TRANSFER",
+          "adjustment": "ADJUSTMENT"
+        }
+      },
+      "overview": {
+        "fields": {
+          "itemCode": "Item Code",
+          "category": "Category",
+          "unit": "Unit",
+          "store": "Store",
+          "location": "Location",
+          "preferredVendor": "Preferred Vendor",
+          "currentQty": "Current Qty",
+          "reservedQty": "Reserved Qty",
+          "reorderLevel": "Reorder Level",
+          "minStock": "Min Stock",
+          "maxStock": "Max Stock",
+          "status": "Status"
+        },
+        "status": {
+          "critical": "Critical",
+          "low": "Low",
+          "normal": "Normal",
+          "in_stock": "In Stock"
+        }
+      },
+      "batchDetails": {
+        "vendorDetails": "Vendor Details",
+        "columns": {
+          "batch": "Batch",
+          "mfgDate": "Mfg Date",
+          "expiry": "Expiry",
+          "qty": "Qty",
+          "location": "Location",
+          "status": "Status"
+        }
+      },
+      "storeWise": {
+        "vendorDetails": "Vendor Details",
+        "columns": {
+          "store": "Store",
+          "available": "Available",
+          "reserved": "Reserved",
+          "min": "Min"
+        }
+      }
+    }
+  },
+  "goodReceiptNote": {
+    "status": {
+      "pending": "Pending",
+      "partially_received": "Partially Received",
+      "completed": "Completed",
+      "rejected": "Rejected",
+      "draft": "Draft",
+      "verified": "Verified",
+      "approved": "Approved"
+    },
+    "columns": {
+      "grnNo": "GRN no",
+      "poNumber": "PO Number",
+      "vendor": "Vendor",
+      "invoiceChallan": "Invoice/Challan",
+      "receivedOn": "Received On",
+      "store": "Store",
+      "ordered": "Ordered",
+      "received": "Received",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "valueSar": "Value (SAR)",
+      "qc": "QC",
+      "status": "Status",
+      "action": "Action"
+    },
+    "actions": {
+      "viewDetails": "View Details",
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "list": {
+      "title": "Good Receipt Note (GRN)",
+      "subtitle": "Receive vendor deliveries and update inventory",
+      "exit": "Exit",
+      "export": "Export",
+      "newGrn": "New GRN",
+      "currency": "SAR",
+      "register": "Good Receipt Register",
+      "stats": {
+        "total": "Total GRNs",
+        "pendingQc": "Pending Qc Verification",
+        "partiallyReceived": "Partially Received",
+        "completed": "Completed GRN",
+        "inTransit": "In Transit POs",
+        "receiptValue": "Receipt value (MTD)"
+      }
+    },
+    "view": {
+      "against": "Against",
+      "received": "Received",
+      "export": "Export",
+      "postToInventory": "Post to Inventory",
+      "paymentProcessing": "Payment Processing",
+      "tabs": {
+        "receivedItems": "Received Items",
+        "qcReport": "QC Report",
+        "inventoryUpdate": "Inventory Update",
+        "attachments": "Attachments",
+        "activityTimeline": "Activity Timeline"
+      },
+      "details": {
+        "grnNo": "GRN No",
+        "poReference": "PO Reference",
+        "vendor": "Vendor",
+        "invoiceNoDate": "Invoice No / Date",
+        "challanNo": "Challan No",
+        "warehouseStore": "Warehouse / Store",
+        "transporter": "Transporter",
+        "vehicleDriver": "Vehicle / Driver",
+        "receivedBy": "Received By",
+        "qcBy": "QC By",
+        "receivedDate": "Received Date",
+        "status": "Status"
+      },
+      "summary": {
+        "totalOrdered": "Total Ordered",
+        "totalReceived": "Total Received",
+        "accepted": "Accepted",
+        "rejectedDamaged": "Rejected / Damaged",
+        "shortQty": "Short Qty",
+        "acceptedValue": "Accepted Value"
+      },
+      "actions": {
+        "purchaseShort": "Purchase Short",
+        "purchaseReturn": "Purchase Return",
+        "invoiceVerification": "Invoice Verification"
+      }
+    },
+    "vendorDetails": "Vendor Details",
+    "itemColumns": {
+      "itemName": "Item Name",
+      "batchSerial": "Batch / Serial",
+      "mfg": "Mfg",
+      "expiry": "Expiry",
+      "ordered": "Ordered",
+      "received": "Received",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "damaged": "Damaged",
+      "bin": "Bin",
+      "rate": "Rate",
+      "value": "Value",
+      "remarks": "Remarks"
+    },
+    "inventoryUpdate": {
+      "columns": {
+        "txnNo": "Txn No",
+        "type": "Type",
+        "item": "Item",
+        "batch": "Batch",
+        "qty": "Qty",
+        "bin": "Bin",
+        "store": "Store",
+        "postedAt": "Posted At"
+      }
+    },
+    "attachments": {
+      "description": "Invoice, delivery challan, QC report and condition photographs.",
+      "upload": "Upload Document",
+      "download": "Download {{name}}",
+      "types": {
+        "invoice": "Invoice",
+        "challan": "Challan",
+        "qcReport": "QC Report",
+        "photo": "Photo"
+      }
+    },
+    "activity": {
+      "vendorDispatchConfirmed": "Vendor Dispatch Confirmed",
+      "grnCreatedDraft": "GRN Created (Draft)",
+      "qualityCheckPassed": "Quality Check Passed",
+      "inventoryUpdated": "Inventory Updated",
+      "purchaseShortAutoCreated": "Purchase Short Auto-Created",
+      "purchaseReturnRaised": "Purchase Return Raised",
+      "invoiceReceived": "Invoice Received"
+    }
+  },
+  "indentsB": {
+    "state": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "list": {
+      "title": "All Indents List",
+      "addIndent": "Add Indent",
+      "exit": "Exit",
+      "tableName": "Indent",
+      "viewIndent": "View Indent",
+      "columns": {
+        "indentDate": "Indent Date",
+        "indentNo": "Indent No",
+        "active": "Active",
+        "action": "Action"
+      }
+    },
+    "form": {
+      "itemList": "Item List"
+    },
+    "vendorModal": {
+      "columns": {
+        "selectedItems": "Selected Items",
+        "quantity": "Quantity",
+        "vendorType": "Vendor Type",
+        "vendorName": "Vendor Name",
+        "email": "Email",
+        "contactPerson": "Contact Person",
+        "mobile": "Mobile",
+        "commercialRegNo": "Commercial Reg. No"
+      }
+    },
+    "submitPopup": {
+      "title": "Indent Submitted Successfully",
+      "submitted": "Indent <b>{{indentNo}}</b> has been submitted for RFQ.",
+      "vendorsNotified_one": "<b>{{count}} vendor</b> will be notified.",
+      "vendorsNotified_other": "<b>{{count}} vendors</b> will be notified.",
+      "itemsAdded_one": "{{count}} item added",
+      "itemsAdded_other": "{{count}} items added",
+      "vendorsMapped_one": "{{count}} eligible vendor mapped",
+      "vendorsMapped_other": "{{count}} eligible vendors mapped",
+      "routed": "Routed to Purchase Department for review",
+      "stayHere": "Stay here",
+      "goToList": "Go to Indent List"
+    },
+    "view": {
+      "title": "Indent",
+      "subtitle": "Pharmacy · Medicines · Created by <b>{{creator}}</b> on <b>{{date}}</b>",
+      "exit": "Exit",
+      "sendRfq": "Send RFQ to Vendors",
+      "summary": {
+        "status": "Status",
+        "priority": "Priority",
+        "items": "Items",
+        "estimatedValue": "Estimated Value",
+        "sarAmount": "SAR {{amount}}",
+        "mappedVendors": "Mapped Vendors"
+      },
+      "tabs": {
+        "items": "Items",
+        "vendorDetails": "Vendor Details",
+        "quotations": "Quotations ({{number}})",
+        "timeline": "Timeline"
+      }
+    },
+    "status": {
+      "draft": "Draft",
+      "pending": "Pending",
+      "pending_approval": "Pending Approval",
+      "submitted": "Submitted",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "rfq_sent": "RFQ Sent",
+      "quotation_received": "Quotation Received",
+      "quotations_received": "Quotations Received",
+      "po_created": "PO Created",
+      "partially_received": "Partially Received",
+      "completed": "Completed",
+      "closed": "Closed",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "routine": "Routine",
+      "normal": "Normal",
+      "urgent": "Urgent",
+      "emergency": "Emergency",
+      "high": "High",
+      "low": "Low"
+    },
+    "rfqStatus": {
+      "received": "Received",
+      "negotiating": "Negotiating",
+      "pending": "Pending",
+      "sent": "Sent",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "expired": "Expired",
+      "submitted": "Submitted"
+    },
+    "items": {
+      "tableName": "Indent Items",
+      "noRemarks": "No remarks",
+      "columns": {
+        "item": "Medicine / Item",
+        "type": "Type",
+        "category": "Category",
+        "unit": "Unit",
+        "required": "Required",
+        "batchStatus": "Batch Status",
+        "remarks": "Remarks"
+      }
+    },
+    "vendors": {
+      "tableName": "Vendor Details",
+      "columns": {
+        "vendorName": "Vendor Name",
+        "email": "Email",
+        "phone": "Phone",
+        "vatRegistrationNo": "VAT Registration No",
+        "commercialRegNo": "Commercial Reg. No",
+        "mapping": "Mapping",
+        "rfqStatus": "RFQ Status",
+        "action": "Action"
+      }
+    },
+    "quotations": {
+      "tableName": "Quotation Details",
+      "columns": {
+        "quotationCode": "Quotation Code",
+        "vendorName": "Vendor Name",
+        "quotationDate": "Quotation Date",
+        "validUntil": "Valid Until",
+        "items": "Items",
+        "status": "Status",
+        "action": "Action"
+      }
+    },
+    "timeline": {
+      "pending": "Pending",
+      "actors": {
+        "purchase": "{{name}} (Purchase)"
+      },
+      "events": {
+        "created": "Indent Created",
+        "approvedByHead": "Approved by Department Head",
+        "rfqSent_one": "RFQ Sent to {{count}} Vendor",
+        "rfqSent_other": "RFQ Sent to {{count}} Vendors",
+        "quotationsReceived": "Quotations Received ({{received}} of {{total}})",
+        "rateComparison": "Rate Comparison",
+        "vendorSelection": "Vendor Selection & PO"
+      }
+    }
+  },
+  "stockAdjustment": {
+    "status": {
+      "in_stock": "In Stock",
+      "low_stock": "Low Stock",
+      "out_of_stock": "Out of Stock",
+      "pending": "Pending"
+    },
+    "type": {
+      "stock_correction": "Stock Correction"
+    },
+    "timeline": {
+      "adjustment_created": "Adjustment created",
+      "submitted_for_approval": "Submitted for approval",
+      "awaiting_approval": "Awaiting approval"
+    },
+    "form": {
+      "adjustmentNumber": "Adjustment Number",
+      "date": "Date",
+      "selectTenant": "Select Tenant",
+      "store": "Store",
+      "adjustmentType": "Adjustment Type",
+      "enterEntityType": "Enter Entity Type",
+      "referenceDocument": "Reference Document",
+      "referenceDocumentPlaceholder": "Damaged during handling/expired etc",
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "title": "Stock Adjustment Creation",
+      "description": "Correct inventory records",
+      "saveDraft": "Save Draft",
+      "submitQuotation": "Submit Quotation"
+    },
+    "view": {
+      "heading": "Adjustment",
+      "exit": "Exit",
+      "approve": "Approve",
+      "reject": "Reject",
+      "adjustmentNo": "Adjustment No",
+      "date": "Date",
+      "store": "Store",
+      "type": "Type",
+      "remarks": "Remarks",
+      "adjustedBy": "Adjusted By",
+      "approvedBy": "Approved By",
+      "status": "Status",
+      "adjustedItems": "Adjusted Items",
+      "adjustedItemsPageName": "Adjusted Items",
+      "itemCode": "Item Code",
+      "item": "Item",
+      "batch": "Batch",
+      "qtyBefore": "Qty Before",
+      "adjQty": "Adj Qty",
+      "qtyAfter": "Qty After",
+      "unit": "Unit",
+      "timelineHeading": "Activity Timeline & Audit"
+    },
+    "list": {
+      "title": "Stock Adjustment",
+      "subtitle": "Adjust inventory for damages, expiries and physical verifications",
+      "exit": "Exit",
+      "export": "Export",
+      "newAdjustment": "New Adjustment",
+      "adjustmentsHeading": "Adjustments",
+      "stats": {
+        "totalAdjustment": "Total Adjustment",
+        "damage": "Damage",
+        "expiry": "Expiry",
+        "physicalCount": "Physical Count",
+        "stockCorrection": "Stock Correction",
+        "pendingApproval": "Pending Approval"
+      },
+      "columns": {
+        "adjustmentNo": "Adjustment No",
+        "date": "Date",
+        "store": "Store",
+        "reason": "Reason",
+        "items": "Items",
+        "qty": "Qty",
+        "status": "Status",
+        "action": "Action"
+      },
+      "actions": {
+        "viewDetails": "View Details",
+        "approve": "Approve",
+        "reject": "Reject",
+        "adjust": "Adjust"
+      }
+    }
+  },
+  "inventory": {
+    "title": "Inventory",
+    "recentMovements": "Recent Stock Movements",
+    "addNewItem": "Add New Item",
+    "download": "Download",
+    "status": {
+      "in_stock": "In Stock",
+      "low_stock": "Low Stock",
+      "out_of_stock": "Out of Stock"
+    },
+    "stats": {
+      "inStockItems": {
+        "title": "In Stock Items",
+        "subtext": "All items available"
+      },
+      "lowStockItems": {
+        "title": "Low Stock Items",
+        "subtext": "Reorder soon"
+      },
+      "outOfStockItems": {
+        "title": "Out of Stock Items",
+        "subtext": "Need immediate attention"
+      },
+      "totalStockValue": {
+        "title": "Total Stock Value",
+        "subtext": "All items value"
+      }
+    },
+    "columns": {
+      "date": "Date",
+      "itemName": "Item Name",
+      "category": "Category",
+      "price": "Price",
+      "qty": "Qty",
+      "status": "Status",
+      "action": "Action"
+    }
+  },
+  "stockTransfer": {
+    "form": {
+      "transferNumber": "Transfer Number",
+      "transferDate": "Transfer Date",
+      "selectTenant": "Select Tenant",
+      "fromStore": "From Store",
+      "requestedBy": "Requested By",
+      "priority": "Priority",
+      "transferReason": "Transfer Reason",
+      "enterEntityType": "Enter Entity Type",
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "list": {
+      "title": "Stock Transfer",
+      "subtitle": "Transfer stock between stores and locations",
+      "exit": "Exit",
+      "export": "Export",
+      "newTransfer": "New Transfer",
+      "transfers": "Transfers"
+    },
+    "stats": {
+      "totalTransfers": "Total Transfers",
+      "draft": "Draft",
+      "pending": "Pending",
+      "approved": "Approved",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "columns": {
+      "date": "Date",
+      "itemName": "Item Name",
+      "category": "Category",
+      "price": "Price",
+      "qty": "Qty",
+      "status": "Status"
+    },
+    "status": {
+      "in_stock": "In Stock",
+      "low_stock": "Low Stock",
+      "out_of_stock": "Out of Stock",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "priority": {
+      "normal": "Normal"
+    },
+    "actions": {
+      "viewDetails": "View Details",
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "create": {
+      "title": "New Stock Transfer Creation",
+      "subtitle": "Transfer Inventory between stores",
+      "saveDraft": "Save Draft",
+      "submitQuotation": "Submit Quotation"
+    },
+    "view": {
+      "title": "Transfer",
+      "exit": "Exit",
+      "transferNumber": "Transfer Number",
+      "date": "Date",
+      "fromStore": "From Store",
+      "toStore": "To Store",
+      "requestedBy": "Requested By",
+      "approvedBy": "Approved By",
+      "priority": "Priority",
+      "status": "Status",
+      "transferredItems": "Transferred Items",
+      "activityTimeline": "Activity Timeline",
+      "attachments": "Attachments",
+      "columns": {
+        "itemCode": "Item Code",
+        "item": "Item",
+        "batch": "Batch",
+        "expiry": "Expiry",
+        "qty": "Qty",
+        "unit": "Unit"
+      },
+      "timeline": {
+        "created": "Transfer created",
+        "submitted": "Submitted for approval",
+        "approved": "Approved",
+        "deducted": "Stock deducted from source store",
+        "received": "Received at destination store"
+      }
+    },
+    "approveModal": {
+      "title": "Approve Transfer",
+      "question": "Approve <strong>{{number}}</strong> for <strong>{{qty}}</strong> units from <strong>{{from}}</strong> to <strong>{{to}}</strong>?",
+      "remarks": "Approval Remarks",
+      "confirm": "Confirm Approve"
+    },
+    "rejectModal": {
+      "title": "Reject Transfer",
+      "question": "Reject <strong>{{number}}</strong>? Please provide a reason.",
+      "reason": "Rejection Reason",
+      "confirm": "Confirm Reject"
+    }
+  },
+  "lowStockAlert": {
+    "list": {
+      "title": "Low Stock Alerts",
+      "subtitle": "Items below reorder level requiring procurement action",
+      "exit": "Exit",
+      "export": "Export",
+      "bulkCreateIndent": "Bulk Create Indent",
+      "tableTitle": "Low Stock Alerts"
+    },
+    "stats": {
+      "lowStockItems": "Low Stock Items",
+      "criticalStock": "Critical Stock",
+      "outOfStock": "Out Of Stock",
+      "reorderPending": "Reorder Pending",
+      "purchasePending": "Purchase Pending"
+    },
+    "columns": {
+      "itemCode": "Item Code",
+      "item": "Item",
+      "store": "Store",
+      "available": "Available",
+      "min": "Min",
+      "max": "Max",
+      "reorder": "Reorder",
+      "suggestedPoQty": "Suggested PO Qty",
+      "preferredVendor": "Preferred Vendor",
+      "leadDays": "Lead (Days)",
+      "status": "Status"
+    },
+    "status": {
+      "paid": "Paid",
+      "pending": "Pending"
+    },
+    "legacy": {
+      "code": "Code",
+      "name": "Name",
+      "colorCode": "Color Code",
+      "duration": "Duration",
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "view": {
+      "exit": "Exit",
+      "transfer": "Transfer",
+      "createIndent": "Create Indent",
+      "status": "Status",
+      "critical": "Critical",
+      "purchaseHistory": "Recent Purchase History",
+      "leadDays_one": "{{count}} day",
+      "leadDays_other": "{{count}} days",
+      "details": {
+        "code": "Code",
+        "store": "Store",
+        "available": "Available",
+        "min": "Min",
+        "max": "Max",
+        "reorderLevel": "Reorder Level",
+        "suggestedQty": "Suggested Qty",
+        "preferredVendor": "Preferred Vendor",
+        "leadTime": "Lead Time"
+      },
+      "columns": {
+        "poNo": "PO No",
+        "date": "Date",
+        "vendor": "Vendor",
+        "qty": "Qty",
+        "rateSar": "Rate (SAR)"
+      }
+    }
+  },
+  "stockReturn": {
+    "title": "Stock Return",
+    "subtitle": "Return inventory to vendors or receive back from departments",
+    "exit": "Exit",
+    "export": "Export",
+    "newReturn": "New Return",
+    "listTitle": "Stock Return List",
+    "stats": {
+      "totalReturns": "Total Returns",
+      "toVendor": "To Vendor",
+      "fromDepartment": "From department",
+      "expiredDamaged": "Expired/damaged",
+      "pendingApproval": "Pending Approval"
+    },
+    "columns": {
+      "adjustmentNo": "Adjustment No",
+      "date": "Date",
+      "store": "Store",
+      "reason": "Reason",
+      "items": "Items",
+      "qty": "Qty",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "in_stock": "In Stock",
+      "low_stock": "Low Stock",
+      "out_of_stock": "Out of Stock"
+    },
+    "actions": {
+      "viewDetails": "View Details",
+      "approve": "Approve",
+      "adjust": "Adjust",
+      "reject": "Reject"
+    },
+    "create": {
+      "title": "Return Stock Creation",
+      "subtitle": "Transfer Inventory between stores",
+      "saveDraft": "Save Draft",
+      "submitQuotation": "Submit Quotation"
+    },
+    "form": {
+      "returnNumber": "Return Number",
+      "returnDate": "Return Date",
+      "selectTenant": "Select Tenant",
+      "fromStore": "From Store",
+      "requestedBy": "Requested By",
+      "priority": "Priority",
+      "transferReason": "Transfer Reason",
+      "enterEntityType": "Enter Entity Type",
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  },
+  "expiryManagement": {
+    "title": "Expiry Management",
+    "subtitle": "Track batches nearing expiry and expired stock",
+    "exit": "Exit",
+    "export": "Export",
+    "newReturn": "New Return",
+    "register": "Expiry Register",
+    "empty": "No expiry records found",
+    "selectAll": "Select all rows",
+    "selectBatch": "Select batch {{batch}}",
+    "actionsFor": "Actions for {{batch}}",
+    "dayUnit": "d",
+    "showing": "Showing 1 to {{to}} of {{total}} items",
+    "rows": "Rows:",
+    "rowsPerPage": "Rows per page",
+    "tabs": {
+      "all": "All",
+      "near30": "Near Expiry (30 days)",
+      "near60": "Near Expiry (60 days)",
+      "expired": "Expired"
+    },
+    "stats": {
+      "nearExpiryToday": "Near Expiry Today",
+      "within7Days": "Within 7 Days",
+      "within30Days": "Within 30 Days",
+      "expired": "Expired",
+      "totalExpiredLoss": "Total Expired Loss"
+    },
+    "columns": {
+      "batch": "Batch",
+      "itemCode": "Item Code",
+      "item": "Item",
+      "store": "Store",
+      "vendor": "Vendor",
+      "mfgDate": "Mfg Date",
+      "expiry": "Expiry",
+      "days": "Days",
+      "availableQty": "Available Qty",
+      "valueSar": "Value (SAR)",
+      "status": "Status",
+      "actions": "Actions",
+      "action": "Action"
+    },
+    "status": {
+      "paid": "Paid",
+      "pending": "Pending",
+      "ok": "OK",
+      "critical": "Critical",
+      "expiring": "Expiring"
+    },
+    "view": {
+      "returnToVendor": "Return to Vendor",
+      "dispose": "Dispose",
+      "batchHistory": "Batch History",
+      "details": {
+        "batch": "Batch",
+        "itemCode": "Item Code",
+        "store": "Store",
+        "vendor": "Vendor",
+        "mfgDate": "Mfg Date",
+        "expiry": "Expiry",
+        "daysRemaining": "Days Remaining",
+        "availableQty": "Available Qty",
+        "value": "Value",
+        "status": "Status"
+      },
+      "history": {
+        "grnReceived_one": "GRN received - {{count}} unit",
+        "grnReceived_other": "GRN received - {{count}} units",
+        "transferred_one": "Transferred {{count}} unit to {{store}}",
+        "transferred_other": "Transferred {{count}} units to {{store}}",
+        "consumption_one": "Consumption: {{count}} unit",
+        "consumption_other": "Consumption: {{count}} units",
+        "flagged": "Batch flagged as Near Expiry"
+      },
+      "daysValue_one": "{{count}} day",
+      "daysValue_other": "{{count}} days"
+    }
+  }
+}

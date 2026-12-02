@@ -1,0 +1,1994 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "admission": {
+    "options": {
+      "admissionType": {
+        "elective": "Elective",
+        "emergency": "Emergency",
+        "transfer_in": "Transfer-in"
+      },
+      "admitSource": {
+        "physician_referral": "Physician Referral",
+        "emergency_department": "Emergency Department",
+        "direct_admission": "Direct Admission",
+        "opd": "OPD",
+        "transfer_from_another_facility": "Transfer from Another Facility",
+        "court_order_mlc": "Court Order/MLC",
+        "other": "Other"
+      },
+      "arrivalMode": {
+        "ambulance": "Ambulance",
+        "walk_in": "Walk-in",
+        "wheelchair": "Wheelchair",
+        "stretcher": "Stretcher",
+        "other": "Other"
+      },
+      "patientClass": {
+        "inpatient": "Inpatient",
+        "day_case": "Day Case",
+        "observation": "Observation"
+      },
+      "priority": {
+        "routine": "Routine",
+        "urgent": "Urgent",
+        "emergency": "Emergency"
+      },
+      "levelOfCare": {
+        "icu": "ICU",
+        "hdu": "HDU",
+        "step_down": "Step-down",
+        "telemetry": "Telemetry",
+        "general_ward": "General Ward"
+      },
+      "financialClass": {
+        "self_pay": "Self-Pay",
+        "insured": "Insured",
+        "government_scheme": "Government Scheme",
+        "corporate": "Corporate"
+      },
+      "dietPreference": {
+        "regular": "Regular",
+        "diabetic": "Diabetic",
+        "renal": "Renal",
+        "npo": "NPO",
+        "soft": "Soft",
+        "other": "Other"
+      },
+      "codeStatus": {
+        "full_code": "Full Code",
+        "dnr": "DNR",
+        "dni": "DNI",
+        "not_documented": "Not Documented"
+      },
+      "isolationPrecaution": {
+        "none": "None",
+        "contact": "Contact",
+        "droplet": "Droplet",
+        "airborne": "Airborne"
+      },
+      "dischargeDisposition": {
+        "home": "Home",
+        "home_with_home_health": "Home with Home Health",
+        "transferred_to_another_hospital": "Transferred to Another Hospital",
+        "skilled_nursing_facility": "Skilled Nursing Facility",
+        "rehabilitation_facility": "Rehabilitation Facility",
+        "hospice": "Hospice",
+        "psychiatric_facility": "Psychiatric Facility",
+        "lama_left_against_medical_advice": "LAMA (Left Against Medical Advice)",
+        "dama_discharged_against_medical_advice": "DAMA (Discharged Against Medical Advice)",
+        "absconded": "Absconded",
+        "deceased": "Deceased",
+        "other": "Other"
+      },
+      "dischargeMedicationAction": {
+        "continue": "Continue",
+        "new": "New",
+        "stopped": "Stopped",
+        "changed": "Changed"
+      },
+      "transferReason": {
+        "clinical_deterioration": "Clinical Deterioration",
+        "step_down": "Step-Down",
+        "icu_care": "ICU Care",
+        "isolation_required": "Isolation Required",
+        "bed_management": "Bed Management",
+        "patient_request": "Patient Request",
+        "departmental": "Departmental",
+        "other": "Other"
+      },
+      "conditionAtDischarge": {
+        "improved": "Improved",
+        "stable": "Stable",
+        "unchanged": "Unchanged",
+        "deteriorated": "Deteriorated",
+        "deceased": "Deceased"
+      }
+    },
+    "status": {
+      "admitted": "Admitted",
+      "discharged": "Discharged",
+      "transferred": "Transferred",
+      "cancelled": "Cancelled",
+      "pending": "Pending",
+      "completed": "Completed"
+    },
+    "sections": {
+      "core": "Patient & Core Info",
+      "physicians": "Physicians & Diagnosis",
+      "encounter": "Encounter Classification",
+      "readmission": "Readmission & Transfer",
+      "wardRoomBed": "Ward / Room / Bed",
+      "clinicalSafety": "Clinical Safety",
+      "governance": "Clinical Governance",
+      "specialNeedsMlc": "Special Needs & MLC",
+      "dischargePlanning": "Discharge Planning",
+      "review": "Remarks & Review"
+    },
+    "table": {
+      "headers": {
+        "admission": "Admission",
+        "patient": "Patient",
+        "location": "Location",
+        "clinical": "Clinical",
+        "dischargeStay": "Discharge / Stay",
+        "careTeam": "Care Team",
+        "flags": "Flags",
+        "action": "Action"
+      },
+      "cells": {
+        "mrn": "MRN",
+        "isolation": "{{type}} Isolation",
+        "allergyReviewPending": "Allergy Review Pending",
+        "los": "LOS: {{days}}d",
+        "expected": "Expected:",
+        "to": "To:",
+        "condition": "Condition:",
+        "by": "By:",
+        "attending": "Attending",
+        "admitting": "Admitting",
+        "referring": "Referring"
+      },
+      "flags": {
+        "reAdmission": "Re-admission",
+        "vip": "VIP",
+        "mlc": "MLC",
+        "directive": "Directive",
+        "consent": "Consent",
+        "dischargeReady": "Discharge Ready"
+      },
+      "actions": {
+        "viewDetails": "View Details",
+        "editAdmission": "Edit Admission",
+        "admissionHistory": "Admission History",
+        "vitals": "Vitals & Monitoring",
+        "medicationOrders": "Medication Orders",
+        "nursingNotes": "Nursing Notes",
+        "intakeOutput": "Intake & Output",
+        "doctorNotes": "Doctor Notes (SOAP)",
+        "patientSafety": "Patient Safety",
+        "referrals": "Referrals",
+        "transferPatient": "Transfer Patient",
+        "dischargePatient": "Discharge Patient",
+        "printDischargeSummary": "Print Discharge Summary",
+        "otTransfer": "OT Transfer"
+      }
+    },
+    "badges": {
+      "mlcTitle": "Medico-Legal Case",
+      "vipTitle": "VIP Patient"
+    },
+    "form": {
+      "dividers": {
+        "core": "Patient & Core Info",
+        "physicians": "Physicians & Diagnosis",
+        "encounter": "Encounter Classification",
+        "readmission": "Readmission & Transfer",
+        "wardRoomBed": "Ward / Room / Bed Assignment",
+        "clinicalSafety": "Clinical Safety Snapshot",
+        "specialNeedsMlc": "Special Needs & MLC",
+        "dischargePlanning": "Discharge Planning",
+        "review": "Remarks & Review"
+      },
+      "labels": {
+        "admissionNumber": "Admission Number",
+        "patient": "Patient",
+        "status": "Status",
+        "admissionType": "Admission Type",
+        "admitSource": "Admit Source",
+        "sourceOPDVisit": "Source OPD Visit (optional)",
+        "admissionDate": "Admission Date",
+        "admissionDateTime": "Admission Date & Time",
+        "arrivalMode": "Arrival Mode",
+        "expectedLOS": "Expected Length of Stay (days)",
+        "admittingPhysician": "Admitting Physician",
+        "attendingPhysician": "Attending Physician",
+        "referringPhysician": "Referring Physician",
+        "admittingDiagnosis": "Admitting Diagnosis",
+        "hospitalService": "Hospital / Medical Service",
+        "secondaryDiagnoses": "Secondary / Comorbid Diagnoses (optional)",
+        "chiefComplaints": "Chief Complaints (optional)",
+        "relevantHistory": "Relevant History (optional)",
+        "historyOfPresentIllness": "History of Present Illness (optional)",
+        "pastSurgicalHistory": "Past Surgical History (optional)",
+        "familySocialHistory": "Family & Social History (optional)",
+        "homeMedicationHistory": "Home Medications (prior to admission) (optional)",
+        "initialExaminationFindings": "Initial Examination Findings (optional)",
+        "patientClass": "Patient Class",
+        "priority": "Priority",
+        "levelOfCare": "Level of Care",
+        "financialClass": "Financial Class",
+        "readmissionContext": "Readmission & Transfer Context",
+        "transferringFacilityName": "Transferring Facility Name",
+        "wardRoomBed": "Ward / Room / Bed",
+        "ward": "Ward",
+        "room": "Room",
+        "bed": "Bed",
+        "heightCm": "Height (cm)",
+        "weightKg": "Weight (kg)",
+        "dietPreference": "Diet Preference",
+        "allergiesReviewed": "Allergies Reviewed",
+        "governance": "Clinical Governance",
+        "vip": "VIP",
+        "specialArrangements": "Special Arrangements (e.g. Interpreter, Wheelchair, Attendant)",
+        "preferredLanguage": "Preferred Language",
+        "mlc": "Medico-Legal Case",
+        "dischargeReady": "Discharge Ready",
+        "expectedDischargeDate": "Expected Discharge Date",
+        "remarks": "Remarks",
+        "reviewSummary": "Review Summary"
+      },
+      "text": {
+        "sourceOPDVisitSearch": "Search this patient's OPD visits...",
+        "sourceOPDVisitSelectPatient": "Select a patient first",
+        "sourceOPDVisitHelp": "If this admission was converted from an OPD visit, link it here.",
+        "visit": "Visit",
+        "visitShort": "Visit {{id}}…",
+        "noVacantBeds": "No vacant beds in this room",
+        "allergiesReviewedCheckbox": "Allergies reviewed and confirmed at admission",
+        "vipPatient": "VIP Patient",
+        "dischargeReadyCheckbox": "Patient is ready for discharge",
+        "dischargeReadyHelp": "Flags this admission on the discharge-planning worklist. This does not discharge the patient — that is a separate, deliberate action."
+      },
+      "blocks": {
+        "statusHelp": "Managed by the admission workflow — not editable here.",
+        "mlcTitle": "Medico-Legal Case (MLC)",
+        "mlcHelp": "Mark if this admission involves a medico-legal case (e.g. assault, accident, poisoning) requiring police/legal reporting.",
+        "mlcRemarks": "MLC Remarks",
+        "mlcRemarksPlaceholder": "MLC details (e.g. FIR number, reporting police station)...",
+        "reAdmissionTitle": "This is a Re-Admission",
+        "reAdmissionHelp": "Mark if the patient is being re-admitted for a related/ongoing episode of care, and link the prior admission below.",
+        "previousAdmission": "Previous Admission",
+        "previousAdmissionSearch": "Search by admission number...",
+        "linkedTo": "Linked to: {{number}}",
+        "reAdmissionReason": "Re-Admission Reason",
+        "reAdmissionReasonPlaceholder": "Reason for re-admission...",
+        "governanceTitle": "Clinical Governance",
+        "governanceHelp": "Code status, isolation precautions and consent — reviewed at admission.",
+        "codeStatus": "Code Status",
+        "codeStatusPlaceholder": "Select code status...",
+        "isolationPrecaution": "Isolation Precaution",
+        "isolationPrecautionPlaceholder": "Select isolation precaution...",
+        "advanceDirective": "Advance Directive on File",
+        "consent": "General treatment consent obtained",
+        "bedAssignmentLabel": "Ward / Room / Bed",
+        "bedAssignmentHelp": "Bed assignment is locked at admission — not editable here."
+      },
+      "validation": {
+        "completeRequiredIn": "Please complete required fields in: {{sections}}.",
+        "reviewHighlighted": "Please review the highlighted fields before submitting."
+      }
+    },
+    "review": {
+      "title": "Review before you submit",
+      "intro": "Check the details below. Use “Edit” on any group to jump back and make changes — nothing is saved until you submit.",
+      "groups": {
+        "core": "Patient & Core Info",
+        "physicians": "Physicians & Diagnosis",
+        "encounter": "Encounter Classification",
+        "readmission": "Readmission & Transfer",
+        "wardRoomBed": "Ward / Room / Bed",
+        "clinicalSafety": "Clinical Safety",
+        "governance": "Clinical Governance",
+        "specialNeedsMlc": "Special Needs & MLC",
+        "dischargePlanning": "Discharge Planning",
+        "review": "Remarks"
+      },
+      "rows": {
+        "patient": "Patient",
+        "admissionType": "Admission Type",
+        "admitSource": "Admit Source",
+        "admissionDateTime": "Admission Date & Time",
+        "arrivalMode": "Arrival Mode",
+        "expectedLOS": "Expected Length of Stay (days)",
+        "sourceOPDVisit": "Source OPD Visit",
+        "admittingPhysician": "Admitting Physician",
+        "attendingPhysician": "Attending Physician",
+        "referringPhysician": "Referring Physician",
+        "admittingDiagnosis": "Admitting Diagnosis",
+        "secondaryDiagnoses": "Secondary Diagnoses",
+        "chiefComplaints": "Chief Complaints",
+        "relevantHistory": "Relevant History",
+        "historyOfPresentIllness": "History of Present Illness",
+        "pastSurgicalHistory": "Past Surgical History",
+        "familySocialHistory": "Family & Social History",
+        "homeMedicationHistory": "Home Medications (prior to admission)",
+        "initialExaminationFindings": "Initial Examination Findings",
+        "hospitalService": "Hospital / Medical Service",
+        "patientClass": "Patient Class",
+        "priority": "Priority",
+        "levelOfCare": "Level of Care",
+        "financialClass": "Financial Class",
+        "isReAdmission": "Is Re-Admission",
+        "previousAdmission": "Previous Admission",
+        "reAdmissionReason": "Re-Admission Reason",
+        "transferringFacility": "Transferring Facility",
+        "assignment": "Assignment",
+        "heightCm": "Height (cm)",
+        "weightKg": "Weight (kg)",
+        "allergiesReviewed": "Allergies Reviewed",
+        "dietPreference": "Diet Preference",
+        "codeStatus": "Code Status",
+        "isolationPrecaution": "Isolation Precaution",
+        "advanceDirective": "Advance Directive on File",
+        "consentObtained": "Consent Obtained",
+        "vip": "VIP",
+        "specialArrangements": "Special Arrangements",
+        "preferredLanguage": "Preferred Language",
+        "mlc": "Medico-Legal Case",
+        "mlcRemarks": "MLC Remarks",
+        "dischargeReady": "Discharge Ready",
+        "expectedDischargeDate": "Expected Discharge Date",
+        "remarks": "Remarks"
+      }
+    }
+  },
+  "wardMaster": {
+    "list": {
+      "title": "Ward Master",
+      "add": "Add Ward",
+      "exit": "Exit",
+      "tableName": "Ward"
+    },
+    "columns": {
+      "wardCode": "Ward Code",
+      "wardName": "Ward Name",
+      "wardType": "Ward Type",
+      "building": "Building",
+      "floor": "Floor",
+      "licensedBeds": "Licensed Beds",
+      "operationalBeds": "Operational Beds",
+      "temporarilyUnavailableBeds": "Temporarily Unavailable Beds",
+      "specialty": "Specialty",
+      "genderRestriction": "Gender Restriction",
+      "patientTypeRestriction": "Patient Type Restriction",
+      "isolationCapable": "Isolation Capable",
+      "placementConstraints": "Placement Constraints",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "wardType": {
+      "general": "General",
+      "icu": "ICU",
+      "hdu": "HDU",
+      "isolation": "Isolation",
+      "maternity": "Maternity",
+      "pediatric": "Pediatric",
+      "surgical": "Surgical"
+    },
+    "genderRestriction": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "form": {
+      "wardCode": "Ward Code",
+      "wardName": "Ward Name",
+      "wardType": "Ward Type",
+      "floor": "Floor",
+      "building": "Building",
+      "description": "Description",
+      "licensedBeds": "Licensed Beds",
+      "operationalBeds": "Operational Beds",
+      "temporarilyUnavailableBeds": "Temporarily Unavailable Beds",
+      "specialty": "Specialty",
+      "genderRestriction": "Gender Restriction",
+      "patientTypeRestriction": "Patient Type Restriction",
+      "isolationCapable": "Isolation Capable",
+      "placementConstraints": "Placement Constraints",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Ward Creation",
+      "updateTitle": "Update Ward",
+      "description": "Set up ward information",
+      "saveButton": "Save Ward",
+      "updateButton": "Update Ward"
+    },
+    "messages": {
+      "created": "Ward created successfully",
+      "updated": "Ward updated successfully"
+    }
+  },
+  "roomMaster": {
+    "list": {
+      "title": "Room Master",
+      "add": "Add Room",
+      "exit": "Exit",
+      "tableName": "Room",
+      "filterByWard": "Filter by Ward",
+      "allWards": "All Wards"
+    },
+    "columns": {
+      "roomCode": "Room Code",
+      "roomName": "Room Name",
+      "ward": "Ward",
+      "roomType": "Room Type",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "form": {
+      "ward": "Ward",
+      "roomCode": "Room Code",
+      "roomName": "Room Name",
+      "roomType": "Room Type",
+      "description": "Description",
+      "capacity": "Capacity",
+      "occupancyLimit": "Occupancy Limit",
+      "specialty": "Specialty",
+      "genderRestriction": "Gender Restriction",
+      "isolationCapable": "Isolation Capable",
+      "operationalStatus": "Operational Status",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Room Creation",
+      "updateTitle": "Update Room",
+      "description": "Set up room information",
+      "saveButton": "Save Room",
+      "updateButton": "Update Room"
+    },
+    "messages": {
+      "created": "Room created successfully",
+      "updated": "Room updated successfully"
+    },
+    "genderRestriction": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "operationalStatus": {
+      "open": "Open",
+      "blocked": "Blocked",
+      "closed": "Closed",
+      "maintenance": "Maintenance"
+    }
+  },
+  "bedMaster": {
+    "list": {
+      "title": "Bed Master",
+      "add": "Add Bed",
+      "exit": "Exit",
+      "tableName": "Bed",
+      "filterByWard": "Filter by Ward",
+      "filterByRoom": "Filter by Room",
+      "allWards": "All Wards",
+      "allRooms": "All Rooms"
+    },
+    "columns": {
+      "bedCode": "Bed Code",
+      "room": "Room",
+      "ward": "Ward",
+      "bedType": "Bed Type",
+      "dailyRate": "Daily Rate",
+      "status": "Status",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "bedStatus": {
+      "vacant": "Vacant",
+      "available": "Available",
+      "occupied": "Occupied",
+      "reserved": "Reserved",
+      "cleaning": "Cleaning",
+      "maintenance": "Maintenance"
+    },
+    "bedType": {
+      "general": "General",
+      "semi_private": "Semi-Private",
+      "private": "Private",
+      "icu": "ICU",
+      "hdu": "HDU",
+      "isolation": "Isolation"
+    },
+    "form": {
+      "ward": "Ward",
+      "room": "Room",
+      "bedCode": "Bed Code",
+      "bedType": "Bed Type",
+      "dailyRate": "Daily Rate",
+      "isolationCapable": "Isolation Capable",
+      "levelOfCare": "Level of Care",
+      "active": "Active",
+      "description": "Description",
+      "status": "Status",
+      "statusNote": "Bed status changes are managed elsewhere (admission workflow) — not editable here."
+    },
+    "levelOfCare": {
+      "general": "General",
+      "icu": "ICU",
+      "hdu": "HDU",
+      "ccu": "CCU",
+      "nicu": "NICU",
+      "picu": "PICU",
+      "emergency": "Emergency",
+      "observation": "Observation",
+      "isolation": "Isolation"
+    },
+    "create": {
+      "createTitle": "Bed Creation",
+      "updateTitle": "Update Bed",
+      "description": "Set up bed information",
+      "saveButton": "Save Bed",
+      "updateButton": "Update Bed"
+    },
+    "actions": {
+      "edit": "Edit bed",
+      "markReady": "Mark bed ready (Cleaning → Vacant)"
+    },
+    "messages": {
+      "created": "Bed created successfully",
+      "updated": "Bed updated successfully",
+      "markedReady": "Bed marked as ready (Vacant)."
+    }
+  },
+  "admCreate": {
+    "navigatorLabel": "Admission form sections",
+    "visitFallback": "Visit",
+    "listSeparator": ", ",
+    "title": {
+      "new": "New Admission",
+      "update": "Update Admission"
+    },
+    "description": {
+      "new": "Admit a patient into a vacant bed",
+      "update": "Update admission details"
+    },
+    "errors": {
+      "completeSections": "Please complete required fields in: {{sections}}.",
+      "reviewHighlighted": "Please review the highlighted fields before submitting.",
+      "selectVacantBed": "Please select a room that has an available vacant bed.",
+      "consentRequired": "Please confirm general treatment consent has been obtained."
+    },
+    "toast": {
+      "updated": "Admission updated successfully"
+    },
+    "swal": {
+      "createdTitle": "Admission Created",
+      "createdWithNumber": "Admission Number: <b><bdi>{{number}}</bdi></b>",
+      "createdBody": "Admission created successfully",
+      "ok": "OK"
+    },
+    "actions": {
+      "update": "Update Admission",
+      "save": "Save Admission",
+      "next": "Next: {{label}}"
+    }
+  },
+  "admList": {
+    "title": "IPD Admission",
+    "newAdmission": "New Admission",
+    "currentCensus": "Current Census",
+    "admissionQueue": "Admission Queue",
+    "exit": "Exit",
+    "dischargeReadyOnly": "Show discharge-ready only",
+    "tableName": "Admission/Patient",
+    "errors": {
+      "pdfFailed": "Unable to generate the discharge summary PDF"
+    }
+  },
+  "admShared": {
+    "picker": {
+      "defaultTitle": "Select an Admission",
+      "defaultDescription": "Search by patient name, MRN, or admission number.",
+      "loadError": "Unable to load admissions. Please try again.",
+      "columns": {
+        "admissionNumber": "Admission Number",
+        "patient": "Patient",
+        "location": "Ward / Room / Bed",
+        "status": "Status",
+        "action": "Action"
+      },
+      "backToAdmissions": "Back to IPD Admission",
+      "searchPlaceholder": "Search by patient name, MRN, or admission number...",
+      "tableName": "Admissions",
+      "emptyNoMatch": "No matching admissions found.",
+      "emptyNoMatchHint": "Try a different name, MRN, or admission number.",
+      "emptyStatus": "No {{status}} admissions found.",
+      "emptyAll": "No admissions found.",
+      "emptyHint": "New admissions will appear here once created."
+    },
+    "banner": {
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "ageYears": "{{age}} Y"
+    },
+    "validation": {
+      "dischargeDateRequired": "Discharge Date & Time is required",
+      "dispositionRequired": "Discharge Disposition is required",
+      "physicianRequired": "Discharging Physician is required",
+      "finalDiagnosisRequired": "Final Diagnosis is required",
+      "conditionRequired": "Condition at Discharge is required",
+      "medicationsReconciled": "Medications must be reconciled",
+      "educationProvided": "Discharge education must be provided",
+      "summaryProvided": "Discharge summary must be provided to patient"
+    }
+  },
+  "admDischarge": {
+    "title": "Discharge Patient",
+    "optionalSuffix": "(optional)",
+    "listSeparator": ", ",
+    "warning": "Discharging closes this admission and frees the bed. This action cannot be undone from this screen.",
+    "fields": {
+      "dischargeDateTime": "Discharge Date & Time",
+      "disposition": "Discharge Disposition",
+      "physician": "Discharging Physician",
+      "finalDiagnosis": "Final Diagnosis",
+      "proceduresPerformed": "Procedures Performed",
+      "conditionAtDischarge": "Condition at Discharge",
+      "summaryNotes": "Discharge Summary Notes",
+      "complications": "Complications",
+      "dateOfDeath": "Date of Death",
+      "causeOfDeath": "Cause of Death",
+      "dietAdvice": "Diet Advice",
+      "activityRestrictions": "Activity Restrictions",
+      "woundCare": "Wound Care Instructions",
+      "homeCare": "Home Care Instructions",
+      "warningSigns": "Warning Signs",
+      "patientEducationNotes": "Patient Education Notes",
+      "followUpDoctor": "Follow-up Doctor",
+      "followUpDate": "Follow-up Date",
+      "followUpInvestigations": "Follow-up Investigations Required",
+      "followUpAppointmentRef": "Follow-up Appointment Reference",
+      "referralInstructions": "Referral Instructions",
+      "emergencyContactInstructions": "Emergency Contact Instructions"
+    },
+    "checks": {
+      "medsReconciled": "Medications reconciled",
+      "educationProvided": "Discharge education provided",
+      "summaryProvided": "Discharge summary provided to patient"
+    },
+    "sections": {
+      "instructions": "Discharge Instructions",
+      "followUp": "Follow-up",
+      "medications": "Discharge Medications"
+    },
+    "followUp": {
+      "book": "Book Follow-up Appointment"
+    },
+    "placeholders": {
+      "disposition": "Select disposition...",
+      "physician": "Select discharging physician...",
+      "searchPhysicians": "Search physicians...",
+      "condition": "Select condition...",
+      "summaryNotes": "Significant findings / hospital course...",
+      "warningSigns": "Symptoms that should prompt the patient to seek immediate care...",
+      "followUpDoctor": "Select follow-up doctor...",
+      "appointmentRef": "Paste appointment ID/reference after booking, if any",
+      "searchMedicine": "Search medicine...",
+      "action": "Select action..."
+    },
+    "meds": {
+      "savedAfter": "Saved after discharge — not part of the discharge submission itself.",
+      "none": "No discharge medications added yet.",
+      "remove": "Remove medication",
+      "medicine": "Medicine",
+      "dose": "Dose",
+      "route": "Route",
+      "frequency": "Frequency",
+      "durationDays": "Duration (days, optional)",
+      "action": "Action",
+      "instructions": "Instructions",
+      "add": "Add Medication"
+    },
+    "buttons": {
+      "discharge": "Discharge Patient",
+      "discharging": "Discharging...",
+      "savingMedications": "Saving medications..."
+    },
+    "swal": {
+      "title": "Patient Discharged",
+      "textWithNumber": "Admission <b><bdi>{{number}}</bdi></b> has been discharged.",
+      "textGeneric": "Admission discharged successfully.",
+      "ok": "OK",
+      "print": "Print Discharge Summary"
+    },
+    "toast": {
+      "pdfFailed": "Unable to generate the discharge summary PDF",
+      "medFailed_one": "Discharge saved, but {{count}} medication failed to save: {{names}}. Please re-enter it for this admission.",
+      "medFailed_other": "Discharge saved, but {{count}} medications failed to save: {{names}}. Please re-enter them for this admission."
+    },
+    "validation": {
+      "discharge_date_time_is_required": "Discharge Date & Time is required",
+      "discharge_disposition_is_required": "Discharge Disposition is required",
+      "discharging_physician_is_required": "Discharging Physician is required",
+      "final_diagnosis_is_required": "Final Diagnosis is required",
+      "condition_at_discharge_is_required": "Condition at Discharge is required",
+      "medications_must_be_reconciled": "Medications must be reconciled",
+      "discharge_education_must_be_provided": "Discharge education must be provided",
+      "discharge_summary_must_be_provided_to_patient": "Discharge summary must be provided to patient"
+    }
+  },
+  "admTransfer": {
+    "title": "Request Transfer",
+    "optionalSuffix": "(optional)",
+    "listSeparator": ", ",
+    "currently": "currently",
+    "fields": {
+      "toWard": "Destination Ward",
+      "toRoom": "Destination Room",
+      "toBed": "Destination Bed",
+      "transferReason": "Transfer Reason",
+      "sendingPhysician": "Sending Physician",
+      "receivingPhysician": "Receiving Physician",
+      "clinicalHandoverNotes": "Clinical Handover Notes",
+      "medicationHandoverNotes": "Medication Handover Notes",
+      "pendingInvestigations": "Pending Investigations"
+    },
+    "sections": {
+      "handoff": "Clinical Handoff (SBAR)"
+    },
+    "placeholders": {
+      "ward": "Select ward...",
+      "room": "Select room...",
+      "bed": "Select bed...",
+      "reason": "Select reason...",
+      "sendingPhysician": "Select sending physician...",
+      "receivingPhysician": "Select receiving physician...",
+      "searchPhysicians": "Search physicians...",
+      "sbar": "Situation / Background / Assessment / Recommendation..."
+    },
+    "noVacantBeds": "No vacant beds in this room",
+    "missing": "Please complete: {{fields}}.",
+    "requested": "Transfer requested. Complete it from the Patient Transfers worklist once the destination bed is ready.",
+    "buttons": {
+      "request": "Request Transfer",
+      "submitting": "Submitting..."
+    }
+  },
+  "admOtRequest": {
+    "title": "OT Transfer Request",
+    "mrn": "MRN",
+    "optionalSuffix": "(optional)",
+    "fields": {
+      "procedure": "Procedure",
+      "diagnosis": "Diagnosis",
+      "laterality": "Laterality",
+      "priority": "Priority",
+      "indication": "Indication"
+    },
+    "placeholders": {
+      "procedure": "Select procedure...",
+      "searchProcedure": "Search procedure...",
+      "diagnosis": "Select diagnosis...",
+      "searchDiagnosis": "Search diagnosis / ICD code...",
+      "laterality": "Select laterality...",
+      "priority": "Select priority...",
+      "indication": "Clinical indication for surgery..."
+    },
+    "laterality": {
+      "left": "Left",
+      "right": "Right",
+      "bilateral": "Bilateral",
+      "not_applicable": "Not Applicable"
+    },
+    "priority": {
+      "elective": "Elective",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "validation": {
+      "procedureRequired": "Procedure is required",
+      "diagnosisRequired": "Diagnosis is required",
+      "lateralityRequired": "Laterality is required",
+      "priorityRequired": "Priority is required",
+      "indicationMax": "Indication must be {{max}} characters or fewer"
+    },
+    "buttons": {
+      "submit": "Submit Request",
+      "submitting": "Submitting..."
+    },
+    "toast": {
+      "failed": "Failed to create OT request"
+    }
+  },
+  "admHistory": {
+    "title": "Admission History",
+    "lengthOfStay_one": "Length of Stay: {{count}} day",
+    "lengthOfStay_other": "Length of Stay: {{count}} days",
+    "loading": "Loading history...",
+    "empty": "No status changes recorded yet.",
+    "by": "By {{name}}"
+  },
+  "admRequests": {
+    "title": "Admission Queue",
+    "tableName": "Admission Requests",
+    "filterAll": "All",
+    "searchPlaceholder": "Search by Patient Name",
+    "buttons": {
+      "census": "Current Census",
+      "boarding": "Boarding Queue",
+      "exit": "Exit"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "declined": "Declined",
+      "cancelled": "Cancelled"
+    },
+    "columns": {
+      "patient": "Patient",
+      "diagnosis": "Diagnosis",
+      "source": "Source",
+      "type": "Type",
+      "priority": "Priority",
+      "requestedBy": "Requested By",
+      "preferredWard": "Preferred Ward",
+      "status": "Status"
+    },
+    "source": {
+      "ot": "OT",
+      "ed": "ED",
+      "opd": "OPD"
+    },
+    "actions": {
+      "approve": "Approve",
+      "decline": "Decline",
+      "view": "View"
+    },
+    "decline": {
+      "title": "Decline admission request?",
+      "reason": "Reason",
+      "placeholder": "Why is this admission being declined?",
+      "confirm": "Decline",
+      "reasonRequired": "A reason is required",
+      "success": "Admission request declined",
+      "failed": "Failed to decline admission request"
+    }
+  },
+  "admApprove": {
+    "title": "Approve Admission",
+    "listSeparator": ", ",
+    "context": {
+      "otCase": "OT Case",
+      "edVisit": "ED Visit",
+      "visit": "Visit"
+    },
+    "sections": {
+      "details": "Admission Request Details",
+      "approval": "Approval Details"
+    },
+    "details": {
+      "requestedBy": "Requested By",
+      "requestedOn": "Requested On",
+      "admissionType": "Admission Type",
+      "priority": "Priority",
+      "preferredWard": "Preferred Ward",
+      "noPreference": "No preference",
+      "status": "Status",
+      "admittingDiagnosis": "Admitting Diagnosis",
+      "clinicalReason": "Clinical Reason / Notes"
+    },
+    "fields": {
+      "ward": "Ward",
+      "room": "Room",
+      "bed": "Bed",
+      "attendingPhysician": "Attending Physician",
+      "hospitalService": "Hospital Service",
+      "patientClass": "Patient Class",
+      "financialClass": "Financial Class",
+      "levelOfCare": "Level of Care",
+      "expectedLos": "Expected LOS (days)",
+      "comments": "Comments (optional)"
+    },
+    "placeholders": {
+      "ward": "Select ward...",
+      "room": "Select room...",
+      "bed": "Select bed...",
+      "attendingPhysician": "Select attending physician...",
+      "searchPhysicians": "Search physicians...",
+      "hospitalService": "Select service/department...",
+      "searchServices": "Search services...",
+      "select": "Select..."
+    },
+    "noVacantBeds": "No vacant beds in this room",
+    "noBedAvailable": "No bed available right now — approve and add to the Boarding Queue",
+    "missing": "Please complete: {{fields}}.",
+    "approvedAdmitted": "Admission approved — patient admitted and bed occupied.",
+    "approvedBoarding": "Admission approved — no bed available, added to the Boarding Queue.",
+    "failed": "Failed to approve admission",
+    "buttons": {
+      "approveAdmit": "Approve & Admit",
+      "approveBoarding": "Approve & Add to Boarding Queue"
+    },
+    "bedFit": {
+      "hiddenTitle": "Hidden because they do not fit this admission (change the service or level of care, or pick another room):",
+      "noneFit": "No vacant bed in this room fits this admission."
+    }
+  },
+  "admDetail": {
+    "cards": {
+      "patientSummary": "Patient Summary",
+      "admissionOverview": "Admission Overview",
+      "bedLocation": "Bed Location",
+      "careTeam": "Care Team",
+      "clinicalInformation": "Clinical Information",
+      "dischargeStatus": "Discharge Status",
+      "additionalInformation": "Additional Information",
+      "currentStatus": "Current Status"
+    },
+    "fields": {
+      "hospitalService": "Hospital Service",
+      "admissionDate": "Admission Date",
+      "lengthOfStay": "Length of Stay",
+      "patientClass": "Patient Class",
+      "admissionSource": "Admission Source",
+      "arrivalMode": "Arrival Mode",
+      "priority": "Priority",
+      "financialClass": "Financial Class",
+      "reAdmission": "Re-admission",
+      "ward": "Ward",
+      "room": "Room",
+      "bed": "Bed",
+      "admittingPhysician": "Admitting Physician",
+      "attendingPhysician": "Attending Physician",
+      "referringPhysician": "Referring Physician",
+      "admittingDiagnosis": "Admitting Diagnosis",
+      "levelOfCare": "Level of Care",
+      "isolation": "Isolation",
+      "codeStatus": "Code Status",
+      "advanceDirective": "Advance Directive",
+      "allergiesReviewed": "Allergies Reviewed",
+      "consentObtained": "Consent Obtained",
+      "secondaryDiagnoses": "Secondary Diagnoses",
+      "heightWeight": "Height / Weight",
+      "dischargeStatus": "Discharge Status",
+      "expectedDischarge": "Expected Discharge",
+      "actualDischarge": "Actual Discharge",
+      "disposition": "Disposition",
+      "medicationReconciled": "Medication Reconciled",
+      "educationProvided": "Education Provided",
+      "summaryProvided": "Summary Provided",
+      "mlcCase": "MLC Case",
+      "vip": "VIP",
+      "dietPreference": "Diet Preference",
+      "specialArrangements": "Special Arrangements",
+      "preferredLanguage": "Preferred Language",
+      "remarks": "Remarks",
+      "status": "Status",
+      "since": "Since"
+    },
+    "values": {
+      "dischargeReady": "Discharge Ready",
+      "onFile": "On File",
+      "notOnFile": "Not on File",
+      "reviewed": "Reviewed",
+      "notReviewed": "Not Reviewed",
+      "completed": "Completed",
+      "notCompleted": "Not Completed",
+      "provided": "Provided",
+      "notProvided": "Not Provided"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "lengthOfStay_one": "{{count}} Day",
+    "lengthOfStay_other": "{{count}} Days",
+    "patient": {
+      "ageYears": "{{age}} Y",
+      "dob": "DOB:",
+      "mobile": "Mobile:",
+      "viewProfile": "View Full Profile"
+    }
+  },
+  "dischargeList": {
+    "title": "Discharge List",
+    "pageName": "discharge",
+    "columns": {
+      "patientName": "Patient Name",
+      "visitNo": "Visit No",
+      "doctorName": "Doctor Name",
+      "dischargedAt": "Discharged At",
+      "acknowledged": "Acknowledged",
+      "status": "Status"
+    },
+    "loading": "Loading discharge records...",
+    "empty": "No discharge records found",
+    "showing_one": "Showing <strong>{{from}}-{{to}}</strong> of <strong>{{total}}</strong> record",
+    "showing_other": "Showing <strong>{{from}}-{{to}}</strong> of <strong>{{total}}</strong> records",
+    "rows": "Rows:",
+    "rowsPlaceholder": "Rows per page"
+  },
+  "mar": {
+    "title": "IPD Medications",
+    "pickerTitle": "Select an admission to manage medications for",
+    "pickerDescription": "Search for the patient's admission to open their medication orders and MAR.",
+    "addOrder": "Add Order",
+    "exit": "Exit",
+    "activeOrders": "Active Orders",
+    "marToday": "MAR — Today",
+    "listSeparator": ", ",
+    "dosePlaceholder": "e.g. 500mg",
+    "ongoing": "Ongoing",
+    "overdue": "Overdue",
+    "amendment": "Amendment",
+    "amendmentTo": "Amendment to: {{order}}",
+    "earlierOrder": "earlier order",
+    "tableNames": {
+      "orders": "Orders",
+      "scheduledDoses": "Scheduled Doses"
+    },
+    "prn": {
+      "label": "PRN",
+      "tooltip": "Pro re nata — as needed"
+    },
+    "fields": {
+      "medicine": "Medicine",
+      "dose": "Dose",
+      "route": "Route",
+      "frequency": "Frequency",
+      "prn": "PRN (as needed)",
+      "startDateTime": "Start Date & Time",
+      "startDate": "Start Date",
+      "endDate": "End Date (optional — blank for ongoing)",
+      "orderingPhysician": "Ordering Physician",
+      "instructions": "Instructions (optional)"
+    },
+    "columns": {
+      "status": "Status",
+      "startEnd": "Start / End",
+      "action": "Action",
+      "scheduledTime": "Scheduled Time",
+      "outcomeAction": "Outcome / Action"
+    },
+    "orderStatus": {
+      "active": "Active",
+      "discontinued": "Discontinued",
+      "held": "Held",
+      "completed": "Completed"
+    },
+    "doseStatus": {
+      "scheduled": "Scheduled",
+      "given": "Given",
+      "held": "Held",
+      "refused": "Refused",
+      "missed": "Missed",
+      "cancelled": "Cancelled"
+    },
+    "actions": {
+      "amend": "Amend order (correct dose/route/frequency/etc.)",
+      "discontinue": "Discontinue order",
+      "give": "Give dose",
+      "hold": "Hold dose",
+      "refuse": "Refuse dose"
+    },
+    "outcome": {
+      "dose": "Dose:",
+      "by": "By:",
+      "reason": "Reason:"
+    },
+    "toast": {
+      "orderDiscontinued": "Order discontinued.",
+      "doseHeld": "Dose marked as held.",
+      "doseRefused": "Dose marked as refused.",
+      "doseGiven": "Dose recorded as given."
+    },
+    "reasonDialog": {
+      "reasonLabel": "Reason",
+      "reasonRequired": "Please enter a reason.",
+      "discontinueTitle": "Discontinue Order",
+      "holdTitle": "Hold Dose",
+      "refuseTitle": "Refuse Dose",
+      "discontinue": "Discontinue",
+      "hold": "Hold",
+      "refuse": "Refuse"
+    },
+    "give": {
+      "title": "Give Dose",
+      "scheduledAt": "scheduled {{time}}",
+      "doseGiven": "Dose Given",
+      "doseHint": "Defaults to the ordered dose — edit if a different amount was actually given.",
+      "notesOptional": "Notes (optional)",
+      "doseRequired": "Please enter the dose given.",
+      "confirmGiven": "Confirm Given"
+    },
+    "addDialog": {
+      "addTitle": "Add Medication Order",
+      "amendTitle": "Amend Medication Order",
+      "amendNote": "Correcting: {{medicine}} {{dose}}. This saves a new, linked order — the original order record is kept unchanged.",
+      "searchMedicine": "Search medicine...",
+      "checking": "Checking allergies & interactions...",
+      "selectRoute": "Select route...",
+      "selectFrequency": "Select frequency...",
+      "selectPhysician": "Select ordering physician...",
+      "searchPhysicians": "Search physicians...",
+      "missing": "Please complete: {{fields}}.",
+      "blocked": "This order is blocked by a safety alert above and cannot be saved as-is.",
+      "resolveAlert": "Resolve the safety alert above before saving",
+      "created": "Medication order created.",
+      "amendedSaved": "Amended order saved.",
+      "saveAmendment": "Save Amendment"
+    },
+    "safety": {
+      "headingBlocked": "BLOCKED — {{type}} ({{severity}}):",
+      "headingWarning": "Warning — {{type}} ({{severity}}):",
+      "alertType": {
+        "drugallergy": "Drug Allergy",
+        "druginteraction": "Drug Interaction",
+        "allergy": "Allergy",
+        "contraindication": "Contraindication",
+        "duplicatemedication": "Duplicate Medication",
+        "nonformulary": "Non-formulary",
+        "restricteddrug": "Restricted Drug",
+        "safetywarning": "Safety Warning"
+      },
+      "severity": {
+        "contraindicated": "Contraindicated",
+        "lifethreatening": "Life-threatening",
+        "severe": "Severe",
+        "major": "Major",
+        "moderate": "Moderate",
+        "minor": "Minor",
+        "high": "High",
+        "low": "Low",
+        "critical": "Critical"
+      }
+    }
+  },
+  "safetyReg": {
+    "select": "Select",
+    "title": "Patient Safety",
+    "exit": "Exit",
+    "scoreLabel": "Score:",
+    "saveAssessment": "Save Assessment",
+    "logging": "Logging...",
+    "picker": {
+      "title": "Select an admission for patient safety registers",
+      "description": "Search for the patient's admission to record fall risk, skin integrity, or safety incidents."
+    },
+    "tabs": {
+      "falls": "Fall Risk",
+      "skin": "Skin Integrity",
+      "incidents": "Safety Incidents",
+      "infection": "Infection Control",
+      "transfusion": "Blood Transfusion"
+    },
+    "cols": {
+      "dateTime": "Date/Time",
+      "score": "Score",
+      "riskLevel": "Risk Level",
+      "assessedBy": "Assessed By",
+      "interventions": "Interventions",
+      "type": "Type",
+      "severity": "Severity",
+      "occurred": "Occurred",
+      "reportedBy": "Reported By",
+      "status": "Status",
+      "action": "Action",
+      "location": "Location",
+      "stage": "Stage",
+      "presentOnAdmission": "Present on Admission",
+      "identified": "Identified",
+      "organism": "Organism",
+      "device": "Device",
+      "onset": "Onset",
+      "product": "Product",
+      "unitNo": "Unit #",
+      "volume": "Volume",
+      "started": "Started",
+      "administeredBy": "Administered By",
+      "reaction": "Reaction"
+    },
+    "fall": {
+      "title": "Morse Fall Scale",
+      "subtitle": "Standard inpatient fall-risk assessment.",
+      "interventionsLabel": "Interventions Initiated (optional)",
+      "interventionsPlaceholder": "e.g. bed alarm, non-slip socks, hourly rounding...",
+      "history": "History",
+      "empty": "No fall risk assessments recorded yet."
+    },
+    "morse": {
+      "historyOfFalling": {
+        "label": "History of falling (immediate or within 3 months)",
+        "o0": "No",
+        "o25": "Yes"
+      },
+      "secondaryDiagnosis": {
+        "label": "Secondary diagnosis (more than one medical diagnosis)",
+        "o0": "No",
+        "o15": "Yes"
+      },
+      "ambulatoryAid": {
+        "label": "Ambulatory aid",
+        "o0": "None / bed rest / nurse assist",
+        "o15": "Crutches / cane / walker",
+        "o30": "Furniture"
+      },
+      "ivOrHeparinLock": {
+        "label": "IV / heparin lock",
+        "o0": "No",
+        "o20": "Yes"
+      },
+      "gait": {
+        "label": "Gait",
+        "o0": "Normal / bed rest / immobile",
+        "o10": "Weak",
+        "o20": "Impaired"
+      },
+      "mentalStatus": {
+        "label": "Mental status",
+        "o0": "Oriented to own ability",
+        "o15": "Overestimates / forgets limitations"
+      }
+    },
+    "braden": {
+      "title": "Braden Scale",
+      "subtitle": "Standard pressure-injury (skin-breakdown) risk assessment — lower score means higher risk.",
+      "preventionLabel": "Prevention Measures (optional)",
+      "preventionPlaceholder": "e.g. 2-hourly repositioning, pressure-relief mattress...",
+      "history": "Braden Assessment History",
+      "empty": "No skin risk assessments recorded yet.",
+      "sensoryPerception": {
+        "label": "Sensory Perception",
+        "o1": "Completely Limited",
+        "o2": "Very Limited",
+        "o3": "Slightly Limited",
+        "o4": "No Impairment"
+      },
+      "moisture": {
+        "label": "Moisture",
+        "o1": "Constantly Moist",
+        "o2": "Very Moist",
+        "o3": "Occasionally Moist",
+        "o4": "Rarely Moist"
+      },
+      "activity": {
+        "label": "Activity",
+        "o1": "Bedfast",
+        "o2": "Chairfast",
+        "o3": "Walks Occasionally",
+        "o4": "Walks Frequently"
+      },
+      "mobility": {
+        "label": "Mobility",
+        "o1": "Completely Immobile",
+        "o2": "Very Limited",
+        "o3": "Slightly Limited",
+        "o4": "No Limitation"
+      },
+      "nutrition": {
+        "label": "Nutrition",
+        "o1": "Very Poor",
+        "o2": "Probably Inadequate",
+        "o3": "Adequate",
+        "o4": "Excellent"
+      },
+      "frictionShear": {
+        "label": "Friction & Shear",
+        "o1": "Problem",
+        "o2": "Potential Problem",
+        "o3": "No Apparent Problem"
+      }
+    },
+    "riskLevel": {
+      "low": "Low",
+      "moderate": "Moderate",
+      "high": "High",
+      "severe": "Severe",
+      "mild": "Mild",
+      "no_risk": "No Risk"
+    },
+    "piLog": {
+      "title": "Pressure Injury Log",
+      "logInjury": "Log Injury",
+      "empty": "No pressure injuries logged.",
+      "hospitalAcquired": "No — hospital-acquired",
+      "markHealing": "Mark Healing",
+      "markHealed": "Mark Healed"
+    },
+    "piDialog": {
+      "title": "Log Pressure Injury",
+      "location": "Location",
+      "locationPlaceholder": "e.g. Sacrum, Left heel...",
+      "stage": "Stage",
+      "presentOnAdmission": "Present on admission (not hospital-acquired)",
+      "sizeNotes": "Size / Notes (optional)",
+      "sizePlaceholder": "e.g. 2cm x 3cm...",
+      "treatmentPlan": "Treatment Plan (optional)"
+    },
+    "stage": {
+      "stage_1": "Stage 1",
+      "stage_2": "Stage 2",
+      "stage_3": "Stage 3",
+      "stage_4": "Stage 4",
+      "unstageable": "Unstageable",
+      "deep_tissue_injury": "Deep Tissue Injury"
+    },
+    "piStatus": {
+      "open": "Open",
+      "healing": "Healing",
+      "healed": "Healed"
+    },
+    "incident": {
+      "reportTitle": "Report an Incident",
+      "type": "Incident Type",
+      "severity": "Severity Level",
+      "description": "Description",
+      "immediateAction": "Immediate Action Taken (optional)",
+      "report": "Report Incident",
+      "reporting": "Reporting...",
+      "listTitle": "Incidents for this Admission",
+      "empty": "No incidents reported.",
+      "review": "Review",
+      "closeIncident": "Close Incident",
+      "reviewDialogTitle": "Move to Under Review",
+      "reviewNotesPlaceholder": "Review notes (optional)...",
+      "correctiveActionPlaceholder": "Corrective action (optional)..."
+    },
+    "incidentType": {
+      "fall": "Fall",
+      "medication_error": "Medication Error",
+      "pressure_injury": "Pressure Injury",
+      "equipment_malfunction": "Equipment Malfunction",
+      "wrong_site_wrong_patient": "Wrong-Site/Wrong-Patient",
+      "communication_error": "Communication Error",
+      "other": "Other"
+    },
+    "severity": {
+      "near_miss": "Near Miss",
+      "no_harm": "No Harm",
+      "harm_temporary": "Harm - Temporary",
+      "harm_permanent": "Harm - Permanent",
+      "death": "Death"
+    },
+    "incidentStatus": {
+      "reported": "Reported",
+      "under_review": "Under Review",
+      "closed": "Closed"
+    },
+    "infection": {
+      "deviceType": "Device Type",
+      "title": "Log Infection Event",
+      "subtitle": "Healthcare-associated infection register.",
+      "type": "Infection Type",
+      "organism": "Organism (optional)",
+      "organismPlaceholder": "e.g. E. coli, MRSA...",
+      "site": "Site (optional)",
+      "sitePlaceholder": "e.g. Bloodstream, Urinary tract...",
+      "deviceAssociated": "Device-associated",
+      "treatmentNotes": "Treatment Notes (optional)",
+      "log": "Log Infection Event",
+      "listTitle": "Infection Events",
+      "empty": "No infection events logged.",
+      "markResolved": "Mark Resolved"
+    },
+    "infectionType": {
+      "clabsi": "CLABSI",
+      "cauti": "CAUTI",
+      "vap": "VAP",
+      "ssi": "SSI",
+      "c_diff": "C. diff",
+      "mrsa": "MRSA",
+      "other": "Other"
+    },
+    "deviceType": {
+      "central_line": "Central Line",
+      "urinary_catheter": "Urinary Catheter",
+      "ventilator": "Ventilator",
+      "none": "None"
+    },
+    "infectionStatus": {
+      "active": "Active",
+      "resolved": "Resolved"
+    },
+    "transfusion": {
+      "reactionDetails": "Reaction Details",
+      "title": "Log Transfusion",
+      "subtitle": "Ward-level blood product transfusion.",
+      "productType": "Product Type",
+      "unitNumber": "Unit Number (optional)",
+      "unitPlaceholder": "e.g. W123456789012...",
+      "volume": "Volume (mL, optional)",
+      "consent": "Consent obtained",
+      "reactionObserved": "Reaction observed",
+      "reactionPlaceholder": "Describe the reaction...",
+      "log": "Log Transfusion",
+      "history": "Transfusion History",
+      "empty": "No transfusions logged.",
+      "noReaction": "None"
+    },
+    "productType": {
+      "prbc": "PRBC",
+      "ffp": "FFP",
+      "platelets": "Platelets",
+      "cryoprecipitate": "Cryoprecipitate",
+      "wholeblood": "WholeBlood"
+    },
+    "toasts": {
+      "fallSaved": "Fall risk assessment saved.",
+      "skinSaved": "Skin risk assessment saved.",
+      "injuryLogged": "Pressure injury logged.",
+      "marked": "Marked {{status}}.",
+      "incidentReported": "Incident reported.",
+      "incidentReview": "Incident moved to Under Review.",
+      "incidentClosed": "Incident closed.",
+      "infectionLogged": "Infection event logged.",
+      "markedResolved": "Marked resolved.",
+      "transfusionLogged": "Transfusion logged.",
+      "locationRequired": "Please enter the body-site location.",
+      "describeIncident": "Please describe the incident.",
+      "consentRequired": "Transfusion consent must be obtained before logging.",
+      "describeReaction": "Please describe the reaction."
+    }
+  },
+  "intakeOutput": {
+    "title": "IPD Intake / Output",
+    "exit": "Exit",
+    "pickerTitle": "Select an admission to record intake/output for",
+    "pickerDescription": "Search for the patient's admission to open their intake/output chart.",
+    "pageName": "I/O Entries",
+    "history": "Entries History",
+    "amendmentBadge": "Amendment",
+    "amendmentTo": "Amendment to:",
+    "earlierEntry": "earlier entry",
+    "amendTooltip": "Amend entry (correct amount/type/etc.)",
+    "summary": {
+      "totalIntake": "Total Intake (Today)",
+      "totalOutput": "Total Output (Today)",
+      "netBalance": "Net Balance (Today)",
+      "retaining": "Retaining fluid",
+      "netLoss": "Net fluid loss",
+      "balanced": "Balanced"
+    },
+    "form": {
+      "title": "Record Entry",
+      "category": "Category",
+      "type": "Type",
+      "amount": "Amount (mL)",
+      "amountPlaceholder": "e.g. 250",
+      "notes": "Notes (optional)",
+      "recordEntry": "Record Entry",
+      "recording": "Recording..."
+    },
+    "columns": {
+      "time": "Time",
+      "category": "Category",
+      "type": "Type",
+      "amount": "Amount (mL)",
+      "recordedBy": "Recorded By",
+      "notes": "Notes",
+      "action": "Action"
+    },
+    "amend": {
+      "title": "Amend Entry",
+      "correcting": "Correcting: {{category}} — {{type}}, <num>{{amount}} mL</num>. This saves a new, linked entry — the original entry is kept unchanged.",
+      "save": "Save Amendment"
+    },
+    "validation": {
+      "amount": "Please enter a valid amount (mL).",
+      "user": "Could not determine the current user. Please re-login."
+    },
+    "toast": {
+      "recorded": "Entry recorded.",
+      "amended": "Amended entry saved."
+    },
+    "category": {
+      "intake": "Intake",
+      "output": "Output"
+    },
+    "type": {
+      "oral": "Oral",
+      "iv_fluids": "IV Fluids",
+      "tube_feed_enteral": "Tube Feed/Enteral",
+      "tpn": "TPN",
+      "blood_products": "Blood Products",
+      "iv_flush_medication": "IV Flush/Medication",
+      "other": "Other",
+      "urine": "Urine",
+      "stool": "Stool",
+      "emesis": "Emesis",
+      "drain": "Drain",
+      "ng_output": "NG Output",
+      "blood_loss": "Blood Loss"
+    }
+  },
+  "nursingNotes": {
+    "title": "IPD Nursing Notes",
+    "exit": "Exit",
+    "pickerTitle": "Select an admission to add nursing notes for",
+    "pickerDescription": "Search for the patient's admission to open their nursing notes.",
+    "newNote": "New Note",
+    "noteTypeLabel": "Note Type",
+    "saveNote": "Save Note",
+    "history": "Notes History",
+    "empty": "No notes recorded yet.",
+    "noteType": {
+      "progress_note": "Progress Note",
+      "shift_assessment": "Shift Assessment",
+      "incident_note": "Incident Note",
+      "general": "General"
+    },
+    "dar": {
+      "data": "Data",
+      "dataHint": "What did you observe? Objective/subjective findings.",
+      "action": "Action",
+      "actionHint": "What nursing intervention did you take?",
+      "response": "Response",
+      "responseHint": "How did the patient respond?"
+    },
+    "addendum": {
+      "title": "Add Addendum",
+      "badge": "Addendum",
+      "to": "Addendum to:",
+      "correcting": "Correcting: {{text}}"
+    },
+    "validation": {
+      "dar": "Please complete Data, Action, and Response.",
+      "user": "Could not determine the current user. Please re-login.",
+      "dataRequired": "Data is required",
+      "actionRequired": "Action is required",
+      "responseRequired": "Response is required"
+    },
+    "toast": {
+      "saved": "Note saved.",
+      "addendumAdded": "Addendum added."
+    }
+  },
+  "doctorNotes": {
+    "title": "IPD Doctor Notes",
+    "exit": "Exit",
+    "pickerTitle": "Select an admission to add a doctor's note for",
+    "pickerDescription": "Search for the patient's admission to open their progress notes.",
+    "newNote": "New Progress Note",
+    "saveNote": "Save Note",
+    "history": "Notes History",
+    "empty": "No progress notes recorded yet.",
+    "physicianNote": "Physician Note",
+    "soap": {
+      "subjective": "Subjective",
+      "subjectiveHint": "What the patient reports.",
+      "objective": "Objective",
+      "objectiveHint": "Exam findings, vitals, results.",
+      "assessment": "Assessment",
+      "assessmentHint": "Clinical impression / diagnosis.",
+      "plan": "Plan",
+      "planHint": "Next steps — orders, treatment, follow-up."
+    },
+    "addendum": {
+      "title": "Add Addendum",
+      "badge": "Addendum",
+      "to": "Addendum to:",
+      "correcting": "Correcting: {{text}}"
+    },
+    "validation": {
+      "soap": "Please complete Subjective, Objective, Assessment, and Plan.",
+      "user": "Could not determine the current user. Please re-login."
+    },
+    "toast": {
+      "saved": "Note saved.",
+      "addendumAdded": "Addendum added."
+    }
+  },
+  "ipdVitals": {
+    "title": "IPD Vitals",
+    "latestNews2": "Latest NEWS2",
+    "exit": "Exit",
+    "notCalculated": "Not yet calculated",
+    "selectLevel": "Select level...",
+    "picker": {
+      "title": "Select an admission to record vitals for",
+      "description": "Search for the patient's admission to open their vitals chart."
+    },
+    "risk": {
+      "low": "Low",
+      "low_medium": "Low-Medium",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "avpu": {
+      "alert": "Alert",
+      "confusion": "Confusion",
+      "voice": "Voice",
+      "pain": "Pain",
+      "unresponsive": "Unresponsive"
+    },
+    "severity": {
+      "critical": "Critical",
+      "warning": "Warning",
+      "alert": "Alert"
+    },
+    "toast": {
+      "enterOne": "Please enter at least one vital reading.",
+      "noUser": "Could not determine the current user. Please re-login.",
+      "amended": "Amended session saved.",
+      "recorded": "Vitals recorded successfully."
+    },
+    "form": {
+      "amending": "Amending session from {{time}}. This saves a new, linked session — the original is kept unchanged.",
+      "cancelAmend": "Cancel amendment",
+      "amendTitle": "Amend Vitals Session",
+      "recordTitle": "Record Vitals",
+      "onOxygen": "Receiving supplemental oxygen",
+      "noTypes": "No vital types configured.",
+      "news2Tip": "Feeds the NEWS2 early-warning score",
+      "saveAmendment": "Save Amendment",
+      "recordButton": "Record Vitals"
+    },
+    "history": {
+      "title": "Vitals History",
+      "pageName": "Vital Sessions",
+      "amendment": "Amendment",
+      "amendmentTo": "Amendment to: {{time}}",
+      "amendmentToEarlier": "Amendment to: earlier session",
+      "viewDetail": "View session detail",
+      "amendSession": "Amend session (correct a reading)",
+      "columns": {
+        "recordedAt": "Recorded At",
+        "recordedBy": "Recorded By",
+        "abnormalValues": "Abnormal Values"
+      }
+    },
+    "detail": {
+      "title": "Vital Session Detail",
+      "onOxygen": "On Supplemental O2",
+      "noValues": "No values recorded.",
+      "normal": "Normal:",
+      "alerts": "Alerts"
+    }
+  },
+  "ipdOrders": {
+    "title": "Inpatient Orders",
+    "exit": "Exit",
+    "picker": {
+      "title": "Select an admission to place orders for",
+      "description": "Search for the admitted patient to open their lab and imaging orders."
+    },
+    "placeOrder": "Place Order",
+    "notAdmitted": "This patient is no longer admitted — new orders can't be placed. Existing orders remain visible below.",
+    "type": {
+      "laboratory": "Laboratory",
+      "radiology": "Radiology"
+    },
+    "search": {
+      "lab": "Search lab test code or name...",
+      "rad": "Search imaging study by name or code..."
+    },
+    "contrast": "Contrast",
+    "indicationLab": "Clinical indication (why this test is needed)",
+    "indicationRad": "Clinical indication",
+    "diagnosisNone": "Diagnosis: none",
+    "placing": "Placing...",
+    "placeLab": "Place Lab Order(s)",
+    "placeRad": "Place Radiology Order",
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "Stat"
+    },
+    "laterality": {
+      "na": "NA",
+      "left": "Left",
+      "right": "Right",
+      "bilateral": "Bilateral"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "samplecollected": "Sample Collected",
+      "received": "Received",
+      "scheduled": "Scheduled",
+      "arrived": "Arrived",
+      "processing": "Processing",
+      "inprogress": "In Progress",
+      "resultentered": "Result Entered",
+      "preliminaryreport": "Preliminary Report",
+      "verified": "Verified",
+      "completed": "Completed",
+      "finalreport": "Final Report",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "listTitle": "Orders for this Admission",
+    "empty": "No lab or imaging orders placed for this admission yet.",
+    "columns": {
+      "order": "Order",
+      "priority": "Priority",
+      "status": "Status",
+      "indication": "Indication",
+      "ordered": "Ordered",
+      "result": "Result"
+    },
+    "viewResult": "View Result",
+    "viewReport": "View Report",
+    "pendingLab": "Pending in Lab",
+    "pendingRad": "Pending in Radiology",
+    "toast": {
+      "labPlaced": "Lab order(s) placed.",
+      "labFailed": "Failed to place lab order",
+      "radPlaced": "Radiology order placed.",
+      "radFailed": "Failed to place radiology order"
+    },
+    "viewer": {
+      "result": "Result:",
+      "referenceRange": "Reference Range:",
+      "abnormal": "Abnormal: {{value}}",
+      "critical": "Critical: {{value}}",
+      "findings": "Findings:",
+      "impression": "Impression:",
+      "status": "Status: {{status}}",
+      "criticalFinding": "Critical finding",
+      "notAvailable": "Not yet available."
+    }
+  },
+  "ipdReferrals": {
+    "title": "IPD Referrals",
+    "exit": "Exit",
+    "picker": {
+      "title": "Select an admission to create a referral for",
+      "description": "Search for the patient's admission to refer them to another provider or facility."
+    },
+    "form": {
+      "title": "New Referral",
+      "type": "Referral Type",
+      "selectType": "Select type...",
+      "specialty": "Specialty",
+      "specialtyPlaceholder": "e.g. Cardiology...",
+      "priority": "Priority",
+      "referredToProvider": "Referred To Provider",
+      "providerPlaceholder": "Select provider...",
+      "searchPhysicians": "Search physicians...",
+      "externalFacility": "Or External Facility",
+      "facilityPlaceholder": "e.g. King Faisal Specialist Hospital...",
+      "requestingPhysician": "Requesting Physician",
+      "requestingPlaceholder": "Select requesting physician...",
+      "reason": "Reason",
+      "create": "Create Referral",
+      "creating": "Creating..."
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "emergency": "Emergency"
+    },
+    "status": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "completed": "Completed",
+      "declined": "Declined",
+      "cancelled": "Cancelled"
+    },
+    "list": {
+      "title": "Referrals",
+      "empty": "No referrals created yet.",
+      "columns": {
+        "referredTo": "Referred To",
+        "specialty": "Specialty",
+        "priority": "Priority",
+        "requested": "Requested",
+        "status": "Status",
+        "feedback": "Feedback"
+      }
+    },
+    "actions": {
+      "accept": "Accept",
+      "decline": "Decline",
+      "complete": "Complete"
+    },
+    "decline": {
+      "title": "Decline Referral",
+      "placeholder": "Reason (optional)..."
+    },
+    "complete": {
+      "title": "Complete Referral",
+      "placeholder": "Consultation feedback..."
+    },
+    "toast": {
+      "reasonRequired": "Please enter a reason for referral.",
+      "destinationRequired": "Please select a receiving provider or enter an external facility.",
+      "created": "Referral created.",
+      "accepted": "Referral accepted.",
+      "declined": "Referral declined.",
+      "completed": "Referral completed.",
+      "cancelled": "Referral cancelled."
+    },
+    "validation": {
+      "type": "Please select a referral type.",
+      "specialty": "Please select a speciality.",
+      "priority": "Please select a priority.",
+      "referredToProvider": "Please select a referred to provider.",
+      "requestingPhysician": "Please select a requesting physician."
+    }
+  },
+  "boarding": {
+    "title": "Boarding Queue",
+    "tableName": "Boarding",
+    "currentCensus": "Current Census",
+    "admissionQueue": "Admission Queue",
+    "exit": "Exit",
+    "anyWard": "Any",
+    "bed": "Bed",
+    "reserveBed": "Reserve Bed",
+    "confirmArrival": "Confirm Arrival",
+    "waitHM": "{{h}}h {{m}}m",
+    "waitM": "{{m}}m",
+    "columns": {
+      "patient": "Patient",
+      "diagnosis": "Diagnosis",
+      "levelOfCare": "Level of Care",
+      "service": "Service",
+      "preferredWard": "Preferred Ward",
+      "priority": "Priority",
+      "status": "Status",
+      "waiting": "Waiting"
+    },
+    "status": {
+      "waiting": "Waiting",
+      "reserved": "Reserved"
+    },
+    "cancelDialog": {
+      "title": "Cancel this bed request?",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "Why is this being cancelled?",
+      "confirm": "Cancel Request",
+      "reasonRequired": "A reason is required"
+    },
+    "toast": {
+      "cancelled": "Bed request cancelled",
+      "cancelFailed": "Failed to cancel bed request",
+      "admitted": "Patient admitted.",
+      "arrivalFailed": "Failed to confirm arrival",
+      "reserved": "Bed reserved",
+      "reserveFailed": "Failed to reserve bed"
+    },
+    "arrival": {
+      "title": "Confirm Arrival",
+      "attendingPhysician": "Attending Physician",
+      "attendingPhysicianPlaceholder": "Select attending physician...",
+      "searchPhysicians": "Search physicians...",
+      "patientClass": "Patient Class",
+      "financialClass": "Financial Class",
+      "expectedLOS": "Expected LOS (days)",
+      "pleaseComplete": "Please complete: {{fields}}.",
+      "listSeparator": ", ",
+      "admitting": "Admitting...",
+      "confirmAndAdmit": "Confirm Arrival & Admit"
+    },
+    "reserve": {
+      "title": "Reserve a Bed",
+      "wardFilter": "Ward (optional filter)",
+      "anyWard": "Any ward...",
+      "vacantBed": "Vacant Bed",
+      "noVacant": "No vacant beds right now",
+      "noVacantInWard": "No vacant beds in this ward right now",
+      "selectBed": "Select bed...",
+      "selectBedError": "Please select a bed to reserve",
+      "reserving": "Reserving..."
+    }
+  },
+  "census": {
+    "title": "Current Census",
+    "tableName": "Census",
+    "admissionQueue": "Admission Queue",
+    "boardingQueue": "Boarding Queue",
+    "admissions": "Admissions",
+    "exit": "Exit",
+    "occupancyByWard": "Occupancy by Ward",
+    "allWards": "All Wards",
+    "occupiedOf": "{{occupied}}/{{total}} occupied",
+    "cleaningCount": "{{n}} cleaning",
+    "losDays": "{{days}}d",
+    "stats": {
+      "totalBeds": "Total Beds",
+      "occupied": "Occupied",
+      "vacant": "Vacant",
+      "cleaning": "Cleaning",
+      "occupancy": "Occupancy"
+    },
+    "columns": {
+      "patient": "Patient",
+      "admissionNumber": "Admission #",
+      "location": "Location",
+      "service": "Service",
+      "attending": "Attending",
+      "levelOfCare": "Level of Care",
+      "los": "LOS",
+      "flags": "Flags"
+    },
+    "flags": {
+      "vip": "VIP",
+      "dischargeReady": "Discharge Ready"
+    }
+  },
+  "transfers": {
+    "title": "Patient Transfers",
+    "subtitle": "Requested here move the patient once \"Complete\" is confirmed — gated on the destination bed still being vacant.",
+    "exit": "Exit",
+    "all": "All",
+    "empty": "No transfers found for this filter.",
+    "mrn": "MRN",
+    "complete": "Complete",
+    "status": {
+      "requested": "Requested",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "columns": {
+      "patient": "Patient",
+      "from": "From",
+      "to": "To",
+      "reason": "Reason",
+      "requested": "Requested",
+      "status": "Status",
+      "action": "Action"
+    },
+    "cancelDialog": {
+      "title": "Cancel Transfer",
+      "reasonLabel": "Reason for cancelling",
+      "route": "{{from}} to {{to}}",
+      "reasonPlaceholder": "Reason for cancelling...",
+      "confirm": "Confirm Cancel"
+    },
+    "toast": {
+      "completed": "Transfer completed — patient moved.",
+      "cancelled": "Transfer cancelled."
+    }
+  }
+}

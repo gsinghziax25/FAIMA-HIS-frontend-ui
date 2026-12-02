@@ -1,0 +1,16 @@
+.dp-popover {
+  box-shadow:
+    0 10px 30px
+    rgba(0, 0, 0, 0.12);
+}
+
+.dp-day.outside {
+  opacity: 0.4;
+}
+
+.dp-time {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}

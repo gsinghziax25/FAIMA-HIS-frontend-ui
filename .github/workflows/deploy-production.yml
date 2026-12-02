@@ -1,0 +1,346 @@
+name: FAIMA HIS Frontend - Deploy Production
+
+run-name: Production deployment ${{ inputs.request_id }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Signed deployment operation
+        required: true
+        type: string
+      source_run_number:
+        description: Verified build number
+        required: true
+        type: string
+      request_id:
+        description: Unique approval request ID
+        required: true
+        type: string
+      image_digest:
+        description: Approved immutable image digest
+        required: true
+        type: string
+      source_run_id:
+        description: Successful build workflow run ID
+        required: true
+        type: string
+      source_run_attempt:
+        description: Build workflow run attempt
+        required: true
+        type: string
+      source_commit_sha:
+        description: Approved source commit
+        required: true
+        type: string
+      approved_at:
+        description: Approval Unix timestamp
+        required: true
+        type: string
+      approved_by:
+        description: Authorized Slack user ID
+        required: true
+        type: string
+      approval_signature:
+        description: HMAC approval signature
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: faima-his-frontend-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Verify Approval and Deploy
+    runs-on: ubuntu-24.04
+
+    environment: production
+
+    timeout-minutes: 45
+
+    permissions:
+      contents: read
+      actions: read
+
+    env:
+      OPERATION: ${{ inputs.operation }}
+      SOURCE_RUN_NUMBER: ${{ inputs.source_run_number }}
+      REQUEST_ID: ${{ inputs.request_id }}
+      IMAGE_DIGEST: ${{ inputs.image_digest }}
+      SOURCE_RUN_ID: ${{ inputs.source_run_id }}
+      SOURCE_RUN_ATTEMPT: ${{ inputs.source_run_attempt }}
+      SOURCE_COMMIT_SHA: ${{ inputs.source_commit_sha }}
+      APPROVED_AT: ${{ inputs.approved_at }}
+      APPROVED_BY: ${{ inputs.approved_by }}
+      APPROVAL_SIGNATURE: ${{ inputs.approval_signature }}
+
+    steps:
+
+      - name: Validate approval request
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import time
+          from pathlib import Path
+
+          data = {
+              "repository": os.environ["GITHUB_REPOSITORY"],
+              "environment": "production",
+              "operation": os.environ["OPERATION"],
+              "source_run_number": os.environ["SOURCE_RUN_NUMBER"],
+              "request_id": os.environ["REQUEST_ID"],
+              "image_digest": os.environ["IMAGE_DIGEST"],
+              "source_run_id": os.environ["SOURCE_RUN_ID"],
+              "source_run_attempt": os.environ["SOURCE_RUN_ATTEMPT"],
+              "source_commit_sha": os.environ["SOURCE_COMMIT_SHA"],
+              "approved_at": os.environ["APPROVED_AT"],
+              "approved_by": os.environ["APPROVED_BY"],
+              "approval_signature": os.environ["APPROVAL_SIGNATURE"],
+          }
+
+          assert data["repository"] == "Ziax-AI/FAIMA-HIS-frontend"
+
+          assert os.environ["GITHUB_REF"] == "refs/heads/main", (
+              "Deployment permitted only from main"
+          )
+
+          assert os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch"
+
+          assert os.environ["GITHUB_SHA"] == data["source_commit_sha"], (
+              "Approved commit differs from deployment workflow commit"
+          )
+
+          patterns = {
+              "operation": r"deploy",
+              "source_run_number": r"[1-9][0-9]{0,19}",
+              "request_id": (
+                  r"[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-"
+                  r"[89ab][a-f0-9]{3}-[a-f0-9]{12}"
+              ),
+              "image_digest": r"sha256:[a-f0-9]{64}",
+              "source_run_id": r"[1-9][0-9]{0,19}",
+              "source_run_attempt": r"[1-9][0-9]{0,9}",
+              "source_commit_sha": r"[a-f0-9]{40}",
+              "approved_at": r"[1-9][0-9]{9}",
+              "approved_by": r"[UW][A-Z0-9]{8,31}",
+              "approval_signature": r"[a-f0-9]{64}",
+          }
+
+          for key, pattern in patterns.items():
+              if not re.fullmatch(pattern, data[key]):
+                  raise SystemExit("Invalid request field: " + key)
+
+          age = int(time.time()) - int(data["approved_at"])
+
+          assert -60 <= age <= 900, "Approval expired"
+
+          os.umask(0o077)
+
+          path = Path(os.environ["RUNNER_TEMP"]) / "deployment-request.json"
+
+          path.write_text(json.dumps(data), encoding="utf-8")
+
+          print("PASS: Deployment request format")
+          print("PASS: Approval timestamp")
+          PY
+
+      - name: Verify successful source build
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -Eeuo pipefail
+
+          gh api \
+            "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN_ID/attempts/$SOURCE_RUN_ATTEMPT" \
+            > "$RUNNER_TEMP/source-build.json"
+
+          gh api \
+            "repos/$GITHUB_REPOSITORY/actions/workflows/build-push.yml" \
+            > "$RUNNER_TEMP/build-workflow.json"
+
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          root = Path(os.environ["RUNNER_TEMP"])
+
+          build = json.loads(
+              (root / "source-build.json").read_text()
+          )
+
+          workflow = json.loads(
+              (root / "build-workflow.json").read_text()
+          )
+
+          assert build["run_number"] == int(os.environ["SOURCE_RUN_NUMBER"])
+          assert build["id"] == int(os.environ["SOURCE_RUN_ID"])
+          assert build["run_attempt"] == int(
+              os.environ["SOURCE_RUN_ATTEMPT"]
+          )
+
+          assert build["workflow_id"] == workflow["id"]
+          assert build["status"] == "completed"
+          assert build["conclusion"] == "success"
+          assert build["head_branch"] == "main"
+          assert build["head_sha"] == os.environ["SOURCE_COMMIT_SHA"]
+
+          assert build["event"] in (
+              "push",
+              "workflow_dispatch",
+          )
+
+          assert build["head_repository"]["full_name"].lower() == (
+              os.environ["GITHUB_REPOSITORY"].lower()
+          )
+
+          print("PASS: Successful source build verified")
+          PY
+
+      - name: Download immutable deployment metadata
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -Eeuo pipefail
+
+          gh run download "$SOURCE_RUN_ID" \
+            --repo "$GITHUB_REPOSITORY" \
+            --name "deployment-metadata-$SOURCE_RUN_ID-$SOURCE_RUN_ATTEMPT" \
+            --dir "$RUNNER_TEMP/build-metadata"
+
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          path = (
+              Path(os.environ["RUNNER_TEMP"])
+              / "build-metadata"
+              / "deployment-metadata.json"
+          )
+
+          metadata = json.loads(path.read_text())
+
+          image = "ghcr.io/ziax-ai/faima-his-frontend"
+
+          expected = {
+              "repository": os.environ["GITHUB_REPOSITORY"],
+              "environment": "production",
+              "branch": "main",
+              "source_run_number": os.environ["SOURCE_RUN_NUMBER"],
+              "source_run_id": os.environ["SOURCE_RUN_ID"],
+              "source_run_attempt": os.environ["SOURCE_RUN_ATTEMPT"],
+              "source_commit_sha": os.environ["SOURCE_COMMIT_SHA"],
+              "image": image,
+              "image_digest": os.environ["IMAGE_DIGEST"],
+              "image_ref": image + "@" + os.environ["IMAGE_DIGEST"],
+          }
+
+          for key, value in expected.items():
+              if metadata.get(key) != value:
+                  raise SystemExit("Build metadata mismatch: " + key)
+
+          print("PASS: Immutable image metadata verified")
+          PY
+
+      - name: Deploy through restricted SSH
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SSH_PRIVATE_KEY: ${{ secrets.PROD_RESTRICTED_SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.PROD_SSH_KNOWN_HOSTS }}
+          SSH_HOST: ${{ secrets.PROD_SERVER_IP }}
+          SSH_PORT: ${{ secrets.PROD_SSH_PORT }}
+          SSH_USER: ${{ secrets.PROD_RESTRICTED_SSH_USER }}
+        run: |
+          set -Eeuo pipefail
+          umask 077
+
+          [[ "$SSH_USER" == "faima-deploy" ]] || { echo "::error::PROD_RESTRICTED_SSH_USER is incorrect"; exit 1; }
+          [[ "$SSH_PORT" == "56777" ]] || { echo "::error::PROD_SSH_PORT is incorrect"; exit 1; }
+          [[ "$SSH_HOST" == "185.253.118.99" ]] || { echo "::error::PROD_SERVER_IP is incorrect"; exit 1; }
+
+          test -n "$SSH_PRIVATE_KEY" || { echo "::error::Restricted SSH private key is missing"; exit 1; }
+          test -n "$SSH_KNOWN_HOSTS" || { echo "::error::SSH known hosts secret is missing"; exit 1; }
+
+          KEY="$RUNNER_TEMP/faima-deploy-key"
+          HOSTS="$RUNNER_TEMP/faima-known-hosts"
+
+          trap 'rm -f "$KEY" "$HOSTS"' EXIT
+
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$KEY"
+
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > "$HOSTS"
+
+          chmod 600 "$KEY" "$HOSTS"
+
+          unset SSH_PRIVATE_KEY SSH_KNOWN_HOSTS
+
+          CURRENT_MAIN="$(gh api \
+            "repos/$GITHUB_REPOSITORY/git/ref/heads/main" \
+            --jq '.object.sha')"
+
+          [[ "$CURRENT_MAIN" =~ ^[a-f0-9]{40}$ ]]
+
+          if [[ "$CURRENT_MAIN" != "$SOURCE_COMMIT_SHA" ]]; then
+            echo "DENIED: Approved build superseded by newer main commit"
+            exit 1
+          fi
+
+          echo "PASS: Approved commit is current main"
+
+          unset GH_TOKEN
+
+          ssh \
+            -T \
+            -p "$SSH_PORT" \
+            -i "$KEY" \
+            -o BatchMode=yes \
+            -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=yes \
+            -o "UserKnownHostsFile=$HOSTS" \
+            -o GlobalKnownHostsFile=/dev/null \
+            -o HostKeyAlgorithms=ssh-ed25519 \
+            -o UpdateHostKeys=no \
+            -o ConnectTimeout=15 \
+            -o ServerAliveInterval=30 \
+            -o ServerAliveCountMax=3 \
+            "$SSH_USER@$SSH_HOST" \
+            deploy-production \
+            < "$RUNNER_TEMP/deployment-request.json"
+
+      - name: Deployment workflow result
+        if: always()
+        shell: bash
+        env:
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          {
+            echo "## Production Deployment"
+            echo
+            echo "- Request: $REQUEST_ID"
+            echo "- Source commit: $SOURCE_COMMIT_SHA"
+            echo "- Image digest: $IMAGE_DIGEST"
+            echo "- Workflow result: $JOB_STATUS"
+            echo
+            echo "Failed workflows require server-side result verification."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Remove signed request
+        if: always()
+        shell: bash
+        run: |
+          rm -f "$RUNNER_TEMP/deployment-request.json"
+          rm -f "$RUNNER_TEMP/faima-deploy-key"
+          rm -f "$RUNNER_TEMP/faima-known-hosts"

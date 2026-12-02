@@ -1,0 +1,1845 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "receptionist": {
+    "list": {
+      "title": "Appointments",
+      "add": "Add Appointment",
+      "tabs": {
+        "today": "Today Appointments",
+        "upcoming": "Upcoming Appointments",
+        "completed": "Completed"
+      },
+      "columns": {
+        "patientName": "Patient Name",
+        "dateTime": "Appointment Date & Time",
+        "department": "Department",
+        "doctor": "Doctor",
+        "status": "Status",
+        "action": "Action"
+      },
+      "ends": "Ends:",
+      "notFound": "No appointments found",
+      "status": {
+        "confirmed": "Confirmed",
+        "pending": "Pending",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      },
+      "pageOf": "Page <strong>{{page}}</strong> of <strong>{{total}}</strong>",
+      "rows": "Rows:",
+      "rowsPlaceholder": "Rows per page",
+      "createAppointment": "Create Appointment",
+      "editAppointment": "Edit Appointment",
+      "saveChanges": "Save Changes",
+      "slotRange": "{{start}} - {{end}} ({{duration}})",
+      "slot": {
+        "selectFirst": "First select date and doctor",
+        "none": "No available slots",
+        "noneForSelection": "No available slots for selected date/doctor",
+        "choose": "Choose a time slot"
+      },
+      "form": {
+        "patientName": "Patient Name",
+        "phone": "Phone",
+        "speciality": "Speciality",
+        "service": "Service",
+        "serviceType": "Service Type",
+        "location": "Location",
+        "doctor": "Doctor",
+        "date": "Date",
+        "duration": "Duration",
+        "slot": "Available Time Slot",
+        "walkIn": "Walk-In"
+      },
+      "validation": {
+        "patientName": "Patient Name is required",
+        "doctor": "Please select a Doctor",
+        "date": "Please select a date",
+        "slot": "Please select an available time slot"
+      },
+      "toast": {
+        "updated": "Appointment updated!",
+        "created": "Appointment created!"
+      },
+      "confirmDelete": {
+        "title": "Are you sure?",
+        "text": "This will permanently delete the appointment.",
+        "confirm": "Yes, delete",
+        "success": "Appointment deleted successfully."
+      },
+      "minutes_one": "{{count}} min",
+      "minutes_other": "{{count}} mins"
+    },
+    "detail": {
+      "title": "View Details",
+      "notFound": "Patient not found",
+      "photoAlt": "Patient photo",
+      "guardianName": "Guardian Name:",
+      "gender": "Gender:",
+      "phone": "Phone:",
+      "maritalStatus": "Marital Status:",
+      "bloodGroup": "Blood Group:",
+      "dob": "Date Of Birth:",
+      "email": "Email:",
+      "address": "Address:",
+      "allergies": "Any Known Allergies:",
+      "remark": "Remark:",
+      "tap": "TAP:",
+      "tpaId": "TPA ID:",
+      "tapValidity": "TAP Validity:",
+      "nationalId": "National ID:",
+      "reasonForVisit": "Reason for Visit",
+      "appointmentNotes": "Appointment Notes"
+    },
+    "entity": {
+      "exit": "Exit",
+      "title": "Entity Configuration",
+      "cardTitle": "Entity Creation",
+      "cardDescription": "Set up entity information",
+      "fields": {
+        "name": "Entity Name",
+        "namePlaceholder": "Enter Entity Name",
+        "type": "Entity Type",
+        "typePlaceholder": "Enter Entity Type",
+        "tenant": "Tenant Name",
+        "tenantPlaceholder": "Select Tenant",
+        "isActive": "IsActive"
+      },
+      "validation": "Please fill all required fields in Entity Creation",
+      "created": "Entity Created!",
+      "save": "Save Entity"
+    },
+    "tenant": {
+      "exit": "Exit",
+      "title": "Tenant Configuration",
+      "cardTitle": "Tenant Creation",
+      "cardDescription": "Set up tenant information",
+      "fields": {
+        "name": "Tenant Name",
+        "namePlaceholder": "Enter Tenant Name",
+        "isActive": "IsActive"
+      },
+      "validation": "Please fill all required fields in Tenant Creation",
+      "created": "Tenant Created!",
+      "save": "Save Tenant"
+    },
+    "register": {
+      "title": "Patient Registration",
+      "subtitle": "Enter patient information to create a new record.",
+      "tabs": {
+        "info": "Patient Information",
+        "address": "Contact & Address"
+      },
+      "resetAll": "Reset All",
+      "save": "Save Patient",
+      "validation": "Please fill all required fields in both tabs.",
+      "success": "Patient registered successfully!",
+      "fields": {
+        "salutation": "Salutation",
+        "firstName": "First Name",
+        "middleName": "Middle Name",
+        "photo": "Patient Photo",
+        "lastName": "Last Name",
+        "dob": "Date of Birth",
+        "age": "Age",
+        "gender": "Gender",
+        "maritalStatus": "Marital Status",
+        "nationality": "Nationality",
+        "employmentType": "Employment Type",
+        "workingStatus": "Working Status",
+        "emergencyContact": "Emergency Contact Person",
+        "emergencyPhone": "Emergency Contact Number",
+        "bloodGroup": "Blood Group",
+        "religion": "Religion",
+        "documentType": "Document Type",
+        "documentNumber": "Document Number",
+        "residencyType": "Residency Type",
+        "notes": "Notes",
+        "mobile": "Mobile Number",
+        "landline": "Landline Number",
+        "email": "Email",
+        "building": "Building No / Flat No",
+        "street": "Street Name / Number",
+        "city": "City",
+        "area": "Area",
+        "county": "County",
+        "state": "State",
+        "pin": "Zip / Pin Code"
+      },
+      "placeholders": {
+        "selectSalutation": "Select salutation",
+        "enterFirstName": "Enter First Name",
+        "enterMiddleName": "Enter Middle Name",
+        "uploadPhoto": "Upload Patient Photo",
+        "enterLastName": "Enter Last Name",
+        "enterDob": "Enter Date of Birth",
+        "enterAge": "Enter Age",
+        "selectGender": "Select Gender",
+        "selectMaritalStatus": "Select Marital Status",
+        "enterNationality": "Enter Nationality",
+        "selectWorkingStatus": "Select Working Status",
+        "enterEmergencyContact": "Enter Emergency Contact Name",
+        "enterEmergencyPhone": "Enter Emergency Contact Number",
+        "enterBloodGroup": "Enter Blood Group",
+        "enterReligion": "Enter Religion",
+        "selectDocumentType": "Select Document Type",
+        "enterDocumentNumber": "Enter Document Number",
+        "enterResidencyType": "Enter Residency Type",
+        "enterNotes": "Enter Notes",
+        "enterMobile": "Enter Mobile Number",
+        "enterLandline": "Enter Landline Number",
+        "enterEmail": "Enter Email Address",
+        "enterBuilding": "Enter Building No",
+        "enterStreet": "Enter Street Name / Number",
+        "selectCity": "Select City",
+        "selectArea": "Select Area",
+        "selectCounty": "Select County",
+        "selectState": "Select State",
+        "enterPin": "Enter Pin Code"
+      },
+      "options": {
+        "salutation": {
+          "mr": "Mr",
+          "mrs": "Mrs"
+        },
+        "gender": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other",
+          "na": "Prefer Not to Say"
+        },
+        "marital": {
+          "married": "Married",
+          "unmarried": "Unmarried",
+          "divorced": "Divorced",
+          "widowed": "Widowed"
+        },
+        "employment": {
+          "employed": "Employed",
+          "unemployed": "Unemployed",
+          "self_employed": "Self-Employed",
+          "business_owner": "Business Owner",
+          "student": "Student",
+          "retired": "Retired",
+          "homemaker": "Homemaker",
+          "freelancer": "Freelancer",
+          "daily_wage": "Daily Wage Worker",
+          "contract_worker": "Contract Worker",
+          "govt_employee": "Government Employee",
+          "private_employee": "Private Employee",
+          "other": "Other"
+        },
+        "working": {
+          "active": "Active",
+          "not_working": "Not Working",
+          "on_leave": "On Leave",
+          "sick_leave": "Sick Leave",
+          "maternity_leave": "Maternity Leave",
+          "part_time": "Part-Time",
+          "full_time": "Full-Time",
+          "contract": "Contract",
+          "seasonal": "Seasonal",
+          "temporary": "Temporary",
+          "terminated": "Terminated",
+          "retired": "Retired",
+          "other": "Other"
+        },
+        "document": {
+          "aadhar": "Aadhar Card",
+          "passport": "Passport",
+          "driving_license": "Driving License",
+          "national_id": "National ID",
+          "other": "Other"
+        },
+        "sample": {
+          "city": "City {{n}}",
+          "area": "Area {{n}}",
+          "country": "Country {{n}}",
+          "state": "State {{n}}"
+        }
+      }
+    }
+  },
+  "dashboardComponentsC": {
+    "shared": {
+      "welcomeBack": "Hi, Welcome Back!",
+      "seeAll": "See All",
+      "viewAll": "View All",
+      "refresh": "Refresh",
+      "status": "Status",
+      "action": "Action"
+    },
+    "months": {
+      "jan": "Jan",
+      "feb": "Feb",
+      "mar": "Mar",
+      "apr": "Apr",
+      "may": "May",
+      "jun": "Jun",
+      "jul": "Jul",
+      "aug": "Aug",
+      "sep": "Sep",
+      "oct": "Oct",
+      "nov": "Nov",
+      "dec": "Dec"
+    },
+    "days": {
+      "sun": "Sun",
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat"
+    },
+    "claims": {
+      "status": {
+        "approved": "Approved",
+        "pending": "Pending",
+        "rejected": "Rejected"
+      },
+      "remaining": "Remaining",
+      "cols": {
+        "claimNo": "Claim No",
+        "patientName": "Patient Name",
+        "provider": "Insurance Provider",
+        "amount": "Claim Amount"
+      },
+      "details": "Details",
+      "verify": "Verify",
+      "stats": {
+        "total": "Total Claims",
+        "pending": "Pending Claims",
+        "approved": "Approved Claims",
+        "rejected": "Rejected Claims",
+        "totalValue": "Total Claim Value"
+      },
+      "activeClaims": "Active Claims",
+      "insuranceAnalytics": "Insurance Analytics",
+      "claimsByStatus": "Claims by Status",
+      "valueOverTime": "Claims Value Over Time",
+      "claimsSeries": "Claims",
+      "topDepartments": "Top 5 Departments by Claim Value"
+    },
+    "pharmacist": {
+      "cols": {
+        "prescriptionId": "Prescription ID",
+        "patient": "Patient",
+        "doctor": "Doctor",
+        "date": "Date",
+        "drug": "Drug",
+        "currentStock": "Current Stock",
+        "minLevel": "Minimum Level"
+      },
+      "status": {
+        "delivered": "Delivered",
+        "pending": "Pending",
+        "ok": "OK",
+        "low": "Low"
+      },
+      "record": "Record",
+      "stats": {
+        "prescriptionsToday": "Total Prescriptions Today",
+        "pendingDispenses": "Pending Dispenses",
+        "lowStock": "Drugs Low in Stock",
+        "expired": "Expired Medicines",
+        "ordersAwaiting": "Orders Awaiting Approval"
+      },
+      "recentPrescriptions": "Recent Prescriptions",
+      "lowStockAlerts": "Low Stock Alerts",
+      "analytics": "Analytics & Trends",
+      "dispensedMedicines": "Dispensed Medicines",
+      "prescriptionStatus": "Prescription status",
+      "monthlyDrugUsage": "Monthly Drug Usage",
+      "total": "Total"
+    },
+    "admin": {
+      "totalPatients": "Total Patients",
+      "todaysAppointments": "Today's Appointments",
+      "activeDoctors": "Active Doctors"
+    },
+    "icu": {
+      "admitNew": "Admit New ICU Patient",
+      "assignStaff": "Assign Staff",
+      "generateReport": "Generate Report",
+      "stats": {
+        "totalBeds": "Total ICU Beds",
+        "occupiedBeds": "Occupied Beds",
+        "critical": "Critical Patients",
+        "ventilator": "Patients on Ventilator",
+        "staffOnDuty": "Staff on Duty"
+      },
+      "patientStatus": "Patient Status",
+      "cols": {
+        "patientId": "Patient ID",
+        "name": "Name",
+        "bedNo": "Bed No.",
+        "condition": "Condition",
+        "assignedDoctor": "Assigned Doctor",
+        "staffName": "Staff Name",
+        "role": "Role",
+        "shift": "Shift"
+      },
+      "status": {
+        "stable": "Stable",
+        "critical": "Critical",
+        "on_ventilator": "On Ventilator",
+        "active": "Active",
+        "busy": "Busy",
+        "on_call": "On Call"
+      },
+      "roles": {
+        "icu_doctor": "ICU Doctor",
+        "icu_nurse": "ICU Nurse"
+      },
+      "shifts": {
+        "morning": "Morning",
+        "evening": "Evening",
+        "night": "Night"
+      },
+      "staffRoster": "Staff Duty Roster",
+      "bedAvailability": "Bed Availability",
+      "beds": {
+        "available": "Available",
+        "occupied": "Occupied",
+        "isolation": "Isolation"
+      },
+      "totalBedsLabel_one": "{{count}} Bed",
+      "totalBedsLabel_other": "{{count}} Beds"
+    },
+    "emergency": {
+      "addCase": "Add Emergency Case",
+      "viewAllCases": "View All Cases",
+      "stats": {
+        "activeCases": "Active Emergency Cases",
+        "critical": "Critical Patients",
+        "ambulances": "Ambulances En Route",
+        "erBeds": "ER Beds Available"
+      },
+      "triageOverview": "Triage Status Overview",
+      "cols": {
+        "triageLevel": "Triage Level",
+        "patient": "Patient",
+        "avgWait": "Average Wait Time",
+        "caseId": "Case ID",
+        "patientName": "Patient Name",
+        "age": "Age",
+        "condition": "Condition",
+        "assignedDoctor": "Assigned Doctor",
+        "doctor": "Doctor",
+        "department": "Department",
+        "currentStatus": "Current Status",
+        "assignedPatients": "Assigned Patients"
+      },
+      "levels": {
+        "critical": "Critical",
+        "urgent": "Urgent",
+        "normal": "Normal"
+      },
+      "caseStatus": {
+        "in_treatment": "In Treatment",
+        "critical": "Critical",
+        "awaiting_x_ray": "Awaiting X-ray"
+      },
+      "staffStatus": {
+        "available": "Available",
+        "busy": "Busy",
+        "on_call": "On Call"
+      },
+      "currentCases": "Current Emergency Cases",
+      "staffPanel": "Doctor & Staff On-Duty Panel",
+      "resourceAvailability": "Resource Availability",
+      "resources": {
+        "er_beds_in_progress": "ER Beds In Progress",
+        "ventilators": "Ventilators",
+        "ambulances_on_duty": "Ambulances On Duty",
+        "lab_slots_available": "Lab Slots Available"
+      },
+      "alerts": "Alerts & Notifications"
+    },
+    "nurse": {
+      "cols": {
+        "tokenNo": "Token No",
+        "patientName": "Patient Name",
+        "visitNumber": "Visit Number",
+        "appointmentTime": "Appointment Time",
+        "checkInTime": "Check In Time",
+        "priority": "Priority",
+        "waitTime": "Wait Time"
+      },
+      "status": {
+        "waiting": "WAITING",
+        "in_consultation": "IN CONSULTATION",
+        "roomed": "ROOMED",
+        "completed": "COMPLETED",
+        "on_hold": "ON HOLD"
+      },
+      "priority": {
+        "urgent": "Urgent",
+        "high": "High",
+        "normal": "Normal"
+      },
+      "welcome": "Welcome Back! {{name}}",
+      "defaultName": "Nurse",
+      "stats": {
+        "total": "Total Patients",
+        "waiting": "Waiting",
+        "inConsultation": "In Consultation",
+        "completed": "Completed",
+        "roomed": "Roomed",
+        "onHold": "On Hold"
+      },
+      "todaysQueue": "Today’s Queue"
+    },
+    "appointmentsCard": {
+      "status": {
+        "scheduled": "Scheduled",
+        "confirmed": "Confirmed",
+        "checked_in": "Checked In",
+        "in_progress": "In Progress",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "rescheduled": "Rescheduled",
+        "no_show": "No Show",
+        "unknown": "Unknown"
+      },
+      "cols": {
+        "appointmentId": "Appointment ID",
+        "patientName": "Patient Name",
+        "doctor": "Doctor",
+        "dateTime": "Appointment Date & Time",
+        "department": "Department",
+        "service": "Service"
+      },
+      "time": "Time",
+      "title": "Today’s Appointments",
+      "subtitle": "Manage and track today’s scheduled appointments"
+    },
+    "doctorAvailability": {
+      "title": "Doctor Availability",
+      "subtitle": "Available doctors schedule",
+      "manage": "Manage",
+      "searchPlaceholder": "Search doctor or specialization...",
+      "available": "Available :",
+      "workingDays": "Working Days",
+      "noDoctors": "No doctors found."
+    },
+    "frontDesk": {
+      "earnings": "Earnings",
+      "expenses": "Expenses",
+      "stats": {
+        "department": "Department",
+        "doctor": "Doctor",
+        "patient": "Patient",
+        "patientAppointment": "Patient Appointment",
+        "caseStudies": "Patient Case Studies",
+        "invoice": "Invoice",
+        "prescription": "Prescription",
+        "payment": "Payment"
+      },
+      "monthlyUsers": "Monthly Registered Users",
+      "registeredUsers": "Registered users",
+      "earningsTitle": "Earnings",
+      "tabs": {
+        "weekly": "Weekly",
+        "monthly": "Monthly"
+      },
+      "lastMonthEarning": "Total Last Month Earning",
+      "lastWeekEarning": "Total Last Week Earning"
+    },
+    "doctorConstants": {
+      "cols": {
+        "appointmentNo": "Appointment No",
+        "patientName": "Patient Name",
+        "scheduledTime": "Scheduled Time",
+        "reason": "Reason",
+        "status": "Status",
+        "firstVisit": "First Visit",
+        "tokenNo": "Token No",
+        "checkInTime": "Check In Time",
+        "priority": "Priority",
+        "chiefComplaint": "Chief Complaint",
+        "waitTime": "Wait Time",
+        "call": "Call"
+      },
+      "cards": {
+        "totalAppointments": "Total Appointments",
+        "inProgress": "In Progress",
+        "waiting": "Waiting",
+        "completed": "Completed",
+        "noShow": "No Show",
+        "cancelled": "Cancelled"
+      }
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "subtitle": "Frequently used hospital operations",
+      "quickAccess": "Quick Access",
+      "open": "Open",
+      "patientRegistration": "Patient Registration",
+      "patientRegistrationDesc": "Register a new patient",
+      "appointments": "Appointments",
+      "appointmentsDesc": "Book & manage appointments",
+      "serviceManagement": "Service Management",
+      "serviceManagementDesc": "Manage available services",
+      "doctorManagement": "Doctor Management",
+      "doctorManagementDesc": "Doctors & schedules",
+      "invoicing": "Invoicing",
+      "invoicingDesc": "Create patient invoices"
+    },
+    "doctorPerformance": {
+      "title": "Doctor Performance",
+      "mostBookings": "Most Bookings",
+      "leastBookings": "Least Bookings",
+      "unknown": "Unknown",
+      "bookings_one": "{{count}} booking",
+      "bookings_other": "{{count}} bookings",
+      "noData": "No booking data available"
+    },
+    "billingSummary": {
+      "totalBilling": "Total Billing",
+      "totalPaid": "Total Paid",
+      "outstanding": "Outstanding"
+    },
+    "topServices": {
+      "title": "Most Used Services",
+      "noData": "No service data available"
+    }
+  },
+  "ConfirmationModal": {
+    "pleaseWait": "Please wait..."
+  },
+  "dashboardComponentsB": {
+    "patient": {
+      "welcome": "Hi, Welcome Back!",
+      "cards": {
+        "upcomingAppointments": "Upcoming Appointments",
+        "reportsReady": "Reports Ready for Download",
+        "pendingBills": "Pending Bills",
+        "newMessages": "New Messages / Alerts"
+      },
+      "myAppointments": "My Appointments",
+      "filter": "Filter",
+      "columns": {
+        "date": "Date",
+        "time": "Time",
+        "doctor": "Doctor",
+        "department": "Department",
+        "status": "Status",
+        "action": "Action"
+      },
+      "status": {
+        "pending": "Pending",
+        "confirmed": "Confirmed"
+      },
+      "scheduleNew": "Schedule New Appointment",
+      "healthOverview": "Health Overview",
+      "bmiProgress": "BMI Progress (Last 7 Days)",
+      "healthComparison": "Health Comparison",
+      "cholesterolVsHba1c": "Cholesterol vs HbA1c (Last 7 Days)",
+      "day": "Day {{n}}",
+      "cholesterol": "Cholesterol",
+      "hba1c": "HbA1c"
+    },
+    "visitor": {
+      "welcome": "Hi, Welcome Back!",
+      "cards": {
+        "registeredVisitors": "Registered Visitors",
+        "parkingSpaces": "Parking Spaces",
+        "ongoingVisits": "Ongoing Visits",
+        "todaysReservations": "Today’s Reservations"
+      },
+      "visitors": {
+        "title": "Visitors",
+        "columns": {
+          "name": "Name",
+          "purpose": "Visit Purpose",
+          "department": "Department",
+          "host": "Host",
+          "checkIn": "Check-in Time",
+          "checkOut": "Check-out",
+          "status": "Status"
+        },
+        "status": {
+          "waiting": "Waiting",
+          "checked_in": "Checked-In",
+          "completed": "Completed"
+        }
+      },
+      "reservations": {
+        "title": "Reservations Panel",
+        "columns": {
+          "id": "Reservation ID",
+          "visitor": "Visitor",
+          "vehicle": "Vehicle No.",
+          "date": "Date",
+          "time": "Time",
+          "status": "Status"
+        },
+        "status": {
+          "active": "Active",
+          "upcoming": "Upcoming",
+          "expired": "Expired"
+        }
+      },
+      "passes": {
+        "title": "Passes Issued By Time",
+        "today": "Today",
+        "week": "Week",
+        "todayEntry": "Today Entry",
+        "weekEntry": "Week Entry",
+        "remaining": "Remaining"
+      },
+      "parking": {
+        "title": "Parking Information",
+        "zone": "Zone {{zone}}"
+      },
+      "alerts": {
+        "title": "Alerts & Notifications",
+        "accessExpiring": "Visitor {{name}}’s access expiring in 10 mins.",
+        "zoneNearlyFull": "Zone {{zone}} parking nearing full capacity.",
+        "unauthorizedVehicle": "Security alert: Unauthorized vehicle detected."
+      }
+    },
+    "doctor": {
+      "dashboard": "Dashboard",
+      "welcomeBack": "Welcome back!",
+      "doctorFallback": "Doctor",
+      "queue": {
+        "title": "Today's Queue",
+        "autoRefresh": "(Auto refresh in {{seconds}}s)",
+        "viewAll": "View All",
+        "call": "Call",
+        "done": "Done"
+      },
+      "upcomingAppointments": "Upcoming Appointments",
+      "pendingTasks": {
+        "title": "Pending Tasks",
+        "task": "Task",
+        "pending": "Pending"
+      },
+      "callModal": {
+        "title": "Call Patient",
+        "providerName": "Provider Name",
+        "providerPlaceholder": "Provider name",
+        "room": "Room",
+        "roomPlaceholder": "Enter room number"
+      }
+    },
+    "labManagement": {
+      "welcome": "Hi, Welcome Back!",
+      "actions": {
+        "addTestOrder": "Add Test Order",
+        "generateReport": "Generate Report",
+        "refresh": "Refresh"
+      },
+      "cards": {
+        "totalTestsToday": "Total Tests Today",
+        "testsInProgress": "Tests In Progress",
+        "patientsAwaitingResults": "Patients Awaiting Results",
+        "reportsReady": "Reports Ready"
+      },
+      "recentOrders": {
+        "title": "Recent Test Orders",
+        "filter": "Filter",
+        "columns": {
+          "testId": "Test ID",
+          "patientName": "Patient Name",
+          "testType": "Test Type",
+          "technician": "Technician",
+          "status": "Status",
+          "priority": "Priority",
+          "action": "Action"
+        }
+      },
+      "status": {
+        "complete": "Complete",
+        "pending": "Pending",
+        "in_progress": "In Progress"
+      },
+      "priority": {
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low"
+      },
+      "technicianPerformance": {
+        "title": "Technician Performance Summary",
+        "columns": {
+          "technician": "Technician",
+          "completed": "Tests Completed",
+          "avgTime": "Avg. Time"
+        }
+      },
+      "statusOverview": {
+        "title": "Test Status Overview",
+        "totalTests": "Total Tests",
+        "testsCount_one": "{{count}} Test",
+        "testsCount_other": "{{count}} Tests"
+      },
+      "alerts": {
+        "title": "Alerts & Notifications",
+        "resultDelayed": {
+          "title": "Test Result Delayed",
+          "message": "Blood test for {{name}} is delayed."
+        },
+        "lowStock": {
+          "title": "Low Stock Alert",
+          "message": "Reagents for Urine Test are running low."
+        },
+        "newRequest": {
+          "title": "New Test Request",
+          "message": "{{name}} requested an X-Ray test."
+        },
+        "minutesAgo_one": "{{count}} min ago",
+        "minutesAgo_other": "{{count}} mins ago",
+        "hoursAgo_one": "{{count}} hour ago",
+        "hoursAgo_other": "{{count}} hours ago"
+      }
+    },
+    "insurance": {
+      "welcome": "Hi, Welcome Back!",
+      "cards": {
+        "pendingClaims": "Pending Claims",
+        "approvedToday": "Approved Claims (Today)",
+        "rejectedClaims": "Rejected Claims",
+        "totalClaimValue": "Total Claim Value (This Month)"
+      },
+      "activeClaims": "Active Claims",
+      "columns": {
+        "claimNo": "Claim No",
+        "patientName": "Patient Name",
+        "provider": "Insurance Provider",
+        "amount": "Claim Amount",
+        "status": "Status",
+        "action": "Action"
+      },
+      "status": {
+        "approved": "Approved",
+        "pending": "Pending",
+        "rejected": "Rejected",
+        "remaining": "Remaining"
+      },
+      "actions": {
+        "details": "Details",
+        "verify": "Verify"
+      },
+      "analytics": {
+        "title": "Insurance Analytics",
+        "claimsByStatus": "Claims by Status"
+      },
+      "topProviders": "Top 5 Insurance Providers",
+      "monthlyTrends": "Monthly Claim Trends",
+      "claimsSeries": "Claims"
+    },
+    "hr": {
+      "welcome": "Hi, Welcome Back!",
+      "cards": {
+        "totalEmployees": "Total Employees",
+        "attendanceToday": "Attendance Today",
+        "payrollProcessed": "Payroll Processed",
+        "leaveRequestsPending": "Leave Requests Pending"
+      },
+      "departments": {
+        "doctors": "Doctors",
+        "nursing": "Nursing",
+        "lab": "Lab",
+        "admin": "Admin",
+        "other": "Other"
+      },
+      "shifts": {
+        "morning": "Morning",
+        "evening": "Evening",
+        "night": "Night"
+      },
+      "overview": {
+        "title": "Employee Overview",
+        "columns": {
+          "department": "Department",
+          "total": "Total",
+          "present": "Present",
+          "absent": "Absent"
+        }
+      },
+      "staffByDepartment": "Staff by Department",
+      "directory": {
+        "title": "Employee Directory (Quick Access List)",
+        "columns": {
+          "name": "Name",
+          "role": "Role",
+          "department": "Department",
+          "status": "Status",
+          "action": "Action"
+        },
+        "status": {
+          "active": "Active",
+          "leave_request": "Leave Request"
+        }
+      },
+      "attendance": {
+        "title": "Attendance Overview",
+        "onTime": "On Time",
+        "late": "Late",
+        "absent": "Absent"
+      },
+      "shiftOverview": {
+        "title": "Shift Overview",
+        "columns": {
+          "shift": "Shift",
+          "time": "Time",
+          "assigned": "Assigned Employees",
+          "vacancies": "Vacancies"
+        }
+      },
+      "payroll": {
+        "title": "Payroll Summary",
+        "pendingDeductions": "Pending Deductions",
+        "upcomingPayments": "Upcoming Payments",
+        "incentives": "Incentives",
+        "remaining": "Remaining"
+      }
+    },
+    "pathologist": {
+      "welcome": "Hi, Welcome Back!",
+      "cards": {
+        "totalTestsToday": "Total Tests Today",
+        "pendingSamples": "Pending Samples",
+        "reportsPendingApproval": "Reports Pending Approval",
+        "approvedReports": "Approved Reports"
+      },
+      "queue": {
+        "title": "Active Test Queue",
+        "columns": {
+          "testId": "Test ID",
+          "patientName": "Patient Name",
+          "testType": "Test Type",
+          "priority": "Priority",
+          "status": "Status",
+          "action": "Action"
+        },
+        "actions": {
+          "update": "Update",
+          "review": "Review",
+          "notAvailable": "N/A"
+        }
+      },
+      "priority": {
+        "urgent": "Urgent",
+        "normal": "Normal",
+        "routine": "Routine"
+      },
+      "status": {
+        "processing": "Processing",
+        "completed": "Completed",
+        "pending": "Pending"
+      },
+      "workflow": {
+        "title": "Daily Workflow Timeline",
+        "inProgress": "(In Progress)",
+        "steps": {
+          "sampleCollecting": "Sample Collecting",
+          "labReached": "Lab Reached",
+          "testing": "Testing",
+          "verification": "Verification",
+          "reportSent": "Report Sent"
+        }
+      },
+      "analytics": {
+        "title": "Analytics & Quick Access",
+        "weeklyComparison": "Weekly Departmental Comparison",
+        "sampleDistribution": "Sample Collection Distribution",
+        "weekN": "Week {{n}}",
+        "categories": {
+          "blood": "Blood",
+          "microbiology": "Microbiology",
+          "pathology": "Pathology"
+        }
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Customize your preferences and manage your account settings here. You can update your profile, change your password, or configure application preferences.",
+    "profile": {
+      "title": "Profile Settings",
+      "description": "Update your personal information and profile picture."
+    },
+    "security": {
+      "title": "Account Security",
+      "description": "Change your password, enable two-factor authentication, and manage login devices."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Manage your notification preferences for email, SMS, and push notifications."
+    },
+    "preferences": {
+      "title": "Preferences",
+      "description": "Set your language, theme, and other interface preferences."
+    }
+  },
+  "dashboardComponentsA": {
+    "shared": {
+      "welcome": "Hi, Welcome Back!",
+      "patientName": "Patient Name",
+      "patientId": "Patient ID",
+      "doctor": "Doctor",
+      "department": "Department",
+      "status": "Status",
+      "date": "Date",
+      "time": "Time",
+      "action": "Action",
+      "amount": "Amount",
+      "total": "Total",
+      "priority": "Priority",
+      "other": "Other",
+      "period": {
+        "day": "Day",
+        "week": "Week",
+        "month": "Month"
+      },
+      "axis": {
+        "Mon": "Mon",
+        "Tue": "Tue",
+        "Wed": "Wed",
+        "Thu": "Thu",
+        "Fri": "Fri",
+        "Sat": "Sat",
+        "Sun": "Sun",
+        "Jan": "Jan",
+        "Feb": "Feb",
+        "Mar": "Mar",
+        "Apr": "Apr",
+        "May": "May",
+        "Jun": "Jun",
+        "Jul": "Jul",
+        "Aug": "Aug",
+        "Sep": "Sep",
+        "Oct": "Oct",
+        "Nov": "Nov",
+        "Dec": "Dec",
+        "12AM": "12AM",
+        "4AM": "4AM",
+        "8AM": "8AM",
+        "10AM": "10AM",
+        "12PM": "12PM",
+        "2PM": "2PM",
+        "4PM": "4PM",
+        "8PM": "8PM"
+      }
+    },
+    "billing": {
+      "actions": {
+        "admitIcu": "Admit New ICU Patient",
+        "assignStaff": "Assign Staff",
+        "generateReport": "Generate Report",
+        "refresh": "Refresh"
+      },
+      "stats": {
+        "totalRevenue": "Total Revenue",
+        "totalClaims": "Total Claims Submitted",
+        "pendingClaims": "Pending Claims",
+        "rejectedClaims": "Rejected Claims",
+        "outstanding": "Outstanding Payments"
+      },
+      "revenueOverview": "Revenue Overview",
+      "claimsStatus": "Claims Status",
+      "recentTransactions": "Recent Transactions",
+      "claimsActivity": "Claims Activity Summary",
+      "allStatus": "All Status",
+      "columns": {
+        "invoiceId": "Invoice ID",
+        "mode": "Mode",
+        "claimType": "Claim Type"
+      },
+      "status": {
+        "paid": "Paid",
+        "pending": "Pending",
+        "claim": "Claim",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "other": "Other"
+      },
+      "mode": {
+        "cash": "Cash",
+        "insurance": "Insurance"
+      },
+      "claimType": {
+        "hospitalization": "Hospitalization",
+        "opd": "OPD"
+      }
+    },
+    "ipd": {
+      "stats": {
+        "totalAdmitted": "Total Admitted Patients",
+        "newAdmissions": "New Admissions Today",
+        "discharges": "Discharges Today",
+        "critical": "Critical Patients"
+      },
+      "patientAdmission": "Patient Admission",
+      "doctorRounds": "Doctor Rounds Schedule",
+      "wardDistribution": "Ward-wise Patient Distribution",
+      "bedOccupancy": "Bed Occupancy Overview",
+      "totalBeds": "Total Beds",
+      "billingSummary": "Billing & Payment Summary",
+      "columns": {
+        "wardRoom": "Ward/Room",
+        "nextRound": "Next Round",
+        "currentWard": "Current Ward"
+      },
+      "status": {
+        "recovering": "Recovering",
+        "admitting": "Admitting",
+        "critical": "Critical",
+        "ongoing": "Ongoing",
+        "scheduled": "Scheduled",
+        "completed": "Completed"
+      },
+      "bed": {
+        "occupied": "Occupied",
+        "available": "Available",
+        "maintenance": "Maintenance"
+      },
+      "billing": {
+        "collected": "Collected",
+        "pending": "Pending",
+        "insurance_claims": "Insurance Claims"
+      },
+      "alerts": {
+        "title": "Alerts & Notifications",
+        "criticalPatient": "Patient in ward is critical",
+        "pendingDischarge_one": "{{count}} pending discharge approval",
+        "pendingDischarge_other": "{{count}} pending discharge approvals",
+        "insuranceClaim": "Insurance claim awaits",
+        "bedsMaintenance_one": "{{count}} bed under maintenance",
+        "bedsMaintenance_other": "{{count}} beds under maintenance"
+      }
+    },
+    "opd": {
+      "stats": {
+        "totalToday": "Total OPD Patients Today",
+        "upcoming": "Upcoming Appointments",
+        "completed": "Completed Consultations",
+        "doctorsOnDuty": "Doctors on Duty"
+      },
+      "patientQueue": "Patient Queue",
+      "deptDistribution": "Department-wise Patient Distribution",
+      "doctorAvailability": "Doctor Availability",
+      "billingOverview": "Billing & Payment Overview",
+      "columns": {
+        "availability": "Availability",
+        "currentStatus": "Current Status"
+      },
+      "status": {
+        "in_consultation": "In Consultation",
+        "completed": "Completed",
+        "waiting": "Waiting",
+        "available": "Available",
+        "busy": "Busy"
+      },
+      "billing": {
+        "collected": "Collected",
+        "pending": "Pending",
+        "claims": "Claims"
+      }
+    },
+    "radiology": {
+      "stats": {
+        "pendingStudies": "Pending Imaging Studies",
+        "reportsReview": "Reports To Be Reviewed",
+        "urgentCases": "Urgent Cases",
+        "completedToday": "Today’s Completed Reports"
+      },
+      "employeeOverview": "Employee Overview",
+      "reportPanel": "Report Writing Panel",
+      "upcomingAppointments": "Upcoming Appointments",
+      "performance": "Performance & Analytics",
+      "columns": {
+        "testType": "Test Type",
+        "requestedBy": "Requested By"
+      },
+      "priority": {
+        "high": "High",
+        "urgent": "Urgent",
+        "normal": "Normal"
+      },
+      "status": {
+        "in_progress": "In Progress",
+        "awaiting": "Awaiting"
+      },
+      "actions": {
+        "start": "Start",
+        "open": "Open"
+      },
+      "modality": {
+        "ct": "CT",
+        "mri": "MRI",
+        "xray": "X-Ray"
+      },
+      "form": {
+        "enterPatientName": "Enter patient name",
+        "age": "Age",
+        "enterAge": "Enter age",
+        "reasonForExam": "Reason for Exam",
+        "selectReason": "Select reason",
+        "headache": "Headache",
+        "fracture": "Fracture",
+        "finding": "Finding",
+        "selectFinding": "Select finding",
+        "normal": "Normal",
+        "abnormal": "Abnormal",
+        "saveDraft": "Save Draft",
+        "sendToDoctor": "Send to Doctor"
+      },
+      "calendar": {
+        "today": "Today",
+        "previous": "Previous",
+        "next": "Next",
+        "agenda": "Agenda",
+        "event": "Event",
+        "allDay": "All Day",
+        "noEvents": "There are no events in this range.",
+        "showMore": "+{{count}} more"
+      }
+    },
+    "receptionist": {
+      "stats": {
+        "totalToday": "Total Patients Today",
+        "scheduled": "Appointments Scheduled",
+        "admissions": "Admissions",
+        "emergency": "Emergency Cases"
+      },
+      "todaysAppointments": "Today’s Appointments",
+      "viewAll": "View All",
+      "registrationForm": "Patient Registration Form",
+      "register": "Register",
+      "currentAdmissions": "Current Admissions Summary",
+      "patientsByDept": "Patients by Department",
+      "columns": {
+        "taskStatus": "Task Status",
+        "ward": "Ward",
+        "totalBeds": "Total Beds",
+        "occupied": "Occupied",
+        "available": "Available"
+      },
+      "status": {
+        "checked_in": "Checked-In",
+        "waiting": "Waiting",
+        "cancelled": "Cancelled"
+      },
+      "menu": {
+        "checkIn": "Check-In",
+        "reschedule": "Reschedule"
+      },
+      "form": {
+        "name": "Name",
+        "enterName": "Enter Name",
+        "age": "Age",
+        "enterAge": "Enter Age",
+        "gender": "Gender",
+        "male": "Male",
+        "female": "Female",
+        "contact": "Contact Number",
+        "enterNumber": "Enter number",
+        "medicine": "Medicine",
+        "surgery": "Surgery",
+        "pediatrics": "Pediatrics",
+        "lab": "Lab",
+        "dob": "DOB",
+        "purpose": "Purpose",
+        "consultation": "Consultation",
+        "followUp": "Follow-up",
+        "treatment": "Treatment"
+      }
+    },
+    "accountant": {
+      "stats": {
+        "totalRevenue": "Total Revenue",
+        "pendingInvoices": "Pending Invoices",
+        "deptExpenses": "Department Expenses",
+        "profit": "Profit"
+      },
+      "monthlyTrends": "Monthly Revenue Trends",
+      "filter": "Filter",
+      "revenueSources": "Revenue Sources by Department",
+      "recentTransactions": "Recent Transactions",
+      "seeAll": "See All",
+      "expenseAnalytics": "Expense Analytics",
+      "columns": {
+        "description": "Description",
+        "type": "Type"
+      },
+      "type": {
+        "revenue": "Revenue",
+        "expense": "Expense"
+      },
+      "status": {
+        "completed": "completed",
+        "pending": "pending"
+      },
+      "series": {
+        "opd": "OPD",
+        "lpd": "LPD",
+        "pharmacy": "Pharmacy",
+        "lab": "Lab",
+        "insurance": "Insurance",
+        "salaries": "Salaries",
+        "equipment": "Equipment",
+        "medicine": "Medicine",
+        "utilities": "Utilities",
+        "maintenance": "Maintenance"
+      }
+    }
+  },
+  "followUps": {
+    "title": "Follow Ups",
+    "columns": {
+      "date": "Date",
+      "slot": "Slot",
+      "reason": "Reason"
+    }
+  },
+  "liveQueue": {},
+  "allAppointments": {
+    "title": "Appointment",
+    "tabs": {
+      "today": "Today Appointments",
+      "upcoming": "Upcoming Appointments",
+      "old": "Old Appointments"
+    },
+    "addAppointment": "Add Appointment",
+    "columns": {
+      "patientName": "Patient Name",
+      "dateTime": "Appointment Date & Time",
+      "department": "Department",
+      "doctor": "Doctor",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "cancelled": "Cancelled"
+    },
+    "empty": "No patients found.",
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "pageOf": "Page <strong>{{current}}</strong> of <strong>{{total}}</strong>"
+    },
+    "detail": {
+      "title": "View Details",
+      "notFound": "Patient not found",
+      "photoAlt": "Patient photo",
+      "labels": {
+        "guardianName": "Guardian Name",
+        "gender": "Gender",
+        "phone": "Phone",
+        "maritalStatus": "Marital Status",
+        "bloodGroup": "Blood Group",
+        "dob": "Date Of Birth",
+        "email": "Email",
+        "address": "Address",
+        "allergies": "Any Known Allergies",
+        "remark": "Remark",
+        "tap": "TAP",
+        "tpaId": "TPA ID",
+        "tapValidity": "TAP Validity",
+        "nationalId": "National ID"
+      },
+      "reasonForVisit": "Reason for Visit",
+      "appointmentNotes": "Appointment Notes"
+    }
+  },
+  "nurse": {
+    "title": "Assigned Patients",
+    "searchPlaceholder": "Search...",
+    "addPatient": "Add Patient",
+    "columns": {
+      "patientName": "Patient Name",
+      "roomNo": "Room No.",
+      "gender": "Gender",
+      "dateTime": "Date & Time",
+      "diagnose": "Diagnose",
+      "consultDoctor": "Consult Doctor",
+      "taskStatus": "Task Status",
+      "action": "Action"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "status": {
+      "pending": "Pending",
+      "complete": "Complete",
+      "completed": "Completed"
+    },
+    "delete": {
+      "confirm_one": "You are about to delete {{count}} patient. This action cannot be undone!",
+      "confirm_other": "You are about to delete {{count}} patients. This action cannot be undone!",
+      "confirmButton": "Yes, delete!",
+      "doneTitle": "Deleted!",
+      "doneText": "Selected patients have been deleted.",
+      "ok": "OK"
+    },
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "pageOf": "Page <strong>{{current}}</strong> of <strong>{{total}}</strong>"
+    },
+    "detail": {
+      "title": "Assigned Patient Details",
+      "notFound": "Patient not found",
+      "photoAlt": "Patient photo",
+      "labels": {
+        "age": "Age",
+        "gender": "Gender",
+        "roomNo": "Room No",
+        "consultantDoctor": "Consultant Doctor",
+        "date": "Date",
+        "diagnose": "Diagnose",
+        "allergies": "Any Known Allergies",
+        "remark": "Remark",
+        "tap": "TAP",
+        "tpaId": "TPA ID",
+        "tapValidity": "TAP Validity",
+        "nationalId": "National ID"
+      },
+      "patientInfo": "Patient Info",
+      "symptoms": "Symptoms",
+      "diagnosis": "Diagnosis",
+      "medicines": "Medicines / Treatments",
+      "status": "Status"
+    }
+  },
+  "social": {
+    "callback": {
+      "title": {
+        "working": "One moment, please",
+        "success": "Successfully Connected",
+        "error": "Connection needs attention"
+      },
+      "backToConnections": "Back to Connections",
+      "cardLabel": {
+        "facebook_connection": "Facebook connection",
+        "instagram_connection": "Instagram connection"
+      },
+      "facebook": {
+        "verifying": "Verifying your Facebook authorization…",
+        "connecting": "Securely connecting your Pages and lead forms…",
+        "successNamed": "Facebook is connected as \"{{name}}\". Your Pages are ready to configure.",
+        "success": "Facebook is connected. Your Pages are ready to configure."
+      },
+      "instagram": {
+        "verifying": "Verifying your Instagram authorization…",
+        "connecting": "Securely connecting your Instagram account…",
+        "successNamed": "Your Instagram account {{name}} is now connected and ready to use",
+        "success": "Instagram is connected."
+      },
+      "errors": {
+        "cancelled": "{{platform}} login was cancelled. No account was connected.",
+        "notApproved": "{{platform}} access was not approved.",
+        "verifyFailed": "We couldn't verify this request. Please return and start the connection again.",
+        "noCode": "{{platform}} did not return an authorization code.",
+        "sessionExpired": "Your login session is incomplete or expired. Missing: {{missing}}. Please sign in again and reconnect {{platform}}.",
+        "connectFailed": "The connection could not be completed."
+      }
+    },
+    "accounts": {
+      "placeholder": {
+        "facebook": "Facebook page",
+        "instagram": "Instagram account",
+        "tiktok": "TikTok account",
+        "x": "X account",
+        "youtube": "YouTube channel"
+      }
+    }
+  },
+  "allPatients": {
+    "title": "Patient List",
+    "addPatient": "Add Patient",
+    "disabledList": "Disabled Patient List",
+    "searchName": "Name or Phone",
+    "columns": {
+      "name": "Patient Name",
+      "age": "Age",
+      "gender": "Gender",
+      "phone": "Phone",
+      "guardian": "Guardian Name",
+      "address": "Address",
+      "dead": "Dead",
+      "action": "Action"
+    },
+    "deleteConfirm_one": "You are about to delete {{count}} patient. This action cannot be undone!",
+    "deleteConfirm_other": "You are about to delete {{count}} patients. This action cannot be undone!",
+    "confirmDelete": "Yes, delete!",
+    "deletedTitle": "Deleted!",
+    "deletedText": "Selected patients have been deleted.",
+    "ok": "OK",
+    "showing": "Showing <strong>{{from}}</strong> to <strong>{{to}}</strong> of <strong>{{total}}</strong> entries",
+    "detail": {
+      "title": "Patient Details",
+      "notFound": "Patient not found",
+      "photoAlt": "Patient photo",
+      "visitReport": "Patient Visit Report",
+      "fields": {
+        "age": "Age",
+        "gender": "Gender",
+        "phone": "Phone",
+        "guardian": "Guardian",
+        "address": "Address",
+        "dead": "Dead",
+        "allergies": "Any Known Allergies",
+        "remark": "Remark",
+        "tap": "TAP",
+        "tpaId": "TPA ID",
+        "tapValidity": "TAP Validity",
+        "nationalId": "National ID"
+      },
+      "sections": {
+        "opd": "OPD Details",
+        "ipd": "IPD Details",
+        "radiology": "Radiology Details",
+        "pathology": "Pathology Details",
+        "pharmacy": "Pharmacy Details"
+      },
+      "columns": {
+        "opdNo": "OPD No",
+        "ipdNo": "IPD No",
+        "caseId": "Case ID",
+        "date": "Date",
+        "opdCheckupId": "OPD Checkup ID",
+        "doctorName": "Doctor Name",
+        "symptoms": "Symptoms",
+        "findings": "Findings",
+        "billNo": "Bill No",
+        "amount": "Amount ($)",
+        "discount": "Discount ($)",
+        "tax": "Tax ($)",
+        "netAmount": "Net Amount ($)",
+        "paidAmount": "Paid Amount ($)",
+        "balanceAmount": "Balance Amount ($)"
+      }
+    }
+  },
+  "patientMaster": {
+    "list": {
+      "title": "Patient Master",
+      "addPatient": "Add Patient",
+      "searchName": "patients",
+      "rows": "Rows:",
+      "na": "N/A",
+      "active": "Active",
+      "inactive": "Inactive",
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "columns": {
+        "name": "Patient Name",
+        "contact": "Contact Number",
+        "email": "Email",
+        "gender": "Gender",
+        "age": "Age",
+        "active": "Active"
+      }
+    },
+    "create": {
+      "addTitle": "Add Patient",
+      "editTitle": "Edit Patient",
+      "addSubtitle": "Create a new patient record",
+      "editSubtitle": "Update patient information",
+      "tabs": {
+        "info": "Patient Information",
+        "address": "Address Details"
+      },
+      "correspondenceAddress": "Correspondence Address",
+      "permanentAddress": "Permanent Address",
+      "sameAsCorrespondence": "Permanent address is same as Correspondence address",
+      "save": "Save Patient",
+      "update": "Update Patient",
+      "created": "Patient created successfully!",
+      "updated": "Patient updated successfully!",
+      "requiredFieldsMissing": "Please fill all required fields in Patient Information tab."
+    },
+    "fields": {
+      "title": {
+        "label": "Salutation",
+        "placeholder": "Enter salutation (Mr/Mrs/Ms)"
+      },
+      "patientName": {
+        "label": "First Name",
+        "placeholder": "Enter First Name"
+      },
+      "patientMiddleName": {
+        "label": "Middle Name",
+        "placeholder": "Enter Middle Name"
+      },
+      "patientLastName": {
+        "label": "Last Name",
+        "placeholder": "Enter Last Name"
+      },
+      "dob": {
+        "label": "Date of Birth",
+        "placeholder": "Enter Date of Birth"
+      },
+      "age": {
+        "label": "Age",
+        "placeholder": "Enter Age"
+      },
+      "gender": {
+        "label": "Gender",
+        "placeholder": "Select Gender",
+        "options": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other"
+        }
+      },
+      "maritalStatus": {
+        "label": "Marital Status",
+        "placeholder": "Select Marital Status",
+        "options": {
+          "single": "Single",
+          "married": "Married",
+          "divorced": "Divorced",
+          "widowed": "Widowed"
+        }
+      },
+      "contactNumber": {
+        "label": "Contact Number",
+        "placeholder": "Enter Contact Number"
+      },
+      "emailId": {
+        "label": "Email",
+        "placeholder": "Enter Email Address"
+      },
+      "religion": {
+        "label": "Religion",
+        "placeholder": "Enter Religion"
+      },
+      "cityLocal": {
+        "label": "City",
+        "placeholder": "Enter City"
+      }
+    },
+    "address": {
+      "address1": {
+        "label": "Address Line 1",
+        "placeholder": "Enter Address"
+      },
+      "address2": {
+        "label": "Address Line 2",
+        "placeholder": "Enter Address"
+      },
+      "postCode": {
+        "label": "Post Code",
+        "placeholder": "Enter Post Code"
+      },
+      "contactNumber1": {
+        "label": "Contact Number",
+        "placeholder": "Enter Contact Number"
+      },
+      "emailId1": {
+        "label": "Email",
+        "placeholder": "Enter Email"
+      }
+    }
+  },
+  "todayQueue": {
+    "title": "Today's Queue List",
+    "call": "Call",
+    "done": "Done",
+    "rows": "Rows:",
+    "rowsPerPage": "Rows per page",
+    "showing": "Showing <strong>{{range}}</strong> of <strong>{{total}}</strong> record(s)",
+    "columns": {
+      "token_no": "Token No",
+      "patient_name": "Patient Name",
+      "check_in_time": "Check In Time",
+      "status": "Status",
+      "priority": "Priority",
+      "chief_complaint": "Chief Complaint",
+      "wait_time": "Wait Time",
+      "call": "Call"
+    },
+    "modal": {
+      "title": "Call Patient",
+      "providerName": "Provider Name",
+      "providerPlaceholder": "Provider name",
+      "room": "Room",
+      "roomPlaceholder": "Enter room number"
+    }
+  },
+  "opsInsights": {
+    "title": "Operations Insights",
+    "minutes": "{{value}} min",
+    "columns": {
+      "patient": "Patient",
+      "provider": "Provider",
+      "status": "Status"
+    },
+    "sla": {
+      "title": "SLA Wait-Time Breaches — Today",
+      "targetLabel": "Target:",
+      "target": "{{wait}} min wait, {{consultation}} min consultation",
+      "breachedSummary": "{{breaches}} of {{visits}} visits today breached",
+      "empty": "No breaches recorded today.",
+      "notStarted": "not started",
+      "columns": {
+        "visit": "Visit",
+        "wait": "Wait",
+        "consultation": "Consultation"
+      }
+    },
+    "alerts": {
+      "title": "Provider Delay Alerts",
+      "subtitle": "Providers whose same-day wait-breach rate has crossed the alert threshold",
+      "empty": "No provider data for today.",
+      "delayed": "Delayed",
+      "onTrack": "On track",
+      "columns": {
+        "patientsToday": "Patients Today",
+        "breached": "Breached",
+        "breachRate": "Breach Rate",
+        "avgWait": "Avg Wait",
+        "alert": "Alert"
+      }
+    },
+    "due": {
+      "title": "Screening / Vaccination Reminders",
+      "subtitle": "Due or overdue within the next 30 days",
+      "empty": "Nothing due in the next 30 days.",
+      "overdue": "Overdue",
+      "dueIn": "Due in {{days}}d",
+      "columns": {
+        "phone": "Phone",
+        "vaccine": "Vaccine",
+        "dose": "Dose",
+        "dueDate": "Due Date"
+      }
+    }
+  },
+  "managementDashboard": {
+    "title": "Management Dashboard",
+    "minutes": "{{value}} min",
+    "stats": {
+      "scheduledToday": "Scheduled Today",
+      "checkedIn": "Checked In",
+      "noShows": "No-Shows",
+      "cancelled": "Cancelled",
+      "slaBreaches": "SLA Breaches Today"
+    },
+    "status": {
+      "title": "Visit Status Breakdown — Today, All Providers",
+      "subtitle": "Where every checked-in patient stands right now, across the whole OPD — not just one doctor's queue",
+      "empty": "No visits checked in today yet."
+    },
+    "providers": {
+      "title": "Provider Rollup — Today",
+      "subtitle": "Patient load and SLA performance per doctor. See Operations Insights for visit-level detail.",
+      "empty": "No provider activity today.",
+      "delayed": "Delayed",
+      "onTrack": "On track",
+      "columns": {
+        "provider": "Provider",
+        "patientsToday": "Patients Today",
+        "breachRate": "Breach Rate",
+        "avgWait": "Avg Wait",
+        "status": "Status"
+      }
+    }
+  },
+  "patients": {
+    "title": "Assigned Patients",
+    "columns": {
+      "tokenNo": "Token No",
+      "patientName": "Patient Name",
+      "waitTime": "Wait Time",
+      "priority": "Priority",
+      "chiefComplaint": "Chief Complaint",
+      "action": "Action"
+    }
+  },
+  "accountant": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "claims": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "emergencyManagemant": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "employees": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "frontDesk": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "IcuManagement": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "insurance": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "pathologist": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "patient": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "pharmacist": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  },
+  "visitor": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  }
+}

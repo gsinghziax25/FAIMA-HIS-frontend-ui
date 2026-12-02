@@ -1,0 +1,480 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "doctorCreation": {
+    "list": {
+      "title": "قائمة الأطباء",
+      "add": "إضافة طبيب",
+      "exit": "خروج",
+      "tableName": "الأطباء",
+      "notAvailable": "غير متوفر"
+    },
+    "columns": {
+      "code": "الرمز",
+      "specialization": "التخصص",
+      "doctorName": "اسم الطبيب",
+      "email": "البريد الإلكتروني",
+      "contact": "رقم التواصل",
+      "qualification": "المؤهل العلمي",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "name": "الاسم",
+      "type": "النوع",
+      "qualification": "المؤهل العلمي",
+      "designation": "المسمى الوظيفي",
+      "experienceYears": "سنوات الخبرة",
+      "experienceRange": "{{from}}–{{to}} سنوات",
+      "experienceOver": "أكثر من {{years}} سنة",
+      "specialization": "التخصص",
+      "registrationNumber": "رقم التسجيل المهني",
+      "contactNumber": "رقم الجوال",
+      "email": "البريد الإلكتروني",
+      "address": "العنوان",
+      "dateOfBirth": "تاريخ الميلاد",
+      "gender": "الجنس",
+      "genderMale": "ذكر",
+      "genderFemale": "أنثى",
+      "profileImageUrl": "رابط الصورة الشخصية",
+      "languagesSpoken": "اللغات المتحدَّث بها",
+      "languages": {
+        "english": "الإنجليزية",
+        "hindi": "الهندية",
+        "arabic": "العربية",
+        "urdu": "الأردية",
+        "punjabi": "البنجابية"
+      },
+      "awards": "الجوائز",
+      "memberships": "العضويات",
+      "educationDetails": "تفاصيل التعليم",
+      "publications": "المنشورات",
+      "isActive": "نشط",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 0 و500 حرف.",
+      "summary": "نبذة"
+    },
+    "create": {
+      "createTitle": "إنشاء مقدم خدمة",
+      "updateTitle": "تعديل مقدم الخدمة",
+      "description": "إعداد بيانات مقدم الخدمة",
+      "saveButton": "حفظ مقدم الخدمة",
+      "updateButton": "تحديث مقدم الخدمة",
+      "creating": "جارٍ الإنشاء...",
+      "updating": "جارٍ التحديث..."
+    }
+  },
+  "doctorTypeCreation": {
+    "list": {
+      "title": "بيانات أنواع مقدمي الخدمة الرئيسية",
+      "add": "إضافة نوع مقدم خدمة",
+      "exit": "خروج",
+      "tableName": "أنواع مقدمي الخدمة"
+    },
+    "columns": {
+      "code": "رمز نوع مقدم الخدمة",
+      "name": "اسم نوع مقدم الخدمة",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "رمز نوع مقدم الخدمة",
+      "codePlaceholder": "أدخل رمز نوع مقدم الخدمة",
+      "name": "اسم نوع مقدم الخدمة",
+      "namePlaceholder": "أدخل اسم نوع مقدم الخدمة",
+      "isActive": "نشط",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 0 و500 حرف.",
+      "descriptionPlaceholder": "أدخل الوصف"
+    },
+    "create": {
+      "formTitle": "نموذج بيانات نوع مقدم الخدمة",
+      "createTitle": "إنشاء نوع مقدم خدمة",
+      "updateTitle": "تعديل نوع مقدم الخدمة",
+      "description": "إعداد بيانات نوع مقدم الخدمة",
+      "saveButton": "حفظ نوع مقدم الخدمة",
+      "updateButton": "تحديث نوع مقدم الخدمة"
+    }
+  },
+  "providerAvailabilityCreation": {
+    "list": {
+      "title": "توفّر مقدمي الخدمة",
+      "add": "إضافة توفّر",
+      "exit": "خروج",
+      "tableName": "التوفّر"
+    },
+    "columns": {
+      "provider": "مقدم الخدمة",
+      "subService": "الخدمة الفرعية",
+      "dayOfWeek": "اليوم",
+      "slotType": "نوع الفترة",
+      "startTime": "وقت البداية",
+      "endTime": "وقت النهاية",
+      "duration": "المدة (دقيقة)",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "days": {
+      "sunday": "الأحد",
+      "monday": "الاثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة",
+      "saturday": "السبت"
+    },
+    "slotTypes": {
+      "morning": "صباحية",
+      "afternoon": "ظهرية",
+      "evening": "مسائية",
+      "night": "ليلية"
+    },
+    "form": {
+      "provider": "مقدم الخدمة",
+      "providerPlaceholder": "اختر مقدم الخدمة",
+      "subService": "الخدمة الفرعية",
+      "subServicePlaceholder": "اختر الخدمة الفرعية",
+      "dayOfWeek": "اليوم",
+      "dayPlaceholder": "اختر اليوم",
+      "slotType": "نوع الفترة",
+      "slotTypePlaceholder": "اختر نوع الفترة",
+      "startTime": "وقت البداية",
+      "endTime": "وقت النهاية",
+      "duration": "المدة (بالدقائق)",
+      "durationPlaceholder": "أدخل المدة بالدقائق",
+      "isActive": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء توفّر مقدم خدمة",
+      "updateTitle": "تعديل توفّر مقدم الخدمة",
+      "description": "إعداد جداول توفّر مقدمي الخدمة",
+      "saveButton": "حفظ التوفّر",
+      "updateButton": "تحديث التوفّر"
+    },
+    "messages": {
+      "endBeforeStart": "لازم يكون تاريخ ووقت النهاية بعد تاريخ ووقت البداية"
+    }
+  },
+  "userProviderMapping": {
+    "list": {
+      "title": "ربط المستخدم بمقدم الخدمة",
+      "add": "إضافة ربط مستخدم بمقدم خدمة",
+      "exit": "خروج",
+      "tableName": "ربط المستخدمين بمقدمي الخدمة"
+    },
+    "columns": {
+      "userName": "اسم المستخدم",
+      "providerName": "اسم مقدم الخدمة",
+      "specialization": "التخصص",
+      "designation": "المسمى الوظيفي",
+      "consultationFee": "رسوم الاستشارة",
+      "teleconsultation": "الاستشارة عن بُعد",
+      "availableTime": "وقت التوفّر",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "user": "المستخدم",
+      "providerType": "نوع مقدم الخدمة",
+      "provider": "مقدم الخدمة",
+      "providerPlaceholder": "اختر مقدم الخدمة",
+      "providerTypeFirst": "اختر نوع مقدم الخدمة أولاً",
+      "department": "القسم",
+      "availableFrom": "متوفر من",
+      "availableTo": "متوفر إلى",
+      "slotDuration": "مدة الموعد",
+      "slotMinutes": "{{value}} دقيقة",
+      "consultationFee": "رسوم الاستشارة",
+      "maxPatientsPerDay": "الحد الأقصى للمرضى يومياً",
+      "teleconsultation": "متاح للاستشارة عن بُعد"
+    },
+    "create": {
+      "createTitle": "إنشاء ربط مستخدم بمقدم خدمة",
+      "updateTitle": "تعديل ربط المستخدم بمقدم الخدمة",
+      "description": "إعداد بيانات ربط المستخدم بمقدم الخدمة"
+    },
+    "messages": {
+      "created": "تم إنشاء ربط المستخدم بمقدم الخدمة بنجاح",
+      "createFailed": "ما قدرنا ننشئ ربط المستخدم بمقدم الخدمة",
+      "updated": "تم تحديث ربط المستخدم بمقدم الخدمة بنجاح",
+      "updateFailed": "ما قدرنا نحدّث ربط المستخدم بمقدم الخدمة"
+    }
+  },
+  "providerPatientMapping": {
+    "list": {
+      "title": "ربط مقدمي الخدمة بالمرضى",
+      "add": "إضافة ربط مقدم خدمة بمريض",
+      "exit": "خروج",
+      "tableName": "ربط مقدمي الخدمة بالمرضى"
+    },
+    "columns": {
+      "patientName": "اسم المريض",
+      "mrn": "رقم الملف الطبي",
+      "provider": "مقدم الخدمة",
+      "providerType": "نوع مقدم الخدمة",
+      "assignmentType": "نوع الإسناد",
+      "assignedDate": "تاريخ الإسناد",
+      "createdOn": "تاريخ الإنشاء",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "assignmentType": {
+      "primary": "رئيسي",
+      "secondary": "ثانوي",
+      "emergency": "طارئ"
+    },
+    "form": {
+      "provider": "مقدم الخدمة",
+      "patient": "المريض",
+      "patientMrn": "رقم الملف الطبي للمريض",
+      "assignmentType": "نوع الإسناد",
+      "isActive": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء ربط مقدم خدمة بمريض",
+      "updateTitle": "تحديث ربط مقدم خدمة بمريض",
+      "description": "إدارة إسناد المرضى إلى مقدمي الخدمة",
+      "saveButton": "حفظ الربط",
+      "updateButton": "تحديث الربط"
+    },
+    "messages": {
+      "created": "تم إنشاء ربط مقدم الخدمة بالمريض بنجاح",
+      "updated": "تم تحديث ربط مقدم الخدمة بالمريض بنجاح"
+    }
+  },
+  "providerCommissionCreation": {
+    "list": {
+      "title": "قائمة ربط عمولات مقدمي الخدمة",
+      "add": "إضافة عمولة مقدم خدمة",
+      "exit": "خروج",
+      "tableName": "عمولات مقدمي الخدمة",
+      "rows": "الصفوف:",
+      "rowsPlaceholder": "عدد الصفوف في الصفحة",
+      "showing_zero": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة",
+      "showing_one": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة",
+      "showing_two": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحتين",
+      "showing_few": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحات",
+      "showing_many": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة",
+      "showing_other": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة"
+    },
+    "columns": {
+      "providerName": "اسم مقدم الخدمة",
+      "commissionRate": "نسبة العمولة (%)",
+      "commissionValue": "قيمة العمولة",
+      "minAmount": "الحد الأدنى للمبلغ",
+      "maxAmount": "الحد الأقصى للمبلغ",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "provider": "مقدم الخدمة",
+      "providerPlaceholder": "اختر مقدم الخدمة",
+      "serviceCommissionMapping": "ربط عمولة الخدمة",
+      "serviceCommissionPlaceholder": "اختر عمولة الخدمة",
+      "commissionRate": "نسبة العمولة (%)",
+      "commissionValue": "قيمة العمولة",
+      "minCommissionAmount": "الحد الأدنى لمبلغ العمولة",
+      "maxCommissionAmount": "الحد الأقصى لمبلغ العمولة",
+      "isActive": "نشط",
+      "isDelete": "محذوف",
+      "unknownCommission": "عمولة غير معروفة",
+      "unknownService": "خدمة غير معروفة"
+    },
+    "create": {
+      "formTitle": "نموذج عمولة مقدم الخدمة",
+      "createTitle": "إنشاء عمولة مقدم خدمة",
+      "updateTitle": "تحديث عمولة مقدم الخدمة",
+      "description": "إعداد بيانات عمولة مقدم الخدمة",
+      "saveButton": "حفظ عمولة مقدم الخدمة",
+      "updateButton": "تحديث عمولة مقدم الخدمة"
+    }
+  },
+  "providerDiscountCreation": {
+    "list": {
+      "title": "قائمة ربط خصومات مقدمي الخدمة",
+      "add": "إضافة خصم مقدم خدمة",
+      "exit": "خروج",
+      "tableName": "خصومات مقدمي الخدمة",
+      "rows": "الصفوف:",
+      "rowsPlaceholder": "عدد الصفوف في الصفحة",
+      "showing_zero": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة",
+      "showing_one": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة",
+      "showing_two": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحتين",
+      "showing_few": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحات",
+      "showing_many": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة",
+      "showing_other": "عرض الصفحة <strong>{{page}}</strong> من أصل <strong>{{count}}</strong> صفحة"
+    },
+    "columns": {
+      "providerName": "اسم مقدم الخدمة",
+      "discountRate": "نسبة الخصم (%)",
+      "discountAmount": "مبلغ الخصم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "provider": "مقدم الخدمة",
+      "providerPlaceholder": "اختر مقدم الخدمة",
+      "serviceDiscountMapping": "ربط خصم الخدمة",
+      "serviceDiscountPlaceholder": "اختر خصم الخدمة",
+      "discountRate": "نسبة الخصم (%)",
+      "discountAmount": "مبلغ الخصم",
+      "isActive": "نشط",
+      "isDelete": "محذوف",
+      "unknownDiscount": "خصم غير معروف",
+      "unknownService": "خدمة غير معروفة"
+    },
+    "create": {
+      "formTitle": "نموذج ربط خصم مقدم الخدمة",
+      "createTitle": "إنشاء خصم مقدم خدمة",
+      "updateTitle": "تحديث خصم مقدم الخدمة",
+      "description": "إعداد بيانات ربط خصم مقدم الخدمة",
+      "saveButton": "حفظ خصم مقدم الخدمة",
+      "updateButton": "تحديث خصم مقدم الخدمة"
+    }
+  },
+  "providerNurseMapping": {
+    "list": {
+      "title": "ربط الممرضين بالدكاترة",
+      "add": "أضف ربط ممرض بدكتور",
+      "exit": "خروج",
+      "tableName": "ربط الممرضين بالدكاترة"
+    },
+    "columns": {
+      "doctorName": "اسم الدكتور",
+      "nurseName": "اسم الممرض",
+      "createdOn": "تاريخ الإضافة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "موقّف"
+    },
+    "form": {
+      "doctor": "الدكتور",
+      "doctorPlaceholder": "اختر الدكتور",
+      "nurse": "الممرض",
+      "nursePlaceholder": "اختر الممرض",
+      "nurses": "الممرضين",
+      "nursesPlaceholder": "اختر الممرضين",
+      "isActive": "الحالة"
+    },
+    "create": {
+      "createTitle": "ربط ممرض بدكتور",
+      "updateTitle": "تعديل الربط",
+      "description": "وزّع الممرضين على الدكاترة",
+      "saveButton": "احفظ الربط",
+      "updateButton": "حدّث الربط"
+    },
+    "messages": {
+      "created": "انضاف الربط بنجاح",
+      "updated": "تحدّث الربط بنجاح",
+      "deleteConfirm": "متأكد تبي تحذف هالربط؟",
+      "deleted": "انحذف الربط بنجاح",
+      "deleteFailed": "ما قدرنا نحذف الربط",
+      "loadFailed": "ما قدرنا نجيب بيانات الربط"
+    }
+  },
+  "nurseModuleMapping": {
+    "list": {
+      "title": "ربط الممرضين بالوحدات",
+      "add": "إضافة ربط ممرض بوحدة",
+      "exit": "خروج",
+      "tableName": "ربط الممرضين بالوحدات"
+    },
+    "columns": {
+      "providerName": "اسم مقدم الخدمة",
+      "moduleType": "الوحدة",
+      "locationName": "الموقع",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "modules": {
+      "IPD": "التنويم (IPD)",
+      "ICU": "العناية المركزة (ICU)",
+      "OT": "غرفة العمليات (OT)",
+      "ED": "الطوارئ (ED)"
+    },
+    "form": {
+      "provider": "الممرض",
+      "providerPlaceholder": "اختر الممرض",
+      "moduleType": "الوحدة",
+      "moduleTypePlaceholder": "اختر الوحدة",
+      "ward": "الجناح",
+      "wardPlaceholder": "اختر الجناح",
+      "theatre": "غرفة العمليات",
+      "theatrePlaceholder": "اختر غرفة العمليات",
+      "zone": "المنطقة",
+      "zonePlaceholder": "اختر المنطقة",
+      "isActive": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء ربط ممرض بوحدة",
+      "updateTitle": "تعديل ربط ممرض بوحدة",
+      "description": "إسناد الممرضين إلى وحدة وموقع",
+      "saveButton": "حفظ الربط",
+      "updateButton": "تحديث الربط"
+    },
+    "messages": {
+      "created": "تم إنشاء ربط الممرض بالوحدة بنجاح",
+      "updated": "تم تحديث ربط الممرض بالوحدة بنجاح"
+    }
+  }
+}

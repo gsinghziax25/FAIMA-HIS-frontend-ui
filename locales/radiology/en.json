@@ -1,0 +1,120 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "reporting": {
+    "title": "Radiology Reporting Worklist",
+    "pageName": "Radiology Worklist",
+    "allStatuses": "All Statuses",
+    "exit": "Exit",
+    "contrast": "Contrast",
+    "columns": {
+      "priority": "Priority",
+      "patient": "Patient",
+      "study": "Study",
+      "orderedBy": "Ordered By",
+      "status": "Status"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "scheduled": "Scheduled",
+      "arrived": "Arrived",
+      "inprogress": "In Progress",
+      "preliminaryreport": "Preliminary Report",
+      "finalreport": "Final Report",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "stat": "STAT",
+      "urgent": "Urgent",
+      "routine": "Routine"
+    },
+    "laterality": {
+      "na": "N/A",
+      "left": "Left",
+      "right": "Right",
+      "bilateral": "Bilateral"
+    },
+    "advance": {
+      "ordered": "Mark Scheduled",
+      "scheduled": "Mark Arrived",
+      "arrived": "Start Study"
+    },
+    "actions": {
+      "enterReport": "Enter Report",
+      "verifyReport": "Verify Report",
+      "viewReport": "View Report"
+    },
+    "toast": {
+      "marked": "Marked {{status}}",
+      "updateFailed": "Failed to update status"
+    }
+  },
+  "reportModal": {
+    "title": {
+      "enter": "Enter Report",
+      "verify": "Verify Report",
+      "view": "Report"
+    },
+    "findings": "Findings",
+    "findingsPlaceholder": "Describe what is seen on the study...",
+    "impression": "Impression",
+    "impressionPlaceholder": "Summary conclusion / diagnosis...",
+    "criticalFinding": "Critical / actionable finding",
+    "criticalNotice": "ACR Actionable Findings — this must be actively communicated to the ordering clinician, not left in the report alone.",
+    "communicatedTo": "Communicated to...",
+    "communicatedAtEntry": "Communicated at report entry.",
+    "notCommunicated": "Not yet communicated.",
+    "status": "Status",
+    "reportedBy": "Reported by {{name}}",
+    "reportStatus": {
+      "preliminary": "Preliminary",
+      "final": "Final",
+      "draft": "Draft",
+      "amended": "Amended",
+      "addended": "Addended"
+    },
+    "savePreliminary": "Save Preliminary Report",
+    "verifying": "Verifying...",
+    "verifyFinalize": "Verify & Finalize",
+    "validation": {
+      "findingsOrImpression": "Enter findings or an impression before saving"
+    },
+    "toast": {
+      "entered": "Report entered — Preliminary.",
+      "enterFailed": "Failed to enter report",
+      "verified": "Report verified — Final.",
+      "verifyFailed": "Failed to verify report"
+    }
+  },
+  "radiologist": {
+    "title": "Page Coming Soon!",
+    "description": "We are working hard to bring this page live. Stay tuned and check back later!",
+    "backHome": "Go Back Home"
+  }
+}

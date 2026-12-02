@@ -1,0 +1,218 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "deficiencies": {
+    "title": "Chart Deficiencies",
+    "subtitle": "Record-completion tracking — Joint Commission IM.02.02.01, 30-day completion window.",
+    "scan": "Scan for Deficiencies",
+    "exit": "Exit",
+    "filter": {
+      "all": "All"
+    },
+    "status": {
+      "open": "Open",
+      "completed": "Completed",
+      "waived": "Waived"
+    },
+    "type": {
+      "missing_discharge_summary": "Missing Discharge Summary",
+      "missing_operative_note": "Missing Operative Note",
+      "missing_anesthesia_record": "Missing Anesthesia Record",
+      "missing_pacu_record": "Missing PACU Record"
+    },
+    "encounterType": {
+      "ipd": "IPD",
+      "ot": "OT"
+    },
+    "empty": "No deficiencies found for this filter.",
+    "columns": {
+      "patient": "Patient",
+      "encounter": "Encounter",
+      "deficiency": "Deficiency",
+      "assignedTo": "Assigned To",
+      "dueDate": "Due Date",
+      "status": "Status",
+      "action": "Action"
+    },
+    "mrn": "MRN:",
+    "overdue": "overdue",
+    "complete": "Complete",
+    "waive": "Waive",
+    "waiveDialog": {
+      "title": "Waive Deficiency",
+      "reasonPlaceholder": "Reason for waiving...",
+      "confirm": "Confirm Waive"
+    },
+    "toast": {
+      "scanComplete_one": "Scan complete — {{count}} new deficiency found.",
+      "scanComplete_other": "Scan complete — {{count}} new deficiencies found.",
+      "completed": "Deficiency marked complete.",
+      "waived": "Deficiency waived."
+    }
+  },
+  "roi": {
+    "title": "Release of Information",
+    "subtitle": "HIPAA 45 CFR 164.524 — 30-day response window.",
+    "newRequest": "New Request",
+    "exit": "Exit",
+    "filter": {
+      "all": "All"
+    },
+    "status": {
+      "pending": "Pending",
+      "inprogress": "In Progress",
+      "fulfilled": "Fulfilled",
+      "denied": "Denied"
+    },
+    "requestorType": {
+      "patient": "Patient",
+      "provider": "Provider",
+      "insurance": "Insurance",
+      "legal": "Legal",
+      "other": "Other"
+    },
+    "deliveryMethod": {
+      "mail": "Mail",
+      "email": "Email",
+      "pickup": "Pickup",
+      "fax": "Fax",
+      "secureportal": "Secure Portal"
+    },
+    "empty": "No ROI requests found.",
+    "columns": {
+      "patient": "Patient",
+      "requestor": "Requestor",
+      "purpose": "Purpose",
+      "requested": "Requested",
+      "due": "Due",
+      "status": "Status",
+      "action": "Action"
+    },
+    "mrn": "MRN:",
+    "fulfill": "Fulfill",
+    "deny": "Deny",
+    "via": "via {{method}}",
+    "create": {
+      "title": "New Release of Information Request",
+      "patient": "Patient",
+      "patientSearch": "Search patient...",
+      "selectPatient": "-- select patient --",
+      "requestorName": "Requestor Name",
+      "requestorType": "Requestor Type",
+      "purpose": "Purpose of Disclosure",
+      "purposePlaceholder": "e.g. Continuity of care, Patient request, Insurance claim",
+      "recordsFrom": "Records From",
+      "recordsTo": "Records To",
+      "recordsRequested": "Records Requested",
+      "recordsPlaceholder": "e.g. Full record, Discharge summary only, Lab results",
+      "authorizationOnFile": "Signed authorization on file",
+      "submit": "Submit Request"
+    },
+    "fulfillDialog": {
+      "title": "Fulfill ROI Request",
+      "deliveryMethod": "Delivery Method",
+      "confirm": "Confirm Fulfilled"
+    },
+    "denyDialog": {
+      "title": "Deny ROI Request",
+      "reasonPlaceholder": "Reason for denial...",
+      "confirm": "Confirm Denial"
+    },
+    "validation": {
+      "patient": "Please select a patient.",
+      "requestorName": "Requestor name is required.",
+      "purpose": "Purpose of disclosure is required.",
+      "records": "Please describe the records requested."
+    },
+    "toast": {
+      "submitted": "ROI request submitted.",
+      "fulfilled": "ROI request fulfilled.",
+      "denied": "ROI request denied."
+    }
+  },
+  "patientMerge": {
+    "title": "Patient Merge (MPI)",
+    "subtitle": "Master Patient Index duplicate detection and merge approval. The actual cross-record data merge is performed separately, out of band, once approved.",
+    "exit": "Exit",
+    "action": "Action",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "completed": "Completed"
+    },
+    "matchReasons": {
+      "name": "Name",
+      "phone": "Phone"
+    },
+    "duplicates": {
+      "title": "Potential Duplicates",
+      "scanning": "Scanning...",
+      "empty": "No potential duplicates found.",
+      "patient1": "Patient 1",
+      "patient2": "Patient 2",
+      "dob": "DOB",
+      "matchReason": "Match Reason",
+      "requestMerge": "Request Merge"
+    },
+    "requests": {
+      "title": "Merge Requests",
+      "empty": "No merge requests yet.",
+      "surviving": "Surviving",
+      "merged": "Merged",
+      "reason": "Reason",
+      "requestedBy": "Requested By",
+      "status": "Status",
+      "approve": "Approve",
+      "reject": "Reject",
+      "markDone": "Mark Merge Done"
+    },
+    "requestDialog": {
+      "title": "Request Merge",
+      "matchInfo": "Match reason: {{reason}} · DOB {{dob}}",
+      "keep": "Keep <strong>{{name}}</strong> (<bdi>{{mrn}}</bdi>) — merge the other into this one",
+      "notesPlaceholder": "Notes (optional)",
+      "submit": "Submit Request"
+    },
+    "rejectDialog": {
+      "title": "Reject Merge Request",
+      "reasonPlaceholder": "Reason for rejection...",
+      "confirm": "Confirm Rejection"
+    },
+    "validation": {
+      "surviving": "Please choose which record should survive."
+    },
+    "toast": {
+      "submitted": "Merge request submitted.",
+      "approved": "Merge request approved.",
+      "rejected": "Merge request rejected.",
+      "completed": "Merge request marked complete."
+    }
+  }
+}

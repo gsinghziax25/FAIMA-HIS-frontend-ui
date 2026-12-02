@@ -1,0 +1,1199 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "labPages": {
+    "createOrder": "إنشاء طلب مختبر",
+    "criticalAlerts": "التنبيهات الحرجة",
+    "dashboard": "لوحة متابعة المختبر",
+    "enterResults": "إدخال النتائج",
+    "patientHistory": "سجل المريض المخبري",
+    "processSample": "معالجة العينة",
+    "sampleCollection": "سحب العينات",
+    "specimenDisposal": "التخلص من العينات",
+    "verifyResults": "اعتماد النتائج"
+  },
+  "labDash": {
+    "cards": {
+      "totalOrders": "إجمالي الطلبات",
+      "pending": "قيد الانتظار",
+      "inProgress": "قيد التنفيذ",
+      "completed": "مكتمل",
+      "urgent": "عاجل"
+    },
+    "columns": {
+      "orderNumber": "رقم الطلب",
+      "patient": "المريض",
+      "test": "الفحص",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "ordered": "مطلوب",
+      "samplecollected": "تم سحب العينة",
+      "processing": "قيد المعالجة",
+      "resultentered": "تم إدخال النتيجة",
+      "verified": "معتمد",
+      "completed": "مكتمل",
+      "rejected": "مرفوض"
+    },
+    "priority": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "stat": "فوري (STAT)"
+    },
+    "tableName": "طلبات المختبر اليوم",
+    "addOnButton": "فحص إضافي",
+    "addOn": {
+      "title": "فحص إضافي",
+      "hint": "اختر «فحص إضافي» من أحد الطلبات لإضافة فحص آخر، وسيُعاد استخدام العينة الحالية إذا كانت ما زالت ضمن مدة صلاحيتها.",
+      "testToAdd": "الفحص المراد إضافته",
+      "selectTest": "اختر الفحص",
+      "addTest": "إضافة الفحص",
+      "created": "تم إنشاء الفحص الإضافي"
+    }
+  },
+  "labOrder": {
+    "patient": "المريض",
+    "mrn": "رقم الملف الطبي",
+    "ageYears": "{{age}} سنة",
+    "searchPlaceholder": "ابحث عن المريض بالاسم...",
+    "searching": "جارٍ البحث...",
+    "priority": "الأولوية",
+    "priorities": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "stat": "فوري (STAT)"
+    },
+    "testsSelected": "الفحوصات (تم اختيار {{n}})",
+    "filterPlaceholder": "تصفية الفحوصات...",
+    "loadingTests": "جارٍ تحميل الفحوصات...",
+    "noTests": "ما لقينا فحوصات",
+    "createOrder": "إنشاء الطلب",
+    "created": "تم إنشاء الطلب {{number}} بنجاح"
+  },
+  "labSample": {
+    "columns": {
+      "orderNumber": "رقم الطلب",
+      "patient": "المريض",
+      "test": "الفحص",
+      "priority": "الأولوية",
+      "location": "الموقع",
+      "action": "الإجراء"
+    },
+    "priority": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "stat": "فوري (STAT)"
+    },
+    "tableName": "العينات بانتظار السحب",
+    "collect": "سحب العينة",
+    "recollectionCreated": "تم إنشاء طلب إعادة السحب — يمكنك سحب العينة من «العينات بانتظار السحب»",
+    "collected": "تم سحب العينة: {{code}}",
+    "panelTitle": "سحب العينة",
+    "selectHint": "اختر طلباً من القائمة لسحب عينته.",
+    "specimenType": "نوع العينة",
+    "selectSpecimenType": "اختر نوع العينة",
+    "identifiersPrompt": "تأكد من مطابقة معرّفين اثنين على الأقل من بيانات المريض قبل السحب",
+    "identifiers": {
+      "name": "الاسم",
+      "mrn": "رقم الملف الطبي",
+      "national_id": "رقم الهوية الوطنية",
+      "dob": "تاريخ الميلاد",
+      "wristband": "سوار المعصم"
+    },
+    "identifiersMin": "اختر معرّفين اثنين على الأقل لتفعيل السحب.",
+    "confirmCollection": "تأكيد السحب",
+    "sampleCollected": "تم سحب العينة",
+    "code": "الرمز",
+    "rejectedTitle": "العينات المرفوضة — تحتاج إعادة السحب ({{n}})",
+    "noRejected": "ما فيه عينات مرفوضة.",
+    "requestRecollection": "طلب إعادة السحب",
+    "panelRow": "{{name}} - {{n}} فحوصات",
+    "panelHint": "عينة واحدة تغطي جميع فحوصات هذه الباقة وعددها {{n}}."
+  },
+  "labProcess": {
+    "columns": {
+      "sampleCode": "رمز العينة",
+      "test": "الفحص",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "ordered": "مطلوب",
+      "samplecollected": "تم سحب العينة",
+      "collected": "تم السحب",
+      "received": "تم الاستلام",
+      "queued": "في قائمة الانتظار",
+      "processing": "قيد المعالجة",
+      "in_process": "قيد المعالجة",
+      "in_progress": "قيد التنفيذ",
+      "resultentered": "تم إدخال النتيجة",
+      "resulted": "ظهرت النتيجة",
+      "verified": "معتمد",
+      "completed": "مكتمل",
+      "rejected": "مرفوض"
+    },
+    "tableName": "العينات بانتظار المعالجة",
+    "process": "معالجة",
+    "reject": "رفض",
+    "processTitle": "معالجة العينة",
+    "rejectTitle": "رفض العينة",
+    "selectHint": "اختر عينة من القائمة لمعالجتها أو رفضها.",
+    "sample": "العينة",
+    "rejectionReason": "سبب الرفض",
+    "selectReason": "اختر السبب",
+    "rejectReasons": {
+      "clot": "تجلط",
+      "insufficientvolume": "حجم غير كافٍ",
+      "hemolyzed": "انحلال الدم",
+      "lipemic": "عينة دهنية",
+      "other": "أخرى"
+    },
+    "hemolysisGrade": "درجة انحلال الدم",
+    "selectGrade": "اختر الدرجة",
+    "hemolysisGrades": {
+      "none": "لا يوجد",
+      "slight": "طفيف",
+      "moderate": "متوسط",
+      "gross": "شديد"
+    },
+    "volumeAdequate": "الحجم كافٍ",
+    "transportConditionOk": "حالة النقل سليمة",
+    "transportTemperature": "درجة حرارة النقل (°C، اختياري)",
+    "additionalNotes": "ملاحظات إضافية (اختياري)",
+    "additionalNotesPlaceholder": "أي تفاصيل إضافية غير السبب أعلاه...",
+    "confirmRejection": "تأكيد الرفض",
+    "analyzer": "جهاز التحليل",
+    "selectAnalyzer": "اختر جهاز التحليل",
+    "remarks": "ملاحظات",
+    "startProcessing": "بدء المعالجة",
+    "sentForProcessing": "تم إرسال العينة للمعالجة",
+    "sampleRejected": "تم رفض العينة",
+    "panelHint": "ينطبق هذا على جميع فحوصات الباقة وعددها {{n}} على هذه العينة."
+  },
+  "labEnter": {
+    "columns": {
+      "orderNo": "رقم الطلب",
+      "patient": "المريض",
+      "test": "الفحص",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "enterResult": "إدخال النتيجة",
+    "pageName": "بانتظار النتائج",
+    "panelTitle": "إدخال النتيجة",
+    "selectPrompt": "اختر طلباً لإدخال نتيجته.",
+    "resultValue": "قيمة النتيجة",
+    "unit": "الوحدة",
+    "reagentLot": "دفعة الكاشف المستخدمة (اختياري — تخصم من المخزون)",
+    "lotNone": "بدون",
+    "saveDraft": "حفظ كمسودة (لا تُرسل للاعتماد)",
+    "saveResult": "حفظ النتيجة",
+    "savedFallback": "تم حفظ النتيجة",
+    "resultStatus": "حالة النتيجة: {{status}}",
+    "criticalFlagged": "تم رصد قيمة حرجة — وتم رفع تنبيه لإبلاغ الطبيب.",
+    "outsideRange": "النتيجة خارج المدى الطبيعي.",
+    "status": {
+      "ordered": "مطلوب",
+      "samplecollected": "تم سحب العينة",
+      "received": "تم الاستلام",
+      "processing": "قيد المعالجة",
+      "resultentered": "تم إدخال النتيجة",
+      "verified": "معتمد",
+      "completed": "مكتمل",
+      "rejected": "مرفوض",
+      "cancelled": "ملغي"
+    },
+    "resultStatusValue": {
+      "draft": "مسودة",
+      "final": "نهائي",
+      "verified": "معتمد",
+      "rejected": "مرفوض"
+    }
+  },
+  "labVerify": {
+    "columns": {
+      "orderNo": "رقم الطلب",
+      "patient": "المريض",
+      "test": "الفحص",
+      "action": "الإجراء"
+    },
+    "review": "مراجعة",
+    "pageName": "بانتظار الاعتماد",
+    "panelTitle": "اعتماد النتيجة",
+    "selectPrompt": "اختر طلباً لمراجعة نتيجته.",
+    "loadingResult": "جارٍ تحميل النتيجة...",
+    "value": "القيمة:",
+    "reference": "المدى المرجعي:",
+    "criticalValue": "⚠ قيمة حرجة",
+    "abnormal": "غير طبيعي",
+    "comments": "ملاحظات",
+    "reject": "رفض",
+    "approve": "اعتماد",
+    "verifiedFallback": "تم تسجيل اعتماد النتيجة"
+  },
+  "labCritical": {
+    "columns": {
+      "patient": "المريض",
+      "severity": "الشدة",
+      "message": "الرسالة",
+      "notifiedAt": "وقت الإبلاغ",
+      "action": "الإجراء"
+    },
+    "severity": {
+      "critical": "حرج",
+      "delta": "تغيّر ملحوظ (Delta)",
+      "high": "مرتفع",
+      "reject": "رفض"
+    },
+    "escalated": "تم التصعيد",
+    "acknowledge": "إقرار بالاطلاع",
+    "pageName": "التنبيهات الحرجة غير المُقرّ بها",
+    "panelTitle": "إقرار بالاطلاع على التنبيه",
+    "selectPrompt": "اختر تنبيهاً من القائمة للإقرار بالاطلاع عليه.",
+    "comments": "ملاحظات",
+    "confirmAck": "تأكيد الإقرار بالاطلاع",
+    "acknowledged": "تم الإقرار بالاطلاع على التنبيه الحرج"
+  },
+  "labHistory": {
+    "patient": "المريض",
+    "searchPlaceholder": "ابحث عن مريض بالاسم...",
+    "searchAria": "بحث عن المرضى",
+    "clearAria": "إلغاء اختيار المريض",
+    "searching": "جارٍ البحث...",
+    "mrn": "رقم الملف الطبي:",
+    "ageYears": "{{age}} سنة",
+    "fromDate": "من تاريخ",
+    "toDate": "إلى تاريخ",
+    "pageName": "سجل المختبر — {{name}}",
+    "columns": {
+      "test": "الفحص",
+      "result": "النتيجة",
+      "referenceRange": "المدى المرجعي",
+      "abnormal": "غير طبيعي",
+      "resultDate": "تاريخ النتيجة"
+    },
+    "flag": {
+      "normal": "طبيعي",
+      "abnormal": "غير طبيعي"
+    }
+  },
+  "labDisposal": {
+    "columns": {
+      "sampleCode": "رمز العينة",
+      "patient": "المريض",
+      "test": "الفحص",
+      "status": "الحالة",
+      "location": "الموقع",
+      "retentionExpired": "انتهاء مدة الاحتفاظ",
+      "action": "الإجراء"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "collected": "تم السحب",
+      "received": "تم الاستلام",
+      "rejected": "مرفوضة",
+      "disposed": "تم التخلص منها"
+    },
+    "dispose": "تخلص",
+    "pageName": "عينات انتهت مدة الاحتفاظ بها — بانتظار التخلص",
+    "panelTitle": "التخلص من العينة",
+    "selectPrompt": "اختر عينة من القائمة لتسجيل التخلص منها.",
+    "disposalReason": "سبب التخلص",
+    "reasonPlaceholder": "مثال: انتهت مدة الاحتفاظ — تخلص روتيني",
+    "confirmDisposal": "تأكيد التخلص",
+    "disposed": "تم التخلص من العينة"
+  },
+  "anatomicPath": {
+    "title": "علم الأمراض التشريحي",
+    "accessionTitle": "تسجيل حالة جديدة",
+    "patient": "المريض",
+    "mrn": "رقم الملف الطبي",
+    "genderAge": "{{gender}}، {{age}} سنة",
+    "searchPatientPlaceholder": "ابحث عن المريض بالاسم...",
+    "searching": "جارٍ البحث...",
+    "specimenDescription": "وصف العينة",
+    "specimenDescriptionPlaceholder": "مثال: خزعة جلدية، الساعد الأيسر",
+    "priority": "الأولوية",
+    "priorities": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "stat": "فوري (STAT)"
+    },
+    "accessionCase": "تسجيل الحالة",
+    "caseWorklist": "قائمة الحالات",
+    "tableName": "حالات علم الأمراض التشريحي",
+    "columns": {
+      "caseNumber": "رقم الحالة",
+      "patient": "المريض",
+      "specimen": "العينة",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "accessioned": "مسجّلة",
+      "grossed": "تم الفحص العياني",
+      "blocked": "تم تحضير القوالب",
+      "diagnosispending": "بانتظار التشخيص",
+      "signedout": "تم اعتماد التقرير",
+      "amended": "معدّلة"
+    },
+    "open": "فتح",
+    "openCasePrompt": "افتح حالة من القائمة لبدء العمل عليها.",
+    "grossExam": "الفحص العياني",
+    "grossDescriptionPlaceholder": "الوصف العياني",
+    "measurementsPlaceholder": "القياسات، مثال: 3.2 x 2.1 x 1.0 cm",
+    "saveGrossExam": "حفظ الفحص العياني",
+    "addBlock": "إضافة قالب",
+    "blockNumberPlaceholder": "رقم القالب (مثال: A1)",
+    "descriptionPlaceholder": "الوصف",
+    "block": "القالب",
+    "barcode": "الباركود",
+    "slide": "الشريحة",
+    "addSlide": "+ إضافة شريحة",
+    "slideNumberPlaceholder": "رقم الشريحة",
+    "stainTypePlaceholder": "نوع الصبغة",
+    "synopticReport": "التقرير الموجز",
+    "signedOutVersion": "تم اعتماد التقرير — الإصدار {{version}}",
+    "amendThisReport": "تعديل هذا التقرير",
+    "protocolOptionalPlaceholder": "البروتوكول (اختياري)",
+    "amendedDiagnosisPlaceholder": "نص التشخيص المعدّل",
+    "amendReasonPlaceholder": "سبب التعديل (مطلوب)",
+    "submitAmendment": "إرسال التعديل",
+    "protocolPlaceholder": "البروتوكول (مثال: CAP Invasive Carcinoma of the Breast)",
+    "diagnosisPlaceholder": "نص التشخيص",
+    "saveDraft": "حفظ كمسودة",
+    "signOut": "اعتماد التقرير",
+    "draftSavedVersion": "تم حفظ المسودة — الإصدار {{version}}. اعتمد التقرير لإنهائه.",
+    "toast": {
+      "caseAccessioned": "تم تسجيل الحالة",
+      "grossRecorded": "تم تسجيل الفحص العياني",
+      "blockAdded": "تمت إضافة القالب",
+      "slideAdded": "تمت إضافة الشريحة",
+      "draftSaved": "تم حفظ مسودة التقرير",
+      "signedOut": "تم اعتماد التقرير",
+      "amendmentRecorded": "تم تسجيل التعديل"
+    }
+  },
+  "bloodBank": {
+    "title": "بنك الدم",
+    "patient": "المريض",
+    "mrn": "رقم الملف الطبي",
+    "genderAge": "{{gender}}، {{age}} سنة",
+    "searchPatientPlaceholder": "ابحث عن المريض بالاسم...",
+    "searching": "جارٍ البحث...",
+    "typeOnRecord": "الفصيلة المسجّلة",
+    "noTypingOnRecord": "ما فيه تحديد فصيلة مسجّل.",
+    "confirmed": "مؤكدة",
+    "discrepancy": "عدم تطابق",
+    "awaitingSecondTyping": "بانتظار التحديد الثاني للفصيلة",
+    "recordTyping": "تسجيل تحديد الفصيلة",
+    "sampleCodeExamplePlaceholder": "رمز العينة (مثال: SMP-...)",
+    "sampleCodePlaceholder": "رمز العينة",
+    "resolve": "تحقق",
+    "sampleResolved": "تم التعرف على العينة.",
+    "submitTyping": "إرسال تحديد الفصيلة",
+    "antibodyScreen": "فحص الأجسام المضادة",
+    "antibodyIdentificationPlaceholder": "تحديد الجسم المضاد",
+    "submitScreen": "إرسال نتيجة الفحص",
+    "crossmatch": "اختبار التوافق",
+    "selectAvailableUnit": "اختر وحدة متاحة",
+    "electronicCrossmatchNote": "اختبار التوافق الإلكتروني ما يُقبل إلا إذا كانت فصيلة المريض مؤكدة وفحص الأجسام المضادة سلبي، وإلا يرفضه النظام.",
+    "performCrossmatch": "إجراء اختبار التوافق",
+    "orderTransfusion": "طلب نقل دم",
+    "selectUnitNeedsCrossmatch": "اختر وحدة (تتطلب اختبار توافق متوافق)",
+    "transfusionWorklist": "قائمة عمليات نقل الدم",
+    "tableName": "عمليات نقل الدم",
+    "select2ndVerifier": "اختر المتحقق الثاني",
+    "confirmIssue": "تأكيد الصرف",
+    "issueTwoPerson": "صرف (بتحقق شخصين)",
+    "startAdministration": "بدء النقل",
+    "complete": "إنهاء",
+    "reactionDetailsPlaceholder": "تفاصيل التفاعل",
+    "report": "إبلاغ",
+    "reportReaction": "الإبلاغ عن تفاعل",
+    "columns": {
+      "patient": "المريض",
+      "unit": "الوحدة",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "available": "متاحة",
+      "issued": "مصروفة",
+      "transfused": "تم نقلها",
+      "quarantined": "في الحجر",
+      "discarded": "تم التخلص منها",
+      "ordered": "مطلوبة",
+      "administered": "قيد النقل",
+      "completed": "مكتملة"
+    },
+    "component": {
+      "whole_blood": "دم كامل",
+      "prbc": "كريات حمراء مركزة (PRBC)",
+      "ffp": "بلازما مجمدة (FFP)",
+      "platelets": "صفائح دموية"
+    },
+    "rh": {
+      "positive": "موجب",
+      "negative": "سالب"
+    },
+    "result": {
+      "positive": "موجب",
+      "negative": "سالب",
+      "compatible": "متوافق",
+      "incompatible": "غير متوافق"
+    },
+    "method": {
+      "electronic": "إلكتروني",
+      "serologic": "مصلي"
+    },
+    "toast": {
+      "sampleNotFound": "ما لقينا رمز العينة",
+      "typingRecorded": "تم تسجيل تحديد الفصيلة",
+      "screenRecorded": "تم تسجيل فحص الأجسام المضادة",
+      "crossmatchRecorded": "تم تسجيل اختبار التوافق",
+      "transfusionOrdered": "تم طلب نقل الدم",
+      "unitIssued": "تم صرف الوحدة",
+      "administrationStarted": "تم بدء النقل",
+      "transfusionCompleted": "تم إنهاء نقل الدم",
+      "reactionReported": "تم الإبلاغ عن التفاعل"
+    }
+  },
+  "microbiology": {
+    "title": "الأحياء الدقيقة",
+    "setupTitle": "إعداد زرع جديد",
+    "orderItem": "بند الطلب (بانتظار النتيجة)",
+    "selectOrderItem": "اختر بند الطلب",
+    "specimenSource": "مصدر العينة",
+    "specimenSourcePlaceholder": "مثال: بول، دم، جرح",
+    "mediaUsed": "الوسط المستخدم",
+    "mediaUsedPlaceholder": "مثال: آجار الدم",
+    "createCulture": "إنشاء زرع",
+    "cultureWorklist": "قائمة الزروع",
+    "tableName": "الزروع",
+    "open": "فتح",
+    "openCulturePrompt": "افتح زرعاً من القائمة لبدء العمل عليه.",
+    "gramStain": "صبغة غرام",
+    "gramStainPlaceholder": "مثال: عصيات سالبة الغرام",
+    "saveGramStain": "حفظ صبغة غرام",
+    "growth": "نمو",
+    "noGrowth": "لا يوجد نمو",
+    "addOrganismIsolate": "إضافة عزلة كائن دقيق",
+    "organismNamePlaceholder": "اسم الكائن الدقيق",
+    "idMethodPlaceholder": "طريقة التعريف",
+    "addOrganism": "إضافة كائن دقيق",
+    "isolate": "العزلة",
+    "pending": "قيد الانتظار",
+    "micValue": "MIC {{value}}",
+    "zoneValue": "قطر المنطقة {{value}}mm",
+    "antibioticPlaceholder": "المضاد الحيوي",
+    "valuePlaceholder": "القيمة",
+    "addSusceptibility": "+ إضافة نتيجة الحساسية",
+    "finalizeCulture": "إنهاء الزرع",
+    "finalizedNote": "تم الإنهاء — نُشر التقرير ضمن نتيجة الطلب.",
+    "columns": {
+      "orderNumber": "رقم الطلب",
+      "test": "الفحص",
+      "specimen": "العينة",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "pendingculture": "بانتظار الزرع",
+      "growth": "نمو",
+      "nogrowth": "لا يوجد نمو",
+      "astpending": "بانتظار اختبار الحساسية (AST)",
+      "final": "نهائي"
+    },
+    "method": {
+      "diskdiffusion": "انتشار القرص",
+      "mic": "MIC"
+    },
+    "toast": {
+      "cultureCreated": "تم إنشاء الزرع",
+      "gramStainRecorded": "تم تسجيل صبغة غرام",
+      "growthRecorded": "تم تسجيل النمو",
+      "noGrowthRecorded": "تم تسجيل عدم وجود نمو",
+      "organismAdded": "تمت إضافة الكائن الدقيق",
+      "susceptibilityRecorded": "تم تسجيل الحساسية",
+      "cultureFinalized": "تم إنهاء الزرع"
+    }
+  },
+  "molecular": {
+    "title": "علم الأمراض الجزيئي",
+    "setupTitle": "إعداد دورة تشغيل جديدة",
+    "assay": "المقايسة",
+    "selectAssay": "اختر المقايسة",
+    "instrumentOptional": "الجهاز (اختياري)",
+    "selectInstrument": "اختر الجهاز",
+    "createRun": "إنشاء دورة تشغيل",
+    "runWorklist": "قائمة دورات التشغيل",
+    "tableName": "دورات التشغيل",
+    "open": "فتح",
+    "openRunPrompt": "افتح دورة تشغيل من القائمة لبدء العمل عليها.",
+    "noInstrument": "بدون جهاز",
+    "addSampleLabel": "إضافة عينة (امسح أو أدخل الرمز)",
+    "sampleCodePlaceholder": "رمز العينة (مثال: SMP-...)",
+    "resolve": "تحقق",
+    "sampleResolved": "تم التعرف على العينة.",
+    "positionPlaceholder": "الموضع في الدورة (مثال: Well A1)",
+    "addToRun": "إضافة إلى الدورة",
+    "startRun": "بدء الدورة",
+    "runSamples": "عينات الدورة",
+    "pending": "قيد الانتظار",
+    "geneNamePlaceholder": "اسم الجين",
+    "variantDescriptionPlaceholder": "وصف المتغيّر",
+    "zygosityPlaceholder": "الزيجوسية",
+    "interpretationPlaceholder": "التفسير",
+    "recordVariant": "+ تسجيل متغيّر",
+    "finalizeResult": "إنهاء النتيجة",
+    "completeRun": "إنهاء الدورة",
+    "columns": {
+      "runNumber": "رقم الدورة",
+      "assay": "المقايسة",
+      "instrument": "الجهاز",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "setup": "قيد الإعداد",
+      "running": "قيد التشغيل",
+      "completed": "مكتملة"
+    },
+    "toast": {
+      "runCreated": "تم إنشاء الدورة {{number}}",
+      "sampleNotFound": "ما لقينا رمز العينة",
+      "sampleAdded": "تمت إضافة العينة إلى الدورة",
+      "runStarted": "تم بدء الدورة",
+      "runCompleted": "تم إنهاء الدورة",
+      "variantRecorded": "تم تسجيل المتغيّر",
+      "resultFinalized": "تم إنهاء النتيجة"
+    }
+  },
+  "bloodBankUnit": {
+    "title": "مخزون وحدات الدم بالمختبر",
+    "exit": "خروج",
+    "unitNumber": "رقم الوحدة",
+    "unitNumberPlaceholder": "مثال: DON-2026-0001",
+    "bloodType": "فصيلة الدم",
+    "componentLabel": "المكوّن",
+    "component": {
+      "whole_blood": "دم كامل",
+      "prbc": "كريات حمراء مركزة (PRBC)",
+      "ffp": "بلازما مجمدة (FFP)",
+      "platelets": "صفائح دموية"
+    },
+    "expiryDate": "تاريخ الانتهاء",
+    "addUnit": "إضافة وحدة",
+    "empty": "ما فيه وحدات دم في المخزون حالياً.",
+    "expires": "تنتهي في",
+    "status": {
+      "available": "متاحة",
+      "issued": "مصروفة",
+      "transfused": "تم نقلها",
+      "quarantined": "في الحجر",
+      "discarded": "تم التخلص منها"
+    },
+    "toast": {
+      "unitAdded": "تمت إضافة وحدة الدم",
+      "unitRemoved": "تم حذف وحدة الدم"
+    }
+  },
+  "molecularAssay": {
+    "title": "المقايسات الجزيئية بالمختبر",
+    "exit": "خروج",
+    "intro": "تعريفات مرجعية للمقايسات والباقات تُستخدم عند إنشاء دورة تشغيل جزيئية، وهي لتتبّع الطلب والدورة والنتيجة فقط وليست مسار تحليل لاستدعاء المتغيّرات.",
+    "code": "الرمز",
+    "codePlaceholder": "مثال: BRCA-NGS",
+    "name": "الاسم",
+    "namePlaceholder": "مثال: BRCA1/2 NGS Panel",
+    "assayType": "نوع المقايسة",
+    "assayTypes": {
+      "pcr": "PCR",
+      "ngs": "NGS",
+      "fish": "FISH",
+      "sequencing": "التسلسل",
+      "genotyping": "التنميط الجيني"
+    },
+    "targetGenes": "الجينات المستهدفة",
+    "targetGenesPlaceholder": "مثال: BRCA1, BRCA2",
+    "referenceInterpretation": "التفسير المرجعي",
+    "referenceInterpretationPlaceholder": "ملاحظات مرجعية (اختياري)",
+    "addAssay": "إضافة مقايسة",
+    "empty": "ما فيه مقايسات مضافة حالياً.",
+    "toast": {
+      "assayCreated": "تم إنشاء المقايسة",
+      "assayRemoved": "تم حذف المقايسة"
+    }
+  },
+  "labBilling": {
+    "title": "فوترة المختبر والأشعة",
+    "patient": "المريض",
+    "searchPlaceholder": "ابحث عن مريض بالاسم...",
+    "searching": "جارٍ البحث…",
+    "mrn": "رقم الملف الطبي",
+    "ageYears": "{{age}} سنة",
+    "departments": {
+      "lab": "المختبر",
+      "rad": "الأشعة",
+      "proc": "الإجراءات"
+    },
+    "unbilledCharges": {
+      "lab": "رسوم المختبر غير المفوترة",
+      "rad": "رسوم الأشعة غير المفوترة",
+      "proc": "رسوم الإجراءات غير المفوترة",
+      "fee": "رسوم التسجيل والكشف غير المفوترة"
+    },
+    "itemCount_zero": "لا توجد بنود",
+    "itemCount_one": "بند واحد",
+    "itemCount_two": "بندان",
+    "itemCount_few": "{{count}} بنود",
+    "itemCount_many": "{{count}} بنداً",
+    "itemCount_other": "{{count}} بند",
+    "chargeCount_zero": "لا توجد رسوم",
+    "chargeCount_one": "رسم واحد",
+    "chargeCount_two": "رسمان",
+    "chargeCount_few": "{{count}} رسوم",
+    "chargeCount_many": "{{count}} رسماً",
+    "chargeCount_other": "{{count}} رسم",
+    "empty": {
+      "lab": "ما لقينا طلبات مختبر غير مفوترة لهذا المريض.",
+      "rad": "ما لقينا طلبات أشعة غير مفوترة لهذا المريض.",
+      "proc": "ما لقينا رسوم إجراءات غير مفوترة لهذا المريض.",
+      "fee": "لا توجد رسوم تسجيل أو كشف غير مفوترة لهذا المريض."
+    },
+    "selectGroupTitle": "تحديد كل الرسوم المسعّرة في هذه الزيارة",
+    "source": {
+      "ipd": "التنويم",
+      "ed": "الطوارئ",
+      "opd": "العيادات الخارجية",
+      "walkin": "زيارة بدون موعد"
+    },
+    "status": {
+      "ordered": "مطلوب",
+      "sample_collected": "تم سحب العينة",
+      "collected": "تم السحب",
+      "received": "تم الاستلام",
+      "in_process": "قيد المعالجة",
+      "processing": "قيد المعالجة",
+      "in_progress": "قيد التنفيذ",
+      "pending": "قيد الانتظار",
+      "resulted": "ظهرت النتيجة",
+      "verified": "معتمد",
+      "authorised": "تم الاعتماد والإصدار",
+      "authorized": "تم الاعتماد والإصدار",
+      "reported": "تم إصدار التقرير",
+      "preliminary": "مبدئي",
+      "final": "نهائي",
+      "completed": "مكتمل",
+      "cancelled": "ملغي",
+      "rejected": "مرفوض",
+      "scheduled": "مجدول",
+      "registered": "مسجّل",
+      "billed": "مفوتر"
+    },
+    "notPriced": "غير مسعّر — حدد السعر من شاشة تسعير الفحوصات",
+    "total": {
+      "lab": "إجمالي المختبر",
+      "rad": "إجمالي الأشعة",
+      "proc": "إجمالي الإجراءات",
+      "fee": "إجمالي الرسوم"
+    },
+    "generate": {
+      "lab": "إنشاء فاتورة المختبر ({{count}})",
+      "rad": "إنشاء فاتورة الأشعة ({{count}})",
+      "proc": "إنشاء فاتورة الإجراءات ({{count}})",
+      "fee": "إصدار فاتورة الرسوم ({{count}})"
+    },
+    "generating": "جارٍ الإنشاء…",
+    "success": {
+      "lab": "تم إنشاء الفاتورة لرسوم المختبر المحددة.",
+      "rad": "تم إنشاء الفاتورة لرسوم الأشعة المحددة.",
+      "proc_zero": "لم تُنشأ فواتير إجراءات.",
+      "proc_one": "تم إنشاء فاتورة إجراءات واحدة.",
+      "proc_two": "تم إنشاء فاتورتي إجراءات (واحدة لكل زيارة).",
+      "proc_few": "تم إنشاء {{count}} فواتير إجراءات (واحدة لكل زيارة).",
+      "proc_many": "تم إنشاء {{count}} فاتورة إجراءات (واحدة لكل زيارة).",
+      "proc_other": "تم إنشاء {{count}} فاتورة إجراءات (واحدة لكل زيارة).",
+      "fee": "تم إصدار الفاتورة للرسوم المحددة."
+    },
+    "errors": {
+      "configIncomplete": "إعدادات الفوترة ({{dept}}) غير مكتملة (نوع الفاتورة/التنسيق/القسيمة/السنة المالية).",
+      "noSpeciality": "ما لقينا تخصصاً في البيانات الرئيسية لربط خدمة {{dept}} به.",
+      "noInvoiceId": "تم إنشاء الفاتورة لكن ما رجع رقمها.",
+      "generateFailed": "تعذّر إنشاء الفاتورة",
+      "procFormatMissing": "نوع/تنسيق فاتورة «Procedure» غير مُعدّ لهذه المنشأة. اطلب من المسؤول إعداده قبل فوترة الإجراءات.",
+      "notAllMatched_zero": "لا توجد بنود فاتورة غير مطابقة.",
+      "notAllMatched_one": "تعذّر ربط بند فاتورة واحد برسمه — لم يُحدَّد هذا الرسم كمفوتر. حدّث الصفحة وراجعه.",
+      "notAllMatched_two": "تعذّر ربط بندي فاتورة برسميهما — لم يُحدَّد هذان الرسمان كمفوترين. حدّث الصفحة وراجعهما.",
+      "notAllMatched_few": "تعذّر ربط {{count}} بنود فاتورة برسومها — لم تُحدَّد هذه الرسوم كمفوترة. حدّث الصفحة وراجعها.",
+      "notAllMatched_many": "تعذّر ربط {{count}} بند فاتورة برسومها — لم تُحدَّد هذه الرسوم كمفوترة. حدّث الصفحة وراجعها.",
+      "notAllMatched_other": "تعذّر ربط {{count}} بند فاتورة برسومها — لم تُحدَّد هذه الرسوم كمفوترة. حدّث الصفحة وراجعها."
+    },
+    "titleAll": "فوترة المختبر والأشعة والإجراءات",
+    "procedures": {
+      "noPrice": "بدون سعر",
+      "noPriceHint": "تم تسجيل الرسم بدون سعر. حدد السعر من شاشة تسعير الفحوصات ثم حدّث السعر هنا.",
+      "openPricing": "فتح شاشة التسعير",
+      "refreshPrice": "تحديث السعر",
+      "refreshing": "جارٍ التحديث…",
+      "repriced": "تم تحديث السعر من قائمة الأسعار.",
+      "stillNoPrice": "ما زال ما في سعر في قائمة الأسعار — حدده من شاشة التسعير أولاً.",
+      "repriceFailed": "تعذّر تحديث السعر",
+      "void": "إلغاء الرسم",
+      "voidTitle": "إلغاء هذا الرسم؟",
+      "voidWarning": "لن تتم فوترة «{{name}}». لا يمكن التراجع عن هذا الإجراء.",
+      "voidReason": "السبب",
+      "voidReasonPlaceholder": "ما سبب إلغاء هذا الرسم؟",
+      "keep": "إبقاء الرسم",
+      "voidConfirm": "إلغاء الرسم",
+      "voiding": "جارٍ الإلغاء…",
+      "voided": "تم إلغاء الرسم.",
+      "voidFailed": "تعذّر إلغاء الرسم",
+      "modifier": "معدِّل الجهة (LT = يسار، RT = يمين، 50 = الجهتان)",
+      "qty": "الكمية"
+    },
+    "missing": {
+      "title": "الرسوم الناقصة",
+      "subtitle": "إجراءات مكتملة سُجّلت رسومها بدون سعر. حدد أسعارها من شاشة تسعير الفحوصات ثم حدّث.",
+      "refreshAll": "تحديث كل الأسعار",
+      "stillMissing_zero": "لا توجد رسوم بدون سعر.",
+      "stillMissing_one": "رسم واحد ما زال بدون سعر.",
+      "stillMissing_two": "رسمان ما زالا بدون سعر.",
+      "stillMissing_few": "{{count}} رسوم ما زالت بدون سعر.",
+      "stillMissing_many": "{{count}} رسماً ما زال بدون سعر.",
+      "stillMissing_other": "{{count}} رسم ما زال بدون سعر.",
+      "columns": {
+        "procedure": "الإجراء",
+        "code": "رمز CPT",
+        "visit": "الزيارة",
+        "performed": "تاريخ التنفيذ",
+        "by": "المنفِّذ"
+      }
+    },
+    "feeRules": {
+      "title": "قواعد الرسوم",
+      "registration": "رسوم التسجيل",
+      "registrationHint": "تُحصَّل مرة واحدة عن كل مريض جديد. اتركها فارغة أو 0 إن لم تكن هناك رسوم تسجيل.",
+      "followUp": "فترة المراجعة المجانية (بالأيام)",
+      "followUpHint": "لا تُحتسب رسوم كشف على الزيارة لدى الطبيب نفسه خلال هذا العدد من الأيام من الزيارة السابقة. فارغ أو 0 = تُحتسب رسوم كل زيارة.",
+      "save": "حفظ",
+      "saved": "تم حفظ قاعدة الرسوم.",
+      "failed": "تعذّر حفظ قاعدة الرسوم."
+    }
+  },
+  "pricing": {
+    "title": "تسعير الفحوصات",
+    "subtitle": "قائمة الأسعار (Chargemaster) لفحوصات المختبر والدراسات التصويرية — رمز الرسم والوصف ورمز CPT/HCPCS والسعر. الحفظ يحدّث أيضاً سطر قائمة أسعار الفوترة المرتبط.",
+    "tabs": {
+      "lab": "المختبر",
+      "rad": "الأشعة",
+      "proc": "الإجراءات"
+    },
+    "groupLabel": {
+      "lab": "الفئة",
+      "rad": "النمط التصويري",
+      "proc": "الفئة"
+    },
+    "allGroups": {
+      "lab": "كل الفئات",
+      "rad": "كل الأنماط التصويرية",
+      "proc": "كل الفئات"
+    },
+    "searchPlaceholder": {
+      "lab": "ابحث برمز الفحص أو اسمه أو رمز CPT...",
+      "rad": "ابحث برمز الدراسة أو اسمها أو رمز CPT...",
+      "proc": "ابحث برمز الإجراء أو اسمه أو رمز CPT..."
+    },
+    "empty": {
+      "lab": "لا توجد فحوصات مطابقة.",
+      "rad": "لا توجد دراسات مطابقة.",
+      "proc": "لا توجد إجراءات مطابقة."
+    },
+    "itemCount": {
+      "lab_zero": "لا توجد فحوصات",
+      "lab_one": "فحص واحد",
+      "lab_two": "فحصان",
+      "lab_few": "{{count}} فحوصات",
+      "lab_many": "{{count}} فحصاً",
+      "lab_other": "{{count}} فحص",
+      "rad_zero": "لا توجد دراسات",
+      "rad_one": "دراسة واحدة",
+      "rad_two": "دراستان",
+      "rad_few": "{{count}} دراسات",
+      "rad_many": "{{count}} دراسة",
+      "rad_other": "{{count}} دراسة",
+      "proc_zero": "لا توجد إجراءات",
+      "proc_one": "إجراء واحد",
+      "proc_two": "إجراءان",
+      "proc_few": "{{count}} إجراءات",
+      "proc_many": "{{count}} إجراءً",
+      "proc_other": "{{count}} إجراء"
+    },
+    "uncategorised": "بدون فئة",
+    "pricedOf": "{{priced}} من {{total}} مسعّر",
+    "unpricedOnly": "غير المسعّرة فقط",
+    "exportCsv": "تصدير CSV",
+    "importCsv": "استيراد CSV",
+    "import": {
+      "summary": "تم استيراد {{matched}} رمز مطابق، وتغيّر {{changed}} صف (لم يُحفظ بعد — راجعها أدناه ثم اضغط حفظ).",
+      "notFound": "{{n}} رمز غير موجود:",
+      "invalidAt": "تم تخطي قيم غير صالحة في:",
+      "row": "الصف"
+    },
+    "selectedCount": "تم تحديد {{n}}",
+    "amountPlaceholder": "المبلغ / النسبة %",
+    "setPrice": "تحديد السعر",
+    "changeByPercent": "تغيير بنسبة %",
+    "clearSelection": "إلغاء التحديد",
+    "selectAllFiltered": "تحديد كل النتائج المصفّاة ({{n}})",
+    "columns": {
+      "code": "الرمز",
+      "description": "الوصف",
+      "cpt": "CPT / HCPCS",
+      "price": "السعر"
+    },
+    "unpriced": "غير مسعّر",
+    "pageOf": "صفحة {{page}} من {{pages}}",
+    "unsaved_zero": "لا توجد تغييرات غير محفوظة",
+    "unsaved_one": "تغيير واحد غير محفوظ",
+    "unsaved_two": "تغييران غير محفوظين",
+    "unsaved_few": "{{count}} تغييرات غير محفوظة",
+    "unsaved_many": "{{count}} تغييراً غير محفوظ",
+    "unsaved_other": "{{count}} تغيير غير محفوظ",
+    "discard": "تجاهل",
+    "saveChanges": "حفظ التغييرات",
+    "saved": "تم حفظ {{n}} صف.",
+    "savedSynced": "تم حفظ {{n}} صف، وتمت مزامنة {{synced}} سطر في قائمة أسعار الفوترة.",
+    "errors": {
+      "invalidPrice": "أدخل سعراً صحيحاً",
+      "maxDecimals": "حد أقصى منزلتان عشريتان",
+      "tooLarge": "القيمة كبيرة جداً",
+      "invalidCpt": "5 أحرف/أرقام",
+      "enterNumber": "أدخل رقماً أولاً.",
+      "negativePrice": "ما يصير السعر سالباً.",
+      "decreaseTooLarge": "ما يُسمح بتخفيض 100% أو أكثر.",
+      "skippedUnpriced": "تم تخطي {{n}} صف غير مسعّر — حدد السعر أولاً ثم عدّل بالنسبة %.",
+      "saveFailed": "تعذّر حفظ الأسعار",
+      "noRows": "الملف ما فيه صفوف بيانات.",
+      "csvColumns": "ملف CSV يحتاج عمود 'Code' وعمود 'Price' و/أو 'CPT'."
+    },
+    "subtitleAll": "قائمة الأسعار (Chargemaster) لفحوصات المختبر والدراسات التصويرية والإجراءات — رمز الرسم والوصف ورمز CPT/HCPCS والسعر. الحفظ يحدّث أيضاً سطر قائمة أسعار الفوترة المرتبط."
+  },
+  "testMaster": {
+    "list": {
+      "title": "بيانات الفحوصات الرئيسية",
+      "add": "إضافة فحص",
+      "exit": "خروج",
+      "tableName": "الفحوصات"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "specimen": "العينة",
+      "price": "السعر",
+      "tatHours": "زمن الإنجاز (ساعات)",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "specimenType": "نوع العينة",
+      "department": "القسم",
+      "unit": "الوحدة",
+      "price": "السعر",
+      "cptCode": "رمز CPT / HCPCS",
+      "tatHours": "زمن الإنجاز (بالساعات)",
+      "normalRangeLow": "الحد الأدنى للمدى الطبيعي",
+      "normalRangeHigh": "الحد الأعلى للمدى الطبيعي",
+      "criticalLow": "الحد الأدنى الحرج",
+      "criticalHigh": "الحد الأعلى الحرج",
+      "referenceRangeText": "المدى المرجعي (نص)",
+      "deltaCheckPercent": "حد فحص التغيّر (Delta Check) %",
+      "isPanel": "مجموعة فحوصات (Panel)",
+      "active": "نشط"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء فحص",
+      "updateTitle": "تعديل الفحص",
+      "description": "إعداد بيانات الفحص والتسعير والمدى المرجعي",
+      "saveButton": "حفظ الفحص",
+      "updateButton": "تحديث الفحص"
+    },
+    "messages": {
+      "created": "تم إنشاء الفحص بنجاح",
+      "updated": "تم تحديث الفحص بنجاح"
+    },
+    "panelMembers": {
+      "title": "فحوصات المجموعة",
+      "description": "الفحوصات التي تُنشأ معاً كلما طُلبت هذه المجموعة.",
+      "selectPlaceholder": "اختر فحصاً للإضافة...",
+      "loading": "جارٍ تحميل الفحوصات...",
+      "empty": "ما في فحوصات ضمن المجموعة للحين.",
+      "added": "تمت إضافة الفحص إلى المجموعة",
+      "removed": "تمت إزالة الفحص من المجموعة"
+    }
+  },
+  "testCategory": {
+    "list": {
+      "title": "بيانات فئات الفحوصات الرئيسية",
+      "add": "إضافة فئة فحص",
+      "exit": "خروج",
+      "tableName": "فئات الفحوصات"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "type": "النوع",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "type": "النوع",
+      "active": "نشط"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء فئة فحص",
+      "updateTitle": "تعديل فئة الفحص",
+      "description": "إعداد بيانات فئة الفحص",
+      "saveButton": "حفظ فئة الفحص",
+      "updateButton": "تحديث فئة الفحص"
+    },
+    "messages": {
+      "created": "تم إنشاء فئة الفحص بنجاح",
+      "updated": "تم تحديث فئة الفحص بنجاح"
+    }
+  },
+  "analyzer": {
+    "list": {
+      "title": "بيانات أجهزة التحليل الرئيسية",
+      "add": "إضافة جهاز تحليل",
+      "exit": "خروج",
+      "tableName": "أجهزة التحليل"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "department": "القسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "department": "القسم",
+      "active": "نشط"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء جهاز تحليل",
+      "updateTitle": "تعديل جهاز التحليل",
+      "description": "إعداد بيانات جهاز التحليل",
+      "saveButton": "حفظ جهاز التحليل",
+      "updateButton": "تحديث جهاز التحليل"
+    },
+    "messages": {
+      "created": "تم إنشاء جهاز التحليل بنجاح",
+      "updated": "تم تحديث جهاز التحليل بنجاح"
+    }
+  },
+  "labSpecimenType": {
+    "list": {
+      "title": "بيانات أنواع العينات المخبرية الرئيسية",
+      "add": "إضافة نوع عينة",
+      "exit": "خروج",
+      "tableName": "نوع العينة المخبرية"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "collectionMethod": "طريقة السحب",
+      "containerType": "نوع الحاوية",
+      "validityHours": "الصلاحية (ساعات)",
+      "retentionDays": "مدة الاحتفاظ (أيام)",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "collectionMethod": "طريقة السحب",
+      "containerType": "نوع الحاوية",
+      "storageRequirements": "متطلبات التخزين",
+      "validityHours": "الصلاحية (ساعات)",
+      "retentionDays": "مدة الاحتفاظ (أيام)",
+      "active": "نشط"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع عينة مخبرية",
+      "updateTitle": "تحديث نوع العينة المخبرية",
+      "description": "إعداد بيانات نوع العينة المخبرية",
+      "saveButton": "حفظ نوع العينة المخبرية",
+      "updateButton": "تحديث نوع العينة المخبرية"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع العينة المخبرية بنجاح",
+      "updated": "تم تحديث نوع العينة المخبرية بنجاح"
+    }
+  },
+  "specimenType": {
+    "list": {
+      "title": "بيانات أنواع العينات الرئيسية",
+      "add": "إضافة نوع عينة",
+      "exit": "خروج",
+      "tableName": "نوع العينة"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "collectionMethod": "طريقة السحب",
+      "validityHours": "ساعات الصلاحية",
+      "active": "نشط",
+      "createdOn": "تاريخ الإنشاء",
+      "action": "الإجراء"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "collectionMethod": "طريقة السحب",
+      "validityHours": "الصلاحية (ساعات)",
+      "storageRequirements": "متطلبات التخزين",
+      "active": "نشط"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع عينة",
+      "updateTitle": "تحديث نوع العينة",
+      "description": "إعداد بيانات نوع العينة",
+      "saveButton": "حفظ نوع العينة",
+      "updateButton": "تحديث نوع العينة"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع العينة بنجاح",
+      "updated": "تم تحديث نوع العينة بنجاح"
+    }
+  },
+  "investigationCategory": {
+    "list": {
+      "title": "بيانات فئات الفحوصات الرئيسية",
+      "add": "إضافة فئة فحص",
+      "exit": "خروج",
+      "tableName": "فئة الفحص"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "type": "النوع",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "type": "النوع",
+      "active": "نشط"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء فئة فحص",
+      "updateTitle": "تحديث فئة الفحص",
+      "description": "إعداد بيانات فئة الفحص",
+      "saveButton": "حفظ فئة الفحص",
+      "updateButton": "تحديث فئة الفحص"
+    },
+    "messages": {
+      "created": "تم إنشاء فئة الفحص بنجاح",
+      "updated": "تم تحديث فئة الفحص بنجاح"
+    }
+  },
+  "investigationCreation": {
+    "list": {
+      "title": "إنشاء الفحوصات",
+      "add": "إضافة فحص",
+      "exit": "خروج",
+      "tableName": "الفحص"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "department": "القسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "department": "القسم",
+      "active": "نشط"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء فحص",
+      "updateTitle": "تحديث الفحص",
+      "description": "إعداد بيانات الفحص",
+      "saveButton": "حفظ الفحص",
+      "updateButton": "تحديث الفحص"
+    },
+    "messages": {
+      "created": "تم إنشاء الفحص بنجاح",
+      "updated": "تم تحديث الفحص بنجاح"
+    }
+  }
+}

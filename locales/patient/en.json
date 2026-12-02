@@ -1,0 +1,1091 @@
+{
+  "common": {
+    "back": "Back",
+    "close": "Close",
+    "exit": "Exit",
+    "none": "—",
+    "years_one": "{{count}} year",
+    "years_other": "{{count}} years"
+  },
+  "options": {
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other",
+      "na": "Prefer Not to Say"
+    },
+    "maritalStatus": {
+      "single": "Single",
+      "married": "Married",
+      "unmarried": "Unmarried",
+      "divorced": "Divorced",
+      "widowed": "Widowed"
+    },
+    "religion": {
+      "islam": "Islam",
+      "christianity": "Christianity",
+      "hinduism": "Hinduism",
+      "sikhism": "Sikhism",
+      "buddhism": "Buddhism",
+      "jainism": "Jainism",
+      "judaism": "Judaism",
+      "other": "Other"
+    },
+    "salutation": {
+      "Mr": "Mr.",
+      "Mrs": "Mrs.",
+      "Miss": "Miss"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  },
+  "list": {
+    "title": "Patient List",
+    "recognise": "Recognise Patient",
+    "add": "Add Patient",
+    "searchPlaceholder": "Search patient, provider...",
+    "openFilters": "Open filters",
+    "tableName": "Patients",
+    "columns": {
+      "patientName": "Patient Name",
+      "age": "Age",
+      "gender": "Gender",
+      "contactNumber": "Contact Number",
+      "email": "Email",
+      "registrationDate": "Registration Date",
+      "active": "Active",
+      "action": "Action"
+    },
+    "profileAlt": "profile",
+    "view": "View",
+    "edit": "Edit",
+    "filters": {
+      "gender": "Gender",
+      "genderPlaceholder": "Select Gender",
+      "maritalStatus": "Marital Status",
+      "maritalStatusPlaceholder": "Select Marital Status",
+      "bloodGroup": "Blood Group",
+      "bloodGroupPlaceholder": "Select Blood Group",
+      "nationality": "Nationality",
+      "nationalityPlaceholder": "Select Nationality",
+      "residency": "Residency Type",
+      "residencyPlaceholder": "Select Residency Type"
+    }
+  },
+  "form": {
+    "titleNew": "Patient Registration",
+    "titleEdit": "Edit Patient",
+    "subtitleNew": "Enter patient information to create a new record.",
+    "subtitleEdit": "Enter patient information to update the record.",
+    "tabs": {
+      "info": "Patient Information",
+      "address": "Contact & Address"
+    },
+    "sections": {
+      "correspondence": "Correspondence Address",
+      "permanent": "Permanent Address",
+      "sameAddress": "Permanent address is same as Correspondence address"
+    },
+    "buttons": {
+      "resetInfo": "Reset Patient Information",
+      "saving": "Saving...",
+      "updating": "Updating...",
+      "saveContinue": "Save & Continue",
+      "updateInfo": "Update Patient Information",
+      "resetAddress": "Reset All Address Fields",
+      "saveAddress": "Save Address Details",
+      "updateAddress": "Update Address Details"
+    },
+    "toast": {
+      "fillRequired": "Please fill all required fields.",
+      "documentTooLarge": "Document file size exceeds the 20MB limit.",
+      "updated": "Patient information updated successfully!",
+      "faceFailed": "Patient created successfully but face registration failed.",
+      "saved": "Patient information saved successfully! Please add address details.",
+      "saveInfoFirst": "Please save patient information first.",
+      "fillAddress": "Please fill all required address fields.",
+      "addressSaved": "Address details saved successfully!"
+    },
+    "fields": {
+      "salutation": "Salutation",
+      "salutationPlaceholder": "Select salutation",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter First Name",
+      "middleName": "Middle Name",
+      "middleNamePlaceholder": "Enter Middle Name",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter Last Name",
+      "photo": "Patient Photo",
+      "photoPlaceholder": "Upload Patient Photo",
+      "dob": "Date of Birth",
+      "dobPlaceholder": "Enter Date of Birth",
+      "age": "Age",
+      "agePlaceholder": "Enter Age",
+      "contactNumber": "Contact Number",
+      "contactNumberPlaceholder": "Enter Contact Number",
+      "email": "Email Address",
+      "emailPlaceholder": "Enter Email Address",
+      "emailInvalid": "Enter a valid email address, such as name@example.com.",
+      "emailTooLong": "Email address must be 254 characters or fewer.",
+      "gender": "Gender",
+      "genderPlaceholder": "Select Gender",
+      "maritalStatus": "Marital Status",
+      "maritalStatusPlaceholder": "Select Marital Status",
+      "nationality": "Nationality",
+      "nationalityPlaceholder": "Select Nationality",
+      "emergencyContact": "Emergency Contact Person",
+      "emergencyContactPlaceholder": "Enter Emergency Contact Name",
+      "emergencyPhone": "Emergency Contact Number",
+      "emergencyPhonePlaceholder": "Enter Emergency Contact Number",
+      "residency": "Residency Type",
+      "residencyPlaceholder": "Select Residency",
+      "bloodGroup": "Blood Group",
+      "bloodGroupPlaceholder": "Select Blood Group",
+      "religion": "Religion",
+      "religionPlaceholder": "Select Religion",
+      "nationalId": "National ID / Passport Number",
+      "nationalIdPlaceholder": "National ID / Passport Number",
+      "crmAccount": "CRM Account",
+      "crmAccountPlaceholder": "Select CRM Account",
+      "patientSource": "Patient Source",
+      "patientSourcePlaceholder": "Enter patient source",
+      "document": "Document",
+      "documentPlaceholder": "Upload Document",
+      "active": "Active",
+      "notes": "Notes",
+      "notesPlaceholder": "Enter Notes",
+      "mobile": "Mobile Number",
+      "mobilePlaceholder": "Enter Mobile Number",
+      "landline": "Landline Number",
+      "landlinePlaceholder": "Enter Landline Number",
+      "building": "Building No / Flat No",
+      "buildingPlaceholder": "Enter Building No",
+      "country": "Country",
+      "countryPlaceholder": "Select Country",
+      "state": "State",
+      "statePlaceholder": "Select State",
+      "city": "City",
+      "cityPlaceholder": "Select City",
+      "area": "Area",
+      "areaPlaceholder": "Select Area",
+      "street": "Street Name / Number",
+      "streetPlaceholder": "Enter Street Name / Number",
+      "zip": "Zip / Pin Code",
+      "zipPlaceholder": "Enter Pin Code"
+    },
+    "validation": {
+      "nameChars": "Use letters only (spaces, hyphen and apostrophe allowed). No digits or symbols.",
+      "emergencyPhoneDigits": "Enter exactly 10 digits for the emergency contact number.",
+      "zipNoSpaces": "ZIP code cannot contain spaces.",
+      "zipNoAlphabets": "ZIP code cannot contain letters.",
+      "zipNoSpecial": "ZIP code cannot contain special characters.",
+      "zipLength": "Enter a 6-digit ZIP code."
+    },
+    "sharedContact": {
+      "title": "This contact number is already registered",
+      "body": "These patients already use this number. Families often share one phone, so you can still register this patient.",
+      "registerAnyway": "Register anyway",
+      "cancel": "Go back"
+    }
+  },
+  "detail": {
+    "title": "Patient Details",
+    "mrn": "MRN:",
+    "scheduleAppointment": "Schedule Appointment",
+    "tabs": {
+      "overview": "Overview",
+      "address": "Patient Address",
+      "appointments": "Appointments & History"
+    },
+    "empty": {
+      "noPatient": "No patient selected.",
+      "loadFailed": "Couldn't load this patient. Please try again."
+    },
+    "sidebar": {
+      "nationalId": "National ID / Passport",
+      "emergencyContact": "Emergency Contact",
+      "ageGender": "{{age}}, {{gender}}",
+      "notProvided": "Not Provided",
+      "noEmergencyDetails": "No emergency contact details added."
+    },
+    "overview": {
+      "patientInformation": "Patient Information",
+      "salutation": "Salutation",
+      "firstName": "First Name",
+      "middleName": "Middle Name",
+      "lastName": "Last Name",
+      "nameArabic": "Name (Arabic)",
+      "dob": "Date of Birth",
+      "age": "Age",
+      "gender": "Gender",
+      "maritalStatus": "Marital Status",
+      "nationality": "Nationality",
+      "religion": "Religion",
+      "residency": "Residency Type",
+      "crmAccount": "CRM Account",
+      "activeStatus": "Active Status",
+      "registeredOn": "Registered On",
+      "contactInformation": "Contact Information",
+      "contactNumber": "Contact Number",
+      "email": "Email Address",
+      "medicalInformation": "Medical Information",
+      "bloodGroup": "Blood Group",
+      "notes": "Notes",
+      "noNotesTitle": "No Notes Available",
+      "noNotesText": "No clinical or additional notes have been added for this patient yet.",
+      "documents": "Documents",
+      "documentAlt": "Patient Document",
+      "viewFullSize": "View Full Size",
+      "noDocumentsTitle": "No Documents Available",
+      "noDocumentsText": "No patient documents have been uploaded yet."
+    },
+    "address": {
+      "title": "Patient Address",
+      "correspondence": "Correspondence Address",
+      "permanent": "Permanent Address",
+      "sameAsCorrespondence": "Same as Correspondence Address",
+      "mobile": "Mobile Number",
+      "landline": "Landline Number",
+      "building": "Building No / Flat Noasfwsqa21321",
+      "street": "Street Name / Number",
+      "country": "Country",
+      "state": "State",
+      "city": "City",
+      "area": "Area",
+      "zip": "Zip / Pin Code"
+    },
+    "appointments": {
+      "noHistoryTitle": "No Appointment History",
+      "noHistoryText": "This patient has no appointments yet.",
+      "provider": "Provider",
+      "speciality": "Speciality",
+      "clinic": "Clinic",
+      "appointmentType": "Appointment Type",
+      "service": "Service",
+      "location": "Location",
+      "reasonForVisit": "Reason for Visit",
+      "clinicalNotes": "Clinical Notes",
+      "noNotes": "No notes",
+      "type": {
+        "virtual": "Virtual",
+        "physical": "In-person",
+        "inperson": "In-person"
+      },
+      "status": {
+        "1": "Scheduled",
+        "2": "Confirmed",
+        "3": "Checked In",
+        "4": "In Progress",
+        "5": "Completed",
+        "6": "Cancelled",
+        "7": "Rescheduled",
+        "8": "No Show",
+        "unknown": "Unknown"
+      }
+    }
+  },
+  "recognise": {
+    "button": "Recognise Patient",
+    "title": "Recognise Patient",
+    "cameraDenied": "Camera access denied. Allow camera permissions and try again.",
+    "serviceUnreachable": "Could not reach the recognition service.",
+    "hint": "Centre your face in the guide, then capture",
+    "capture": "Capture & Identify",
+    "scanning": "Scanning face…",
+    "matching": "Matching against patient records",
+    "errorTitle": "Something went wrong",
+    "tryAgain": "Try Again"
+  },
+  "safety": {
+    "title": "Safety Alerts",
+    "alerts": "Alerts",
+    "recommended": "Recommended:",
+    "recommendedAction": "Recommended action:",
+    "collapse": "Collapse alert",
+    "expand": "Expand alert",
+    "alertAria_one": "{{count}} alert",
+    "alertAria_other": "{{count}} alerts",
+    "activeWarnings_one": "{{count}} active warning for this patient",
+    "activeWarnings_other": "{{count}} active warnings for this patient",
+    "severity": {
+      "LifeThreatening": "Life Threatening",
+      "Critical": "Critical",
+      "Severe": "Severe",
+      "High": "High",
+      "Moderate": "Moderate",
+      "Mild": "Mild",
+      "Medium": "Medium",
+      "Low": "Low",
+      "Warning": "Warning"
+    },
+    "alertType": {
+      "drug_allergy": "Drug Allergy",
+      "allergy": "Allergy",
+      "drug_interaction": "Drug Interaction",
+      "duplicate_therapy": "Duplicate Therapy",
+      "critical_vital": "Critical Vital",
+      "abnormal_vital": "Abnormal Vital",
+      "pregnancy": "Pregnancy",
+      "renal": "Renal",
+      "hepatic": "Hepatic",
+      "infection_control": "Infection Control",
+      "fall_risk": "Fall Risk"
+    }
+  },
+  "registration": {
+    "crmLead": {
+      "label": "Select a CRM Lead",
+      "placeholder": "Select a CRM lead to fill patient details",
+      "found": "Lead information found",
+      "data": "Lead Data",
+      "prefilled": "Patient details have been automatically fetched from the Lead Generation module and prefilled below.",
+      "chooseMatch": "Multiple records were found in the CRM module. Select a lead to prefill patient details.",
+      "fromLead": "From CRM"
+    },
+    "consent": {
+      "_note": "Notice wording below is PLACEHOLDER text pending review by the hospital legal / compliance office. Changing a notice requires bumping its version in consentDraft.js and PatientConsentRules.cs.",
+      "title": "Consent & privacy",
+      "subtitle": "Show the notices to the patient (or guardian), record the decision, and capture how it was given.",
+      "language": {
+        "label": "Notice language",
+        "en": "English",
+        "ar": "العربية"
+      },
+      "status": {
+        "Complete": "Consent complete",
+        "Pending": "Consent pending",
+        "Withdrawn": "Consent withdrawn",
+        "Granted": "Granted",
+        "Declined": "Declined",
+        "NotGiven": "Not given",
+        "EmergencyException": "Emergency exception"
+      },
+      "required": "Required",
+      "optional": "Optional",
+      "version": "Version {{version}}",
+      "notices": {
+        "PrivacyNotice": {
+          "title": "Privacy notice",
+          "body": "We collect and use your personal and health information to register you, treat you, bill for your care and meet legal duties under the Saudi Personal Data Protection Law.\nYour information is kept confidential and is shared only with staff involved in your care, or where the law requires.\nYou may ask to see your information, correct it, or withdraw optional consents at any time by contacting the registration desk."
+        },
+        "GeneralTreatment": {
+          "title": "Consent to general treatment",
+          "body": "I agree to receive examination, tests, medicines and routine care from this facility's medical team.\nI understand that I will be told about any procedure that carries significant risk before it is done, and that I may ask questions or refuse any treatment.\nThis consent covers routine care only and does not replace the specific consent needed for surgery, anaesthesia or other special procedures."
+        },
+        "DataSharing": {
+          "title": "Sharing health information",
+          "body": "I allow my health information to be shared when needed with my insurer, the national health insurance exchange (NPHIES), and other health providers involved in my care through authorised health-information exchange.\nOnly the information needed for the purpose is shared. If I decline, my care is not affected, but insurance claims may have to be paid by me."
+        },
+        "PhotoBiometric": {
+          "title": "Photo and face recognition",
+          "body": "I allow the facility to take my photo and keep a face template so I can be identified quickly and safely at the desk.\nThe template is used only for identifying me within this facility. If I decline, I will be identified by my ID document instead.\nI can withdraw this consent at any time and my face template will be removed."
+        }
+      },
+      "accept": {
+        "patient": "The patient has read (or had it read to them) and accepts this notice",
+        "guardian": "The guardian has read this notice and accepts it on behalf of the patient",
+        "declineNote": "Not accepted"
+      },
+      "channels": {
+        "title": "Communication preferences",
+        "hint": "Each channel is a separate choice and is off unless the patient agrees. It can be changed at any time.",
+        "Sms": "SMS messages",
+        "SmsHint": "Appointment reminders and results-ready messages",
+        "WhatsApp": "WhatsApp messages",
+        "WhatsAppHint": "Reminders and updates sent through WhatsApp",
+        "Email": "Email",
+        "EmailHint": "Reports, receipts and appointment emails",
+        "Marketing": "Marketing and offers",
+        "MarketingHint": "Health campaigns, offers and newsletters"
+      },
+      "who": {
+        "title": "Who is giving consent",
+        "patient": "Patient",
+        "guardian": "Guardian",
+        "forcedMinor": "The patient is under 18, so the guardian must give consent.",
+        "guardianMissing": "Enter the guardian's details in the guardian section first.",
+        "guardianLine": "Guardian: {{name}} ({{relationship}})"
+      },
+      "method": {
+        "title": "How consent was obtained",
+        "Signature": "Signature on screen",
+        "ESign": "Electronic signature",
+        "Paper": "Signed paper form",
+        "Verbal": "Verbal (witnessed)",
+        "otpNote": "Verification by one-time code is not available yet."
+      },
+      "signature": {
+        "title": "Signature",
+        "pad": "Signature area",
+        "placeholder": "Sign here",
+        "clear": "Clear / redo"
+      },
+      "emergency": {
+        "toggle": "Emergency exception - capture consent later",
+        "hint": "Use only when the patient cannot consent now and delay would harm them. Registration continues and consent stays Pending until it is captured.",
+        "reason": "Reason for the exception",
+        "reasonPlaceholder": "e.g. unconscious on arrival, no guardian present",
+        "recorded": "Emergency exception recorded: {{reason}}"
+      },
+      "errors": {
+        "privacyRequired": "The privacy notice must be accepted.",
+        "treatmentRequired": "Consent to general treatment must be accepted.",
+        "guardianRequired": "Guardian name and relationship are required for this consent.",
+        "methodRequired": "Choose how the consent was obtained.",
+        "signatureRequired": "A signature is required for the selected method.",
+        "emergencyReason": "Enter the reason for the emergency exception (at least 5 characters)."
+      },
+      "guardian": {
+        "title": "Guardian (required for patients under 18)",
+        "hint": "The guardian gives consent on behalf of the patient and must be reachable.",
+        "name": "Guardian full name",
+        "relationship": "Relationship to patient",
+        "select": "Select...",
+        "idNumber": "Guardian ID number",
+        "contactNumber": "Guardian contact number",
+        "relationships": {
+          "Father": "Father",
+          "Mother": "Mother",
+          "Brother": "Brother",
+          "Sister": "Sister",
+          "Spouse": "Spouse",
+          "LegalGuardian": "Legal guardian",
+          "Other": "Other"
+        },
+        "errors": {
+          "nameRequired": "Guardian name is required.",
+          "nameInvalid": "Guardian name may contain letters, spaces and . ' - only.",
+          "relationshipRequired": "Select the relationship.",
+          "idRequired": "Guardian ID number is required.",
+          "idInvalid": "ID number must be 5-20 letters, digits or dashes.",
+          "contactRequired": "Guardian contact number is required.",
+          "contactInvalid": "Enter a valid contact number."
+        }
+      },
+      "saved": {
+        "loading": "Loading consent...",
+        "loadFailed": "Could not load consent information.",
+        "details": "{{status}} - {{date}} - by {{by}} - {{method}}",
+        "byPatient": "the patient",
+        "byGuardian": "guardian {{name}} ({{relationship}})",
+        "outdated": "A newer version of this notice exists ({{current}}). Ask the patient to review it.",
+        "withdrawnOn": "Withdrawn {{date}}: {{reason}}",
+        "grantMissing": "Record consent",
+        "saveButton": "Save consent",
+        "saving": "Saving...",
+        "nothingToSave": "Tick at least one notice or channel to save.",
+        "saved": "Consent saved.",
+        "alreadyGranted": "Already granted",
+        "withdraw": "Withdraw",
+        "history": "Consent history",
+        "hideHistory": "Hide history",
+        "historyEmpty": "No consent has been recorded for this patient.",
+        "col": {
+          "type": "Consent",
+          "decision": "Decision",
+          "version": "Version",
+          "by": "Given by",
+          "method": "Method",
+          "when": "Date / time",
+          "recordedBy": "Recorded by",
+          "note": "Notes"
+        },
+        "decisionGranted": "Granted",
+        "decisionDeclined": "Declined",
+        "decisionEmergency": "Emergency exception",
+        "decisionWithdrawn": "Withdrawn",
+        "viewSignature": "View signature",
+        "signatureUnavailable": "Signature unavailable."
+      },
+      "withdraw": {
+        "title": "Withdraw consent",
+        "message": "This stops the consent from now on. The original record is kept for the audit trail.",
+        "reasonLabel": "Reason for withdrawal",
+        "reasonPlaceholder": "Why is the patient withdrawing consent?",
+        "reasonMin": "Enter at least {{min}} characters.",
+        "confirm": "Withdraw consent",
+        "cancel": "Cancel",
+        "done": "Consent withdrawn.",
+        "biometricPending": "The face template could not be deleted automatically. Ask the face-recognition administrator to remove it.",
+        "effect": {
+          "PrivacyNotice": "The patient's consent status will become Withdrawn.",
+          "GeneralTreatment": "The patient's consent status will become Withdrawn.",
+          "PhotoBiometric": "Face recognition will no longer open this patient's record, and the face template must be deleted.",
+          "DataSharing": "Health information will no longer be shared with insurers or exchanges.",
+          "Sms": "No more SMS messages will be sent to this patient.",
+          "WhatsApp": "No more WhatsApp messages will be sent to this patient.",
+          "Email": "No more emails will be sent to this patient.",
+          "Marketing": "No more marketing messages will be sent to this patient."
+        }
+      },
+      "recognise": {
+        "checking": "Checking photo consent...",
+        "blockedTitle": "Photo consent not on file",
+        "blockedBody": "This face matches a patient who has not given (or has withdrawn) photo and face-recognition consent, so the record was not opened. Identify the patient with an ID document or search instead.",
+        "checkFailed": "Could not verify photo consent, so the record was not opened. Try again or search for the patient manually."
+      }
+    },
+    "steps": {
+      "identity": "Identity",
+      "demographics": "Demographics",
+      "contact": "Contact",
+      "address": "Address",
+      "insurance": "Insurance & documents",
+      "consent": "Consent",
+      "review": "Review & save"
+    },
+    "stepper": {
+      "stepOf": "Step {{current}} of {{total}}",
+      "complete": "{{percent}}% complete"
+    },
+    "wizard": {
+      "next": "Continue",
+      "back": "Back",
+      "saveNew": "Save patient",
+      "saveEdit": "Save changes",
+      "saving": "Saving...",
+      "errorSummaryTitle": "Please fix the following before saving",
+      "stepIncomplete": "Complete this step before continuing.",
+      "leaveTitle": "Leave without saving?",
+      "leaveBody": "You have unsaved registration details. If you leave now they will be lost.",
+      "stay": "Keep editing",
+      "leave": "Leave",
+      "doneTitle": "Patient registered",
+      "doneBody": "Medical record number {{mrn}} has been created. You can print the patient's documents or start a visit below.",
+      "doneEdit": "Patient details updated.",
+      "newRegistration": "Register another patient",
+      "goToList": "Go to patient list",
+      "registered": "Patient registered successfully."
+    },
+    "id": {
+      "type": "ID Type",
+      "typePlaceholder": "Select ID type",
+      "number": "ID Number",
+      "numberOf": "{{type}} number",
+      "generated": "Generated automatically on save",
+      "issuingCountry": "Issuing Country",
+      "expiry": "ID Expiry Date",
+      "mother": "Mother (patient record)",
+      "motherPlaceholder": "Search the mother by name or MRN",
+      "expired": "This ID has expired. Enter a valid ID document to continue.",
+      "expiringSoon": "This ID expires in {{days}} days.",
+      "alreadyRegistered": "A patient with this ID is already registered",
+      "openRecord": "Open record",
+      "newbornHint": "A newborn's ID is generated from the mother's MRN when you save.",
+      "temporaryHint": "A temporary ID is generated when you save. Replace it once the patient is identified.",
+      "problem": {
+        "nationalId": "A Saudi National ID is 10 digits and starts with 1.",
+        "iqama": "An Iqama number is 10 digits and starts with 2.",
+        "border": "A border number is 10 digits.",
+        "passport": "A passport number is 6 to 15 letters or digits.",
+        "gcc": "A GCC ID is 6 to 15 letters or digits.",
+        "visa": "A visa number is 6 to 20 letters, digits, hyphens or slashes."
+      }
+    },
+    "idTypes": {
+      "NationalId": "National ID",
+      "Iqama": "Iqama",
+      "Passport": "Passport",
+      "GccId": "GCC ID",
+      "BorderNumber": "Border Number",
+      "VisaVisitor": "Visitor Visa",
+      "VisaHajjUmrah": "Hajj / Umrah Visa",
+      "Newborn": "Newborn (linked to mother)",
+      "Temporary": "Temporary / Unidentified"
+    },
+    "names": {
+      "father": "Father's Name",
+      "fatherPlaceholder": "Enter father's name",
+      "grandfather": "Grandfather's Name",
+      "grandfatherPlaceholder": "Enter grandfather's name",
+      "family": "Family / Last Name",
+      "salutationMismatch": "The salutation does not match the selected gender. Please check both."
+    },
+    "dob": {
+      "gregorian": "Gregorian",
+      "hijri": "Hijri",
+      "day": "Day",
+      "month": "Month",
+      "year": "Year",
+      "hijriEquivalent": "Hijri date",
+      "gregorianEquivalent": "Gregorian date",
+      "future": "Date of birth cannot be in the future.",
+      "tooEarly": "Date of birth must be January 1, 1906 or later."
+    },
+    "contact": {
+      "countryCode": "Country code",
+      "ownership": "Phone belongs to",
+      "ownershipPlaceholder": "Select owner",
+      "owner": {
+        "Self": "The patient",
+        "Guardian": "Guardian",
+        "Family": "A family member"
+      },
+      "countries": {
+        "sa": "Saudi Arabia",
+        "ae": "UAE",
+        "kw": "Kuwait",
+        "bh": "Bahrain",
+        "qa": "Qatar",
+        "om": "Oman",
+        "eg": "Egypt",
+        "jo": "Jordan",
+        "ye": "Yemen",
+        "sd": "Sudan",
+        "in": "India",
+        "pk": "Pakistan",
+        "bd": "Bangladesh",
+        "ph": "Philippines",
+        "lk": "Sri Lanka",
+        "np": "Nepal",
+        "id": "Indonesia",
+        "gb": "UK",
+        "us": "USA / Canada"
+      },
+      "problem": {
+        "required": "Contact number is required.",
+        "saudi": "A Saudi mobile number is 9 digits starting with 5 (for example 5XXXXXXXX).",
+        "india": "Enter exactly 10 digits for the Indian contact number.",
+        "length": "A phone number is 6 to 14 digits."
+      }
+    },
+    "category": {
+      "Cash": "Cash",
+      "Insurance": "Insurance",
+      "Corporate": "Corporate",
+      "Government": "Government"
+    },
+    "consentTypes": {
+      "PrivacyNotice": "Privacy notice",
+      "GeneralTreatment": "General treatment",
+      "DataSharing": "Data sharing",
+      "PhotoBiometric": "Photo & biometric",
+      "Sms": "SMS",
+      "WhatsApp": "WhatsApp",
+      "Email": "Email",
+      "Marketing": "Marketing"
+    },
+    "review": {
+      "edit": "Edit",
+      "warningsTitle": "Please note",
+      "name": "Full name",
+      "category": "Patient category",
+      "primaryCoverage": "Primary coverage",
+      "secondaryCoverage": "Secondary coverage",
+      "documents": "Documents",
+      "emergency": "Emergency exception",
+      "consents": "Consents given",
+      "noneGranted": "None",
+      "guardian": "Guardian",
+      "idExpired": "The ID document has expired.",
+      "coverageExpiring": "A coverage has expired or ends soon.",
+      "consentPending": "Consent has not been captured yet (emergency exception)."
+    },
+    "list": {
+      "filters": {
+        "status": "Status",
+        "statusPlaceholder": "Any status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "registeredFrom": "Registered from",
+        "registeredTo": "Registered to",
+        "ageBand": "Age band",
+        "ageBandPlaceholder": "Any age",
+        "idType": "ID Type",
+        "idTypePlaceholder": "Any ID type",
+        "category": "Patient category",
+        "categoryPlaceholder": "Any category",
+        "payer": "Payer",
+        "payerPlaceholder": "Any payer"
+      },
+      "bands": {
+        "infant": "Under 1 year",
+        "child": "1 - 12 years",
+        "teen": "13 - 17 years",
+        "adult": "18 - 64 years",
+        "senior": "65 years and over"
+      },
+      "searchHint": "Search by name, MRN, mobile or ID number",
+      "columns": {
+        "id": "ID",
+        "idExpired": "ID expired",
+        "consent": "Consent"
+      }
+    },
+    "documents": {
+      "title": "Patient Documents",
+      "subtitle": "ID copy, insurance card, referral letter and consent forms. Several files per patient are allowed.",
+      "attention": "{{count}} need attention",
+      "loading": "Loading documents...",
+      "empty": "No documents uploaded yet.",
+      "hint": "PDF, JPG or PNG, up to {{maxMb}} MB per file.",
+      "versionedHint": "A new file of this type replaces the current one; the old version stays in history.",
+      "version": "Version {{n}}",
+      "superseded": "superseded",
+      "uploadedOn": "Uploaded",
+      "types": {
+        "IdCopy": "ID copy",
+        "InsuranceCard": "Insurance card",
+        "ReferralLetter": "Referral letter",
+        "ConsentForm": "Consent form",
+        "Other": "Other"
+      },
+      "fields": {
+        "type": "Document type",
+        "file": "File",
+        "expiry": "Expiry date",
+        "notes": "Notes",
+        "notesPlaceholder": "Optional note"
+      },
+      "actions": {
+        "add": "Add document",
+        "upload": "Upload",
+        "uploading": "Uploading...",
+        "preview": "Preview",
+        "remove": "Remove",
+        "delete": "Delete",
+        "cancel": "Cancel",
+        "confirmDelete": "Delete document",
+        "showHistory": "Show history",
+        "hideHistory": "Hide history"
+      },
+      "badge": {
+        "noExpiry": "No expiry",
+        "valid": "Valid",
+        "expired": "Expired",
+        "expiresIn": "Expires in {{days}} days",
+        "expiryRequired": "Expiry date required"
+      },
+      "preview": {
+        "title": "Document preview",
+        "unavailable": "Preview is not available for this document."
+      },
+      "delete": {
+        "title": "Delete document",
+        "message": "The document will be removed from the patient's list. The record is kept for audit with your reason.",
+        "reasonLabel": "Reason for deleting",
+        "reasonPlaceholder": "e.g. Wrong patient's document uploaded"
+      },
+      "errors": {
+        "type": "Select a valid document type.",
+        "file": "Choose a file to upload.",
+        "empty": "The file is empty.",
+        "size": "The file is larger than {{maxMb}} MB.",
+        "extension": "Only PDF, JPG and PNG files are accepted.",
+        "expiryRequired": "An expiry date is required for an ID copy.",
+        "notes": "Notes are too long (maximum 500 characters).",
+        "reasonMin": "at least {{min}} characters"
+      },
+      "toast": {
+        "uploaded": "Document uploaded",
+        "deleted": "Document deleted"
+      }
+    },
+    "insurance": {
+      "title": "Insurance / Payer",
+      "subtitle": "How will this patient's care be paid for? Add the insurance coverage so billing and eligibility checks use the right payer.",
+      "category": {
+        "label": "Patient category",
+        "Cash": "Cash",
+        "Insurance": "Insurance",
+        "Corporate": "Corporate",
+        "Government": "Government"
+      },
+      "cashNote": "Self-pay patient. No insurance coverage is needed.",
+      "cashWithSaved": "saved coverage record(s) still exist for this patient and stay active for billing until removed.",
+      "primary": "Primary coverage",
+      "secondary": "Secondary coverage",
+      "addSecondary": "Add secondary coverage",
+      "removeSecondary": "Remove secondary",
+      "secondaryNeedsPrimary": "Save a primary coverage first.",
+      "notSavedYet": "Not saved yet",
+      "loading": "Loading coverage...",
+      "fields": {
+        "payer": "Payer / insurance company",
+        "payerPlaceholder": "Select payer",
+        "payerOther": "Other (type the name)",
+        "payerName": "Payer name",
+        "plan": "Plan / network",
+        "policyNumber": "Policy number",
+        "memberId": "Member ID",
+        "coverageClass": "Class",
+        "coverageClassHint": "e.g. VIP, A, B",
+        "validFrom": "Valid from",
+        "validTo": "Valid to",
+        "relationship": "Relationship to policyholder",
+        "policyholderName": "Policyholder name",
+        "policyholderId": "Policyholder ID",
+        "cardImage": "Insurance card image",
+        "cardImageHint": "Front of the card; stored with the patient's documents."
+      },
+      "relationship": {
+        "Self": "Self",
+        "Spouse": "Spouse",
+        "Child": "Child",
+        "Parent": "Parent",
+        "Other": "Other"
+      },
+      "badges": {
+        "expired": "Coverage expired",
+        "expiresToday": "Expires today",
+        "expiresIn": "Expires in {{days}} days"
+      },
+      "eligibility": {
+        "title": "Eligibility",
+        "check": "Check eligibility",
+        "checking": "Checking...",
+        "checkedOn": "Checked on",
+        "saveFirst": "Save the patient first to check eligibility.",
+        "saveCardFirst": "Save this coverage first to check eligibility.",
+        "notConfiguredHint": "Eligibility checking (NPHIES) is not configured on this server. No check was performed.",
+        "status": {
+          "NotChecked": "Not checked",
+          "Eligible": "Eligible",
+          "NotEligible": "Not eligible",
+          "Error": "Check failed",
+          "NotConfigured": "Not configured"
+        }
+      },
+      "actions": {
+        "save": "Save",
+        "saving": "Saving...",
+        "remove": "Remove"
+      },
+      "toast": {
+        "saved": "Coverage saved",
+        "removed": "Coverage removed"
+      },
+      "errors": {
+        "payerRequired": "Select a payer or type the payer name.",
+        "policyOrMemberRequired": "Enter a policy number or a member ID.",
+        "required": "{{label}} is required.",
+        "validFromRequired": "Valid-from date is required.",
+        "validToBeforeFrom": "Valid To must be later than Valid From.",
+        "relationshipRequired": "Select the relationship to the policyholder.",
+        "policyholderRequired": "Policyholder name is required when the patient is not the policyholder.",
+        "primaryRequired": "A primary coverage is required for this patient category.",
+        "secondaryNeedsPrimary": "A secondary coverage requires a primary coverage."
+      },
+      "invoice": {
+        "title": "Insurance coverage",
+        "validTo": "valid to",
+        "coverageExpired": "Coverage expired",
+        "coverageExpiringSoon": "Coverage expires soon",
+        "billedToPayer": "New invoices for this patient are billed to the primary payer."
+      }
+    },
+    "print": {
+      "card": {
+        "title": "Patient Card",
+        "backTitle": "Patient Card",
+        "emergencyContact": "Emergency contact",
+        "noEmergencyContact": "No emergency contact recorded",
+        "instructions": "Please present this card at every visit and quote the MRN in all communication.",
+        "ifFound": "If found, please return to {{entity}}."
+      },
+      "dobShort": "DOB",
+      "sex": "Sex",
+      "bloodShort": "Blood",
+      "bloodGroup": "Blood group",
+      "mrn": "MRN",
+      "gender": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "band": {
+        "allergies": "ALLERGIES / ALERTS",
+        "tail": "Adhesive tail"
+      },
+      "form": {
+        "title": "Patient Registration Form",
+        "sections": {
+          "identity": "Identification",
+          "demographics": "Demographics",
+          "contact": "Contact",
+          "address": "Address",
+          "coverage": "Coverage / Payer",
+          "guardian": "Guardian",
+          "emergency": "Emergency contact",
+          "consents": "Consents"
+        },
+        "fullNameEn": "Full name (English)",
+        "fullNameAr": "Full name (Arabic)",
+        "mrn": "MRN",
+        "idType": "ID type",
+        "idNumber": "ID number",
+        "idExpiry": "ID expiry",
+        "nationality": "Nationality",
+        "residency": "Residency",
+        "dob": "Date of birth",
+        "age": "Age (years)",
+        "sex": "Sex",
+        "maritalStatus": "Marital status",
+        "religion": "Religion",
+        "bloodGroup": "Blood group",
+        "category": "Patient category",
+        "mobile": "Mobile",
+        "contactOwnership": "Phone belongs to",
+        "email": "Email",
+        "city": "City",
+        "addressType": "Type",
+        "address": "Address",
+        "coveragePriority": "Priority",
+        "payer": "Payer",
+        "plan": "Plan",
+        "policyNo": "Policy no.",
+        "memberId": "Member ID",
+        "validTo": "Valid to",
+        "guardianName": "Guardian name",
+        "guardianRelationship": "Relationship",
+        "guardianId": "Guardian ID",
+        "guardianContact": "Guardian phone",
+        "emergencyName": "Name",
+        "emergencyRelationship": "Relationship",
+        "emergencyPhone": "Phone",
+        "consentType": "Consent",
+        "consentDecision": "Decision",
+        "consentDate": "Date",
+        "signPatient": "Patient / guardian signature",
+        "signStaff": "Registration officer signature",
+        "date": "Date",
+        "noCoverage": "No coverage recorded (self-pay)",
+        "withdrawn": "Withdrawn",
+        "granted": "Granted",
+        "declined": "Declined",
+        "printedOn": "Printed on"
+      },
+      "marital": {
+        "single": "Single",
+        "married": "Married",
+        "divorced": "Divorced",
+        "widowed": "Widowed"
+      },
+      "category": {
+        "Cash": "Cash",
+        "Insurance": "Insurance",
+        "Corporate": "Corporate",
+        "Government": "Government"
+      },
+      "ownership": {
+        "Self": "Self",
+        "Guardian": "Guardian",
+        "Family": "Family"
+      },
+      "idType": {
+        "NationalId": "National ID",
+        "Iqama": "Iqama",
+        "Passport": "Passport",
+        "GccId": "GCC ID",
+        "BorderNumber": "Border number",
+        "VisaVisitor": "Visitor visa",
+        "VisaHajjUmrah": "Hajj / Umrah visa",
+        "Newborn": "Newborn",
+        "Temporary": "Temporary"
+      },
+      "addressType": {
+        "correspondence": "Correspondence",
+        "permanent": "Permanent"
+      },
+      "consentType": {
+        "PrivacyNotice": "Privacy notice",
+        "GeneralTreatment": "General treatment",
+        "DataSharing": "Data sharing",
+        "PhotoBiometric": "Photo / biometric",
+        "Sms": "SMS",
+        "WhatsApp": "WhatsApp",
+        "Email": "Email",
+        "Marketing": "Marketing"
+      },
+      "consentForm": {
+        "defaultTitle": "Consent Form",
+        "noNotice": "No consent wording was supplied for this form. Wording must be provided by the facility before it can be printed.",
+        "version": "Version",
+        "iConsent": "I consent",
+        "iDecline": "I do not consent",
+        "patientSection": "Patient",
+        "name": "Name (English)",
+        "nameAr": "Name (Arabic)",
+        "mrn": "MRN",
+        "dob": "Date of birth",
+        "noticeSection": "Notice",
+        "signPatient": "Patient signature",
+        "signGuardian": "Guardian signature",
+        "signWitness": "Witness signature",
+        "date": "Date",
+        "guardianName": "Guardian name"
+      },
+      "docType": {
+        "Card": "Patient card",
+        "Wristband": "Wristband",
+        "Label": "Patient label",
+        "RegistrationForm": "Registration form",
+        "ConsentForm": "Consent form"
+      },
+      "dialog": {
+        "title": "Print {{doc}}",
+        "language": "Print language",
+        "lang": {
+          "en": "English",
+          "ar": "Arabic",
+          "both": "English + Arabic"
+        },
+        "copies": "Copies",
+        "lastPrinted": "Printed {{times}} time(s), last on {{date}}",
+        "statusError": "Could not check the print history. The server will still require a reason if this is a reprint.",
+        "reprintWarning": "This document has already been printed for this patient. A reprint must be justified and is recorded in the audit log.",
+        "reason": "Reason for reprint",
+        "reasonPlaceholder": "e.g. card lost, band damaged, details corrected",
+        "reasonHint": "At least {{min}} characters",
+        "noConsentText": "No consent wording is available for this form, so it cannot be printed.",
+        "preview": "Preview",
+        "history": "Print history",
+        "loading": "Loading...",
+        "historyEmpty": "Nothing has been printed for this patient yet.",
+        "reprint": "Reprint",
+        "firstPrint": "First print",
+        "reasonLabel": "Reason",
+        "close": "Close",
+        "reprintBtn": "Reprint",
+        "printBtn": "Print"
+      },
+      "actions": {
+        "title": "Next steps",
+        "printGroup": "Print",
+        "nextGroup": "Visit & communication",
+        "print": {
+          "Card": "Print patient card",
+          "Wristband": "Print wristband",
+          "Label": "Print labels",
+          "RegistrationForm": "Print registration form",
+          "ConsentForm": "Print consent forms"
+        },
+        "bookAppointment": "Book appointment",
+        "walkIn": "Create walk-in visit",
+        "welcome": "Send welcome message",
+        "done": "Done"
+      },
+      "welcome": {
+        "sent": "Welcome message sent.",
+        "NoOptIn": "Not sent: the patient has not agreed to SMS or WhatsApp messages.",
+        "NoGateway": "Not sent: no messaging gateway is connected to this service.",
+        "NoPhone": "Not sent: the patient has no mobile number on file.",
+        "Failed": "The message could not be sent. Please try again."
+      }
+    },
+    "identify": {
+      "title": "Search / Identify",
+      "hint": "Check whether this person is already registered before creating a new record.",
+      "placeholder": "Name, MRN, mobile or ID number",
+      "searching": "Searching...",
+      "noMatch": "No existing patient found. Continue with the registration below.",
+      "open": "Open record"
+    },
+    "age": {
+      "days": "{{count}} days",
+      "months": "{{count}} months"
+    }
+  }
+}

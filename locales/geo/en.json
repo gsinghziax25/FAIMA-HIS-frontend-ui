@@ -1,0 +1,225 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "countryCreation": {
+    "list": {
+      "title": "Country Creation",
+      "add": "Add Country",
+      "exit": "Exit",
+      "tableName": "Country"
+    },
+    "columns": {
+      "countryName": "Country Name",
+      "countryDescription": "Country Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "countryName": "Country Name",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Country Creation",
+      "updateTitle": "Update Country",
+      "description": "Set up country information",
+      "saveButton": "Save Country",
+      "updateButton": "Update Country"
+    },
+    "messages": {
+      "created": "Country created successfully",
+      "updated": "Country updated successfully"
+    }
+  },
+  "stateCreation": {
+    "list": {
+      "title": "State Creation",
+      "add": "Add State",
+      "exit": "Exit",
+      "tableName": "State"
+    },
+    "columns": {
+      "countryName": "Country Name",
+      "stateName": "State Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "country": "Select Country",
+      "stateName": "State Name",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "State Creation",
+      "updateTitle": "Update State",
+      "description": "Set up state information",
+      "saveButton": "Save State",
+      "updateButton": "Update State"
+    },
+    "messages": {
+      "created": "State created successfully",
+      "updated": "State updated successfully"
+    }
+  },
+  "cityCreation": {
+    "list": {
+      "title": "City Creation",
+      "add": "Add City",
+      "exit": "Exit",
+      "tableName": "City"
+    },
+    "columns": {
+      "cityName": "City Name",
+      "stateName": "State Name",
+      "countryName": "Country Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "country": "Country",
+      "state": "State",
+      "cityName": "City Name",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "City Creation",
+      "updateTitle": "Update City",
+      "description": "Set up city information",
+      "saveButton": "Save City",
+      "updateButton": "Update City"
+    },
+    "messages": {
+      "created": "City created successfully",
+      "updated": "City updated successfully"
+    }
+  },
+  "areaCreation": {
+    "list": {
+      "title": "Area Creation",
+      "add": "Add Area",
+      "exit": "Exit",
+      "tableName": "Area"
+    },
+    "columns": {
+      "areaName": "Area Name",
+      "cityName": "City Name",
+      "stateName": "State Name",
+      "countryName": "Country Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "country": "Country",
+      "state": "State",
+      "city": "City",
+      "areaName": "Area Name",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Area Creation",
+      "updateTitle": "Update Area",
+      "description": "Set up area information",
+      "saveButton": "Save Area",
+      "updateButton": "Update Area"
+    },
+    "messages": {
+      "created": "Area created successfully",
+      "updated": "Area updated successfully"
+    }
+  },
+  "residenceCreation": {
+    "list": {
+      "title": "Residence Creation",
+      "add": "Add Residence",
+      "exit": "Exit",
+      "tableName": "Residence"
+    },
+    "columns": {
+      "residenceName": "Residence Name",
+      "description": "Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "residenceName": "Residence Name",
+      "description": "Description",
+      "descriptionValidation": "Description must be between 10 and 500 characters.",
+      "active": "Active",
+      "category": "Residency category",
+      "categoryPlaceholder": "Select a category (limits the ID types offered)"
+    },
+    "create": {
+      "createTitle": "Residence Creation",
+      "updateTitle": "Update Residence",
+      "description": "Set up residence information",
+      "saveButton": "Save Residence",
+      "updateButton": "Update Residence"
+    },
+    "messages": {
+      "created": "Residence created successfully",
+      "updated": "Residence updated successfully"
+    },
+    "categories": {
+      "Citizen": "Citizen",
+      "Resident": "Resident (Iqama)",
+      "GccNational": "GCC national",
+      "Visitor": "Visitor",
+      "Pilgrim": "Pilgrim (Hajj / Umrah)",
+      "Unknown": "Unknown"
+    }
+  }
+}

@@ -1,0 +1,705 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "edBoard": {
+    "title": "لوحة الطوارئ",
+    "pageName": "زيارات الطوارئ",
+    "registerPatient": "تسجيل مريض",
+    "bayMaster": "بيانات الحجرات الرئيسية",
+    "exit": "خروج",
+    "assignDoctor": "تعيين طبيب...",
+    "assignBay": "تعيين حجرة...",
+    "updateStatus": "تحديث الحالة...",
+    "esiLevelTitle": "مستوى الفرز ESI {{level}}",
+    "ageYears": "{{age}} سنة",
+    "columns": {
+      "esi": "ESI",
+      "visitNo": "رقم الزيارة",
+      "patient": "المريض",
+      "chiefComplaint": "الشكوى الرئيسية",
+      "doctor": "الطبيب",
+      "bay": "الحجرة (Bay)",
+      "timeInEd": "الوقت في الطوارئ",
+      "reassessment": "إعادة التقييم",
+      "status": "الحالة"
+    },
+    "elapsed": {
+      "hoursMinutes": "{{h}} س {{m}} د",
+      "minutes": "{{m}} د"
+    },
+    "reassess": {
+      "overdue": "متأخر {{minutes}} د",
+      "dueIn": "خلال {{minutes}} د"
+    },
+    "actions": {
+      "triage": "الفرز",
+      "requestAdmission": "طلب تنويم",
+      "recordDisposition": "تسجيل وجهة المريض",
+      "notes": "ملاحظات",
+      "vitals": "العلامات الحيوية",
+      "nursingAssessment": "التقييم التمريضي",
+      "investigations": "الفحوصات",
+      "procedures": "الإجراءات",
+      "results": "النتائج",
+      "medications": "الأدوية",
+      "radiology": "الأشعة"
+    },
+    "status": {
+      "registered": "مسجَّل",
+      "triaged": "تم الفرز",
+      "intreatment": "قيد العلاج",
+      "dispositionpending": "بانتظار تحديد الوجهة",
+      "disposed": "تم تحديد الوجهة",
+      "lwbs": "غادر دون أن يُعاين",
+      "cancelled": "ملغي"
+    },
+    "disposition": {
+      "dischargedhome": "خروج للمنزل",
+      "transferredtofacility": "نقل",
+      "leftama": "غادر ضد المشورة الطبية",
+      "expired": "وفاة",
+      "admitted": "تنويم"
+    },
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى",
+      "other": "آخر"
+    },
+    "form": {
+      "title": "تسجيل مريض طوارئ",
+      "searchPlaceholder": "ابحث عن المريض بالاسم...",
+      "searching": "جارٍ البحث...",
+      "change": "تغيير",
+      "arrivalMode": "وسيلة الوصول",
+      "chiefComplaint": "الشكوى الرئيسية",
+      "chiefComplaintPlaceholder": "سبب زيارة الطوارئ",
+      "register": "تسجيل المريض",
+      "registering": "جارٍ التسجيل...",
+      "selectPatientFirst": "الرجاء اختيار المريض أولاً",
+      "enterChiefComplaint": "الرجاء إدخال الشكوى الرئيسية"
+    },
+    "toast": {
+      "registered": "تم تسجيل المريض في الطوارئ",
+      "registerFailed": "ما قدرنا نسجل المريض",
+      "statusUpdated": "تم تحديث الحالة إلى {{status}}",
+      "statusFailed": "ما قدرنا نحدّث الحالة",
+      "bayAssigned": "تم تعيين الحجرة",
+      "bayFailed": "ما قدرنا نعيّن الحجرة",
+      "providerAssigned": "تم تعيين الطبيب المعالج",
+      "providerFailed": "ما قدرنا نعيّن الطبيب"
+    }
+  },
+  "edTriage": {
+    "title": "الفرز (ESI)",
+    "decisionPoints": "نقاط القرار في ESI (معيار ENA)",
+    "dyingQuestion": "أ) هل المريض في حالة احتضار / يحتاج تدخلاً فورياً لإنقاذ حياته؟",
+    "highRiskQuestion": "ب) حالة عالية الخطورة — هل لا ينبغي أن ينتظر هذا المريض؟",
+    "resourcesLabel": "ج) الموارد المتوقع احتياجها (مختبر، أشعة، سوائل وريدية، إجراءات...)",
+    "resources": {
+      "zero": "بدون موارد (0)",
+      "one": "مورد واحد (1)",
+      "twoPlus": "موردان أو أكثر (2+)"
+    },
+    "dangerVitals": "د) العلامات الحيوية في نطاق الخطر ({{basis}})",
+    "thresholdAge": "حدود العمر {{age}} سنة",
+    "thresholdAdult": "حدود البالغين",
+    "heartRate": "معدل النبض (bpm)",
+    "respRate": "معدل التنفس (/min)",
+    "spo2": "SpO₂ (%)",
+    "dangerAbove": "أكثر من {{value}} = خطر",
+    "dangerBelow": "أقل من {{value}} = خطر",
+    "notes": "ملاحظات الفرز (اختياري)",
+    "preview": "معاينة مستوى الفرز (ESI)",
+    "complete": "إنهاء الفرز",
+    "success": "تم الفرز — مستوى ESI {{level}}",
+    "failed": "ما قدرنا ننهي الفرز"
+  },
+  "edVitals": {
+    "title": "العلامات الحيوية",
+    "reassessmentLine": "مستوى الفرز ESI {{level}} — إعادة التقييم: {{hint}}",
+    "hint": {
+      "level1": "بشكل مستمر / كل 5-15 دقيقة على الأقل",
+      "level2": "كل ساعة على الأقل خلال أول 4 ساعات، ثم كل ساعتين إذا استقرت الحالة",
+      "level3": "كل ساعتين على الأقل خلال أول 4 ساعات، ثم كل 4 ساعات إذا استقرت الحالة",
+      "level4": "كل 2-4 ساعات على الأقل",
+      "level5": "كل 2-4 ساعات على الأقل"
+    },
+    "recordNew": "تسجيل قراءة جديدة",
+    "loadingTypes": "جارٍ تحميل أنواع العلامات الحيوية...",
+    "record": "تسجيل العلامات الحيوية",
+    "history": "السجل",
+    "loadingHistory": "جارٍ تحميل السجل...",
+    "empty": "ما فيه علامات حيوية مسجلة لهذه الزيارة حتى الآن.",
+    "columns": {
+      "vital": "العلامة الحيوية",
+      "value": "القيمة",
+      "recordedAt": "وقت التسجيل",
+      "recordedBy": "سجّلها"
+    },
+    "enterOne": "أدخل قيمة واحدة على الأقل",
+    "success": "تم تسجيل العلامات الحيوية",
+    "failed": "ما قدرنا نسجل العلامات الحيوية"
+  },
+  "edMeds": {
+    "title": "الأدوية",
+    "safety": {
+      "unavailableTitle": "فحص السلامة الدوائية غير متاح",
+      "unavailableText": "ما قدرنا نكمل فحص السلامة الدوائية. هل تريد حفظ الوصفة بدونه؟",
+      "saveAnyway": "حفظ على أي حال",
+      "blockedTitle": "الوصفة محظورة — تعارضات مانعة للاستعمال أو مهددة للحياة",
+      "alertsTitle": "تم رصد تنبيهات سلامة",
+      "alertLine": "{{type}} ({{severity}})",
+      "management": "التدبير العلاجي: {{text}}",
+      "ok": "موافق",
+      "proceed": "متابعة",
+      "severity": {
+        "contraindicated": "مضاد استطباب",
+        "lifethreatening": "مهدد للحياة",
+        "major": "كبير",
+        "severe": "شديد",
+        "moderate": "متوسط",
+        "minor": "طفيف",
+        "high": "عالٍ",
+        "low": "منخفض",
+        "critical": "حرج"
+      },
+      "alertType": {
+        "drugallergy": "حساسية دوائية",
+        "druginteraction": "تداخل دوائي",
+        "allergy": "حساسية",
+        "contraindication": "مانع استعمال",
+        "duplicatemedication": "تكرار دوائي",
+        "nonformulary": "خارج قائمة الأدوية المعتمدة",
+        "restricteddrug": "دواء مقيّد",
+        "safetywarning": "تحذير سلامة"
+      }
+    },
+    "formulary": {
+      "formulary": "معتمد",
+      "nonformulary": "غير معتمد",
+      "restricted": "مقيّد"
+    },
+    "searchPlaceholder": "ابحث عن دواء بالاسم أو الرمز...",
+    "dosagePlaceholder": "الجرعة (مثال: 500mg)",
+    "instructionsPlaceholder": "التعليمات",
+    "orderButton": "طلب الأدوية",
+    "orderedSoFar": "المطلوب حتى الآن",
+    "noneOrdered": "ما في أدوية مطلوبة لهذه الزيارة حتى الآن.",
+    "columns": {
+      "medicine": "الدواء",
+      "dosage": "الجرعة",
+      "frequency": "التكرار",
+      "duration": "المدة",
+      "instructions": "التعليمات"
+    },
+    "toast": {
+      "saved": "تم حفظ طلب الدواء.",
+      "saveFailed": "ما قدرنا نحفظ طلب الدواء"
+    }
+  },
+  "edInv": {
+    "title": "الفحوصات",
+    "searchPlaceholder": "ابحث عن فحص مخبري بالرمز أو الاسم...",
+    "priority": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "stat": "فوري (STAT)"
+    },
+    "status": {
+      "ordered": "مطلوب",
+      "samplecollected": "تم سحب العينة",
+      "received": "تم الاستلام",
+      "processing": "قيد المعالجة",
+      "resultentered": "تم إدخال النتيجة",
+      "verified": "تم التحقق",
+      "completed": "مكتمل",
+      "rejected": "مرفوض",
+      "cancelled": "ملغي"
+    },
+    "indicationPlaceholder": "الدواعي السريرية (سبب طلب الفحص)",
+    "diagnosisNone": "التشخيص: بدون",
+    "orderButton": "طلب الفحوصات",
+    "orderedSoFar": "المطلوب حتى الآن",
+    "noneOrdered": "ما في فحوصات مطلوبة لهذه الزيارة حتى الآن.",
+    "columns": {
+      "investigation": "الفحص",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "viewResult": "عرض النتيجة",
+    "pendingInLab": "قيد الانتظار في المختبر",
+    "result": {
+      "label": "النتيجة",
+      "referenceRange": "المدى المرجعي",
+      "abnormal": "غير طبيعي",
+      "critical": "حرج",
+      "notEntered": "لم تُدخل النتيجة بعد."
+    },
+    "toast": {
+      "ordered": "تم طلب الفحوصات.",
+      "failed": "ما قدرنا نحفظ طلب الفحوصات"
+    }
+  },
+  "edRad": {
+    "title": "الأشعة",
+    "searchPlaceholder": "ابحث عن دراسة تصويرية بالاسم أو الرمز...",
+    "contrast": "مادة تباين",
+    "laterality": {
+      "na": "لا ينطبق",
+      "left": "يسار",
+      "right": "يمين",
+      "bilateral": "الجهتان"
+    },
+    "priority": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "stat": "فوري (STAT)"
+    },
+    "status": {
+      "ordered": "مطلوب",
+      "scheduled": "مجدول",
+      "arrived": "وصل المريض",
+      "inprogress": "قيد التنفيذ",
+      "preliminaryreport": "تقرير أولي",
+      "finalreport": "تقرير نهائي",
+      "cancelled": "ملغي"
+    },
+    "reportStatus": {
+      "preliminary": "أولي",
+      "final": "نهائي",
+      "draft": "مسودة",
+      "amended": "معدّل",
+      "addended": "مُلحق"
+    },
+    "indicationPlaceholder": "الدواعي السريرية",
+    "diagnosisNone": "التشخيص: بدون",
+    "orderButton": "طلب الدراسات",
+    "orderedSoFar": "المطلوب حتى الآن",
+    "noneOrdered": "ما في دراسات تصويرية مطلوبة لهذه الزيارة حتى الآن.",
+    "columns": {
+      "study": "الدراسة",
+      "priority": "الأولوية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "viewReport": "عرض التقرير",
+    "pendingInRadiology": "قيد الانتظار في الأشعة",
+    "report": {
+      "findings": "الموجودات",
+      "impression": "الانطباع التشخيصي",
+      "status": "الحالة",
+      "criticalFinding": "موجودات حرجة",
+      "notEntered": "لم يُدخل التقرير بعد."
+    },
+    "toast": {
+      "placed": "تم تسجيل طلب الأشعة.",
+      "failed": "ما قدرنا نسجل طلب الأشعة"
+    }
+  },
+  "edResults": {
+    "title": "مراجعة النتائج",
+    "pending_one": "نتيجة واحدة معلقة",
+    "pending_other": "{{count}} نتيجة معلقة",
+    "pending_two": "نتيجتان معلقتان",
+    "pending_zero": "لا توجد نتائج معلقة",
+    "pending_few": "{{count}} نتائج معلقة",
+    "pending_many": "{{count}} نتيجة معلقة",
+    "empty": "ما في نتائج مختبر أو أشعة مكتملة لهذه الزيارة حتى الآن.",
+    "source": {
+      "lab": "المختبر",
+      "radiology": "الأشعة"
+    },
+    "status": {
+      "ordered": "مطلوب",
+      "samplecollected": "تم سحب العينة",
+      "received": "تم الاستلام",
+      "processing": "قيد المعالجة",
+      "resultentered": "تم إدخال النتيجة",
+      "verified": "تم التحقق",
+      "completed": "مكتمل",
+      "scheduled": "مجدول",
+      "arrived": "وصل المريض",
+      "inprogress": "قيد التنفيذ",
+      "preliminaryreport": "تقرير أولي",
+      "finalreport": "تقرير نهائي",
+      "rejected": "مرفوض",
+      "cancelled": "ملغي"
+    },
+    "reviewedBy": "تمت المراجعة بواسطة {{name}}",
+    "reviewed": "تمت المراجعة",
+    "markReviewed": "تأشير كمراجَع",
+    "toast": {
+      "reviewed": "تمت مراجعة {{name}}",
+      "failed": "ما قدرنا نؤشر النتيجة كمراجَعة"
+    }
+  },
+  "edProc": {
+    "title": "الإجراءات",
+    "orderHeading": "طلب إجراء",
+    "selectProcedure": "اختر الإجراء...",
+    "consentRequiredSuffix": "(يتطلب موافقة)",
+    "priority": {
+      "routine": "روتيني",
+      "urgent": "عاجل",
+      "stat": "فوري (STAT)"
+    },
+    "indicationPlaceholder": "المؤشر السريري",
+    "ordering": "جارِ الطلب...",
+    "orderButton": "طلب الإجراء",
+    "orderedSoFar": "الإجراءات المطلوبة",
+    "empty": "ما فيه إجراءات مطلوبة لهذي الزيارة للحين.",
+    "status": {
+      "ordered": "مطلوب",
+      "inprogress": "قيد التنفيذ",
+      "completed": "مكتمل",
+      "cancelled": "ملغي"
+    },
+    "performedBy": "نفّذه: {{name}}",
+    "complicationsInline": "المضاعفات: {{value}}",
+    "none": "لا يوجد",
+    "cancelledReason": "ملغي: {{reason}}",
+    "markCompleted": "تحديد كمكتمل",
+    "completeTitle": "إتمام: {{name}}",
+    "consentNotice": "هذا الإجراء يتطلب توثيق موافقة المريض قبل إتمامه.",
+    "consentObtained": "تم أخذ الموافقة (شفهية/خطية) من المريض أو ولي أمره",
+    "witnessPlaceholder": "اسم الشاهد (اختياري)",
+    "procedureNotes": "ملاحظات الإجراء",
+    "complications": "المضاعفات",
+    "cancelPrompt": "سبب إلغاء طلب الإجراء:",
+    "validation": {
+      "selectProcedure": "اختر الإجراء المطلوب",
+      "indication": "أدخل المؤشر السريري لهذا الإجراء",
+      "consent": "لازم تؤخذ الموافقة قبل ما نقدر نحدد الإجراء كمكتمل"
+    },
+    "toast": {
+      "ordered": "تم طلب الإجراء",
+      "orderFailed": "ما قدرنا نطلب الإجراء",
+      "completed": "تم تحديد الإجراء كمكتمل",
+      "completeFailed": "ما قدرنا نكمل الإجراء",
+      "cancelled": "تم إلغاء طلب الإجراء",
+      "cancelFailed": "ما قدرنا نلغي طلب الإجراء"
+    }
+  },
+  "edNursing": {
+    "title": "التقييم التمريضي الأولي",
+    "morse": {
+      "heading": "مقياس موريس للسقوط",
+      "historyOfFalling": {
+        "label": "تاريخ السقوط (حالي أو خلال آخر 3 أشهر)",
+        "options": {
+          "no": "لا",
+          "yes": "نعم"
+        }
+      },
+      "secondaryDiagnosis": {
+        "label": "تشخيص ثانوي (أكثر من تشخيص طبي واحد)",
+        "options": {
+          "no": "لا",
+          "yes": "نعم"
+        }
+      },
+      "ambulatoryAid": {
+        "label": "وسيلة المساعدة على المشي",
+        "options": {
+          "none": "لا شيء / راحة تامة بالسرير / مساعدة الممرض",
+          "support": "عكازات / عصا / مشّاية",
+          "furniture": "الاستناد إلى الأثاث"
+        }
+      },
+      "ivOrHeparinLock": {
+        "label": "وصلة وريدية / قفل هيبارين",
+        "options": {
+          "no": "لا",
+          "yes": "نعم"
+        }
+      },
+      "gait": {
+        "label": "نمط المشي",
+        "options": {
+          "normal": "طبيعي / راحة تامة بالسرير / غير قادر على الحركة",
+          "weak": "ضعيف",
+          "impaired": "مختل"
+        }
+      },
+      "mentalStatus": {
+        "label": "الحالة الذهنية",
+        "options": {
+          "oriented": "مدرك لقدرته",
+          "forgets": "يبالغ في تقدير قدرته / ينسى حدوده"
+        }
+      }
+    },
+    "fallRiskScore": "درجة خطر السقوط",
+    "risk": {
+      "low": "منخفض",
+      "moderate": "متوسط",
+      "high": "مرتفع"
+    },
+    "pain": {
+      "heading": "تقييم الألم (مقياس 0-10)",
+      "score": "الدرجة",
+      "location": "الموقع",
+      "quality": "طبيعة الألم (حاد، خفيف...)"
+    },
+    "allergy": {
+      "heading": "التحقق من الحساسية",
+      "reviewed": "تمت مراجعة الحساسيات مع المريض/العائلة",
+      "notesPlaceholder": "ملاحظات الحساسية (لا حساسية دوائية معروفة، أو التفاصيل)"
+    },
+    "generalNotes": "ملاحظات التمريض العامة",
+    "save": "حفظ التقييم",
+    "history": "السجل",
+    "painInline": "الألم {{score}}/10",
+    "fallRiskInline": "خطر السقوط: {{level}} ({{score}})",
+    "validation": {
+      "allergies": "أكّد مراجعة الحساسيات قبل الحفظ"
+    },
+    "toast": {
+      "recorded": "تم تسجيل التقييم التمريضي — خطر السقوط {{level}}",
+      "failed": "ما قدرنا نسجل التقييم التمريضي"
+    }
+  },
+  "edDisposition": {
+    "title": "تسجيل وجهة المريض",
+    "type": "نوع الوجهة (Disposition)",
+    "selectType": "اختر النوع...",
+    "selectGeneric": "اختر...",
+    "types": {
+      "dischargedhome": "خروج للمنزل",
+      "transferredtofacility": "نقل إلى منشأة أخرى",
+      "leftama": "غادر ضد المشورة الطبية (AMA)",
+      "expired": "وفاة"
+    },
+    "condition": "الحالة عند الخروج",
+    "conditions": {
+      "stable": "مستقرة",
+      "improved": "متحسنة",
+      "unchanged": "دون تغيّر"
+    },
+    "dischargeInstructions": "تعليمات الخروج",
+    "dischargeInstructionsPlaceholder": "الأدوية، قيود النشاط، العناية بالجرح، وغيرها",
+    "followUpInstructions": "تعليمات المتابعة",
+    "followUpPlaceholder": "المتابعة مع طبيب الرعاية الأولية خلال 3-5 أيام، والرجوع إذا ساءت الأعراض، وغيرها",
+    "receivingFacility": "المنشأة المستقبِلة",
+    "receivingFacilityPlaceholder": "اسم المستشفى/المنشأة المستقبِلة",
+    "transferReason": "سبب النقل",
+    "transferReasonPlaceholder": "مستوى رعاية أعلى، التخصص غير متوفر، طلب المريض، وغيرها",
+    "transportMode": "وسيلة النقل",
+    "transport": {
+      "ambulance_bls": "إسعاف (BLS)",
+      "ambulance_als": "إسعاف (ALS)",
+      "air_ambulance": "إسعاف جوي",
+      "private_vehicle": "مركبة خاصة"
+    },
+    "amaReason": "سبب المغادرة ضد المشورة الطبية",
+    "amaReasonPlaceholder": "السبب الذي ذكره المريض لمغادرته ضد المشورة الطبية",
+    "risksExplained": "تم شرح مخاطر المغادرة للمريض",
+    "notes": "ملاحظات (اختياري)",
+    "record": "تسجيل الوجهة",
+    "recording": "جارِ التسجيل...",
+    "validation": {
+      "provider": "ما قدرنا نحدد ملف مقدم الخدمة الخاص بك",
+      "type": "الرجاء اختيار نوع الوجهة",
+      "condition": "الرجاء اختيار الحالة عند الخروج",
+      "transfer": "المنشأة المستقبِلة وسبب النقل مطلوبان",
+      "ama": "الرجاء توثيق سبب المغادرة ضد المشورة الطبية"
+    },
+    "toast": {
+      "recorded": "تم تسجيل وجهة المريض",
+      "failed": "ما قدرنا نسجل وجهة المريض"
+    }
+  },
+  "edConsult": {
+    "title": "التوثيق السريري للطوارئ",
+    "soap": {
+      "subjective": "المعطيات الذاتية (Subjective)",
+      "objective": "المعطيات الموضوعية (Objective)",
+      "assessment": "التقييم (Assessment)",
+      "plan": "الخطة (Plan)"
+    },
+    "edNote": "ملاحظة الطوارئ",
+    "addendum": "ملحق (Addendum)",
+    "addendumTo": "ملحق على:",
+    "addAddendum": "إضافة ملحق",
+    "newAddendum": "ملحق جديد",
+    "newNote": "ملاحظة SOAP جديدة",
+    "correcting": "تصحيح: {{text}}",
+    "saveNote": "حفظ الملاحظة",
+    "history": "سجل الملاحظات",
+    "empty": "ما فيه ملاحظات مسجلة لهذي الزيارة للحين.",
+    "validation": {
+      "soap": "الرجاء تعبئة المعطيات الذاتية والموضوعية والتقييم والخطة.",
+      "user": "ما قدرنا نتعرف على المستخدم الحالي. الرجاء تسجيل الدخول من جديد."
+    },
+    "toast": {
+      "addendumAdded": "تمت إضافة الملحق.",
+      "saved": "تم حفظ الملاحظة.",
+      "failed": "ما قدرنا نحفظ الملاحظة"
+    }
+  },
+  "edAdmit": {
+    "title": "طلب تنويم",
+    "status": {
+      "pending": "قيد الانتظار",
+      "approved": "تمت الموافقة",
+      "declined": "مرفوض",
+      "cancelled": "ملغي"
+    },
+    "pending": "فيه طلب تنويم لهذي الزيارة قيد المراجعة أصلاً — ما تحتاج ترسل طلب ثاني.",
+    "admissionType": "نوع التنويم",
+    "selectType": "اختر النوع...",
+    "priority": "الأولوية",
+    "preferredWard": "الجناح المفضل (اختياري)",
+    "noPreference": "بدون تفضيل...",
+    "admittingDiagnosis": "تشخيص التنويم",
+    "admittingDiagnosisPlaceholder": "سبب حاجة المريض للتنويم",
+    "clinicalReason": "السبب السريري / ملاحظات (اختياري)",
+    "clinicalReasonPlaceholder": "سير الحالة في الطوارئ، التشخيص المبدئي، وغيرها",
+    "request": "طلب التنويم",
+    "submitting": "جارِ الإرسال...",
+    "validation": {
+      "provider": "ما قدرنا نحدد ملف مقدم الخدمة الخاص بك",
+      "type": "الرجاء اختيار نوع التنويم",
+      "diagnosis": "الرجاء إدخال تشخيص التنويم"
+    },
+    "toast": {
+      "requested": "تم طلب التنويم — بانتظار موافقة إدارة الأسرّة",
+      "failed": "ما قدرنا نرسل طلب التنويم",
+      "cancelled": "تم إلغاء طلب التنويم",
+      "cancelFailed": "ما قدرنا نلغي طلب التنويم"
+    }
+  },
+  "triageQueue": {
+    "title": "قائمة الفرز",
+    "subtitle": "مرضى بانتظار الفرز الأولي — الأقدم وصولاً أولاً.",
+    "waitingCount_zero": "{{count}} مريض في الانتظار",
+    "waitingCount_one": "مريض واحد في الانتظار",
+    "waitingCount_two": "مريضان في الانتظار",
+    "waitingCount_few": "{{count}} مرضى في الانتظار",
+    "waitingCount_many": "{{count}} مريضًا في الانتظار",
+    "waitingCount_other": "{{count}} مريض في الانتظار",
+    "tableName": "قائمة الفرز",
+    "columns": {
+      "patient": "المريض",
+      "chiefComplaint": "الشكوى الرئيسية",
+      "arrivalMode": "وسيلة الوصول",
+      "waiting": "مدة الانتظار"
+    },
+    "ageYears": "{{age}} سنة",
+    "waitingHM": "{{h}} س {{m}} د",
+    "waitingM": "{{m}} د",
+    "overdue": "(متأخر)",
+    "triageNow": "فرز الآن",
+    "trackBoard": "لوحة الطوارئ",
+    "exit": "خروج",
+    "arrivalMode": {
+      "ambulance": "إسعاف",
+      "walk_in": "مشياً",
+      "wheelchair": "كرسي متحرك",
+      "stretcher": "نقالة",
+      "police": "شرطة",
+      "referral": "تحويل",
+      "other": "أخرى"
+    },
+    "toast": {
+      "triaged": "تم فرز المريض"
+    }
+  },
+  "bayMaster": {
+    "title": "بيانات حجرات الطوارئ الرئيسية",
+    "newBay": "حجرة جديدة",
+    "exit": "خروج",
+    "tableName": "حجرات الطوارئ",
+    "columns": {
+      "bayCode": "رمز الحجرة",
+      "bayName": "اسم الحجرة",
+      "zone": "المنطقة",
+      "status": "الحالة"
+    },
+    "status": {
+      "vacant": "متاحة",
+      "occupied": "مشغولة",
+      "cleaning": "قيد التنظيف",
+      "outofservice": "خارج الخدمة"
+    },
+    "actions": {
+      "release": "تحرير",
+      "markCleaning": "تعيين قيد التنظيف",
+      "markReady": "تعيين جاهزة"
+    },
+    "form": {
+      "title": "حجرة طوارئ جديدة",
+      "bayCode": "رمز الحجرة",
+      "bayName": "اسم الحجرة",
+      "bayNamePlaceholder": "حجرة الإنعاش 1",
+      "zone": "المنطقة / منطقة الرعاية (اختياري)",
+      "selectZone": "اختر المنطقة...",
+      "description": "الوصف (اختياري)",
+      "create": "إنشاء حجرة"
+    },
+    "validation": {
+      "codeNameRequired": "رمز الحجرة واسمها مطلوبان"
+    },
+    "toast": {
+      "created": "تم إنشاء حجرة الطوارئ",
+      "createFailed": "ما قدرنا ننشئ الحجرة",
+      "markedCleaning": "تم تعيين الحجرة قيد التنظيف",
+      "updateFailed": "ما قدرنا نحدّث الحجرة",
+      "released": "تم تحرير الحجرة",
+      "releaseFailed": "ما قدرنا نحرر الحجرة"
+    }
+  },
+  "zoneMaster": {
+    "title": "بيانات مناطق الطوارئ الرئيسية",
+    "newZone": "منطقة جديدة",
+    "exit": "خروج",
+    "tableName": "مناطق الطوارئ",
+    "columns": {
+      "code": "الرمز",
+      "name": "المنطقة / منطقة الرعاية",
+      "description": "الوصف"
+    },
+    "form": {
+      "title": "منطقة طوارئ / منطقة رعاية جديدة",
+      "code": "الرمز",
+      "name": "اسم المنطقة / منطقة الرعاية",
+      "namePlaceholder": "الإنعاش / حجرة الإصابات",
+      "description": "الوصف (اختياري)",
+      "create": "إنشاء منطقة"
+    },
+    "validation": {
+      "codeNameRequired": "رمز المنطقة واسمها مطلوبان"
+    },
+    "toast": {
+      "created": "تم إنشاء منطقة الطوارئ",
+      "createFailed": "ما قدرنا ننشئ المنطقة"
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "tenant": {
+    "list": {
+      "title": "قائمة الجهات (Tenant)",
+      "add": "إضافة جهة",
+      "exit": "خروج",
+      "tableName": "الجهة"
+    },
+    "columns": {
+      "tenantName": "اسم الجهة (Tenant)",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "tenantName": "اسم الجهة (Tenant)",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء جهة (Tenant)",
+      "updateTitle": "تحديث الجهة (Tenant)",
+      "description": "إعداد بيانات الجهة",
+      "saveButton": "حفظ الجهة",
+      "updateButton": "تحديث الجهة"
+    },
+    "messages": {
+      "alreadyExists": "الجهة موجودة مسبقاً.",
+      "updateFailed": "ما قدرنا نحدّث الجهة."
+    }
+  },
+  "entity": {
+    "list": {
+      "title": "قائمة المنشآت",
+      "add": "إضافة منشأة",
+      "exit": "خروج",
+      "tableName": "المنشأة"
+    },
+    "columns": {
+      "entityName": "اسم المنشأة",
+      "tenant": "الجهة (Tenant)",
+      "entityType": "نوع المنشأة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "entityName": "اسم المنشأة",
+      "tenant": "اختر الجهة (Tenant)",
+      "tenantPlaceholder": "اختر الجهة (Tenant)",
+      "entityType": "نوع المنشأة",
+      "entityTypePlaceholder": "أدخل نوع المنشأة",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء منشأة",
+      "updateTitle": "تحديث المنشأة",
+      "description": "إعداد بيانات المنشأة",
+      "saveButton": "حفظ المنشأة",
+      "updateButton": "تحديث المنشأة"
+    }
+  },
+  "clinicTypeMaster": {
+    "list": {
+      "title": "بيانات أنواع العيادات الرئيسية",
+      "add": "إضافة نوع عيادة",
+      "exit": "خروج",
+      "tableName": "نوع العيادة"
+    },
+    "columns": {
+      "code": "الرمز",
+      "clinicType": "نوع العيادة",
+      "clinicDescription": "وصف العيادة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "clinicTypeName": "اسم نوع العيادة",
+      "code": "الرمز",
+      "active": "نشط",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 10 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء نوع عيادة",
+      "updateTitle": "تحديث نوع العيادة",
+      "description": "إعداد بيانات نوع العيادة",
+      "saveButton": "حفظ نوع العيادة",
+      "updateButton": "تحديث نوع العيادة"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع العيادة بنجاح",
+      "updated": "تم تحديث نوع العيادة بنجاح",
+      "error": "صار خطأ، حاول مرة ثانية"
+    }
+  },
+  "department": {
+    "list": {
+      "title": "قائمة الأقسام",
+      "add": "إضافة قسم",
+      "exit": "خروج",
+      "tableName": "القسم",
+      "notAvailable": "غير متوفر"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "اسم القسم",
+      "location": "الموقع",
+      "contactNumber": "رقم التواصل",
+      "email": "البريد الإلكتروني",
+      "actions": "الإجراءات"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "رمز القسم",
+      "name": "اسم القسم",
+      "headDoctor": "رئيس القسم",
+      "location": "الموقع",
+      "contactNumber": "رقم التواصل",
+      "email": "البريد الإلكتروني",
+      "status": "الحالة",
+      "description": "الوصف"
+    },
+    "create": {
+      "createTitle": "إنشاء قسم",
+      "updateTitle": "تحديث القسم",
+      "description": "إعداد بيانات القسم",
+      "saveButton": "حفظ القسم",
+      "updateButton": "تحديث القسم"
+    },
+    "messages": {
+      "created": "تم إنشاء القسم بنجاح",
+      "updated": "تم تحديث القسم بنجاح",
+      "error": "صار خطأ، حاول مرة ثانية"
+    }
+  },
+  "locationCreation": {
+    "list": {
+      "title": "قائمة إنشاء المواقع",
+      "add": "إضافة موقع",
+      "exit": "خروج",
+      "tableName": "الموقع"
+    },
+    "columns": {
+      "locationName": "اسم الموقع",
+      "clinicName": "اسم العيادة",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "locationName": "اسم الموقع",
+      "clinicName": "اسم العيادة",
+      "identifier": "المعرّف",
+      "fromDate": "من تاريخ",
+      "toDate": "إلى تاريخ",
+      "active": "نشط",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 10 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء موقع",
+      "updateTitle": "تحديث الموقع",
+      "description": "إعداد بيانات الموقع",
+      "saveButton": "حفظ الموقع",
+      "updateButton": "تحديث الموقع"
+    },
+    "messages": {
+      "created": "تم إنشاء الموقع بنجاح",
+      "updated": "تم تحديث الموقع بنجاح",
+      "error": "صار خطأ، حاول مرة ثانية",
+      "dateRangeInvalid": "تاريخ النهاية لا يمكن أن يسبق تاريخ البداية"
+    }
+  },
+  "locationMappingCreation": {
+    "list": {
+      "title": "ربط الموقع بمقدم الخدمة والتخصص",
+      "add": "إضافة ربط موقع",
+      "exit": "خروج",
+      "tableName": "ربط الموقع"
+    },
+    "columns": {
+      "locationName": "اسم الموقع",
+      "provider": "مقدم الخدمة",
+      "speciality": "التخصص",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "actions": {
+      "edit": "تعديل الربط"
+    },
+    "form": {
+      "location": "الموقع",
+      "providerType": "نوع مقدم الخدمة",
+      "provider": "مقدم الخدمة",
+      "speciality": "التخصص",
+      "fromDate": "من تاريخ",
+      "toDate": "إلى تاريخ",
+      "active": "نشط",
+      "selectProviderTypeFirst": "اختر نوع مقدم الخدمة أولاً",
+      "selectPlaceholder": "اختر..."
+    },
+    "create": {
+      "createTitle": "إنشاء ربط موقع بمقدم الخدمة والتخصص",
+      "updateTitle": "تحديث ربط الموقع بمقدم الخدمة والتخصص",
+      "description": "إعداد بيانات ربط الموقع",
+      "saveButton": "حفظ ربط الموقع",
+      "updateButton": "تحديث ربط الموقع"
+    },
+    "messages": {
+      "created": "تم إنشاء ربط الموقع بنجاح",
+      "updated": "تم تحديث ربط الموقع بنجاح",
+      "dateRange": "تاريخ النهاية لازم يكون بعد تاريخ البداية أو مساويًا له",
+      "somethingWrong": "صار خطأ، حاول مرة ثانية"
+    }
+  },
+  "locationSpecialityMapping": {
+    "list": {
+      "title": "قائمة ربط الموقع بالتخصص",
+      "add": "إضافة ربط موقع بتخصص",
+      "tableName": "ربط الموقع بالتخصص"
+    },
+    "columns": {
+      "locationName": "اسم الموقع",
+      "provider": "مقدم الخدمة",
+      "organization": "المنشأة",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "actions": {
+      "edit": "تعديل الربط"
+    },
+    "form": {
+      "locationName": "اسم الموقع",
+      "clinicName": "اسم العيادة",
+      "identifier": "المعرّف",
+      "fromDate": "من تاريخ",
+      "toDate": "إلى تاريخ",
+      "tenant": "اختر الجهة (Tenant)",
+      "entity": "اختر المنشأة",
+      "active": "نشط",
+      "delete": "حذف",
+      "description": "الوصف",
+      "descriptionLength": "الوصف لازم يكون بين 0 و250 حرفًا."
+    },
+    "create": {
+      "pageTitle": "قائمة ربط الموقع بمقدم الخدمة والتخصص",
+      "createTitle": "إنشاء ربط موقع بمقدم الخدمة والتخصص",
+      "updateTitle": "تحديث ربط الموقع بمقدم الخدمة والتخصص",
+      "description": "إعداد بيانات ربط الموقع",
+      "saveButton": "حفظ ربط الموقع",
+      "updateButton": "تحديث ربط الموقع"
+    },
+    "messages": {
+      "confirmDelete": "هل أنت متأكد من حذف هذا المستخدم؟"
+    }
+  }
+}

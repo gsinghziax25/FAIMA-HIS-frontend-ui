@@ -1,0 +1,643 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "users": {
+    "list": {
+      "title": "قائمة المستخدمين",
+      "add": "إضافة مستخدم",
+      "exit": "خروج",
+      "tableName": "المستخدم",
+      "searchPlaceholder": "ابحث عن مستخدم...",
+      "dateRangePlaceholder": "اختر نطاق التاريخ",
+      "clearFilter": "مسح التصفية"
+    },
+    "columns": {
+      "userName": "اسم المستخدم",
+      "fullName": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "phoneNumber": "رقم الجوال",
+      "lastLogin": "آخر تسجيل دخول",
+      "createdOn": "تاريخ الإنشاء",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "values": {
+      "never": "أبدًا",
+      "na": "غير متوفر"
+    },
+    "salutation": {
+      "mr": "السيد",
+      "mrs": "السيدة",
+      "miss": "الآنسة"
+    },
+    "form": {
+      "salutation": "اللقب",
+      "salutationPlaceholder": "اختر اللقب",
+      "firstName": "الاسم الأول",
+      "firstNamePlaceholder": "أدخل الاسم الأول",
+      "lastName": "اسم العائلة",
+      "lastNamePlaceholder": "أدخل اسم العائلة",
+      "email": "البريد الإلكتروني",
+      "emailPlaceholder": "أدخل البريد الإلكتروني",
+      "phoneNumber": "رقم الجوال",
+      "phoneNumberPlaceholder": "أدخل رقم الجوال",
+      "username": "اسم المستخدم",
+      "usernamePlaceholder": "أدخل اسم المستخدم",
+      "password": "كلمة المرور",
+      "passwordPlaceholder": "أدخل كلمة المرور",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء مستخدم",
+      "updateTitle": "تحديث المستخدم",
+      "description": "إعداد بيانات المستخدم",
+      "saveButton": "حفظ المستخدم",
+      "updateButton": "تحديث المستخدم",
+      "creating": "جارٍ الإنشاء...",
+      "updating": "جارٍ التحديث..."
+    },
+    "messages": {
+      "created": "تم إنشاء المستخدم بنجاح",
+      "updated": "تم تحديث المستخدم بنجاح",
+      "passwordRequired": "كلمة المرور مطلوبة",
+      "error": "صار خطأ، حاول مرة ثانية"
+    }
+  },
+  "roles": {
+    "list": {
+      "title": "قائمة الأدوار",
+      "add": "إضافة دور",
+      "exit": "خروج",
+      "tableName": "الدور"
+    },
+    "columns": {
+      "entity": "المنشأة",
+      "roleType": "نوع الدور",
+      "roleName": "اسم الدور",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "roleName": "اسم الدور",
+      "roleType": "نوع الدور",
+      "roleTypePlaceholder": "اختر نوع الدور",
+      "active": "نشط"
+    },
+    "roleTypes": {
+      "systemAdmin": "مسؤول النظام",
+      "systemApplication": "تطبيق النظام",
+      "doctor": "طبيب",
+      "nurse": "ممرض",
+      "pharmacist": "صيدلي",
+      "labStaff": "موظفو المختبر",
+      "radiologyStaff": "موظفو الأشعة",
+      "alliedHealth": "المهن الصحية المساندة",
+      "frontOffice": "الاستقبال",
+      "billing": "الفوترة",
+      "medicalRecords": "السجلات الطبية",
+      "inventory": "المخزون",
+      "crm": "إدارة علاقات العملاء",
+      "backOffice": "المكتب الخلفي",
+      "management": "الإدارة",
+      "patient": "مريض",
+      "other": "أخرى"
+    },
+    "create": {
+      "createTitle": "إنشاء دور",
+      "updateTitle": "تحديث الدور",
+      "description": "إعداد بيانات الدور",
+      "saveButton": "حفظ الدور",
+      "updateButton": "تحديث الدور"
+    }
+  },
+  "userRoleMapping": {
+    "list": {
+      "title": "ربط المستخدمين بالأدوار",
+      "add": "إضافة ربط",
+      "exit": "خروج",
+      "tableName": "مستخدم أو دور"
+    },
+    "columns": {
+      "userName": "اسم المستخدم",
+      "roleName": "اسم الدور",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "user": "اختر المستخدم",
+      "userPlaceholder": "اختر المستخدم",
+      "role": "اختر الدور",
+      "rolePlaceholder": "اختر الدور",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء ربط مستخدم بدور",
+      "updateTitle": "تحديث ربط المستخدم بالدور",
+      "description": "إعداد بيانات ربط المستخدم بالدور",
+      "saveButton": "حفظ الربط",
+      "updateButton": "تحديث الربط",
+      "loading": "جارٍ تحميل ربط المستخدم بالدور...",
+      "exit": "خروج"
+    }
+  },
+  "menus": {
+    "list": {
+      "title": "قائمة القوائم",
+      "add": "إضافة قائمة"
+    },
+    "columns": {
+      "menuName": "اسم القائمة",
+      "parentMenu": "القائمة الرئيسية",
+      "displayOrder": "ترتيب العرض",
+      "url": "الرابط",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "menuName": "اسم القائمة",
+      "code": "الرمز",
+      "displayOrder": "ترتيب العرض",
+      "url": "الرابط",
+      "icon": "الأيقونة",
+      "parentMenu": "القائمة الرئيسية",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "إنشاء قائمة",
+      "updateTitle": "تحديث القائمة",
+      "description": "إعداد بيانات القائمة",
+      "saveButton": "حفظ القائمة",
+      "updateButton": "تحديث القائمة"
+    }
+  },
+  "menuRoleMapping": {
+    "list": {
+      "title": "ربط القوائم بالأدوار",
+      "add": "إضافة دور",
+      "tableName": "دور أو قائمة"
+    },
+    "columns": {
+      "srNo": "م",
+      "role": "الدور",
+      "menus": "القوائم",
+      "action": "الإجراء"
+    },
+    "create": {
+      "createTitle": "إضافة ربط جديد بين دور وقوائم",
+      "updateTitle": "تعديل ربط الدور بالقوائم",
+      "updateButton": "تحديث"
+    },
+    "form": {
+      "roleName": "اسم الدور",
+      "read": "القراءة",
+      "write": "الكتابة",
+      "delete": "الحذف"
+    },
+    "tree": {
+      "selectMenus": "اختيار القوائم",
+      "selectedCount": "تم تحديد {{n}}",
+      "selectAll": "تحديد الكل",
+      "unselectAll": "إلغاء تحديد الكل",
+      "noMenus": "لا توجد قوائم متاحة"
+    },
+    "view": {
+      "title": "عرض القوائم",
+      "items_zero": "لا توجد عناصر",
+      "items_one": "عنصر واحد",
+      "items_two": "عنصران",
+      "items_few": "{{count}} عناصر",
+      "items_many": "{{count}} عنصرًا",
+      "items_other": "{{count}} عنصر",
+      "emptyTitle": "لم يتم تحديد أي قائمة",
+      "emptyHint": "اختر القوائم من اليمين للمعاينة",
+      "columns": {
+        "masterMenu": "القائمة الرئيسية",
+        "parentMenu": "القائمة الأم",
+        "subMenu": "القائمة الفرعية",
+        "childMenu": "القائمة التابعة"
+      }
+    },
+    "messages": {
+      "saveFailed": "ما قدرنا نحفظ ربط الدور بالقوائم"
+    }
+  },
+  "userMenuRoleMapping": {
+    "list": {
+      "title": "ربط المستخدمين والأدوار بالقوائم",
+      "add": "إضافة ربط مستخدم ودور بالقوائم",
+      "tableName": "القائمة"
+    },
+    "columns": {
+      "srNo": "م",
+      "userName": "اسم المستخدم",
+      "role": "الدور",
+      "menus": "القوائم",
+      "action": "الإجراء"
+    },
+    "create": {
+      "heading": "ربط المستخدم والدور بالقوائم",
+      "createTitle": "إنشاء ربط مستخدم ودور بالقوائم",
+      "updateTitle": "تحديث ربط المستخدم والدور بالقوائم",
+      "updateButton": "تحديث",
+      "existingFound": "✓ لقينا <strong>{{n}}</strong> من القوائم المعيّنة مسبقًا لهذا المستخدم والدور — وتم تحديدها أدناه.",
+      "loadingAccess": "جارٍ تحميل بيانات الصلاحيات..."
+    },
+    "form": {
+      "userName": "اسم المستخدم",
+      "roleName": "اسم الدور",
+      "readPermission": "صلاحية القراءة",
+      "writePermission": "صلاحية الكتابة",
+      "deletePermission": "صلاحية الحذف"
+    },
+    "tree": {
+      "selectMenus": "اختيار القوائم",
+      "assignedMenus": "القوائم المعيّنة",
+      "selectedCount": "تم تحديد {{n}}",
+      "selectAll": "تحديد الكل",
+      "unselectAll": "إلغاء تحديد الكل",
+      "loadingAssigned": "جارٍ تحميل القوائم المعيّنة…",
+      "noneAssigned": "لا توجد قوائم معيّنة لهذا المستخدم والدور",
+      "noMenus": "لا توجد قوائم متاحة"
+    },
+    "view": {
+      "title": "عرض القوائم",
+      "items_zero": "لا توجد عناصر",
+      "items_one": "عنصر واحد",
+      "items_two": "عنصران",
+      "items_few": "{{count}} عناصر",
+      "items_many": "{{count}} عنصرًا",
+      "items_other": "{{count}} عنصر",
+      "emptyTitle": "لم يتم تحديد أي قائمة",
+      "emptyHint": "اختر القوائم من اليمين للمعاينة",
+      "columns": {
+        "masterMenu": "القائمة الرئيسية",
+        "parentMenu": "القائمة الأم",
+        "subMenu": "القائمة الفرعية",
+        "childMenu": "القائمة التابعة"
+      }
+    }
+  },
+  "workflow": {
+    "common": {
+      "exit": "خروج",
+      "searchPlaceholder": "بحث...",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "status": "الحالة",
+      "createdOn": "تاريخ الإنشاء",
+      "tableName": "اسم الجدول",
+      "user": "المستخدم",
+      "role": "الدور",
+      "levelNo": "رقم المستوى",
+      "error": "صار خطأ، حاول مرة ثانية"
+    },
+    "delegation": {
+      "list": {
+        "title": "إدارة التفويض",
+        "add": "إضافة تفويض",
+        "tableName": "التفويض"
+      },
+      "columns": {
+        "fromUser": "من المستخدم",
+        "toUser": "إلى المستخدم",
+        "startDate": "تاريخ البدء",
+        "endDate": "تاريخ الانتهاء"
+      },
+      "form": {
+        "fromUser": "من المستخدم",
+        "toUser": "إلى المستخدم",
+        "startDate": "تاريخ البدء",
+        "endDate": "تاريخ الانتهاء",
+        "active": "الحالة",
+        "selectFromUser": "اختر المستخدم المفوِّض",
+        "selectToUser": "اختر المستخدم المفوَّض إليه"
+      },
+      "validation": {
+        "fromUserRequired": "المستخدم المفوِّض مطلوب",
+        "toUserRequired": "المستخدم المفوَّض إليه مطلوب",
+        "startDateRequired": "تاريخ البدء مطلوب",
+        "endDateRequired": "تاريخ الانتهاء مطلوب",
+        "endAfterStart": "يجب أن يكون تاريخ الانتهاء بعد تاريخ البدء"
+      },
+      "create": {
+        "createTitle": "إنشاء تفويض",
+        "updateTitle": "تحديث التفويض",
+        "description": "إعداد بيانات التفويض",
+        "saveButton": "حفظ التفويض",
+        "updateButton": "تحديث التفويض",
+        "loading": "جارِ تحميل التفويض..."
+      }
+    },
+    "matrix": {
+      "list": {
+        "title": "مصفوفة اعتماد البيانات",
+        "add": "إضافة مصفوفة",
+        "tableName": "مصفوفة الاعتماد"
+      },
+      "columns": {
+        "level": "المستوى",
+        "levelValue": "المستوى {{level}}"
+      },
+      "form": {
+        "levelNo": "رقم المستوى",
+        "active": "الحالة"
+      },
+      "create": {
+        "createTitle": "إنشاء مستوى اعتماد",
+        "updateTitle": "تحديث مستوى الاعتماد",
+        "description": "إعداد بيانات مستوى الاعتماد",
+        "saveButton": "حفظ مستوى الاعتماد",
+        "updateButton": "تحديث مستوى الاعتماد",
+        "loading": "جارِ تحميل مصفوفة الاعتماد..."
+      },
+      "messages": {
+        "created": "تم إنشاء مصفوفة اعتماد البيانات بنجاح",
+        "updated": "تم تحديث مصفوفة اعتماد البيانات بنجاح"
+      }
+    },
+    "request": {
+      "list": {
+        "title": "طلبات اعتماد البيانات",
+        "searchPlaceholder": "بحث في الطلبات...",
+        "tableName": "طلب اعتماد البيانات"
+      },
+      "columns": {
+        "requestType": "نوع الطلب",
+        "approvalLevel": "مستوى الاعتماد",
+        "levelOf": "المستوى {{current}} من {{total}}",
+        "requestedBy": "مقدّم الطلب",
+        "requestedOn": "تاريخ الطلب",
+        "action": "الإجراء",
+        "approve": "موافقة",
+        "reject": "رفض"
+      },
+      "status": {
+        "pending": "قيد الانتظار",
+        "approved": "تمت الموافقة",
+        "rejected": "مرفوض"
+      },
+      "requestType": {
+        "create": "إنشاء",
+        "update": "تحديث",
+        "delete": "حذف"
+      },
+      "confirm": {
+        "approveTitle": "الموافقة على الطلب؟",
+        "rejectTitle": "رفض الطلب؟",
+        "approveText": "هل أنت متأكد من الموافقة على هذا الطلب؟",
+        "rejectText": "هل أنت متأكد من رفض هذا الطلب؟"
+      },
+      "messages": {
+        "approved": "تمت الموافقة على الطلب بنجاح.",
+        "rejected": "تم رفض الطلب بنجاح.",
+        "processingError": "صار خطأ أثناء معالجة الطلب، حاول مرة ثانية."
+      }
+    },
+    "triaging": {
+      "list": {
+        "title": "فرز اعتماد البيانات",
+        "tableName": "فرز اعتماد البيانات"
+      },
+      "columns": {
+        "approvedBy": "تمت الموافقة بواسطة",
+        "delegatedFrom": "مفوَّض من",
+        "approvedOn": "تاريخ الموافقة",
+        "active": "نشط"
+      },
+      "status": {
+        "approved": "تمت الموافقة",
+        "autoapproved": "موافقة تلقائية",
+        "rejected": "مرفوض",
+        "pending": "قيد الانتظار"
+      }
+    },
+    "configMapping": {
+      "list": {
+        "title": "إعدادات التفويض",
+        "add": "إضافة إعداد تفويض",
+        "tableName": "إعداد التفويض"
+      },
+      "columns": {
+        "delegationModule": "وحدة التفويض",
+        "configMaster": "الإعداد الرئيسي",
+        "delegation": "التفويض"
+      },
+      "form": {
+        "delegationModule": "وحدة التفويض",
+        "configMaster": "الإعداد الرئيسي",
+        "delegation": "التفويض",
+        "active": "الحالة"
+      },
+      "create": {
+        "createTitle": "إنشاء إعداد تفويض",
+        "updateTitle": "تحديث إعداد التفويض",
+        "description": "إعداد الربط بين التفويض والإعداد الرئيسي",
+        "saveButton": "حفظ إعداد التفويض",
+        "updateButton": "تحديث إعداد التفويض",
+        "loading": "جارِ تحميل إعداد التفويض..."
+      },
+      "messages": {
+        "created": "تم إنشاء إعداد التفويض بنجاح",
+        "updated": "تم تحديث إعداد التفويض بنجاح"
+      }
+    },
+    "module": {
+      "list": {
+        "title": "وحدات التفويض",
+        "add": "إضافة وحدة تفويض",
+        "tableName": "وحدة التفويض"
+      },
+      "columns": {
+        "delegationName": "اسم التفويض",
+        "delegationCode": "رمز التفويض"
+      },
+      "form": {
+        "delegationName": "اسم التفويض",
+        "delegationCode": "رمز التفويض",
+        "active": "الحالة"
+      },
+      "create": {
+        "createTitle": "إنشاء وحدة تفويض",
+        "updateTitle": "تحديث وحدة التفويض",
+        "description": "إعداد بيانات وحدة التفويض",
+        "saveButton": "حفظ وحدة التفويض",
+        "updateButton": "تحديث وحدة التفويض",
+        "loading": "جارِ تحميل وحدة التفويض..."
+      },
+      "messages": {
+        "created": "تم إنشاء وحدة التفويض بنجاح",
+        "updated": "تم تحديث وحدة التفويض بنجاح"
+      }
+    }
+  },
+  "configCreation": {
+    "list": {
+      "title": "إنشاء الإعدادات",
+      "add": "إضافة إعداد",
+      "exit": "خروج",
+      "tableName": "الإعدادات",
+      "notAvailable": "غير متوفر"
+    },
+    "columns": {
+      "configName": "اسم الإعداد",
+      "configType": "نوع الإعداد",
+      "configDescription": "وصف الإعداد",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "configName": "اسم الإعداد",
+      "configType": "نوع الإعداد",
+      "isMaster": "بيانات رئيسية",
+      "isAccount": "حساب",
+      "isTran": "معاملة",
+      "isPolicy": "سياسة",
+      "isInventory": "مخزون",
+      "isReport": "تقرير",
+      "active": "الحالة",
+      "description": "الوصف",
+      "descriptionError": "يجب أن يكون الوصف بين 0 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إضافة إعداد",
+      "updateTitle": "تحديث الإعداد",
+      "description": "إعداد بيانات الإعداد",
+      "saveButton": "حفظ الإعداد",
+      "updateButton": "تحديث الإعداد"
+    },
+    "messages": {
+      "created": "تم إنشاء الإعداد بنجاح",
+      "updated": "تم تحديث الإعداد بنجاح"
+    }
+  },
+  "configTypeCreation": {
+    "list": {
+      "title": "إنشاء نوع الإعداد",
+      "add": "إضافة نوع إعداد",
+      "exit": "خروج",
+      "tableName": "نوع الإعداد"
+    },
+    "columns": {
+      "configType": "نوع الإعداد",
+      "configDescription": "وصف الإعداد",
+      "isDelegation": "قابل للتفويض",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "configTypeName": "اسم نوع الإعداد",
+      "displayName": "اسم العرض",
+      "description": "الوصف",
+      "descriptionInvalid": "يجب أن يكون الوصف بين 10 و500 حرف.",
+      "delegation": "التفويض",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع إعداد",
+      "updateTitle": "تحديث نوع الإعداد",
+      "addTitle": "إضافة نوع إعداد",
+      "description": "أدخل بيانات نوع الإعداد أدناه",
+      "saveButton": "حفظ نوع الإعداد",
+      "updateButton": "تحديث نوع الإعداد"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع الإعداد بنجاح",
+      "updated": "تم تحديث نوع الإعداد بنجاح"
+    }
+  },
+  "configSettingCreation": {
+    "list": {
+      "title": "ضبط الإعدادات",
+      "add": "إضافة ضبط إعدادات",
+      "exit": "خروج",
+      "tableName": "ضبط الإعدادات",
+      "notAvailable": "غير متوفر"
+    },
+    "columns": {
+      "configMaster": "الإعداد الرئيسي",
+      "prefix": "البادئة",
+      "suffix": "اللاحقة",
+      "beginFrom": "يبدأ من",
+      "codeLength": "طول الرمز",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "configMaster": "الإعداد الرئيسي",
+      "prefix": "البادئة",
+      "suffix": "اللاحقة",
+      "beginFrom": "يبدأ من",
+      "codeLength": "طول الرمز",
+      "prefillZero": "تعبئة الأصفار",
+      "startDate": "تاريخ البدء",
+      "endDate": "تاريخ الانتهاء",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء ضبط إعدادات",
+      "updateTitle": "تحديث ضبط الإعدادات",
+      "addTitle": "إضافة ضبط إعدادات",
+      "description": "أدخل بيانات ضبط الإعدادات",
+      "saveButton": "حفظ ضبط الإعدادات",
+      "updateButton": "تحديث ضبط الإعدادات"
+    },
+    "messages": {
+      "created": "تم إنشاء ضبط الإعدادات بنجاح",
+      "updated": "تم تحديث ضبط الإعدادات بنجاح"
+    }
+  }
+}

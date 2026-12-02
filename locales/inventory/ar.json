@@ -1,0 +1,1011 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "inventoryItemsA": {
+    "create": {
+      "title": "إضافة صنف جديد",
+      "description": "إنشاء سجل رئيسي جديد، ويتم توليد رمز الصنف تلقائياً",
+      "exit": "خروج"
+    },
+    "actions": {
+      "saveItem": "حفظ الصنف",
+      "updateItem": "تحديث الصنف"
+    },
+    "tabs": {
+      "basicInformation": "المعلومات الأساسية",
+      "inventoryRules": "قواعد المخزون",
+      "medicalInformation": "المعلومات الطبية",
+      "pricingTax": "التسعير والضريبة",
+      "storageCondition": "ظروف التخزين",
+      "barcodeTracking": "الباركود والتتبع"
+    },
+    "form": {
+      "itemCode": "رمز الصنف",
+      "itemName": "اسم الصنف",
+      "category": "الفئة",
+      "typeId": "النوع",
+      "group": "المجموعة",
+      "unit": "وحدة القياس",
+      "section": "القسم",
+      "schedule": "الجدول",
+      "country": "الدولة",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يتراوح الوصف بين 250 و500 حرف.",
+      "returnType": "نوع الإرجاع",
+      "stockType": "نوع المخزون",
+      "minStock": "الحد الأدنى للمخزون",
+      "maxStock": "الحد الأعلى للمخزون",
+      "reorderLevel": "مستوى إعادة الطلب",
+      "reorderQuantity": "كمية إعادة الطلب",
+      "batchApplicable": "يخضع للدفعات",
+      "expiryApplicable": "يخضع لتاريخ الانتهاء",
+      "stockItem": "صنف مخزني",
+      "strength": "التركيز",
+      "strengthUnit": "وحدة التركيز",
+      "dosageForm": "الشكل الدوائي",
+      "isPrescription": "يتطلب وصفة طبية",
+      "purchasePrice": "سعر الشراء",
+      "salePrice": "سعر البيع",
+      "mrp": "السعر الأقصى للبيع (MRP)",
+      "vat": "ضريبة القيمة المضافة %",
+      "hsnCode": "رمز HSN",
+      "storageCondition": "ظروف التخزين",
+      "minTemperature": "الحد الأدنى لدرجة الحرارة",
+      "maxTemperature": "الحد الأعلى لدرجة الحرارة",
+      "temperatureSensitive": "حساس لدرجة الحرارة",
+      "barcode": "الباركود",
+      "referenceCode": "الرمز المرجعي",
+      "itemKind": "نوع المادة",
+      "itemKindOptions": {
+        "Drug": "دواء",
+        "Consumable": "مستهلكات",
+        "Implant": "زرعة طبية"
+      },
+      "isBillable": "قابلة للفوترة عند الاستخدام"
+    },
+    "columns": {
+      "item": "الصنف",
+      "composition": "التركيبة",
+      "manufacturer": "الشركة المصنّعة",
+      "pricing": "التسعير",
+      "stockLevels": "مستويات المخزون",
+      "attributes": "الخصائص",
+      "status": "الحالة",
+      "action": "الإجراء",
+      "rxRequired": "يتطلب وصفة",
+      "mrp": "السعر الأقصى",
+      "purchaseShort": "شراء",
+      "saleShort": "بيع",
+      "gst": "الضريبة",
+      "reorder": "إعادة الطلب",
+      "qty": "الكمية",
+      "batch": "دفعة",
+      "expiry": "تاريخ الانتهاء",
+      "returnable": "قابل للإرجاع"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "messages": {
+      "created": "تم إنشاء الصنف بنجاح.",
+      "updated": "تم تحديث الصنف بنجاح.",
+      "completed": "تمت العملية بنجاح."
+    },
+    "validation": {
+      "requiredInTab": "فضلاً عبّئ جميع الحقول المطلوبة في {{tab}}."
+    }
+  },
+  "inventoryItemsB": {
+    "list": {
+      "title": "قائمة الأصناف",
+      "add": "إضافة أصناف",
+      "exit": "خروج",
+      "tableName": "الأصناف"
+    },
+    "basic": {
+      "validationRequired": "فضلاً عبّئ جميع الحقول المطلوبة في المعلومات الأساسية."
+    },
+    "medical": {
+      "validationRequired": "فضلاً عبّئ جميع الحقول المطلوبة في المعلومات الطبية."
+    },
+    "messages": {
+      "operationCompleted": "تمت العملية بنجاح."
+    },
+    "validation": {
+      "intro": "فضلاً عبّئ جميع الحقول المطلوبة:",
+      "separator": "، ",
+      "tabs": {
+        "basic_information": "المعلومات الأساسية",
+        "inventory_rules": "قواعد المخزون",
+        "medical_information": "المعلومات الطبية",
+        "pricing_tax": "التسعير والضريبة",
+        "storage_conditions": "ظروف التخزين",
+        "barcode_tracking": "الباركود والتتبع"
+      },
+      "fields": {
+        "itemCode": "رمز الصنف",
+        "itemName": "اسم الصنف",
+        "categoryId": "الفئة",
+        "typeId": "النوع",
+        "groupId": "المجموعة",
+        "unitId": "الوحدة",
+        "sectionId": "القسم",
+        "scheduleId": "الجدول",
+        "countryOfOrigin": "الدولة",
+        "returnTypeId": "نوع الإرجاع",
+        "stockTypeId": "نوع المخزون",
+        "minStockLevel": "الحد الأدنى للمخزون",
+        "maxStockLevel": "الحد الأعلى للمخزون",
+        "reorderLevel": "مستوى إعادة الطلب",
+        "reorderQuantity": "كمية إعادة الطلب",
+        "strength": "التركيز",
+        "strengthUnit": "وحدة التركيز",
+        "purchasePrice": "سعر الشراء",
+        "salePrice": "سعر البيع",
+        "mrp": "سعر البيع المقترح (MRP)",
+        "gstPercentage": "نسبة الضريبة (GST %)",
+        "storageCondtionId": "ظروف التخزين",
+        "barcode": "الباركود",
+        "internalReferenceCode": "رمز المرجع"
+      }
+    }
+  },
+  "inventoryItemBatch": {
+    "list": {
+      "title": "قائمة دفعات الأصناف",
+      "add": "إضافة دفعة صنف",
+      "exit": "خروج",
+      "tableName": "باستخدام رقم التشغيلة",
+      "notAvailable": "غير متوفر"
+    },
+    "columns": {
+      "itemName": "اسم الصنف",
+      "batchNo": "رقم الدفعة",
+      "mrp": "سعر البيع المقترح (MRP)",
+      "availableQty": "الكمية المتاحة",
+      "purchaseRate": "سعر الشراء",
+      "manufactureDate": "تاريخ التصنيع",
+      "expiryDate": "تاريخ الانتهاء",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "itemId": "صنف المخزون",
+      "batchNo": "رقم الدفعة",
+      "manufactureDate": "تاريخ التصنيع",
+      "expiryDate": "تاريخ الانتهاء",
+      "purchaseRate": "سعر الشراء",
+      "mrp": "سعر البيع المقترح (MRP)",
+      "gstPercent": "نسبة الضريبة (GST %)",
+      "availableQty": "الكمية المتاحة",
+      "isExpired": "منتهي الصلاحية"
+    },
+    "create": {
+      "createTitle": "إنشاء دفعة صنف",
+      "updateTitle": "تحديث دفعة الصنف",
+      "description": "إعداد بيانات دفعة الصنف",
+      "saveButton": "حفظ دفعة الصنف",
+      "updateButton": "تحديث دفعة الصنف"
+    },
+    "messages": {
+      "created": "تم إنشاء دفعة الصنف بنجاح",
+      "updated": "تم تحديث دفعة الصنف بنجاح",
+      "mrpBelowPurchaseRate": "يجب أن يكون سعر البيع المقترح أكبر من أو يساوي سعر الشراء"
+    }
+  },
+  "inventoryType": {
+    "list": {
+      "title": "قائمة أنواع الأصناف",
+      "add": "إضافة نوع صنف",
+      "exit": "خروج",
+      "tableName": "نوع الصنف"
+    },
+    "columns": {
+      "typeCode": "رمز النوع",
+      "typeName": "اسم النوع",
+      "groupName": "اسم المجموعة",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "typeCode": "رمز النوع",
+      "typeName": "اسم النوع",
+      "groupId": "مجموعة الأصناف",
+      "active": "نشط",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يتراوح طول الوصف بين 250 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء نوع صنف",
+      "updateTitle": "تحديث نوع الصنف",
+      "description": "إعداد بيانات نوع الصنف",
+      "saveButton": "حفظ نوع الصنف",
+      "updateButton": "تحديث نوع الصنف"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع الصنف بنجاح",
+      "updated": "تم تحديث نوع الصنف بنجاح"
+    }
+  },
+  "inventoryReturnType": {
+    "list": {
+      "title": "قائمة أنواع الإرجاع",
+      "add": "إضافة نوع إرجاع",
+      "exit": "خروج",
+      "tableName": "نوع الإرجاع"
+    },
+    "columns": {
+      "returnTypeCode": "رمز نوع الإرجاع",
+      "returnTypeName": "اسم نوع الإرجاع",
+      "description": "الوصف",
+      "patientReturnAllowed": "الإرجاع من المريض",
+      "vendorReturnAllowed": "الإرجاع للمورّد",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "allowed": "مسموح",
+      "notAllowed": "غير مسموح"
+    },
+    "form": {
+      "returnTypeCode": "رمز نوع الإرجاع",
+      "returnTypeName": "اسم نوع الإرجاع",
+      "maxReturnDays": "الحد الأقصى لأيام الإرجاع",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يتراوح طول الوصف بين 250 و500 حرف.",
+      "patientReturnAllowed": "الإرجاع من المريض",
+      "vendorReturnAllowed": "الإرجاع للمورّد",
+      "delete": "حذف"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع إرجاع",
+      "updateTitle": "تحديث نوع الإرجاع",
+      "description": "إعداد بيانات نوع الإرجاع",
+      "saveButton": "حفظ نوع الإرجاع",
+      "updateButton": "تحديث نوع الإرجاع"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع الإرجاع بنجاح",
+      "updated": "تم تحديث نوع الإرجاع بنجاح"
+    }
+  },
+  "inventorySchedule": {
+    "list": {
+      "title": "قائمة جداول الأصناف",
+      "add": "إضافة جدول صنف",
+      "exit": "خروج",
+      "tableName": "جداول المخزون"
+    },
+    "columns": {
+      "scheduleName": "اسم الجدول",
+      "description": "الوصف",
+      "maxIssueDays": "الحد الأقصى لأيام الصرف",
+      "maxQuantityPerPrescription": "الحد الأقصى للكمية في الوصفة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "allowed": "مسموح",
+      "notAllowed": "غير مسموح"
+    },
+    "form": {
+      "scheduleCode": "رمز الجدول",
+      "scheduleName": "اسم الجدول",
+      "auditFrequency": "تكرار التدقيق",
+      "maxIssueDays": "الحد الأقصى لأيام الصرف",
+      "description": "الوصف",
+      "descriptionLength": "يجب أن يتراوح طول الوصف بين 250 و500 حرف.",
+      "maxQuantityPerPrescription": "الحد الأقصى للكمية في الوصفة",
+      "prescriptionRequired": "الوصفة الطبية مطلوبة",
+      "isControlledDrug": "دواء خاضع للرقابة",
+      "isSpecialRegisterRequired": "يتطلب سجلاً خاصاً",
+      "active": "نشط",
+      "delete": "حذف"
+    },
+    "create": {
+      "createTitle": "إنشاء جدول صنف",
+      "updateTitle": "تحديث جدول الصنف",
+      "description": "إعداد بيانات جدول الصنف",
+      "saveButton": "حفظ جدول الصنف",
+      "updateButton": "تحديث جدول الصنف"
+    },
+    "messages": {
+      "created": "تم إنشاء جدول الصنف بنجاح",
+      "updated": "تم تحديث جدول الصنف بنجاح"
+    }
+  },
+  "inventorySection": {
+    "list": {
+      "exit": "خروج",
+      "title": "قائمة أقسام الأصناف",
+      "add": "إضافة قسم أصناف",
+      "tableName": "قسم الأصناف"
+    },
+    "columns": {
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء",
+      "sectionCode": "رمز القسم",
+      "sectionName": "اسم القسم"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "sectionCode": "رمز القسم",
+      "sectionName": "اسم القسم",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 250 و500 حرف.",
+      "active": "نشط",
+      "delete": "حذف"
+    },
+    "create": {
+      "createTitle": "إنشاء قسم أصناف",
+      "updateTitle": "تحديث قسم الأصناف",
+      "description": "إعداد بيانات قسم الأصناف",
+      "saveButton": "حفظ قسم الأصناف",
+      "updateButton": "تحديث قسم الأصناف"
+    },
+    "messages": {
+      "created": "تم إنشاء قسم الأصناف بنجاح",
+      "updated": "تم تحديث قسم الأصناف بنجاح"
+    }
+  },
+  "inventoryUnit": {
+    "list": {
+      "exit": "خروج",
+      "title": "قائمة وحدات الأصناف",
+      "add": "إضافة وحدة صنف",
+      "tableName": "وحدة الصنف"
+    },
+    "columns": {
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء",
+      "unitCode": "رمز الوحدة",
+      "unitName": "اسم الوحدة"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "unitCode": "رمز الوحدة",
+      "unitName": "اسم الوحدة",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 250 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء وحدة صنف",
+      "updateTitle": "تحديث وحدة الصنف",
+      "description": "إعداد بيانات وحدة الصنف",
+      "saveButton": "حفظ وحدة الصنف",
+      "updateButton": "تحديث وحدة الصنف"
+    },
+    "messages": {
+      "created": "تم إنشاء وحدة الصنف بنجاح",
+      "updated": "تم تحديث وحدة الصنف بنجاح"
+    }
+  },
+  "inventoryStorageCondition": {
+    "list": {
+      "exit": "خروج",
+      "title": "قائمة ظروف تخزين الأصناف",
+      "add": "إضافة ظرف تخزين",
+      "tableName": "ظروف تخزين المخزون"
+    },
+    "columns": {
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء",
+      "storageConditionCode": "رمز ظرف التخزين",
+      "storageConditionName": "اسم ظرف التخزين"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "storageConditionCode": "رمز ظرف التخزين",
+      "storageConditionName": "اسم ظرف التخزين",
+      "minHumidity": "الحد الأدنى للرطوبة",
+      "maxHumidity": "الحد الأقصى للرطوبة",
+      "maxTemperature": "الحد الأقصى لدرجة الحرارة",
+      "minTemperature": "الحد الأدنى لدرجة الحرارة",
+      "lightSensitive": "حساس للضوء",
+      "airTightRequired": "يتطلب إحكام الإغلاق",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 250 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء ظرف تخزين",
+      "updateTitle": "تحديث ظرف التخزين",
+      "description": "إعداد بيانات ظرف تخزين الأصناف",
+      "saveButton": "حفظ ظرف التخزين",
+      "updateButton": "تحديث ظرف التخزين"
+    },
+    "messages": {
+      "created": "تم إنشاء ظرف التخزين بنجاح",
+      "updated": "تم تحديث ظرف التخزين بنجاح"
+    }
+  },
+  "inventoryStock": {
+    "list": {
+      "exit": "خروج",
+      "title": "قائمة المخزون",
+      "add": "إضافة مخزون",
+      "tableName": "المخزون"
+    },
+    "columns": {
+      "active": "نشط",
+      "action": "الإجراء",
+      "item": "الصنف",
+      "batch": "الدفعة",
+      "section": "القسم"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "item": "الصنف",
+      "batch": "الدفعة",
+      "unit": "وحدة القياس",
+      "section": "القسم",
+      "availableQty": "الكمية المتاحة",
+      "reservedQty": "الكمية المحجوزة",
+      "reorderLevel": "حد إعادة الطلب",
+      "minStock": "الحد الأدنى للمخزون",
+      "maxStock": "الحد الأقصى للمخزون"
+    },
+    "create": {
+      "createTitle": "إنشاء مخزون",
+      "updateTitle": "تحديث المخزون",
+      "description": "إعداد بيانات دفعة المخزون",
+      "saveButton": "حفظ المخزون",
+      "updateButton": "تحديث المخزون"
+    },
+    "messages": {
+      "created": "تم إنشاء المخزون بنجاح",
+      "updated": "تم تحديث المخزون بنجاح"
+    }
+  },
+  "inventoryStockType": {
+    "list": {
+      "exit": "خروج",
+      "title": "قائمة أنواع مخزون الأصناف",
+      "add": "إضافة نوع مخزون صنف",
+      "tableName": "نوع مخزون الصنف"
+    },
+    "columns": {
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء",
+      "stockTypeCode": "رمز نوع المخزون",
+      "stockTypeName": "اسم نوع المخزون"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "stockTypeCode": "رمز نوع المخزون",
+      "stockTypeName": "اسم نوع المخزون",
+      "expirable": "قابل لانتهاء الصلاحية",
+      "nonExpirable": "غير قابل لانتهاء الصلاحية",
+      "reusable": "قابل لإعادة الاستخدام",
+      "nonReusable": "غير قابل لإعادة الاستخدام",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 250 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء نوع مخزون صنف",
+      "updateTitle": "تحديث نوع مخزون الصنف",
+      "description": "إعداد بيانات نوع مخزون الصنف",
+      "saveButton": "حفظ نوع المخزون",
+      "updateButton": "تحديث نوع المخزون"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع المخزون بنجاح",
+      "updated": "تم تحديث نوع المخزون بنجاح"
+    }
+  },
+  "inventoryVendorMaster": {
+    "list": {
+      "title": "قائمة الموردين",
+      "add": "إضافة مورّد",
+      "exit": "خروج",
+      "tableName": "بيانات الموردين"
+    },
+    "columns": {
+      "vendorName": "اسم المورّد",
+      "city": "المدينة",
+      "contactPerson": "الشخص المسؤول",
+      "mobile": "الجوال",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "vendorName": "اسم المورّد",
+      "vendorTypeId": "نوع المورّد",
+      "commercialRegNo": "رقم السجل التجاري",
+      "vatRegNo": "رقم التسجيل في ضريبة القيمة المضافة",
+      "invalidVatRegNo": "يجب أن يتكون رقم التسجيل في ضريبة القيمة المضافة من 15 رقمًا بالضبط، وأن يبدأ وينتهي بالرقم 3.",
+      "nationalAddressId": "رقم العنوان الوطني",
+      "contactPerson": "الشخص المسؤول",
+      "mobileNo": "رقم الجوال",
+      "invalidContactNumber": "أدخل رقمًا صحيحًا يتكون من 8 إلى 11 رقمًا فقط.",
+      "phoneNo": "رقم جوال بديل",
+      "email": "البريد الإلكتروني",
+      "addressLine1": "العنوان - السطر 1",
+      "city": "المدينة",
+      "addressLine2": "العنوان - السطر 2",
+      "stateProvince": "المنطقة / المحافظة",
+      "area": "المنطقة",
+      "country": "الدولة",
+      "postalCode": "الرمز البريدي",
+      "creditLimit": "الحد الائتماني",
+      "creditDays": "أيام الائتمان",
+      "currencyCode": "رمز العملة",
+      "paymentTerms": "شروط الدفع",
+      "bankName": "اسم البنك",
+      "iban": "رقم الآيبان (IBAN)",
+      "bankAccountNo": "رقم الحساب البنكي"
+    },
+    "create": {
+      "createTitle": "إنشاء مورّد",
+      "updateTitle": "تحديث المورّد",
+      "description": "إعداد بيانات المورّد",
+      "saveButton": "حفظ المورّد",
+      "updateButton": "تحديث المورّد"
+    },
+    "messages": {
+      "created": "تم إنشاء المورّد بنجاح",
+      "updated": "تم تحديث المورّد بنجاح"
+    }
+  },
+  "inventoryVendorTypeMaster": {
+    "list": {
+      "title": "قائمة أنواع الموردين",
+      "add": "إضافة نوع مورّد",
+      "exit": "خروج",
+      "tableName": "نوع المورّد"
+    },
+    "columns": {
+      "vendorTypeName": "اسم نوع المورّد",
+      "vendorTypeCode": "رمز نوع المورّد",
+      "description": "الوصف",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "vendorTypeName": "اسم نوع المورّد",
+      "vendorTypeCode": "رمز نوع المورّد",
+      "description": "الوصف",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إضافة نوع مورّد",
+      "updateTitle": "تحديث نوع المورّد",
+      "description": "أدخل بيانات نوع المورّد",
+      "saveButton": "حفظ نوع المورّد",
+      "updateButton": "تحديث نوع المورّد"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع المورّد بنجاح",
+      "updated": "تم تحديث نوع المورّد بنجاح"
+    }
+  },
+  "inventoryItemVendor": {
+    "list": {
+      "title": "قائمة ربط الأصناف بالموردين",
+      "add": "إضافة ربط صنف بمورّد",
+      "exit": "خروج",
+      "tableName": "ربط الأصناف بالموردين"
+    },
+    "columns": {
+      "vendorName": "اسم المورّد",
+      "itemName": "اسم الصنف",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "item": "صنف المخزون",
+      "vendor": "مورّد المخزون"
+    },
+    "create": {
+      "createTitle": "ربط صنف بمورّد",
+      "updateTitle": "تحديث ربط الصنف بالمورّد",
+      "description": "إعداد بيانات ربط الصنف بالمورّد",
+      "saveButton": "حفظ الربط",
+      "updateButton": "تحديث الربط"
+    },
+    "messages": {
+      "created": "تم إنشاء ربط الصنف بالمورّد بنجاح",
+      "updated": "تم تحديث ربط الصنف بالمورّد بنجاح"
+    }
+  },
+  "inventoryPurchaseOrder": {
+    "list": {
+      "title": "قائمة أوامر الشراء",
+      "add": "إضافة أمر شراء",
+      "exit": "خروج",
+      "tableName": "أمر الشراء"
+    },
+    "columns": {
+      "poNumber": "رقم أمر الشراء",
+      "poDate": "تاريخ أمر الشراء",
+      "status": "الحالة",
+      "totalAmount": "المبلغ الإجمالي",
+      "discount": "الخصم",
+      "taxAmount": "مبلغ الضريبة",
+      "netAmount": "المبلغ الصافي",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "statusValue": {
+      "pending": "قيد الانتظار",
+      "approved": "معتمد"
+    },
+    "form": {
+      "poNumber": "رقم أمر الشراء",
+      "poDate": "تاريخ أمر الشراء",
+      "status": "الحالة",
+      "totalAmount": "المبلغ الإجمالي",
+      "discount": "الخصم",
+      "taxAmount": "مبلغ الضريبة",
+      "netAmount": "المبلغ الصافي",
+      "expectedDate": "التاريخ المتوقع"
+    },
+    "create": {
+      "createTitle": "إنشاء أمر شراء",
+      "updateTitle": "تحديث أمر الشراء",
+      "description": "إعداد بيانات أمر الشراء",
+      "saveButton": "حفظ أمر الشراء",
+      "updateButton": "تحديث أمر الشراء"
+    },
+    "messages": {
+      "created": "تم إنشاء أمر الشراء بنجاح",
+      "updated": "تم تحديث أمر الشراء بنجاح"
+    }
+  },
+  "inventoryPurchaseOrderItem": {
+    "list": {
+      "title": "قائمة أصناف أمر الشراء",
+      "add": "إضافة صنف لأمر الشراء",
+      "exit": "خروج",
+      "tableName": "صنف أمر الشراء"
+    },
+    "columns": {
+      "purchaseOrderName": "أمر الشراء",
+      "itemName": "اسم الصنف",
+      "quantity": "الكمية",
+      "purchaseRate": "سعر الشراء",
+      "gstPercentage": "نسبة ضريبة السلع والخدمات (GST)",
+      "amount": "المبلغ",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "item": "صنف المخزون",
+      "purchaseOrder": "أمر الشراء",
+      "quantity": "الكمية",
+      "purchaseRate": "سعر الشراء",
+      "gstPercent": "نسبة ضريبة السلع والخدمات (GST)",
+      "amount": "المبلغ",
+      "delete": "حذف"
+    },
+    "create": {
+      "createTitle": "إنشاء صنف لأمر الشراء",
+      "updateTitle": "تحديث صنف أمر الشراء",
+      "description": "إعداد بيانات صنف أمر الشراء",
+      "saveButton": "حفظ صنف أمر الشراء",
+      "updateButton": "تحديث صنف أمر الشراء"
+    },
+    "messages": {
+      "created": "تم إنشاء صنف أمر الشراء بنجاح",
+      "updated": "تم تحديث صنف أمر الشراء بنجاح"
+    }
+  },
+  "inventoryCategory": {
+    "list": {
+      "title": "قائمة الفئات",
+      "add": "إضافة فئة",
+      "exit": "خروج",
+      "tableName": "فئات المخزون"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "description": "الوصف",
+      "active": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "name": "اسم فئة المخزون",
+      "code": "الرمز",
+      "description": "الوصف",
+      "descriptionError": "يجب أن يكون الوصف بين 0 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء فئة",
+      "updateTitle": "تحديث الفئة",
+      "description": "إعداد بيانات فئة المخزون",
+      "saveButton": "حفظ الفئة",
+      "updateButton": "تحديث الفئة"
+    },
+    "messages": {
+      "created": "تم إنشاء فئة المخزون بنجاح",
+      "updated": "تم تحديث فئة المخزون بنجاح"
+    }
+  },
+  "inventoryGroup": {
+    "list": {
+      "title": "قائمة المجموعات",
+      "add": "إضافة مجموعة",
+      "exit": "خروج",
+      "tableName": "المجموعات"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "name": "اسم مجموعة المخزون",
+      "code": "الرمز",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 250 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء مجموعة",
+      "updateTitle": "تعديل المجموعة",
+      "description": "إعداد بيانات المجموعة",
+      "saveButton": "حفظ المجموعة",
+      "updateButton": "تحديث المجموعة"
+    },
+    "messages": {
+      "created": "تم إنشاء مجموعة المخزون بنجاح",
+      "updated": "تم تحديث مجموعة المخزون بنجاح"
+    }
+  },
+  "inventoryHSNCode": {
+    "validation": {
+      "dateRequired": "حقل {{label}} مطلوب.",
+      "invalidDate": "أدخل تاريخًا صالحًا.",
+      "dateRange": "يجب أن يكون تاريخ الانتهاء بعد تاريخ البداية.",
+      "unavailable": "رمز HSN المحدد غير ساري اليوم. اختر رمزًا ساريًا أو امسح الاختيار."
+    },
+    "list": {
+      "title": "قائمة رموز HSN",
+      "add": "إضافة رمز HSN",
+      "exit": "خروج",
+      "tableName": "رموز HSN"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "name": "اسم رمز HSN للمخزون",
+      "code": "الرمز",
+      "effectiveFrom": "ساري من",
+      "effectiveTo": "ساري حتى",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يكون الوصف بين 250 و500 حرف."
+    },
+    "create": {
+      "createTitle": "إنشاء رمز HSN",
+      "updateTitle": "تعديل رمز HSN",
+      "description": "إعداد بيانات رمز HSN",
+      "saveButton": "حفظ رمز HSN",
+      "updateButton": "تحديث رمز HSN"
+    },
+    "messages": {
+      "created": "تم إنشاء رمز HSN للمخزون بنجاح",
+      "updated": "تم تحديث رمز HSN للمخزون بنجاح"
+    }
+  },
+  "inventoryServiceItem": {
+    "list": {
+      "title": "أصناف المخزون للخدمات",
+      "add": "إضافة صنف",
+      "exit": "خروج",
+      "tableName": "أصناف المخزون للخدمات"
+    },
+    "columns": {
+      "subService": "الخدمة الفرعية",
+      "inventoryItem": "صنف المخزون",
+      "quantity": "الكمية",
+      "active": "نشط",
+      "action": "الإجراء",
+      "role": "الدور",
+      "bundled": "الاحتساب"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "pagination": {
+      "showing": "عرض الصفحة <strong>{{page}}</strong> من <strong>{{total}}</strong>",
+      "rows": "الصفوف:"
+    },
+    "form": {
+      "subService": "الخدمة الفرعية",
+      "inventoryItem": "صنف المخزون",
+      "quantity": "الكمية",
+      "role": "الدور",
+      "bundled": "الاحتساب"
+    },
+    "create": {
+      "createTitle": "إنشاء صنف مخزون للخدمة",
+      "updateTitle": "تعديل صنف المخزون للخدمة",
+      "description": "إدارة ربط المخزون بالخدمات",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم الإنشاء بنجاح",
+      "updated": "تم التحديث بنجاح"
+    },
+    "role": {
+      "Default": "مادة من المجموعة الافتراضية",
+      "AddOn": "مادة إضافية اختيارية"
+    },
+    "bundled": {
+      "yes": "مشمولة في الرسوم",
+      "no": "تُحتسب بشكل منفصل"
+    }
+  },
+  "indentMaster": {
+    "list": {
+      "title": "قائمة طلبات الصرف الداخلي (Indent)",
+      "add": "إضافة طلب صرف",
+      "exit": "خروج",
+      "tableName": "طلبات الصرف الداخلي"
+    },
+    "columns": {
+      "indentNo": "رقم الطلب",
+      "indentDate": "تاريخ الطلب",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "indentNo": "رقم الطلب",
+      "indentDate": "تاريخ الطلب",
+      "show": "إظهار",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء طلب صرف داخلي",
+      "updateTitle": "تعديل طلب الصرف الداخلي",
+      "description": "أدخل بيانات الطلب",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء الطلب بنجاح",
+      "updated": "تم تحديث الطلب بنجاح"
+    }
+  },
+  "quotationMaster": {
+    "list": {
+      "title": "قائمة عروض الأسعار",
+      "add": "إضافة عرض سعر",
+      "exit": "خروج",
+      "tableName": "طلبات الصرف الداخلي"
+    },
+    "columns": {
+      "indent": "طلب الصرف",
+      "indentNo": "رقم الطلب",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "quotationDate": "تاريخ عرض السعر",
+      "quotationNumber": "رقم عرض السعر",
+      "indentNumber": "رقم طلب الصرف",
+      "ledgerList": "قائمة الدفاتر",
+      "remarks": "ملاحظات إضافية",
+      "isShow": "إظهار"
+    },
+    "create": {
+      "createTitle": "إنشاء عرض سعر",
+      "updateTitle": "تعديل عرض السعر",
+      "description": "إعداد بيانات عرض السعر",
+      "saveButton": "حفظ دفتر الطلبات",
+      "updateButton": "تحديث دفتر الطلبات"
+    },
+    "messages": {
+      "created": "تم إنشاء دفتر الطلبات بنجاح",
+      "updated": "تم تحديث دفتر الطلبات بنجاح",
+      "error": "صار خطأ، حاول مرة ثانية"
+    }
+  }
+}

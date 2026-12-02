@@ -1,0 +1,614 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "invoiceComponentsB": {
+    "serviceTable": {
+      "title": "Services & Charges",
+      "addNew": "Add New Service",
+      "emptyTitle": "No services added yet",
+      "emptyHint": "Click \"Add New Service\" to add a line item",
+      "serviceName": "SERVICE NAME",
+      "providerName": "PROVIDER NAME",
+      "quantity": "QUANTITY",
+      "rate": "RATE",
+      "discount": "DISCOUNT",
+      "tax": "TAX",
+      "amount": "AMOUNT",
+      "edit": "EDIT",
+      "delete": "DELETE",
+      "taxFallback": "Tax",
+      "na": "N/A"
+    },
+    "returnTable": {
+      "title": "Select Services To Return",
+      "loading": "Loading services...",
+      "empty": "No services found. Please select an invoice first.",
+      "select": "Select",
+      "serviceName": "Service Name",
+      "quantity": "Quantity",
+      "rate": "Rate",
+      "discountPct": "Discount %",
+      "taxPct": "Tax %",
+      "returnAmount": "Return Amount",
+      "summary": "Summary",
+      "amount": "Amount",
+      "subtotal": "Subtotal (Service Value)",
+      "totalDiscount": "Total Discount",
+      "taxableAmount": "Taxable Amount",
+      "totalTax": "Total Tax",
+      "grandTotal": "Grand Total"
+    },
+    "payers": {
+      "selfPay": "Self Pay",
+      "insurance": "Insurance"
+    },
+    "totals": {
+      "summary": "Invoice Summary",
+      "subtotal": "Subtotal",
+      "totalDiscount": "Total Discount",
+      "taxableAmount": "Taxable Amount",
+      "serviceTax": "Service Tax",
+      "additionalTaxes": "Additional Taxes",
+      "additionalTaxTotal": "Additional Tax Total",
+      "addAdditionalTax": "Add Additional Tax",
+      "selectTaxToAdd": "Select Tax to Add",
+      "allTaxesAdded": "All available taxes have been added",
+      "totalTax": "Total Tax",
+      "netPayable": "Net Amount Payable"
+    },
+    "patientDetails": {
+      "title": "Patient Detail",
+      "patientNameLabel": "Patient Name",
+      "patientNamePlaceholder": "Patient Name",
+      "patientNameRequired": "Patient Name*",
+      "selectPatient": "Select patient name",
+      "email": "Email",
+      "contact": "Contact",
+      "age": "Age",
+      "address": "Address"
+    },
+    "taxSelector": {
+      "label": "Tax",
+      "taxRate": "Tax Rate",
+      "selectTax": "Select Tax",
+      "noTaxes": "No taxes available"
+    },
+    "header": {
+      "logoAlt": "FAIMA Logo",
+      "invoiceDate": "Invoice Date",
+      "financialYear": "Financial Year",
+      "selectYear": "Select year...",
+      "invoiceNo": "Invoice No.",
+      "invoiceNoPlaceholder": "Invoice No"
+    }
+  },
+  "invoiceReturn": {
+    "nav": {
+      "exit": "Exit"
+    },
+    "status": {
+      "completed": "Completed",
+      "inDraft": "In Draft",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled",
+      "unknown": "Unknown"
+    },
+    "list": {
+      "title": "Invoice Return List",
+      "newReturn": "New Return Invoice",
+      "downloadView": "Download/View",
+      "columns": {
+        "payerName": "Payer Name",
+        "returnNo": "Return No.",
+        "returnDate": "Return Date",
+        "remarks": "Remarks",
+        "status": "Status",
+        "action": "Action"
+      }
+    },
+    "create": {
+      "titleCreate": "Create Invoice Return",
+      "titleEdit": "Edit Invoice Return",
+      "loading": "Loading invoice data...",
+      "selectInvoice": "Select Invoice:",
+      "selectInvoicePlaceholder": "Select an invoice...",
+      "returnNo": "Return No:",
+      "returnNoPlaceholder": "Invoice Return No",
+      "returnDate": "Return Date:",
+      "returnReasonLabel": "Select Return Reason*",
+      "returnReasonPlaceholder": "Select reason...",
+      "remarks": "Remarks",
+      "remarksPlaceholder": "Enter remarks here...",
+      "saveDraft": "Save as Draft",
+      "updating": "Updating...",
+      "submitting": "Submitting...",
+      "markCompleted": "Mark as Completed",
+      "submitForApproval": "Submit For Approval",
+      "errorAlert": "Error: {{message}}",
+      "errors": {
+        "invoiceRequired": "Please select an invoice",
+        "dateRequired": "Return date is required",
+        "servicesRequired": "Please select at least one service to return",
+        "reasonRequired": "Please select a return reason",
+        "returnQtyRequired": "All selected services must have return quantity > 0",
+        "invoiceNotLoaded": "Selected invoice details are not loaded",
+        "saveFailed": "Failed to save invoice return"
+      }
+    },
+    "details": {
+      "loading": "Loading invoice return details...",
+      "loadError": "Unable to load invoice return details.",
+      "title": "Invoice Return Details",
+      "returnNoTitle": "Invoice Return No.-#<bdi>{{no}}</bdi>",
+      "returnDate": "Return Date:",
+      "createdBy": "Created By:",
+      "approvedBy": "Approved By:",
+      "byOn": "<b>{{name}}</b> on <bdi>{{date}}</bdi>",
+      "patientInvoice": "Patient & Invoice Details",
+      "name": "Name:",
+      "uhid": "UHID:",
+      "invoiceNo": "Invoice No.:",
+      "visitNo": "Visit No.:",
+      "doctor": "Doctor:",
+      "department": "Department:",
+      "payerType": "Payer Type:",
+      "remarks": "Remarks:",
+      "approvalTimeline": "Approval Timeline",
+      "createdByStep": "Created by <b>{{name}}</b>",
+      "pendingReview": "Pending review",
+      "statusBy": "{{status}} by <b>{{name}}</b>",
+      "awaitingAction": "Awaiting action",
+      "reject": "Reject",
+      "approve": "Approve"
+    }
+  },
+  "invoiceCreation": {
+    "list": {
+      "title": "Invoices",
+      "newInvoice": "New Invoice",
+      "columns": {
+        "payerName": "Payer Name",
+        "invoiceNo": "Invoice No.",
+        "invoiceDate": "Invoice Date",
+        "remarks": "Remarks",
+        "status": "Status",
+        "action": "Action"
+      },
+      "status": {
+        "completed": "Completed",
+        "pending": "Pending"
+      },
+      "actions": {
+        "edit": "Edit invoice",
+        "download": "View / download invoice"
+      }
+    },
+    "create": {
+      "loading": "Loading invoice data...",
+      "breadcrumb": "Invoices",
+      "titleCreate": "Create Invoice",
+      "titleEdit": "Edit Invoice",
+      "badgeDraft": "Draft",
+      "badgeEditing": "Editing",
+      "exit": "Exit",
+      "download": "Download",
+      "updating": "Updating...",
+      "saveInvoice": "Save Invoice",
+      "updateInvoice": "Update Invoice",
+      "toast": {
+        "created": "Invoice created successfully",
+        "updated": "Invoice updated successfully",
+        "serviceDeleted": "Service deleted successfully.",
+        "serviceDeleteFailed": "Failed to delete service.",
+        "serviceRemoved": "Service removed successfully."
+      }
+    }
+  },
+  "invoiceComponentsA": {
+    "serviceModal": {
+      "addTitle": "Add New Service",
+      "editTitle": "Edit Service",
+      "serviceName": "Service Name*",
+      "selectService": "Select Service",
+      "provider": "Provider*",
+      "selectProvider": "Select Provider",
+      "serviceTax": "Service Tax",
+      "selectServiceFirstLong": "Please select a service first",
+      "selectServiceFirst": "Select service first",
+      "noTaxesMapped": "No taxes are mapped to this service",
+      "rate": "Rate*",
+      "quantity": "Quantity",
+      "commissionPct": "Commission (%)",
+      "selectCommission": "Select Commission",
+      "noCommission": "No Commission",
+      "discountPct": "Discount (%)",
+      "selectDiscount": "Select Discount",
+      "noDiscount": "No Discount",
+      "serviceDescription": "Service Description",
+      "update": "Update",
+      "requiredFields": "Please fill in all required fields"
+    },
+    "invoiceHooks": {
+      "date": "Date",
+      "fieldRequired": "{{field}} is required",
+      "selectPatient": "Please select a patient",
+      "addService": "Please add at least one service",
+      "created": "Invoice created successfully!",
+      "updated": "Invoice updated successfully!"
+    }
+  },
+  "invoiceView": {
+    "title": "Invoice View",
+    "backToInvoices": "Invoices",
+    "exit": "Exit",
+    "download": "Download",
+    "loading": "Loading invoice...",
+    "voucherGenerated": "Voucher generated — now pending Finance approval",
+    "footerThanks": "Thank you for choosing our hospital. Wishing you good health.",
+    "invoice": "Invoice",
+    "invoiceNo": "Invoice No.",
+    "date": "Date",
+    "billTo": "Bill To",
+    "signature": "Signature",
+    "columns": {
+      "serviceName": "Service Name",
+      "providerName": "Provider Name",
+      "rate": "Rate",
+      "quantity": "Quantity",
+      "discount": "Discount",
+      "tax": "Tax",
+      "amount": "Amount"
+    },
+    "finance": {
+      "label": "Finance",
+      "loadingStatus": "Loading voucher status...",
+      "viewVoucher": "View voucher",
+      "statusUnavailable": "Voucher <bdi>{{id}}</bdi> (unable to load status)",
+      "posting": "Posting to Finance...",
+      "generateVoucher": "Generate Voucher"
+    },
+    "summary": {
+      "title": "Invoice Summary",
+      "subtotal": "Subtotal",
+      "totalDiscount": "Total Discount",
+      "totalTax": "Total Tax",
+      "netPayable": "Net Amount Payable"
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "body": "The payment must be returned in same condition."
+    },
+    "notes": {
+      "title": "Notes",
+      "body": "All charges are final."
+    }
+  },
+  "invoiceComponentsC": {
+    "returnDetails": {
+      "title": "Patient & Invoice Information",
+      "selectInvoiceHint": "Please select an invoice above to view patient details",
+      "patientName": "Patient Name",
+      "uhid": "UHID",
+      "visitType": "Visit Type",
+      "payerType": "Payer Type",
+      "payerName": "Payer Name",
+      "payerTypes": {
+        "self": "Self",
+        "insurance": "Insurance",
+        "corporate": "Corporate",
+        "government": "Government",
+        "unknown": "Unknown"
+      }
+    },
+    "columns": {
+      "serviceName": "SERVICE NAME",
+      "providerName": "PROVIDER NAME",
+      "quantity": "QUANTITY",
+      "rate": "RATE",
+      "discount": "DISCOUNT",
+      "tax": "TAX",
+      "amount": "AMOUNT",
+      "edit": "EDIT",
+      "delete": "DELETE"
+    },
+    "paymentDetails": {
+      "title": "Payment Details",
+      "paymentMethods": "Payment methods",
+      "cardHolderName": "Card Holder name"
+    },
+    "notes": {
+      "title": "Notes",
+      "placeholder": "Add any remarks for this invoice..."
+    }
+  },
+  "billingPanel": {
+    "title": "Billing",
+    "caseCharges": "Case charges",
+    "noPending": "No pending charges.",
+    "pendingTotal": "Pending total",
+    "viewOnlyHint": "View only. Invoices are generated by the billing desk.",
+    "forProcedure": "For {{name}}",
+    "item": "Item",
+    "itemKind": {
+      "drug": "Drug",
+      "consumable": "Consumable",
+      "implant": "Implant"
+    },
+    "status": {
+      "pending": "Pending"
+    },
+    "show": "Show",
+    "hide": "Hide"
+  },
+  "itemsUsed": {
+    "title": "Items used",
+    "loading": "Loading items…",
+    "empty": "No items have been recorded for this yet.",
+    "itemCount_one": "{{count}} item",
+    "itemCount_other": "{{count}} items",
+    "recorded_one": "{{count}} item recorded",
+    "recorded_other": "{{count}} items recorded",
+    "recordFailed": "Could not record the items. Please try again.",
+    "reversed": "Reversed",
+    "billableTotal": "Billable total",
+    "bundledCount_one": "{{count}} bundled item (not charged)",
+    "bundledCount_other": "{{count}} bundled items (not charged)",
+    "cols": {
+      "item": "Item",
+      "batch": "Batch",
+      "qty": "Qty",
+      "unitPrice": "Unit price",
+      "amount": "Amount",
+      "mode": "Billing",
+      "charge": "Charge"
+    },
+    "kind": {
+      "Drug": "Drug",
+      "Consumable": "Consumable",
+      "Implant": "Implant"
+    },
+    "mode": {
+      "Billable": "Billable",
+      "Bundled": "Bundled",
+      "Waived": "Waived"
+    },
+    "chargeStatus": {
+      "Pending": "Pending",
+      "Billed": "Billed",
+      "Voided": "Voided",
+      "noPrice": "No price"
+    },
+    "picker": {
+      "placeholder": "Search items by name or code…",
+      "searching": "Searching…",
+      "noResults": "No matching items.",
+      "added": "Added",
+      "notPriced": "Not priced",
+      "nonStock": "Non-stock item",
+      "inStock": "In stock:"
+    },
+    "add": {
+      "title": "Add items",
+      "qty": "Quantity",
+      "mode": "Billing mode",
+      "modeAuto": "Automatic",
+      "remove": "Remove",
+      "exceedsStock": "Quantity is above the stock on hand — the system may reject it.",
+      "notesPlaceholder": "Notes (optional)",
+      "clear": "Clear",
+      "record_one": "Record {{count}} item",
+      "record_other": "Record {{count}} items",
+      "recording": "Recording…"
+    },
+    "kit": {
+      "apply": "Apply default kit",
+      "loading": "Loading kit…",
+      "empty": "No default kit is defined for this procedure.",
+      "alreadyApplied": "All kit items are already in the list.",
+      "applied_one": "{{count}} kit item added",
+      "applied_other": "{{count}} kit items added",
+      "loadFailed": "Could not load the default kit.",
+      "bundledTag": "Bundled (kit)",
+      "onlyAddOns": "This procedure has no default kit — only optional add-ons, shown below.",
+      "addOnsTitle": "Suggested add-ons",
+      "addOnsHint": "Optional items for this procedure. Tap one to add it to the list.",
+      "addOnAdd": "Add {{name}}",
+      "addOnTag": "Add-on"
+    },
+    "reverse": {
+      "action": "Reverse this usage",
+      "billedHint": "Already billed — raise a credit note to correct it.",
+      "title": "Reverse item usage",
+      "warning": "Reverse the usage of {{name}}? Stock will be restored and the pending charge voided.",
+      "reason": "Reason",
+      "reasonPlaceholder": "Why is this usage being reversed?",
+      "keep": "Keep",
+      "confirm": "Reverse usage",
+      "reversing": "Reversing…",
+      "done": "Usage reversed.",
+      "failed": "Could not reverse the usage."
+    }
+  },
+  "payments": {
+    "card": {
+      "title": "Card payment",
+      "description": "Record a payment approved on the card terminal.",
+      "details": "Payment details",
+      "reference": "Terminal authorization reference",
+      "referencePlaceholder": "Enter the reference from the terminal receipt",
+      "back": "Back",
+      "cardDetails": "Card Details",
+      "number": "Card Number",
+      "holder": "Cardholder Name",
+      "holderPlaceholder": "Name on card",
+      "expiry": "Expiry Date",
+      "securityCode": "CVV",
+      "save": "Save this card for future payments",
+      "gatewayUnavailable": "Online card payments are unavailable. Use the card terminal to collect payment.",
+      "useTerminal": "Record terminal payment",
+      "payAmount": "Pay {{amount}}",
+      "onlineDescription": "Review the invoice and card payment details.",
+      "information": "Payment Information",
+      "currency": "Currency",
+      "status": "Status",
+      "terminalHelp": "Use the card terminal to approve the payment, then record the authorization reference.",
+      "security": "Security & Trust",
+      "terminalPrivacy": "Card details entered on this page are excluded from terminal payment records.",
+      "help": "Need help?",
+      "helpText": "Contact your billing team for payment assistance.",
+      "contactUs": "Contact Us",
+      "gatewayNotice": "Your bank may ask you to verify this payment.",
+      "processing": "Processing…",
+      "submitted": "Payment submitted. Check the invoice for the final payment status.",
+      "validation": {
+        "number": "Enter a valid card number.",
+        "name": "Enter the name shown on the card.",
+        "expiry": "Enter a valid, current expiry date (MM / YY).",
+        "cvc": "Enter the 3- or 4-digit security code."
+      },
+      "errors": {
+        "missingContext": "The invoice or billing session is missing. Reopen the invoice and try again.",
+        "declined": "The gateway declined the payment. Check the card details or use another card.",
+        "gatewayFailed": "Moyasar could not complete the request. Try again.",
+        "gatewayResponse": "The gateway response did not include usable callback details. Check the payment before trying again.",
+        "initiateFailed": "The gateway request succeeded, but the invoice payment could not be initiated. Select Pay to retry initiation."
+      },
+      "recordAmount": "Record {{amount}}"
+    },
+    "success": {
+      "title": "Payment Successful",
+      "description": "Your payment has been confirmed.",
+      "paymentId": "Payment ID",
+      "awaitingReceipt": "Moyasar reported a successful payment. Your invoice receipt is awaiting confirmation.",
+      "viewReceipt": "View Receipt"
+    },
+    "selection": {
+      "title": "Select Payment Method",
+      "description": "Choose how you want to receive the payment.",
+      "badge": "Invoice Payment",
+      "summary": "Invoice Summary",
+      "invoiceNumber": "Invoice Number",
+      "patientName": "Patient Name",
+      "outstanding": "Outstanding Amount",
+      "choose": "Choose Payment Method",
+      "cashHint": "Pay at the billing counter",
+      "cardHint": "Record a card payment",
+      "selected": "Selected",
+      "continue": "Continue",
+      "loading": "Loading invoice summary…",
+      "back": "Back to Invoice",
+      "backToAppointments": "Return to Appointments"
+    },
+    "title": "Invoices & payments",
+    "empty": "No invoices for this patient yet.",
+    "onlyOpen": "Unpaid only",
+    "invoice": "Invoice",
+    "total": "Total",
+    "paid": "Paid",
+    "balance": "Balance",
+    "state": {
+      "unpaid": "Unpaid",
+      "partial": "Partly paid",
+      "paid": "Paid"
+    },
+    "collect": "Collect payment",
+    "receiptsBtn": "Receipts",
+    "viewOnlyHint": "Payments are collected by the billing desk.",
+    "dialog": {
+      "title": "Collect payment",
+      "invoiceLine": "Invoice {{no}} · {{name}}",
+      "amount": "Amount",
+      "amountHint": "Up to the balance of {{balance}}",
+      "amountInvalid": "Enter an amount between 0.01 and {{balance}}.",
+      "mode": "Payment mode",
+      "modes": {
+        "cash": "Cash",
+        "card": "Card",
+        "bankTransfer": "Bank transfer",
+        "cheque": "Cheque",
+        "other": "Other"
+      },
+      "reference": "Reference",
+      "referencePlaceholder": "Card authorisation, transfer or cheque number",
+      "referenceRequired": "A reference is required for this payment mode.",
+      "notes": "Notes (optional)",
+      "record": "Record payment",
+      "recording": "Recording…",
+      "recorded": "Payment {{receiptNo}} recorded.",
+      "failed": "Could not record the payment.",
+      "fullyPaid": "This invoice is fully paid.",
+      "close": "Close",
+      "loadFailed": "Could not load the invoice."
+    },
+    "receipts": {
+      "title": "Receipts",
+      "none": "No payments recorded yet.",
+      "print": "Print",
+      "void": "Void",
+      "voided": "Voided",
+      "voidReason": "Reason for voiding",
+      "voidReasonPlaceholder": "Reason for voiding (required)",
+      "voidConfirm": "Void receipt",
+      "voidDone": "Receipt voided.",
+      "voidFailed": "Could not void the receipt.",
+      "keep": "Keep receipt"
+    },
+    "doc": {
+      "title": "Payment Receipt",
+      "receiptNo": "Receipt no.",
+      "date": "Date",
+      "receivedFrom": "Received from",
+      "invoice": "Against invoice",
+      "mode": "Payment mode",
+      "reference": "Reference",
+      "amount": "Amount received",
+      "invoiceTotal": "Invoice total",
+      "paidToDate": "Paid to date",
+      "balance": "Balance due",
+      "voidedStamp": "VOIDED",
+      "signature": "Cashier signature"
+    },
+    "hold": {
+      "note": "Payment required before this can proceed",
+      "override": "Override hold",
+      "prompt": {
+        "title": "Override the payment hold?",
+        "body": "{{name}} has not been billed or paid. Overriding lets it proceed without payment and is recorded against your name.",
+        "placeholder": "Reason for the override (required)",
+        "confirm": "Override hold",
+        "keep": "Keep hold",
+        "reasonRequired": "Enter a reason of at least 5 characters.",
+        "done": "Payment hold overridden.",
+        "failed": "Could not override the payment hold."
+      }
+    }
+  }
+}

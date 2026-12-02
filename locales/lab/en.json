@@ -1,0 +1,1163 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "labPages": {
+    "createOrder": "Create Lab Order",
+    "criticalAlerts": "Critical Alerts",
+    "dashboard": "Lab Dashboard",
+    "enterResults": "Enter Results",
+    "patientHistory": "Patient Lab History",
+    "processSample": "Process Sample",
+    "sampleCollection": "Sample Collection",
+    "specimenDisposal": "Specimen Disposal",
+    "verifyResults": "Verify Results"
+  },
+  "labDash": {
+    "cards": {
+      "totalOrders": "Total Orders",
+      "pending": "Pending",
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "urgent": "Urgent"
+    },
+    "columns": {
+      "orderNumber": "Order #",
+      "patient": "Patient",
+      "test": "Test",
+      "priority": "Priority",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "samplecollected": "Sample Collected",
+      "processing": "Processing",
+      "resultentered": "Result Entered",
+      "verified": "Verified",
+      "completed": "Completed",
+      "rejected": "Rejected"
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT"
+    },
+    "tableName": "Today's Lab Orders",
+    "addOnButton": "Add-On Test",
+    "addOn": {
+      "title": "Add-On Test",
+      "hint": "Select \"Add-On Test\" on an order to add another test — reuses the existing specimen if it's still within its validity window.",
+      "testToAdd": "Test to Add",
+      "selectTest": "Select test",
+      "addTest": "Add Test",
+      "created": "Add-on test created"
+    }
+  },
+  "labOrder": {
+    "patient": "Patient",
+    "mrn": "MRN",
+    "ageYears": "{{age}}y",
+    "searchPlaceholder": "Search patient by name...",
+    "searching": "Searching...",
+    "priority": "Priority",
+    "priorities": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT"
+    },
+    "testsSelected": "Tests ({{n}} selected)",
+    "filterPlaceholder": "Filter tests...",
+    "loadingTests": "Loading tests...",
+    "noTests": "No tests found",
+    "createOrder": "Create Order",
+    "created": "Order {{number}} created successfully"
+  },
+  "labSample": {
+    "columns": {
+      "orderNumber": "Order #",
+      "patient": "Patient",
+      "test": "Test",
+      "priority": "Priority",
+      "location": "Location",
+      "action": "Action"
+    },
+    "priority": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT"
+    },
+    "tableName": "Pending Sample Collection",
+    "collect": "Collect",
+    "recollectionCreated": "Recollection order created — collect it from Pending Sample Collection",
+    "collected": "Sample collected: {{code}}",
+    "panelTitle": "Collect Sample",
+    "selectHint": "Select an order from the list to collect its sample.",
+    "specimenType": "Specimen Type",
+    "selectSpecimenType": "Select specimen type",
+    "identifiersPrompt": "Confirm ≥2 patient identifiers against the patient before collecting",
+    "identifiers": {
+      "name": "Name",
+      "mrn": "MRN",
+      "national_id": "National ID",
+      "dob": "DOB",
+      "wristband": "Wristband"
+    },
+    "identifiersMin": "Select at least 2 identifiers to enable collection.",
+    "confirmCollection": "Confirm Collection",
+    "sampleCollected": "Sample collected",
+    "code": "Code",
+    "rejectedTitle": "Rejected Specimens — Needs Recollection ({{n}})",
+    "noRejected": "No rejected specimens.",
+    "requestRecollection": "Request Recollection",
+    "panelRow": "{{name}} - {{n}} tests",
+    "panelHint": "One specimen covers all {{n}} tests of this panel."
+  },
+  "labProcess": {
+    "columns": {
+      "sampleCode": "Sample Code",
+      "test": "Test",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "samplecollected": "Sample Collected",
+      "collected": "Collected",
+      "received": "Received",
+      "queued": "Queued",
+      "processing": "Processing",
+      "in_process": "In Process",
+      "in_progress": "In Progress",
+      "resultentered": "Result Entered",
+      "resulted": "Resulted",
+      "verified": "Verified",
+      "completed": "Completed",
+      "rejected": "Rejected"
+    },
+    "tableName": "Samples Queued for Processing",
+    "process": "Process",
+    "reject": "Reject",
+    "processTitle": "Process Sample",
+    "rejectTitle": "Reject Sample",
+    "selectHint": "Select a queued sample to process or reject it.",
+    "sample": "Sample",
+    "rejectionReason": "Rejection Reason",
+    "selectReason": "Select a reason",
+    "rejectReasons": {
+      "clot": "Clot",
+      "insufficientvolume": "Insufficient Volume",
+      "hemolyzed": "Hemolyzed",
+      "lipemic": "Lipemic",
+      "other": "Other"
+    },
+    "hemolysisGrade": "Hemolysis Grade",
+    "selectGrade": "Select grade",
+    "hemolysisGrades": {
+      "none": "None",
+      "slight": "Slight",
+      "moderate": "Moderate",
+      "gross": "Gross"
+    },
+    "volumeAdequate": "Volume adequate",
+    "transportConditionOk": "Transport condition OK",
+    "transportTemperature": "Transport Temperature (°C, optional)",
+    "additionalNotes": "Additional Notes (optional)",
+    "additionalNotesPlaceholder": "Any further detail beyond the reason above...",
+    "confirmRejection": "Confirm Rejection",
+    "analyzer": "Analyzer",
+    "selectAnalyzer": "Select analyzer",
+    "remarks": "Remarks",
+    "startProcessing": "Start Processing",
+    "sentForProcessing": "Sample sent for processing",
+    "sampleRejected": "Sample rejected",
+    "panelHint": "This applies to all {{n}} tests of the panel on this specimen."
+  },
+  "labEnter": {
+    "columns": {
+      "orderNo": "Order #",
+      "patient": "Patient",
+      "test": "Test",
+      "status": "Status",
+      "action": "Action"
+    },
+    "enterResult": "Enter Result",
+    "pageName": "Awaiting Results",
+    "panelTitle": "Enter Result",
+    "selectPrompt": "Select an order to enter its result.",
+    "resultValue": "Result Value",
+    "unit": "Unit",
+    "reagentLot": "Reagent Lot Used (optional — deducts stock)",
+    "lotNone": "None",
+    "saveDraft": "Save as draft (not submitted for verification)",
+    "saveResult": "Save Result",
+    "savedFallback": "Result saved",
+    "resultStatus": "Result status: {{status}}",
+    "criticalFlagged": "Critical value flagged — an alert was raised for clinician notification.",
+    "outsideRange": "Result is outside the normal range.",
+    "status": {
+      "ordered": "Ordered",
+      "samplecollected": "Sample Collected",
+      "received": "Received",
+      "processing": "Processing",
+      "resultentered": "Result Entered",
+      "verified": "Verified",
+      "completed": "Completed",
+      "rejected": "Rejected",
+      "cancelled": "Cancelled"
+    },
+    "resultStatusValue": {
+      "draft": "Draft",
+      "final": "Final",
+      "verified": "Verified",
+      "rejected": "Rejected"
+    }
+  },
+  "labVerify": {
+    "columns": {
+      "orderNo": "Order #",
+      "patient": "Patient",
+      "test": "Test",
+      "action": "Action"
+    },
+    "review": "Review",
+    "pageName": "Awaiting Verification",
+    "panelTitle": "Verify Result",
+    "selectPrompt": "Select an order to review its result.",
+    "loadingResult": "Loading result...",
+    "value": "Value:",
+    "reference": "Reference:",
+    "criticalValue": "⚠ Critical value",
+    "abnormal": "Abnormal",
+    "comments": "Comments",
+    "reject": "Reject",
+    "approve": "Approve",
+    "verifiedFallback": "Result verification recorded"
+  },
+  "labCritical": {
+    "columns": {
+      "patient": "Patient",
+      "severity": "Severity",
+      "message": "Message",
+      "notifiedAt": "Notified At",
+      "action": "Action"
+    },
+    "severity": {
+      "critical": "Critical",
+      "delta": "Delta",
+      "high": "High",
+      "reject": "Reject"
+    },
+    "escalated": "ESCALATED",
+    "acknowledge": "Acknowledge",
+    "pageName": "Unacknowledged Critical Alerts",
+    "panelTitle": "Acknowledge Alert",
+    "selectPrompt": "Select an alert from the list to acknowledge it.",
+    "comments": "Comments",
+    "confirmAck": "Confirm Acknowledgement",
+    "acknowledged": "Critical alert acknowledged"
+  },
+  "labHistory": {
+    "patient": "Patient",
+    "searchPlaceholder": "Search patient by name...",
+    "searchAria": "Search patients",
+    "clearAria": "Clear selected patient",
+    "searching": "Searching...",
+    "mrn": "MRN:",
+    "ageYears": "{{age}}y",
+    "fromDate": "From Date",
+    "toDate": "To Date",
+    "pageName": "Lab History — {{name}}",
+    "columns": {
+      "test": "Test",
+      "result": "Result",
+      "referenceRange": "Reference Range",
+      "abnormal": "Abnormal",
+      "resultDate": "Result Date"
+    },
+    "flag": {
+      "normal": "Normal",
+      "abnormal": "Abnormal"
+    }
+  },
+  "labDisposal": {
+    "columns": {
+      "sampleCode": "Sample Code",
+      "patient": "Patient",
+      "test": "Test",
+      "status": "Status",
+      "location": "Location",
+      "retentionExpired": "Retention Expired",
+      "action": "Action"
+    },
+    "status": {
+      "pending": "Pending",
+      "collected": "Collected",
+      "received": "Received",
+      "rejected": "Rejected",
+      "disposed": "Disposed"
+    },
+    "dispose": "Dispose",
+    "pageName": "Samples Past Retention — Pending Disposal",
+    "panelTitle": "Dispose Specimen",
+    "selectPrompt": "Select a sample from the list to record its disposal.",
+    "disposalReason": "Disposal Reason",
+    "reasonPlaceholder": "e.g. Retention period expired — routine disposal",
+    "confirmDisposal": "Confirm Disposal",
+    "disposed": "Sample disposed"
+  },
+  "anatomicPath": {
+    "title": "Anatomic Pathology",
+    "accessionTitle": "Accession a New Case",
+    "patient": "Patient",
+    "mrn": "MRN",
+    "genderAge": "{{gender}}, {{age}}y",
+    "searchPatientPlaceholder": "Search patient by name...",
+    "searching": "Searching...",
+    "specimenDescription": "Specimen Description",
+    "specimenDescriptionPlaceholder": "e.g. Skin biopsy, left forearm",
+    "priority": "Priority",
+    "priorities": {
+      "routine": "Routine",
+      "urgent": "Urgent",
+      "stat": "STAT"
+    },
+    "accessionCase": "Accession Case",
+    "caseWorklist": "Case Worklist",
+    "tableName": "AP Cases",
+    "columns": {
+      "caseNumber": "Case #",
+      "patient": "Patient",
+      "specimen": "Specimen",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "accessioned": "Accessioned",
+      "grossed": "Grossed",
+      "blocked": "Blocked",
+      "diagnosispending": "Diagnosis Pending",
+      "signedout": "Signed Out",
+      "amended": "Amended"
+    },
+    "open": "Open",
+    "openCasePrompt": "Open a case from the worklist to work it up.",
+    "grossExam": "Gross Exam",
+    "grossDescriptionPlaceholder": "Gross description",
+    "measurementsPlaceholder": "Measurements, e.g. 3.2 x 2.1 x 1.0 cm",
+    "saveGrossExam": "Save Gross Exam",
+    "addBlock": "Add Block",
+    "blockNumberPlaceholder": "Block # (e.g. A1)",
+    "descriptionPlaceholder": "Description",
+    "block": "Block",
+    "barcode": "Barcode",
+    "slide": "Slide",
+    "addSlide": "+ Add slide",
+    "slideNumberPlaceholder": "Slide #",
+    "stainTypePlaceholder": "Stain type",
+    "synopticReport": "Synoptic Report",
+    "signedOutVersion": "Signed out — v{{version}}",
+    "amendThisReport": "Amend this report",
+    "protocolOptionalPlaceholder": "Protocol (optional)",
+    "amendedDiagnosisPlaceholder": "Amended diagnosis text",
+    "amendReasonPlaceholder": "Amendment reason (required)",
+    "submitAmendment": "Submit Amendment",
+    "protocolPlaceholder": "Protocol (e.g. CAP Invasive Carcinoma of the Breast)",
+    "diagnosisPlaceholder": "Diagnosis text",
+    "saveDraft": "Save Draft",
+    "signOut": "Sign Out",
+    "draftSavedVersion": "Draft saved — v{{version}}. Sign out to finalize.",
+    "toast": {
+      "caseAccessioned": "Case accessioned",
+      "grossRecorded": "Gross exam recorded",
+      "blockAdded": "Block added",
+      "slideAdded": "Slide added",
+      "draftSaved": "Draft report saved",
+      "signedOut": "Signed out",
+      "amendmentRecorded": "Amendment recorded"
+    }
+  },
+  "bloodBank": {
+    "title": "Blood Bank",
+    "patient": "Patient",
+    "mrn": "MRN",
+    "genderAge": "{{gender}}, {{age}}y",
+    "searchPatientPlaceholder": "Search patient by name...",
+    "searching": "Searching...",
+    "typeOnRecord": "Type on Record",
+    "noTypingOnRecord": "No typing on record.",
+    "confirmed": "Confirmed",
+    "discrepancy": "Discrepancy",
+    "awaitingSecondTyping": "Awaiting 2nd typing",
+    "recordTyping": "Record Typing",
+    "sampleCodeExamplePlaceholder": "Sample code (e.g. SMP-...)",
+    "sampleCodePlaceholder": "Sample code",
+    "resolve": "Resolve",
+    "sampleResolved": "Sample resolved.",
+    "submitTyping": "Submit Typing",
+    "antibodyScreen": "Antibody Screen",
+    "antibodyIdentificationPlaceholder": "Antibody identification",
+    "submitScreen": "Submit Screen",
+    "crossmatch": "Crossmatch",
+    "selectAvailableUnit": "Select available unit",
+    "electronicCrossmatchNote": "Electronic crossmatch is only accepted when the patient has a confirmed type and a negative antibody screen — otherwise the server rejects it.",
+    "performCrossmatch": "Perform Crossmatch",
+    "orderTransfusion": "Order Transfusion",
+    "selectUnitNeedsCrossmatch": "Select unit (needs compatible crossmatch)",
+    "transfusionWorklist": "Transfusion Worklist",
+    "tableName": "Transfusions",
+    "select2ndVerifier": "Select 2nd verifier",
+    "confirmIssue": "Confirm Issue",
+    "issueTwoPerson": "Issue (2-person)",
+    "startAdministration": "Start Administration",
+    "complete": "Complete",
+    "reactionDetailsPlaceholder": "Reaction details",
+    "report": "Report",
+    "reportReaction": "Report reaction",
+    "columns": {
+      "patient": "Patient",
+      "unit": "Unit",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "available": "Available",
+      "issued": "Issued",
+      "transfused": "Transfused",
+      "quarantined": "Quarantined",
+      "discarded": "Discarded",
+      "ordered": "Ordered",
+      "administered": "Administered",
+      "completed": "Completed"
+    },
+    "component": {
+      "whole_blood": "Whole Blood",
+      "prbc": "PRBC",
+      "ffp": "FFP",
+      "platelets": "Platelets"
+    },
+    "rh": {
+      "positive": "Positive",
+      "negative": "Negative"
+    },
+    "result": {
+      "positive": "Positive",
+      "negative": "Negative",
+      "compatible": "Compatible",
+      "incompatible": "Incompatible"
+    },
+    "method": {
+      "electronic": "Electronic",
+      "serologic": "Serologic"
+    },
+    "toast": {
+      "sampleNotFound": "Sample code not found",
+      "typingRecorded": "Typing recorded",
+      "screenRecorded": "Antibody screen recorded",
+      "crossmatchRecorded": "Crossmatch recorded",
+      "transfusionOrdered": "Transfusion ordered",
+      "unitIssued": "Unit issued",
+      "administrationStarted": "Administration started",
+      "transfusionCompleted": "Transfusion completed",
+      "reactionReported": "Reaction reported"
+    }
+  },
+  "microbiology": {
+    "title": "Microbiology",
+    "setupTitle": "Set Up a New Culture",
+    "orderItem": "Order Item (awaiting result)",
+    "selectOrderItem": "Select order item",
+    "specimenSource": "Specimen Source",
+    "specimenSourcePlaceholder": "e.g. Urine, Blood, Wound",
+    "mediaUsed": "Media Used",
+    "mediaUsedPlaceholder": "e.g. Blood Agar",
+    "createCulture": "Create Culture",
+    "cultureWorklist": "Culture Worklist",
+    "tableName": "Cultures",
+    "open": "Open",
+    "openCulturePrompt": "Open a culture from the worklist to work it up.",
+    "gramStain": "Gram Stain",
+    "gramStainPlaceholder": "e.g. Gram-negative bacilli",
+    "saveGramStain": "Save Gram Stain",
+    "growth": "Growth",
+    "noGrowth": "No Growth",
+    "addOrganismIsolate": "Add Organism Isolate",
+    "organismNamePlaceholder": "Organism name",
+    "idMethodPlaceholder": "ID method",
+    "addOrganism": "Add Organism",
+    "isolate": "Isolate",
+    "pending": "Pending",
+    "micValue": "MIC {{value}}",
+    "zoneValue": "zone {{value}}mm",
+    "antibioticPlaceholder": "Antibiotic",
+    "valuePlaceholder": "Value",
+    "addSusceptibility": "+ Add susceptibility result",
+    "finalizeCulture": "Finalize Culture",
+    "finalizedNote": "Finalized — report posted to the order's result.",
+    "columns": {
+      "orderNumber": "Order #",
+      "test": "Test",
+      "specimen": "Specimen",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "pendingculture": "Pending Culture",
+      "growth": "Growth",
+      "nogrowth": "No Growth",
+      "astpending": "AST Pending",
+      "final": "Final"
+    },
+    "method": {
+      "diskdiffusion": "Disk Diffusion",
+      "mic": "MIC"
+    },
+    "toast": {
+      "cultureCreated": "Culture created",
+      "gramStainRecorded": "Gram stain recorded",
+      "growthRecorded": "Growth recorded",
+      "noGrowthRecorded": "No growth recorded",
+      "organismAdded": "Organism added",
+      "susceptibilityRecorded": "Susceptibility recorded",
+      "cultureFinalized": "Culture finalized"
+    }
+  },
+  "molecular": {
+    "title": "Molecular Pathology",
+    "setupTitle": "Set Up a New Run",
+    "assay": "Assay",
+    "selectAssay": "Select assay",
+    "instrumentOptional": "Instrument (optional)",
+    "selectInstrument": "Select instrument",
+    "createRun": "Create Run",
+    "runWorklist": "Run Worklist",
+    "tableName": "Runs",
+    "open": "Open",
+    "openRunPrompt": "Open a run from the worklist to work it up.",
+    "noInstrument": "No instrument",
+    "addSampleLabel": "Add Sample (scan/enter code)",
+    "sampleCodePlaceholder": "Sample code (e.g. SMP-...)",
+    "resolve": "Resolve",
+    "sampleResolved": "Sample resolved.",
+    "positionPlaceholder": "Position in run (e.g. Well A1)",
+    "addToRun": "Add to Run",
+    "startRun": "Start Run",
+    "runSamples": "Run Samples",
+    "pending": "Pending",
+    "geneNamePlaceholder": "Gene name",
+    "variantDescriptionPlaceholder": "Variant description",
+    "zygosityPlaceholder": "Zygosity",
+    "interpretationPlaceholder": "Interpretation",
+    "recordVariant": "+ Record variant",
+    "finalizeResult": "Finalize Result",
+    "completeRun": "Complete Run",
+    "columns": {
+      "runNumber": "Run #",
+      "assay": "Assay",
+      "instrument": "Instrument",
+      "status": "Status",
+      "action": "Action"
+    },
+    "status": {
+      "setup": "Setup",
+      "running": "Running",
+      "completed": "Completed"
+    },
+    "toast": {
+      "runCreated": "Run {{number}} created",
+      "sampleNotFound": "Sample code not found",
+      "sampleAdded": "Sample added to run",
+      "runStarted": "Run started",
+      "runCompleted": "Run completed",
+      "variantRecorded": "Variant recorded",
+      "resultFinalized": "Result finalized"
+    }
+  },
+  "bloodBankUnit": {
+    "title": "Lab Blood Unit Inventory",
+    "exit": "Exit",
+    "unitNumber": "Unit Number",
+    "unitNumberPlaceholder": "e.g. DON-2026-0001",
+    "bloodType": "Blood Type",
+    "componentLabel": "Component",
+    "component": {
+      "whole_blood": "Whole Blood",
+      "prbc": "PRBC",
+      "ffp": "FFP",
+      "platelets": "Platelets"
+    },
+    "expiryDate": "Expiry Date",
+    "addUnit": "Add Unit",
+    "empty": "No blood units in inventory yet.",
+    "expires": "expires",
+    "status": {
+      "available": "Available",
+      "issued": "Issued",
+      "transfused": "Transfused",
+      "quarantined": "Quarantined",
+      "discarded": "Discarded"
+    },
+    "toast": {
+      "unitAdded": "Blood unit added",
+      "unitRemoved": "Blood unit removed"
+    }
+  },
+  "molecularAssay": {
+    "title": "Lab Molecular Assays",
+    "exit": "Exit",
+    "intro": "Assay/panel reference definitions used when creating a molecular run — order/run/result tracking only, not a variant-calling pipeline.",
+    "code": "Code",
+    "codePlaceholder": "e.g. BRCA-NGS",
+    "name": "Name",
+    "namePlaceholder": "e.g. BRCA1/2 NGS Panel",
+    "assayType": "Assay Type",
+    "assayTypes": {
+      "pcr": "PCR",
+      "ngs": "NGS",
+      "fish": "FISH",
+      "sequencing": "Sequencing",
+      "genotyping": "Genotyping"
+    },
+    "targetGenes": "Target Genes",
+    "targetGenesPlaceholder": "e.g. BRCA1, BRCA2",
+    "referenceInterpretation": "Reference Interpretation",
+    "referenceInterpretationPlaceholder": "Optional reference notes",
+    "addAssay": "Add Assay",
+    "empty": "No assays configured yet.",
+    "toast": {
+      "assayCreated": "Assay created",
+      "assayRemoved": "Assay removed"
+    }
+  },
+  "labBilling": {
+    "title": "Lab & Radiology Billing",
+    "patient": "Patient",
+    "searchPlaceholder": "Search patient by name...",
+    "searching": "Searching…",
+    "mrn": "MRN",
+    "ageYears": "{{age}}y",
+    "departments": {
+      "lab": "Laboratory",
+      "rad": "Radiology",
+      "proc": "Procedures"
+    },
+    "unbilledCharges": {
+      "lab": "Unbilled Laboratory Charges",
+      "rad": "Unbilled Radiology Charges",
+      "proc": "Unbilled Procedure Charges",
+      "fee": "Unbilled Registration & Consultation Fees"
+    },
+    "itemCount_one": "{{count}} item",
+    "itemCount_other": "{{count}} items",
+    "chargeCount_one": "{{count}} charge",
+    "chargeCount_other": "{{count}} charges",
+    "empty": {
+      "lab": "No unbilled lab orders for this patient.",
+      "rad": "No unbilled radiology orders for this patient.",
+      "proc": "No unbilled procedure charges for this patient.",
+      "fee": "No unbilled registration or consultation fees for this patient."
+    },
+    "selectGroupTitle": "Select every priced charge in this encounter",
+    "source": {
+      "ipd": "Inpatient",
+      "ed": "Emergency",
+      "opd": "Outpatient",
+      "walkin": "Walk-in"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "sample_collected": "Sample Collected",
+      "collected": "Collected",
+      "received": "Received",
+      "in_process": "In Process",
+      "processing": "Processing",
+      "in_progress": "In Progress",
+      "pending": "Pending",
+      "resulted": "Resulted",
+      "verified": "Verified",
+      "authorised": "Authorised",
+      "authorized": "Authorized",
+      "reported": "Reported",
+      "preliminary": "Preliminary",
+      "final": "Final",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "rejected": "Rejected",
+      "scheduled": "Scheduled",
+      "registered": "Registered",
+      "billed": "Billed"
+    },
+    "notPriced": "Not priced — set it under Diagnostic Pricing",
+    "total": {
+      "lab": "Laboratory total",
+      "rad": "Radiology total",
+      "proc": "Procedures total",
+      "fee": "Fees total"
+    },
+    "generate": {
+      "lab": "Generate Laboratory Invoice ({{count}})",
+      "rad": "Generate Radiology Invoice ({{count}})",
+      "proc": "Generate Procedure Invoice ({{count}})",
+      "fee": "Generate Fee Invoice ({{count}})"
+    },
+    "generating": "Generating…",
+    "success": {
+      "lab": "Invoice generated for the selected lab charges.",
+      "rad": "Invoice generated for the selected radiology charges.",
+      "proc_one": "{{count}} procedure invoice generated.",
+      "proc_other": "{{count}} procedure invoices generated (one per visit).",
+      "fee": "Invoice generated for the selected fees."
+    },
+    "errors": {
+      "configIncomplete": "{{dept}} billing configuration is incomplete (invoice type/format/voucher/financial year).",
+      "noSpeciality": "No speciality master found to attach the {{dept}} service to.",
+      "noInvoiceId": "Invoice was created but its ID was not returned.",
+      "generateFailed": "Failed to generate invoice",
+      "procFormatMissing": "The 'Procedure' invoice type/format is not set up for this entity. Ask an administrator to configure it before billing procedures.",
+      "notAllMatched_one": "{{count}} invoice line could not be matched back to its charge — that charge was not marked as billed. Refresh and check it.",
+      "notAllMatched_other": "{{count}} invoice lines could not be matched back to their charges — those charges were not marked as billed. Refresh and check them."
+    },
+    "titleAll": "Lab, Radiology & Procedure Billing",
+    "procedures": {
+      "noPrice": "No price",
+      "noPriceHint": "Captured without a price. Set it under Diagnostic Pricing, then refresh the price here.",
+      "openPricing": "Open Diagnostic Pricing",
+      "refreshPrice": "Refresh price",
+      "refreshing": "Refreshing…",
+      "repriced": "Price refreshed from the chargemaster.",
+      "stillNoPrice": "There is still no price on the chargemaster — set it under Diagnostic Pricing first.",
+      "repriceFailed": "Failed to refresh the price",
+      "void": "Void charge",
+      "voidTitle": "Void this charge?",
+      "voidWarning": "\"{{name}}\" will not be billed. This cannot be undone.",
+      "voidReason": "Reason",
+      "voidReasonPlaceholder": "Why is this charge being voided?",
+      "keep": "Keep charge",
+      "voidConfirm": "Void charge",
+      "voiding": "Voiding…",
+      "voided": "Charge voided.",
+      "voidFailed": "Failed to void the charge",
+      "modifier": "Laterality modifier (LT = left, RT = right, 50 = bilateral)",
+      "qty": "Qty"
+    },
+    "missing": {
+      "title": "Missing charges",
+      "subtitle": "Completed procedures captured without a price. Price them under Diagnostic Pricing, then refresh.",
+      "refreshAll": "Refresh all prices",
+      "stillMissing_one": "{{count}} charge still has no price.",
+      "stillMissing_other": "{{count}} charges still have no price.",
+      "columns": {
+        "procedure": "Procedure",
+        "code": "CPT / Code",
+        "visit": "Visit",
+        "performed": "Performed",
+        "by": "Performed by"
+      }
+    },
+    "feeRules": {
+      "title": "Fee rules",
+      "registration": "Registration fee",
+      "registrationHint": "Charged once per new patient. Leave empty or 0 for no registration fee.",
+      "followUp": "Free follow-up window (days)",
+      "followUpHint": "A visit to the same provider within this many days of the previous visit carries no consultation fee. Empty or 0 = every visit is charged.",
+      "save": "Save",
+      "saved": "Fee rule saved.",
+      "failed": "Could not save the fee rule."
+    }
+  },
+  "pricing": {
+    "title": "Diagnostic Pricing",
+    "subtitle": "Chargemaster for laboratory tests and imaging studies — charge code, description, CPT/HCPCS and price. Saving also updates the linked invoice chargemaster row.",
+    "tabs": {
+      "lab": "Laboratory",
+      "rad": "Radiology",
+      "proc": "Procedures"
+    },
+    "groupLabel": {
+      "lab": "Category",
+      "rad": "Modality",
+      "proc": "Category"
+    },
+    "allGroups": {
+      "lab": "All categories",
+      "rad": "All modalities",
+      "proc": "All categories"
+    },
+    "searchPlaceholder": {
+      "lab": "Search test code, name or CPT...",
+      "rad": "Search study code, name or CPT...",
+      "proc": "Search procedure code, name or CPT..."
+    },
+    "empty": {
+      "lab": "No tests match.",
+      "rad": "No studies match.",
+      "proc": "No procedures match."
+    },
+    "itemCount": {
+      "lab_one": "{{count}} test",
+      "lab_other": "{{count}} tests",
+      "rad_one": "{{count}} study",
+      "rad_other": "{{count}} studies",
+      "proc_one": "{{count}} procedure",
+      "proc_other": "{{count}} procedures"
+    },
+    "uncategorised": "Uncategorised",
+    "pricedOf": "{{priced}} of {{total}} priced",
+    "unpricedOnly": "Unpriced only",
+    "exportCsv": "Export CSV",
+    "importCsv": "Import CSV",
+    "import": {
+      "summary": "Imported {{matched}} matching code(s) → {{changed}} row(s) changed (not saved yet — review below, then Save).",
+      "notFound": "{{n}} code(s) not found:",
+      "invalidAt": "Skipped invalid value(s) at:",
+      "row": "row"
+    },
+    "selectedCount": "{{n}} selected",
+    "amountPlaceholder": "Amount / %",
+    "setPrice": "Set price",
+    "changeByPercent": "Change by %",
+    "clearSelection": "Clear selection",
+    "selectAllFiltered": "Select all {{n}} filtered",
+    "columns": {
+      "code": "Code",
+      "description": "Description",
+      "cpt": "CPT / HCPCS",
+      "price": "Price"
+    },
+    "unpriced": "Unpriced",
+    "pageOf": "Page {{page}} of {{pages}}",
+    "unsaved_one": "{{count}} unsaved change",
+    "unsaved_other": "{{count}} unsaved changes",
+    "discard": "Discard",
+    "saveChanges": "Save Changes",
+    "saved": "Saved {{n}} row(s).",
+    "savedSynced": "Saved {{n}} row(s), {{synced}} billing chargemaster row(s) re-synced.",
+    "errors": {
+      "invalidPrice": "Enter a valid price",
+      "maxDecimals": "Max 2 decimals",
+      "tooLarge": "Too large",
+      "invalidCpt": "5 letters/digits",
+      "enterNumber": "Enter a number first.",
+      "negativePrice": "Price can't be negative.",
+      "decreaseTooLarge": "A decrease of 100% or more isn't allowed.",
+      "skippedUnpriced": "{{n}} unpriced row(s) skipped — set a price first, then adjust by %.",
+      "saveFailed": "Failed to save pricing",
+      "noRows": "The file has no data rows.",
+      "csvColumns": "The CSV needs a 'Code' column and a 'Price' and/or 'CPT' column."
+    },
+    "subtitleAll": "Chargemaster for laboratory tests, imaging studies and procedures — charge code, description, CPT/HCPCS and price. Saving also updates the linked invoice chargemaster row."
+  },
+  "testMaster": {
+    "list": {
+      "title": "Lab Test Master",
+      "add": "Add Lab Test",
+      "exit": "Exit",
+      "tableName": "Lab Test"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "specimen": "Specimen",
+      "price": "Price",
+      "tatHours": "TAT (Hrs)",
+      "active": "Active",
+      "action": "Action"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "category": "Category",
+      "specimenType": "Specimen Type",
+      "department": "Department",
+      "unit": "Unit",
+      "price": "Price",
+      "cptCode": "CPT / HCPCS Code",
+      "tatHours": "Turnaround Time (Hours)",
+      "normalRangeLow": "Normal Range Low",
+      "normalRangeHigh": "Normal Range High",
+      "criticalLow": "Critical Low",
+      "criticalHigh": "Critical High",
+      "referenceRangeText": "Reference Range (text)",
+      "deltaCheckPercent": "Delta Check Threshold (%)",
+      "isPanel": "Panel Test",
+      "active": "Active"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "createTitle": "Lab Test Creation",
+      "updateTitle": "Update Lab Test",
+      "description": "Set up lab test information, pricing and reference ranges",
+      "saveButton": "Save Lab Test",
+      "updateButton": "Update Lab Test"
+    },
+    "messages": {
+      "created": "Lab Test created successfully",
+      "updated": "Lab Test updated successfully"
+    },
+    "panelMembers": {
+      "title": "Panel Members",
+      "description": "Tests that get created together whenever this panel is ordered.",
+      "selectPlaceholder": "Select a test to add...",
+      "loading": "Loading members...",
+      "empty": "No member tests yet.",
+      "added": "Test added to panel",
+      "removed": "Test removed from panel"
+    }
+  },
+  "testCategory": {
+    "list": {
+      "title": "Lab Test Category Master",
+      "add": "Add Test Category",
+      "exit": "Exit",
+      "tableName": "Lab Test Category"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "type": "Type",
+      "active": "Active",
+      "action": "Action"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "type": "Type",
+      "active": "Active"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "createTitle": "Lab Test Category Creation",
+      "updateTitle": "Update Lab Test Category",
+      "description": "Set up lab test category information",
+      "saveButton": "Save Lab Test Category",
+      "updateButton": "Update Lab Test Category"
+    },
+    "messages": {
+      "created": "Lab Test Category created successfully",
+      "updated": "Lab Test Category updated successfully"
+    }
+  },
+  "analyzer": {
+    "list": {
+      "title": "Lab Analyzer Master",
+      "add": "Add Analyzer",
+      "exit": "Exit",
+      "tableName": "Lab Analyzer"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "department": "Department",
+      "active": "Active",
+      "action": "Action"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "department": "Department",
+      "active": "Active"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "createTitle": "Lab Analyzer Creation",
+      "updateTitle": "Update Lab Analyzer",
+      "description": "Set up lab analyzer information",
+      "saveButton": "Save Lab Analyzer",
+      "updateButton": "Update Lab Analyzer"
+    },
+    "messages": {
+      "created": "Lab Analyzer created successfully",
+      "updated": "Lab Analyzer updated successfully"
+    }
+  },
+  "labSpecimenType": {
+    "list": {
+      "title": "Lab Specimen Type Master",
+      "add": "Add Specimen Type",
+      "exit": "Exit",
+      "tableName": "Lab Specimen Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "collectionMethod": "Collection Method",
+      "containerType": "Container Type",
+      "validityHours": "Validity (Hrs)",
+      "retentionDays": "Retention (Days)",
+      "active": "Active",
+      "action": "Action"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "collectionMethod": "Collection Method",
+      "containerType": "Container Type",
+      "storageRequirements": "Storage Requirements",
+      "validityHours": "Validity (Hours)",
+      "retentionDays": "Retention (Days)",
+      "active": "Active"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "createTitle": "Lab Specimen Type Creation",
+      "updateTitle": "Update Lab Specimen Type",
+      "description": "Set up lab specimen type information",
+      "saveButton": "Save Lab Specimen Type",
+      "updateButton": "Update Lab Specimen Type"
+    },
+    "messages": {
+      "created": "Lab Specimen Type created successfully",
+      "updated": "Lab Specimen Type updated successfully"
+    }
+  },
+  "specimenType": {
+    "list": {
+      "title": "Specimen Type Master",
+      "add": "Add Specimen Type",
+      "exit": "Exit",
+      "tableName": "Specimen Type"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "collectionMethod": "Collection Method",
+      "validityHours": "Validity Hours",
+      "active": "Active",
+      "createdOn": "Created On",
+      "action": "Action"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "collectionMethod": "Collection Method",
+      "validityHours": "Validity (Hours)",
+      "storageRequirements": "Storage Requirements",
+      "active": "Active"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "createTitle": "Specimen Type Creation",
+      "updateTitle": "Update Specimen Type",
+      "description": "Set up specimen type information",
+      "saveButton": "Save Specimen Type",
+      "updateButton": "Update Specimen Type"
+    },
+    "messages": {
+      "created": "Specimen Type created successfully",
+      "updated": "Specimen Type updated successfully"
+    }
+  },
+  "investigationCategory": {
+    "list": {
+      "title": "Investigation Category Master",
+      "add": "Add Investigation Category",
+      "exit": "Exit",
+      "tableName": "Investigation Category"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "type": "Type",
+      "active": "Active",
+      "action": "Action"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "type": "Type",
+      "active": "Active"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "createTitle": "Investigation Category Creation",
+      "updateTitle": "Update Investigation Category",
+      "description": "Set up investigation category information",
+      "saveButton": "Save Investigation Category",
+      "updateButton": "Update Investigation Category"
+    },
+    "messages": {
+      "created": "Investigation Category created successfully",
+      "updated": "Investigation Category updated successfully"
+    }
+  },
+  "investigationCreation": {
+    "list": {
+      "title": "Investigation Creation",
+      "add": "Add Investigation",
+      "exit": "Exit",
+      "tableName": "Investigation"
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "department": "Department",
+      "active": "Active",
+      "action": "Action"
+    },
+    "form": {
+      "code": "Code",
+      "name": "Name",
+      "department": "Department",
+      "active": "Active"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "create": {
+      "createTitle": "Investigation Creation",
+      "updateTitle": "Update Investigation",
+      "description": "Set up investigation information",
+      "saveButton": "Save Investigation",
+      "updateButton": "Update Investigation"
+    },
+    "messages": {
+      "created": "Investigation created successfully",
+      "updated": "Investigation updated successfully"
+    }
+  }
+}

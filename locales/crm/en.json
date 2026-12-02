@@ -1,0 +1,3399 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "campaignsB": {
+    "list": {
+      "title": "Campaigns",
+      "subtitle": "Organic posts and paid lead campaigns across your connected accounts.",
+      "create": "Create Campaign",
+      "refresh": "Refresh",
+      "searchPlaceholder": "Search campaigns...",
+      "platform": "Platform",
+      "platformAll": "All",
+      "platformPlaceholder": "Select Platform",
+      "adAccount": "Ad Account",
+      "adAccountPlaceholder": "Select an ad account",
+      "unnamedAccount": "Unnamed account",
+      "loadError": "Unable to load campaigns.",
+      "retry": "Retry",
+      "perRequest": "Campaigns per request",
+      "records_one": "{{count}} record",
+      "records_other": "{{count}} records",
+      "pageOf": "Page {{current}} of {{total}}",
+      "pageAria": "Page {{page}}",
+      "earlierPages": "Earlier pages",
+      "morePages": "More pages",
+      "pageLocked": "Visit the earlier pages first — the Graph API uses a sequential cursor"
+    },
+    "columns": {
+      "campaign": "Campaign",
+      "budget": "Budget",
+      "platform": "Platform",
+      "objective": "Objective",
+      "createdTime": "Created Time",
+      "status": "Status",
+      "action": "Action",
+      "actions": "Actions",
+      "type": "Type",
+      "platforms": "Platforms",
+      "adAccount": "AD Account",
+      "createdOn": "Created On",
+      "lastUpdated": "Last Updated date",
+      "leads": "Leads",
+      "scheduledDate": "Scheduled Date",
+      "dailyBudget": "Daily Budget",
+      "bidStrategy": "Bid Strategy",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "editCampaign": "Edit campaign"
+    },
+    "status": {
+      "active": "Active",
+      "paused": "Paused",
+      "unknown": "Unknown status",
+      "defaultCampaign": "campaign",
+      "switchLabel": "Active status for {{name}}"
+    },
+    "objective": {
+      "outcome_leads": "Leads",
+      "outcome_awareness": "Awareness",
+      "outcome_traffic": "Traffic",
+      "outcome_engagement": "Engagement",
+      "outcome_app_promotion": "App Promotion",
+      "outcome_sales": "Sales"
+    },
+    "bidStrategy": {
+      "lowest_cost_without_cap": "Lowest Cost Without Cap",
+      "lowest_cost_with_bid_cap": "Lowest Cost With Bid Cap",
+      "cost_cap": "Cost Cap",
+      "lowest_cost_with_min_roas": "Lowest Cost With Min ROAS"
+    },
+    "tooltip": {
+      "moreInfo": "More information"
+    },
+    "validation": {
+      "ageRequired": "Please enter an age.",
+      "ageMin": "Age must be 18 or above.",
+      "ageWhole": "Please enter a valid whole-number age.",
+      "ageMax": "Age must be 65 or below.",
+      "ageRange": "Maximum age must be greater than or equal to minimum age."
+    },
+    "questions": {
+      "title": "Questions",
+      "tooltip": "Select the information you want to collect from leads through the form.",
+      "hint": "Select the customer information you want to collect.",
+      "labelPlaceholder": "Question label",
+      "moveUp": "Move question up",
+      "moveDown": "Move question down",
+      "remove": "Remove question",
+      "keyPlaceholder": "Key (optional, auto from label)",
+      "optionsPlaceholder": "Answer options, comma separated",
+      "min": "Min",
+      "max": "Max",
+      "step": "Step",
+      "dealerSource": "Dealer list / data source reference",
+      "storeSource": "Store list / data source reference",
+      "add": "Add question"
+    },
+    "questionGroups": {
+      "standard_fields": "Standard fields",
+      "national_id": "National ID",
+      "configurable_fields": "Configurable fields"
+    },
+    "questionTypes": {
+      "full_name": "Full name",
+      "first_name": "First name",
+      "last_name": "Last name",
+      "email": "Email",
+      "work_email": "Work email",
+      "email_alias": "Email alias",
+      "phone": "Phone",
+      "phone_otp": "Phone (OTP verified)",
+      "work_phone_number": "Work phone number",
+      "whatsapp_number": "WhatsApp number",
+      "user_provided_phone_number": "User-provided phone number",
+      "gender": "Gender",
+      "dob": "Date of birth",
+      "maritial_status": "Marital status",
+      "relationship_status": "Relationship status",
+      "military_status": "Military status",
+      "education_level": "Education level",
+      "job_title": "Job title",
+      "company_name": "Company name",
+      "website": "Website",
+      "city": "City",
+      "state": "State",
+      "province": "Province",
+      "country": "Country",
+      "street_address": "Street address",
+      "address_line_two": "Address line 2",
+      "post_code": "Postal code",
+      "zip": "ZIP code",
+      "date_time": "Date/time",
+      "join_code": "Join/referral code",
+      "vin": "Vehicle identification number",
+      "license_plate": "License plate",
+      "thread_link": "Messaging thread link",
+      "messenger": "Messenger contact",
+      "facebook_lead_id": "Facebook lead ID",
+      "id_cpf": "Brazil CPF",
+      "id_ar_dni": "Argentina DNI",
+      "id_cl_rut": "Chile RUT",
+      "id_co_cc": "Colombia CC",
+      "id_ec_ci": "Ecuador CI",
+      "id_pe_dni": "Peru DNI",
+      "id_mx_rfc": "Mexico RFC",
+      "local_dealer": "Local dealer",
+      "store_lookup": "Store lookup",
+      "store_lookup_with_typeahead": "Store lookup (typeahead)",
+      "slider": "Slider",
+      "custom": "Custom"
+    },
+    "step1": {
+      "unnamedAccount": "Unnamed account",
+      "yourPage": "Your Facebook Page",
+      "yourFormName": "Your Form Name",
+      "privacyPolicy": "Privacy Policy",
+      "loadError": "Unable to load the instant form.",
+      "retry": "Retry",
+      "loading": "Loading instant form...",
+      "stepOf": "Step 1 of 4",
+      "viewTitle": "View the Instant Form",
+      "createTitle": "Create the Instant Form",
+      "readOnlyHint": "Instant forms cannot be changed after creation.",
+      "createHint": "Define what Facebook collects and where people go after submitting.",
+      "page": "Facebook page",
+      "pageTooltip": "Select the Facebook Page where the lead form will be used.",
+      "pagePlaceholder": "Select a Facebook page",
+      "pageHint": "The selected page will be used as the ad page.",
+      "formName": "Form name",
+      "formNameTooltip": "Enter a unique name to easily identify the lead form.",
+      "formNamePlaceholder": "e.g., Patient Registration Form",
+      "specialty": "Specialty",
+      "specialtyTooltip": "Enter the healthcare specialty related to this lead form.",
+      "specialtyPlaceholder": "e.g., Cardiology",
+      "specialtyHint": "Enter the specialty for this campaign, e.g. Cardiology. It is attached as hidden data and never shown as a customer question.",
+      "privacyUrl": "Privacy policy URL",
+      "privacyUrlTooltip": "Link to your business's privacy policy. Required by Meta for lead generation forms.",
+      "linkText": "Link text",
+      "linkTextTooltip": "The clickable text shown for the privacy policy link, e.g. 'Privacy Policy'.",
+      "linkTextPlaceholder": "e.g., Privacy Policy",
+      "followUpUrl": "Follow-up URL",
+      "followUpUrlTooltip": "Where people are sent after submitting the lead form, e.g. a booking or thank-you page.",
+      "followUpHint": "Where people go after they submit the form.",
+      "saveContinue": "Save & Continue",
+      "preview": "Form Preview",
+      "agree": "By submitting you agree to our <link>{{linkText}}</link>.",
+      "errors": {
+        "detailsNotReady": "Campaign details are not available yet. Please wait or reload the campaign.",
+        "noInstantForm": "No instant form is available for this campaign. Instant forms must be created during campaign creation.",
+        "missingIds": "Instant form, connection or entity ID is missing. Please reload the campaign.",
+        "selectPage": "Please select a Facebook page first.",
+        "formName": "Please enter a form name.",
+        "specialty": "Please enter a specialty.",
+        "privacyUrl": "Please enter a privacy policy URL.",
+        "followUpUrl": "Please enter a follow up URL.",
+        "linkText": "Please enter a link text.",
+        "atLeastOneQuestion": "Please select at least one question.",
+        "questionLabel": "Please enter a question label.",
+        "leadgenFailed": "Instant form was created, but Facebook leadgen subscription failed.",
+        "noFormId": "Instant form was created but no lead form ID was returned.",
+        "createFailed": "Failed to create the instant form. Please try again."
+      }
+    },
+    "step4": {
+      "campaignId": "Campaign ID",
+      "campaignIdTooltip": "The unique ID of the selected campaign.",
+      "adSetId": "Ad set ID",
+      "adSetIdTooltip": "The unique ID of the Ad Set created in Step 2",
+      "createdStep2": "Created in step 2.",
+      "creativeId": "Creative ID",
+      "creativeIdTooltip": "The unique ID of the ad creative associated with this campaign.",
+      "createdStep3": "Created in step 3.",
+      "notSet": "Not set",
+      "adName": "Ad name",
+      "adNameTooltip": "Enter a name to easily identify and manage the ad.",
+      "adNamePlaceholder": "e.g., Cardiology Consultation - Lead Ad",
+      "adStatus": "Ad status",
+      "adStatusTooltip": "Select the current status of the ad, such as Active or Paused.",
+      "statusPaused": "PAUSED",
+      "statusActive": "ACTIVE",
+      "statusHint": "Paused is recommended for review before delivery.",
+      "billing": "Go to Facebook Billing",
+      "saveDraft": "Save draft",
+      "createAd": "Create ad",
+      "createdTitle": "Campaign Created Successfully",
+      "updatedTitle": "Campaign Updated Successfully",
+      "createdBody": "Your campaign has been created and is currently {{state}}.",
+      "updatedBody": "Your campaign has been updated and is currently {{state}}.",
+      "stateActive": "active",
+      "statePaused": "paused",
+      "errors": {
+        "detailsUnavailable": "Campaign details are unavailable. Please reopen the campaign.",
+        "adName": "Please enter an ad name.",
+        "missingIds": "Ad, connection or entity ID is missing. Please reopen the campaign.",
+        "saveFailed": "Failed to save ad. Please try again."
+      }
+    }
+  },
+  "settingsC": {
+    "shared": {
+      "exit": "Exit",
+      "status": "Status",
+      "action": "Action",
+      "active": "Active",
+      "inactive": "Paused",
+      "yesDelete": "Yes, Delete it",
+      "deleting": "Deleting...",
+      "showing": "Showing {{page}} of {{total}} pages",
+      "deleteWarning": "This action cannot be undone."
+    },
+    "entityTypes": {
+      "lead": "Lead",
+      "contact": "Contact",
+      "account": "Account",
+      "deal": "Deal"
+    },
+    "fieldTypes": {
+      "text": "Text",
+      "number": "Number",
+      "date": "Date",
+      "boolean": "Boolean",
+      "select": "Select"
+    },
+    "leadScoring": {
+      "pageTitle": "Lead Scoring",
+      "addBtn": "Add Lead Scoring",
+      "addTitle": "Add Lead Scoring",
+      "editTitle": "Edit Lead Scoring",
+      "ruleName": "Rule Name",
+      "ruleNamePlaceholder": "Enter Rule Name.",
+      "ruleType": "Rule Type",
+      "ruleTypePlaceholder": "Enter Rule Type.",
+      "criteria": "Criteria",
+      "criteriaPlaceholder": "Enter Criteria.",
+      "scorePoints": "Score Points",
+      "scorePointsPlaceholder": "Enter Score Points.",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter Description.",
+      "activeStatus": "Active",
+      "colRuleName": "Rule Name",
+      "colCondition": "Condition",
+      "colRuleType": "Rule Type",
+      "colScore": "Score",
+      "saveRule": "Save Rule",
+      "updateRule": "Update Rule",
+      "updating": "Updating...",
+      "deleteTitle": "Delete Lead Scoring Rule",
+      "deleteConfirm": "Are you sure you want to delete this lead scoring rule?",
+      "deleteRule": "Rule",
+      "errors": {
+        "ruleName": "Rule Name is required",
+        "ruleType": "Rule Type is required",
+        "scorePoints": "Score Points is required"
+      }
+    },
+    "tags": {
+      "pageTitle": "Tags",
+      "addBtn": "Add New Tag",
+      "addTitle": "Add New Tag",
+      "editTitle": "Edit Tag",
+      "tagName": "Tag Name",
+      "tagNamePlaceholder": "Enter Tag Name.",
+      "tagType": "Tag Type",
+      "tagColor": "Tag Color",
+      "tagColorPlaceholder": "(e.g. #FF0000).",
+      "activeStatus": "Status",
+      "colTagName": "Tag Name",
+      "colTagType": "Tag Type",
+      "colColor": "Color",
+      "colActive": "Active",
+      "saveTag": "Save Now",
+      "updateTag": "Update Tag",
+      "updating": "Updating...",
+      "deleteTitle": "Delete Tag",
+      "deleteConfirm": "Are you sure you want to delete this tag?",
+      "deleteTag": "Tag",
+      "errors": {
+        "tagName": "Tag name is required",
+        "tagType": "Tag type is required",
+        "tagColor": "Tag color is required",
+        "tagColorInvalid": "Enter valid hex color (e.g. #000000)"
+      }
+    },
+    "customFields": {
+      "title": "Custom Fields",
+      "add": "Add Field",
+      "addTitle": "Add Custom Field",
+      "editTitle": "Edit Custom Field",
+      "fieldName": "Field Name",
+      "fieldLabel": "Field Label",
+      "fieldType": "Field Type",
+      "entityType": "Entity Type",
+      "fieldOptions": "Field Options",
+      "displayOrder": "Display Order",
+      "namePlaceholder": "e.g. Department",
+      "selectFieldType": "Select Field Type",
+      "selectEntityType": "Select Entity Type",
+      "optionsPlaceholder": "Options (comma-separated for select)",
+      "createField": "Create Field",
+      "updateField": "Update Field",
+      "deleteTitle": "Delete Custom Field",
+      "deleteConfirm": "Are you sure you want to delete this custom field?",
+      "notFound": "No custom fields found",
+      "errors": {
+        "fieldName": "Field Name is required",
+        "fieldLabel": "Field Label is required",
+        "fieldType": "Field Type is required",
+        "entityType": "Entity Type is required"
+      }
+    }
+  },
+  "connections": {
+    "connectDescription": "Connect your {{name}} ad account and pages",
+    "searchAccounts": "Search connected accounts...",
+    "platform": "Platform",
+    "accountName": "Account name",
+    "accountId": "Account ID",
+    "accountStatus": "Status",
+    "noMatchingAccounts": "No matching accounts found.",
+    "noConnectedAccounts": "No connected accounts yet.",
+    "accountCount": "{{count}} connected accounts",
+    "missingLeadSource": "This account is missing its lead source ID. Please connect the account again.",
+    "actionFailed": "Unable to update the account connection. Please try again.",
+    "loadFailed": "Unable to load connected accounts. Please try again.",
+    "eyebrow": "Connections",
+    "title": "Social Account Connections",
+    "subtitle": "Connect and manage your social media accounts to automatically sync leads from your campaigns",
+    "loading": "Loading social accounts...",
+    "availableChannels": "Available channels",
+    "connectedAccounts": "Connected Accounts",
+    "connectedAccountsSubtitle": "Manage your connected ad accounts and view their details.",
+    "needsAttention": "Needs attention",
+    "cardTitle": "Connect your platform and get your leads in one place",
+    "cardSubtitle": "Manage publishing access and reconnect expired accounts.",
+    "status": {
+      "connected": "Connected",
+      "expired": "Expired",
+      "disconnected": "Disconnected"
+    },
+    "accountConnected": "account connected",
+    "noAccount": "No account connected",
+    "publishingUnavailable": "Publishing not yet available",
+    "comingSoon": "Coming soon",
+    "connectFacebook": "Connect Facebook",
+    "connectInstagram": "Connect Instagram",
+    "connectSnapchat": "Connect Snapchat",
+    "connectGoogleAds": "Connect Google Ads",
+    "reconnect": "Reconnect",
+    "connecting": "Connecting...",
+    "disconnect": "Disconnect",
+    "disconnectTitle": "Disconnect {{name}} account",
+    "disconnectConfirm": "Are you sure you want to disconnect this {{name}} account? You will no longer receive leads from this account."
+  },
+  "activities": {
+    "title": "Activities",
+    "newActivity": "New Activity",
+    "exit": "Exit",
+    "tabs": {
+      "list": "List",
+      "calendar": "Calendar"
+    },
+    "search": "Search here...",
+    "filter": "Filter",
+    "clear": "Clear",
+    "rowsLabel": "Rows:",
+    "columns": {
+      "type": "Type",
+      "subject": "Subject",
+      "relatedTo": "Related To",
+      "dueDate": "Due Date",
+      "priority": "Priority",
+      "status": "Status",
+      "action": "Action"
+    },
+    "filters": {
+      "status": "Status"
+    },
+    "type": {
+      "call": "Call",
+      "email": "Email",
+      "meeting": "Meeting",
+      "task": "Task",
+      "note": "Note",
+      "appointment": "Appointment"
+    },
+    "status": {
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "overdue": "Overdue"
+    },
+    "priority": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "relatedType": {
+      "lead": "Lead",
+      "contact": "Contact",
+      "account": "Account",
+      "deal": "Deal",
+      "appointment": "Appointment"
+    },
+    "overdueMsg": "Some activities may be overdue",
+    "overdueTitle": "Overdue activity",
+    "pageInfo": "Showing <strong>{{page}}</strong> of <strong>{{total}}</strong> page(s) — {{rows}} Rows",
+    "delete": {
+      "title": "Delete Activity",
+      "confirm": "Are you sure you want to delete this activity?",
+      "warning": "This action cannot be undone.",
+      "deleting": "Deleting...",
+      "yes": "Yes, Delete it"
+    },
+    "calendar": {
+      "today": "Today",
+      "previous": "Back",
+      "next": "Next",
+      "month": "Month",
+      "week": "Week",
+      "day": "Day",
+      "agenda": "Agenda",
+      "date": "Date",
+      "time": "Time",
+      "event": "Event",
+      "noEvents": "There are no activities in this range.",
+      "allDay": "All Day",
+      "showMore": "+{{count}} more"
+    },
+    "form": {
+      "createTitle": "Create Activity",
+      "updateTitle": "Update Activity",
+      "sections": {
+        "info": "Activity Information",
+        "relatedTo": "Related To",
+        "dates": "Dates & Schedule",
+        "reminder": "Reminder",
+        "additional": "Additional Information",
+        "description": "Description"
+      },
+      "fields": {
+        "activityType": "Activity Type",
+        "subject": "Subject",
+        "priority": "Priority",
+        "status": "Status",
+        "duration": "Duration (minutes)",
+        "relatedToType": "Related To Type",
+        "relatedTo": "Related To",
+        "assignTo": "Assign To",
+        "startDate": "Start Date",
+        "dueDate": "Due Date",
+        "setReminder": "Set Reminder",
+        "reminderDateTime": "Reminder Date & Time",
+        "active": "Active",
+        "notes": "Notes"
+      },
+      "placeholders": {
+        "subject": "e.g. Follow up call with patient",
+        "duration": "e.g. 30",
+        "notes": "Add description or notes about this activity…"
+      },
+      "validation": {
+        "subjectRequired": "Subject is required.",
+        "wholeNumber": "Only whole positive numbers are allowed",
+        "startRequired": "Start date is required",
+        "startFuture": "Start date & time must be in the future",
+        "startBeforeDue": "Start date must be before due date",
+        "dueAfterStart": "Due date must be after start date",
+        "duePast": "Due date cannot be in the past"
+      },
+      "createBtn": "Create Activity",
+      "updateBtn": "Update Activity"
+    },
+    "detail": {
+      "loadFailed": "Failed to load activity details.",
+      "goBack": "Go back",
+      "typeActivity": "{{type}} Activity",
+      "untitled": "Untitled Activity",
+      "completeActivity": "Complete Activity",
+      "created": "Created:",
+      "lastModified": "Last Modified:",
+      "reminder": "Reminder:",
+      "reminderActive": "Active",
+      "reminderNotSet": "Not set",
+      "cards": {
+        "info": "Activity Info",
+        "people": "People & Relations",
+        "timeline": "Timeline",
+        "description": "Description",
+        "outcome": "Outcome"
+      },
+      "fields": {
+        "type": "Type",
+        "priority": "Priority",
+        "status": "Status",
+        "duration": "Duration",
+        "assignedTo": "Assigned To",
+        "relatedTo": "Related To",
+        "reminder": "Reminder",
+        "startDate": "Start Date",
+        "dueDate": "Due Date",
+        "completedOn": "Completed On"
+      },
+      "unassigned": "Unassigned",
+      "minutes_one": "{{count}} minute",
+      "minutes_other": "{{count}} minutes",
+      "noReminder": "No reminder set",
+      "notCompleted": "Not completed yet",
+      "noDescription": "No description provided",
+      "noOutcome": "No outcome recorded yet",
+      "markCompleteLink": "Mark as complete to add outcome →",
+      "activityStatus": "Activity {{status}}",
+      "dialog": {
+        "title": "Complete Activity",
+        "outcomeLabel": "Activity Outcome",
+        "outcomePlaceholder": "Describe the result or notes from this activity...",
+        "completing": "Completing...",
+        "markComplete": "Mark as Complete"
+      },
+      "characters_one": "{{count}} character",
+      "characters_other": "{{count}} characters"
+    }
+  },
+  "crmAuth": {
+    "footer": {
+      "copyright": "© 2026 Your Faima HIS - CRM. All rights reserved.",
+      "links": "Privacy Policy | Terms of Use"
+    },
+    "layout": {
+      "loginImageAlt": "login image",
+      "logoAlt": "logo"
+    },
+    "login": {
+      "welcome": "Welcome Back",
+      "subtitle": "Please sign in to access the Healthcare CRM System.",
+      "username": "User Name",
+      "usernamePlaceholder": "Enter your username",
+      "password": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "forgotPassword": "Forgot Password?",
+      "signIn": "Sign In",
+      "signingIn": "Signing In...",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password"
+    },
+    "forgot": {
+      "title": "Forgot Your Password?",
+      "subtitle1": "Enter your registered email address or mobile number.",
+      "subtitle2": "We will send you a verification code to reset your password.",
+      "label": "Email or Mobile Number",
+      "placeholder": "Email or Mobile Number",
+      "button": "Send Verification Code",
+      "back": "Back to Login"
+    },
+    "verify": {
+      "title": "Verification",
+      "subtitle": "Enter the 6-digit verification code sent to your registered mobile/email.",
+      "enterOtp": "Enter OTP",
+      "verify": "Verify",
+      "resend": "Resend Code",
+      "expired": "Code expired"
+    },
+    "reset": {
+      "title": "Create New Password",
+      "subtitle": "Your new password must be different from previous passwords.",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "placeholder": "Enter password",
+      "button": "Reset Password",
+      "mismatch": "Passwords do not match",
+      "successTitle": "Password Reset Successful!",
+      "successBody": "Your password has been reset successfully. Please login with your new password.",
+      "goToLogin": "Go to Login"
+    }
+  },
+  "crmComponents": {
+    "navbar": {
+      "toggleLanguage": "Toggle language",
+      "lastLogin": "Last Login",
+      "entity": "Entity",
+      "tenant": "Tenant",
+      "role": "Role",
+      "na": "N/A",
+      "userAlt": "User",
+      "logout": "Logout",
+      "logoutConfirm": "Logout?",
+      "logoutConfirmText": "Are you sure you want to logout?",
+      "logoutSuccess": "Logout successful!"
+    },
+    "sidebar": {
+      "appName": "CRM System",
+      "dashboard": "Dashboard",
+      "leads": "Leads",
+      "contacts": "Contacts",
+      "accounts": "Accounts",
+      "deals": "Deals",
+      "activities": "Activities",
+      "reports": "Reports",
+      "settings": "Settings",
+      "leadStatuses": "Lead Status",
+      "leadSources": "Lead Source",
+      "pipelines": "Pipelines",
+      "tags": "Tags",
+      "emailTemplates": "Email Templates",
+      "workflows": "Workflows",
+      "leadScoring": "Lead Scoring",
+      "referringDoctors": "Referring Doctors",
+      "insuranceProviders": "Insurance Providers",
+      "customFields": "Custom Fields",
+      "hisAI": "CRM AI",
+      "connections": "Connections",
+      "socialAccounts": "Social Accounts",
+      "agents": "Agents",
+      "logs": "Logs",
+      "callScheduled": "Call Scheduled",
+      "phoneNumber": "Phone Number",
+      "campaigns": "Campaigns",
+      "allCampaigns": "All Campaigns",
+      "scheduled": "Scheduled",
+      "active": "Active",
+      "completed": "Completed",
+      "failed": "Failed",
+      "allLeads": "All Leads"
+    },
+    "sidebarShell": {
+      "logoAlt": "Logo",
+      "logout": "Logout",
+      "collapse": "Collapse sidebar",
+      "expand": "Expand sidebar",
+      "toggle": "Toggle sidebar"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "unreadCount": "{{n}} unread",
+      "live": "Live",
+      "reconnecting": "Reconnecting…",
+      "realtimeConnected": "Real-time connected",
+      "markAllRead": "Mark all read",
+      "empty": "No notifications here",
+      "tabs": {
+        "all": "All",
+        "unread": "Unread"
+      },
+      "types": {
+        "leadassigned": "Lead assigned",
+        "activitydue": "Reminder",
+        "activityreminder": "Reminder",
+        "activityoverdue": "Overdue",
+        "leadconverted": "Lead converted",
+        "workflowtriggered": "Workflow",
+        "workflowexecuted": "Workflow"
+      },
+      "time": {
+        "fewSeconds": "a few seconds ago",
+        "minute_one": "a minute ago",
+        "minute_other": "{{count}} minutes ago",
+        "hour_one": "an hour ago",
+        "hour_other": "{{count}} hours ago",
+        "day_one": "a day ago",
+        "day_other": "{{count}} days ago",
+        "month_one": "a month ago",
+        "month_other": "{{count}} months ago",
+        "year_one": "a year ago",
+        "year_other": "{{count}} years ago"
+      }
+    },
+    "activitiesCard": {
+      "title": "Recent Activities",
+      "viewAll": "View All",
+      "types": {
+        "call": "Call",
+        "email": "Email",
+        "meeting": "Meeting",
+        "task": "Task"
+      },
+      "status": {
+        "pending": "Pending",
+        "in_progress": "In Progress",
+        "overdue": "Overdue",
+        "completed": "Completed"
+      }
+    },
+    "recentCampaigns": {
+      "title": "Recent campaigns",
+      "viewAll": "View all",
+      "loading": "Loading campaigns...",
+      "empty": "No campaigns found.",
+      "paid": "Paid",
+      "leadsCount_one": "{{count}} lead",
+      "leadsCount_other": "{{count}} leads",
+      "status": {
+        "draft": "DRAFT",
+        "paused": "PAUSED",
+        "active": "ACTIVE",
+        "completed": "COMPLETED"
+      }
+    },
+    "topLeads": {
+      "title": "Recent Leads",
+      "viewAll": "View All",
+      "stages": {
+        "new": "New",
+        "social_media": "Social Media",
+        "enquiry": "Enquiry",
+        "contacted": "Contacted",
+        "qualified": "Qualified",
+        "consulted": "Consulted",
+        "consultation_scheduled": "Consultation Scheduled",
+        "not_visited": "Not Visited",
+        "converted": "Converted"
+      }
+    }
+  },
+  "leadsD": {
+    "notes": {
+      "title": "Additional Notes",
+      "loading": "Loading notes…",
+      "empty": "No notes yet.",
+      "pin": "Pin",
+      "unpin": "Unpin",
+      "addNote": "Add Note",
+      "placeholder": "Write a note…"
+    },
+    "history": {
+      "by": "by",
+      "noDetails": "No field details available.",
+      "loadError": "Failed to load history. Please try again.",
+      "empty": "No activity history",
+      "action": {
+        "convert": "Convert",
+        "update": "Update",
+        "create": "Create",
+        "delete": "Delete",
+        "assign": "Assign",
+        "statuschange": "Status Change"
+      },
+      "fields": {
+        "isConverted": "Is Converted",
+        "convertedOn": "Converted On",
+        "lifecycleStage": "Lifecycle Stage",
+        "contactId": "Contact ID",
+        "accountId": "Account ID",
+        "patientId": "Patient ID",
+        "status": "Status",
+        "assignedTo": "Assigned To",
+        "priority": "Priority",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "source": "Source"
+      }
+    },
+    "timeline": {
+      "types": {
+        "Appointment": "Appointment",
+        "CrmActivity": "CRM Activity",
+        "Note": "Note",
+        "OpdVisit": "OPD Visit",
+        "event": "Event"
+      },
+      "status": {
+        "pending": "Pending",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "inprogress": "In Progress"
+      },
+      "performedBy": "Performed by:",
+      "relatedId": "Related ID: {{id}}",
+      "ref": "ref",
+      "loadError": "Failed to load clinical timeline.",
+      "empty": "No clinical events recorded yet."
+    },
+    "appointmentCard": {
+      "status": {
+        "confirmed": "Confirmed",
+        "pending": "Pending",
+        "cancelled": "Cancelled",
+        "unknown": "Unknown"
+      },
+      "appointmentNo": "Appointment No:",
+      "dateTime": "Date & Time:",
+      "doctorName": "Doctor Name:",
+      "speciality": "Speciality:",
+      "location": "Location:"
+    },
+    "kanban": {
+      "sourceOther": "Other",
+      "unknownType": "Unknown",
+      "score": "Score",
+      "notAvailable": "N/A"
+    },
+    "layout": {
+      "title": "Leads",
+      "newLead": "New Lead",
+      "exit": "Exit",
+      "list": "List",
+      "kanban": "Kanban"
+    },
+    "social": {
+      "title": "{{platform}} Leads",
+      "columns": {
+        "leadType": "Lead Type",
+        "chiefComplaint": "Chief Complaint",
+        "specialty": "Specialty",
+        "status": "Status",
+        "score": "Score",
+        "name": "Name",
+        "action": "Action"
+      },
+      "convertedLabel": "Lead converted",
+      "convertedTooltip": "This lead has been converted.",
+      "viewLead": "View lead",
+      "editLead": "Edit lead",
+      "searchPlaceholder": "Search leads...",
+      "loadError": "Unable to load {{platform}} leads. Please try again.",
+      "deleteTitle": "Delete Lead",
+      "deleteConfirm": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+      "deleteError": "Unable to delete the lead. Please try again.",
+      "deleting": "Deleting...",
+      "confirmDelete": "Yes, Delete it"
+    }
+  },
+  "campaignsC": {
+    "common": {
+      "searchPlaceholder": "Search campaigns...",
+      "platform": "Platform",
+      "selectPlatform": "Select Platform",
+      "createCampaign": "Create Campaign"
+    },
+    "scheduled": {
+      "title": "Scheduled Campaigns",
+      "subtitle": "View and manage your scheduled campaigns before they go live"
+    },
+    "active": {
+      "title": "Active Campaigns",
+      "subtitle": "Monitor and manage campaigns that are currently running across your connected platforms",
+      "loadError": "Unable to load active campaigns. Please try again."
+    },
+    "completed": {
+      "title": "Completed Campaigns",
+      "subtitle": "View and analyze the performance of your completed campaigns."
+    },
+    "wizard": {
+      "title": "Paid lead generation campaign",
+      "subtitle": "Set up your campaign step by step.",
+      "step": "Step {{number}}",
+      "steps": {
+        "instantForm": "Create Instant Form",
+        "adSet": "Configure the Ad Set",
+        "adCreative": "Create the Ad Creative",
+        "ad": "Create the Ad"
+      }
+    },
+    "statusChange": {
+      "missingCampaignId": "The platform campaign ID is missing. Please refresh and try again.",
+      "missingDetails": "Campaign connection or user details are missing. Please refresh and try again.",
+      "confirmTitle": "Change campaign status",
+      "confirmPause": "Are you sure you want to pause this campaign?",
+      "confirmActivate": "Are you sure you want to activate this campaign?",
+      "paused": "Campaign paused successfully.",
+      "activated": "Campaign activated successfully.",
+      "updateError": "Unable to update campaign status. Please try again."
+    }
+  },
+  "accounts": {
+    "industry": {
+      "healthcare": "Healthcare",
+      "finance": "Finance",
+      "technology": "Technology",
+      "manufacturing": "Manufacturing",
+      "retail": "Retail",
+      "education": "Education",
+      "real_estate": "Real Estate",
+      "hospitality": "Hospitality",
+      "other": "Other"
+    },
+    "type": {
+      "customer": "Customer",
+      "partner": "Partner",
+      "prospect": "Prospect",
+      "vendor": "Vendor",
+      "competitor": "Competitor",
+      "other": "Other"
+    },
+    "stage": {
+      "customer": "Customer",
+      "lead": "Lead",
+      "opportunity": "Opportunity"
+    },
+    "source": {
+      "patient": "Patient",
+      "website": "Website",
+      "referral": "Referral",
+      "advertisement": "Advertisement",
+      "walk_in": "Walk-In",
+      "social_media": "Social Media",
+      "other": "Other"
+    },
+    "list": {
+      "title": "Accounts",
+      "newAccount": "New Account",
+      "exit": "Exit",
+      "columns": {
+        "name": "Account Name",
+        "industry": "Industry",
+        "type": "Type",
+        "phone": "Phone",
+        "city": "City",
+        "action": "Action"
+      },
+      "showing": "Showing {{current}} of {{total}} pages",
+      "deleteTitle": "Delete Account",
+      "deleteConfirm": "Are you sure you want to delete this Account?",
+      "leadLabel": "Lead:",
+      "cannotUndo": "This action cannot be undone.",
+      "deleting": "Deleting...",
+      "confirmDelete": "Yes, Delete it"
+    },
+    "form": {
+      "loadingAccount": "Loading account data...",
+      "titleCreate": "Create Account",
+      "titleUpdate": "Update Account",
+      "creating": "Creating...",
+      "updating": "Updating...",
+      "sections": {
+        "accountInfo": "Account Info",
+        "contactInfo": "Contact Info",
+        "address": "Address",
+        "parentAccount": "Parent Account",
+        "description": "Description"
+      },
+      "accountName": "Account Name",
+      "accountNamePlaceholder": "Enter account name",
+      "industry": "Industry",
+      "accountType": "Account Type",
+      "annualRevenue": "Annual Revenue",
+      "numberOfEmployees": "Number of Employees",
+      "website": "Website",
+      "isActive": "Is Active",
+      "phone": "Phone",
+      "email": "Email",
+      "emailPlaceholder": "Enter email",
+      "addressLine1": "Address Line 1",
+      "addressLine1Placeholder": "Enter address",
+      "addressLine2": "Address Line 2",
+      "addressLine2Placeholder": "Apt, suite, etc.",
+      "country": "Country",
+      "state": "State",
+      "city": "City",
+      "postalCode": "Postal Code",
+      "hasParent": "Has Parent Account",
+      "parentAccount": "Parent Account",
+      "parentPlaceholder": "Select parent account...",
+      "descriptionPlaceholder": "Enter description...(max 1000 characters)",
+      "errors": {
+        "accountNameRequired": "Account name is required",
+        "onlyNumbers": "Only numbers allowed",
+        "mustBePositive": "Must be positive number",
+        "invalidWebsite": "Please enter a valid website URL",
+        "invalidEmail": "Please enter a valid email address",
+        "postalCode": "Postal code must be at least 5 digits",
+        "notesMax": "Notes cannot exceed 1000 characters"
+      }
+    },
+    "detail": {
+      "title": "Account Detail",
+      "infoTitle": "Patient information",
+      "industry": "Industry",
+      "type": "Type",
+      "revenue": "Revenue",
+      "employees": "Employees",
+      "phone": "Phone",
+      "website": "Website",
+      "owner": "Owner",
+      "accountName": "Account Name",
+      "annualRev": "Annual Rev",
+      "address": "Address",
+      "notAvailable": "N/A",
+      "unknown": "Unknown",
+      "tabs": {
+        "overview": "Overview",
+        "contacts": "Contacts",
+        "activity": "Activity",
+        "deals": "Deals"
+      }
+    },
+    "contacts": {
+      "loading": "Loading contacts...",
+      "failed": "Failed to load contacts",
+      "title": "Contacts",
+      "count_one": "{{count}} contact",
+      "count_other": "{{count}} contacts",
+      "emptyTitle": "No contacts yet",
+      "emptyDesc": "Contacts linked to this account will appear here.",
+      "primary": "Primary"
+    },
+    "deals": {
+      "loading": "Loading deals...",
+      "failed": "Failed to load deals",
+      "title": "Deals",
+      "count_one": "{{count}} deal",
+      "count_other": "{{count}} deals",
+      "emptyTitle": "No deals yet",
+      "emptyDesc": "Deals linked to this account will appear here."
+    }
+  },
+  "reports": {
+    "layout": {
+      "title": "Reports",
+      "newActivity": "New Activity",
+      "exit": "Exit",
+      "tabLeads": "Lead",
+      "tabSales": "Sales",
+      "tabActivities": "Activity"
+    },
+    "filters": {
+      "filters": "Filters",
+      "drawerTitle": "Filter Reports",
+      "dateRange": "Date Range",
+      "from": "From",
+      "to": "To",
+      "groupAndFilter": "Group & Filter",
+      "groupBy": "Group By",
+      "selectGroup": "Select group…",
+      "groupByStatus": "Status",
+      "groupBySource": "Source",
+      "groupByOwner": "Owner",
+      "groupByMonth": "Month",
+      "leadStatus": "Lead Status",
+      "allStatuses": "All statuses",
+      "leadSource": "Lead Source",
+      "allSources": "All sources",
+      "pipeline": "Pipeline",
+      "allPipelines": "All pipelines",
+      "clear": "Clear",
+      "apply": "Apply Filters",
+      "applying": "Applying…",
+      "export": "Export"
+    },
+    "leads": {
+      "title": "Lead Report",
+      "byStatus": "By Status",
+      "bySource": "By Source",
+      "monthlyTrend": "Monthly Trend",
+      "newLeads": "New Leads",
+      "convertedLeads": "Converted Leads",
+      "noDataAvailable": "No data available",
+      "totalLeads": "Total Leads",
+      "newThisMonth": "New This Month",
+      "conversionRate": "Conversion Rate %",
+      "averageScore": "Average Score"
+    },
+    "sales": {
+      "title": "Sales Report",
+      "dealsByStage": "Deals by Stage",
+      "stageBreakdown": "Stage Breakdown",
+      "dealsByOwner": "Deals by Owner",
+      "monthlyWonTrend": "Monthly Won Trend",
+      "stage": "Stage",
+      "deals": "Deals",
+      "value": "Value",
+      "share": "Share",
+      "wonValue": "Won Value",
+      "noStageData": "No stage data available",
+      "noData": "No data available",
+      "totalDeals": "Total Deals",
+      "wonDeals": "Won Deals",
+      "lostDeals": "Lost Deals",
+      "winRate": "Win Rate %",
+      "pipelineValue": "Pipeline Value",
+      "avgDealSize": "Avg Deal Size",
+      "avgSalesCycle": "Avg Sales Cycle (days)"
+    },
+    "activities": {
+      "title": "Activity Report",
+      "totalActivities": "Total Activities",
+      "completed": "Completed",
+      "overdue": "Overdue",
+      "pending": "Pending",
+      "completionRate": "Completion Rate",
+      "completedLabel": "Completed",
+      "activitiesByType": "Activities by Type",
+      "typeBreakdown": "Type Breakdown",
+      "activitiesByAssignee": "Activities by Assignee",
+      "type": "Type",
+      "total": "Total",
+      "rate": "Rate",
+      "noData": "No data available",
+      "noTypeData": "No type data available"
+    },
+    "enums": {
+      "status": {
+        "new": "New",
+        "contacted": "Contacted",
+        "qualified": "Qualified",
+        "proposal": "Proposal",
+        "negotiation": "Negotiation",
+        "won": "Won",
+        "lost": "Lost",
+        "converted": "Converted",
+        "unqualified": "Unqualified"
+      },
+      "source": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "snapchat": "Snapchat",
+        "whatsapp": "WhatsApp",
+        "google": "Google",
+        "website": "Website",
+        "referral": "Referral",
+        "walk_in": "Walk-in",
+        "phone": "Phone",
+        "other": "Other"
+      },
+      "stage": {
+        "new": "New",
+        "contacted": "Contacted",
+        "qualified": "Qualified",
+        "proposal": "Proposal",
+        "negotiation": "Negotiation",
+        "won": "Won",
+        "lost": "Lost"
+      },
+      "activityType": {
+        "call": "Call",
+        "email": "Email",
+        "meeting": "Meeting",
+        "task": "Task",
+        "note": "Note",
+        "appointment": "Appointment"
+      }
+    }
+  },
+  "deals": {
+    "title": "Deals",
+    "newDeal": "New Deal",
+    "exit": "Exit",
+    "tabs": {
+      "list": "List",
+      "pipeline": "Pipeline"
+    },
+    "list": {
+      "columns": {
+        "dealName": "Deal Name",
+        "account": "Account",
+        "stage": "Stage",
+        "amount": "Amount (SAR)",
+        "closeDate": "Close Date",
+        "source": "Source",
+        "active": "Active",
+        "action": "Action"
+      },
+      "active": "Active",
+      "inactive": "Inactive",
+      "pageInfo": "Showing <strong>{{page}}</strong> of <strong>{{total}}</strong> page(s) — {{records}} record(s)",
+      "rows": "Rows:",
+      "delete": {
+        "title": "Delete Deal",
+        "confirm": "Are you sure you want to delete this deal?",
+        "dealLine": "Deal: {{name}}",
+        "warning": "This action cannot be undone.",
+        "deleting": "Deleting...",
+        "confirmBtn": "Yes, Delete it"
+      },
+      "aria": {
+        "view": "View deal",
+        "edit": "Edit deal",
+        "delete": "Delete deal"
+      }
+    },
+    "pipeline": {
+      "title": "Pipeline",
+      "prob": "Prob: {{value}}%",
+      "probability": "{{value}}% probability",
+      "noDeals": "No Deals"
+    },
+    "create": {
+      "createTitle": "Create Deal",
+      "updateTitle": "Update Deal",
+      "saveCreate": "Create Deal",
+      "saveUpdate": "Update Deal",
+      "sections": {
+        "basic": "Basic Deal Information",
+        "value": "Deal Value",
+        "clinical": "Clinical Information",
+        "additional": "Additional Information",
+        "description": "Description"
+      },
+      "fields": {
+        "dealName": "Deal Name",
+        "account": "Account / Patient ",
+        "contact": "Contact",
+        "pipeline": "Pipeline",
+        "dealStage": "Deal Stage",
+        "dealSource": "Deal Source",
+        "amount": "Amount",
+        "probability": "Probability (%)",
+        "expectedCloseDate": "Expected Close Date",
+        "actualCloseDate": "Actual Close Date",
+        "serviceType": "Service Type",
+        "department": "Department",
+        "admissionType": "Admission Type",
+        "lostReason": "Lost Reason",
+        "active": "Active",
+        "notes": "Notes"
+      },
+      "placeholders": {
+        "dealName": "e.g. Knee Surgery – Rajesh Sharma",
+        "lostReason": "Reason if deal is lost",
+        "notes": "Add description or notes about this deal…(max 1000 characters)"
+      },
+      "validation": {
+        "dealNameRequired": "Deal name is required",
+        "onlyNumbers": "Only numbers allowed",
+        "positive": "Must be positive number",
+        "notesMax": "Notes cannot exceed 1000 characters"
+      }
+    },
+    "detail": {
+      "title": "Deal Detail",
+      "probability": "Probability: {{value}}%",
+      "info": "Deal Information",
+      "tabs": {
+        "overview": "Overview",
+        "activity": "Activity"
+      },
+      "overview": "Overview",
+      "unknown": "Unknown",
+      "na": "N/A",
+      "labels": {
+        "amount": "Amount:",
+        "stage": "Stage:",
+        "owner": "Owner:",
+        "created": "Created:",
+        "modified": "Modified:",
+        "expectedClose": "Expected Close:",
+        "actualClose": "Actual Close:",
+        "dealName": "Deal Name:",
+        "pipeline": "Pipeline:",
+        "stageColor": "Stage Color:",
+        "account": "Account:",
+        "contact": "Contact:",
+        "admissionType": "Admission Type:",
+        "department": "Department:",
+        "probability": "Probability:",
+        "source": "Source:",
+        "serviceType": "Service Type:"
+      },
+      "description": "Description",
+      "lostReason": "Lost Reason"
+    },
+    "enums": {
+      "source": {
+        "patient": "Patient",
+        "website": "Website",
+        "referral": "Referral",
+        "advertisement": "Advertisement",
+        "walk_in": "Walk-In",
+        "social_media": "Social Media"
+      },
+      "serviceType": {
+        "opd_consultation": "OPD Consultation",
+        "ipd_admission": "IPD Admission",
+        "day_care": "Day Care",
+        "surgery": "Surgery",
+        "health_checkup_package": "Health Checkup Package",
+        "corporate_package": "Corporate Package",
+        "medical_tourism_package": "Medical Tourism Package"
+      },
+      "department": {
+        "opd": "OPD",
+        "ipd": "IPD",
+        "emergency": "Emergency",
+        "icu": "ICU",
+        "surgery": "Surgery",
+        "radiology": "Radiology",
+        "laboratory": "Laboratory"
+      },
+      "admissionType": {
+        "new": "New",
+        "follow_up": "Follow-Up",
+        "emergency": "Emergency",
+        "re_admission": "Re-Admission"
+      }
+    }
+  },
+  "contacts": {
+    "list": {
+      "title": "Contacts",
+      "newContact": "New Contact",
+      "exit": "Exit",
+      "search": "Search by name, email...",
+      "colName": "Name",
+      "colAccount": "Account",
+      "colEmail": "Email",
+      "colPhone": "Phone",
+      "colActive": "Active",
+      "colAction": "Action",
+      "active": "Active",
+      "inactive": "Inactive",
+      "pageInfo": "Showing <strong>{{page}}</strong> of <strong>{{total}}</strong> page(s)",
+      "rows": "Rows:",
+      "deleteContact": "Delete Contact",
+      "deleteConfirm": "Are you sure you want to delete this contact?",
+      "deleteLabel": "Contact: <bdi>{{name}}</bdi>",
+      "deleteWarning": "This action cannot be undone.",
+      "deleting": "Deleting...",
+      "yesDelete": "Yes, Delete it"
+    },
+    "create": {
+      "createTitle": "Create Contact",
+      "updateTitle": "Update Contact",
+      "contactInfo": "Contact Info",
+      "account": "Account",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter First Name",
+      "firstNameRequired": "First Name is required",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter Last Name",
+      "email": "Email",
+      "emailPlaceholder": "Enter Email",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "phone": "Phone",
+      "mobile": "Mobile",
+      "jobTitle": "Job Title",
+      "jobTitlePlaceholder": "Enter Job Title",
+      "department": "Department",
+      "departmentPlaceholder": "Enter Department",
+      "linkedInUrl": "LinkedIn URL",
+      "twitter": "Twitter",
+      "urlInvalid": "Please enter a valid website URL",
+      "lifecycleStage": "Lifecycle Stage",
+      "primaryContact": "Primary Contact",
+      "isActive": "Is Active",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description.."
+    },
+    "lifecycle": {
+      "enquiry": "Enquiry",
+      "scheduled": "Scheduled",
+      "consulted": "Consulted",
+      "proposed": "Proposed",
+      "admitted": "Admitted",
+      "treated": "Treated",
+      "lost": "Lost"
+    },
+    "detail": {
+      "title": "Contacts Detail",
+      "score": "Score",
+      "contactInformation": "Contact Information",
+      "email": "Email",
+      "phone": "Phone",
+      "account": "Account",
+      "jobTitle": "Job Title",
+      "department": "Department",
+      "created": "Created",
+      "owner": "Owner",
+      "unknown": "Unknown",
+      "na": "N/A",
+      "tabOverview": "Overview",
+      "tabActivities": "Activities",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "linkedIn": "LinkedIn",
+      "viewProfile": "View Profile",
+      "lifecycle": "Lifecycle"
+    },
+    "activities": {
+      "loading": "Loading activities...",
+      "title": "Activities",
+      "total": "{{total}} total",
+      "empty": "No activities found",
+      "type": {
+        "call": "Call",
+        "email": "Email",
+        "meeting": "Meeting",
+        "task": "Task",
+        "note": "Note",
+        "appointment": "Appointment"
+      },
+      "status": {
+        "completed": "Completed",
+        "pending": "Pending",
+        "in_progress": "In Progress",
+        "cancelled": "Cancelled"
+      }
+    }
+  },
+  "settingsD": {
+    "leadSources": {
+      "pageTitle": "Lead Sources",
+      "addBtn": "Add Lead Source",
+      "exit": "Exit",
+      "saveSource": "Save Source",
+      "updateSource": "Update Source",
+      "updating": "Updating...",
+      "yesDelete": "Yes, Delete it",
+      "deleting": "Deleting...",
+      "addTitle": "Add Lead Source",
+      "editTitle": "Edit Lead Source",
+      "sourceName": "Source Name",
+      "sourceNamePlaceholder": "Enter Source Name.",
+      "sourceCode": "Source Code",
+      "sourceCodePlaceholder": "Enter Source Code.",
+      "sortOrder": "Sort Order",
+      "sortOrderPlaceholder": "Enter Sort Order.",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description.",
+      "activeStatus": "Active Status",
+      "columns": {
+        "sourceName": "Source Name",
+        "code": "Code",
+        "description": "Description",
+        "order": "Order",
+        "active": "Active",
+        "action": "Action"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "showing": "Showing {{page}} of {{total}} pages",
+      "deleteTitle": "Delete Lead Source",
+      "deleteConfirm": "Are you sure you want to delete this lead source?",
+      "deleteSource": "Source",
+      "deleteWarning": "This action cannot be undone.",
+      "validation": {
+        "sourceName": "Source Name is required",
+        "sourceCode": "Source Code is required",
+        "sortOrder": "Sort Order is required"
+      }
+    },
+    "emailTemplates": {
+      "title": "Email Templates",
+      "addTemplate": "Add Template",
+      "exit": "Exit",
+      "table": {
+        "name": "Template Name",
+        "subject": "Subject",
+        "category": "Category",
+        "active": "Active",
+        "action": "Action",
+        "activeStatus": "Active",
+        "inactiveStatus": "Inactive"
+      },
+      "showing": "Showing {{page}} of {{total}} pages",
+      "delete": {
+        "title": "Delete Email Template",
+        "desc": "Are you sure you want to delete this template?",
+        "warning": "This action cannot be undone.",
+        "confirm": "Yes, Delete",
+        "templateLabel": "Template"
+      }
+    },
+    "emailTemplateForm": {
+      "title": "Add Email Template",
+      "templateName": "Template Name",
+      "templateNamePlaceholder": "Lead Welcome Email",
+      "subject": "Subject",
+      "subjectPlaceholder": "Welcome to ABC Hospital",
+      "category": "Category",
+      "categoryPlaceholder": "Category",
+      "emailBody": "Email Body",
+      "active": "Active",
+      "saveTemplate": "Save Template",
+      "validation": {
+        "templateName": "Template name is required",
+        "subject": "Subject is required",
+        "emailBody": "Email body is required"
+      }
+    }
+  },
+  "components": {
+    "agentPerformance": {
+      "title": "Agent performance",
+      "subtitle": "Leads, conversions and scores",
+      "columns": {
+        "ownerName": "Agent",
+        "totalLeads": "Leads",
+        "convertedLeads": "Converted",
+        "conversionRate": "Conv. rate",
+        "averageScore": "Score"
+      },
+      "agentFallback": "Agent {{n}}",
+      "agentCount_one": "{{count}} agent",
+      "agentCount_other": "{{count}} agents",
+      "empty": {
+        "title": "No agents yet",
+        "description": "Agent performance data will appear here once leads are assigned."
+      }
+    },
+    "leadFunnel": {
+      "title": "Lead funnel",
+      "subtitle": "Stages, counts and drop-off rates",
+      "stageCount_one": "{{count}} stage",
+      "stageCount_other": "{{count}} stages",
+      "empty": {
+        "title": "No funnel data yet",
+        "description": "Funnel stages will appear here once leads are tracked."
+      },
+      "carriedOver": "carried over",
+      "overall": "Overall conversion",
+      "stages": {
+        "enquiry": "Enquiry",
+        "scheduled": "Scheduled",
+        "consulted": "Consulted",
+        "proposed": "Proposed",
+        "admitted": "Admitted",
+        "treated": "Treated",
+        "lost": "Lost",
+        "mql": "MQL",
+        "sql": "SQL",
+        "new": "New",
+        "contacted": "Contacted",
+        "qualified": "Qualified",
+        "proposal": "Proposal",
+        "negotiation": "Negotiation",
+        "won": "Won"
+      }
+    },
+    "leadSource": {
+      "title": "Lead sources",
+      "subtitle": "Where your leads are coming from",
+      "totalLeads": "total leads",
+      "unknown": "Unknown",
+      "leadsCount_one": "{{count}} lead",
+      "leadsCount_other": "{{count}} leads",
+      "empty": {
+        "title": "No sources yet",
+        "description": "Lead source data will appear here once you start capturing leads."
+      }
+    },
+    "monthlyTrend": {
+      "title": "Monthly trend",
+      "subtitle": "New vs converted leads",
+      "series": {
+        "newLeads": "New leads",
+        "converted": "Converted"
+      },
+      "empty": {
+        "title": "No data yet",
+        "description": "Your lead trends will appear here once you start adding leads to the system."
+      }
+    },
+    "pipelineStage": {
+      "title": "Pipeline by stage",
+      "subtitle": "Value and deals per stage",
+      "dealCount_one": "{{count}} deal",
+      "dealCount_other": "{{count}} deals",
+      "dealsShort": "{{count}}d",
+      "totalValue": "Total pipeline value",
+      "acrossStages_one": "across {{count}} stage",
+      "acrossStages_other": "across {{count}} stages",
+      "empty": {
+        "title": "No pipeline data yet",
+        "description": "Stage breakdown will appear here once deals are added."
+      }
+    },
+    "summaryCard": {
+      "title": "Summary",
+      "openDeals": "Open Deals",
+      "consulted": "Consulted",
+      "converted": "Converted",
+      "activitiesToday": "Activities Today"
+    },
+    "topDoctors": {
+      "title": "Top referring doctors",
+      "subtitle": "Ranked by leads referred",
+      "doctorCount_one": "{{count}} doctor",
+      "doctorCount_other": "{{count}} doctors",
+      "empty": {
+        "title": "No referrals yet",
+        "description": "Referring doctor data will appear here once leads start coming in."
+      }
+    }
+  },
+  "campaignsA": {
+    "create": {
+      "title": "Paid lead generation campaign",
+      "titleEdit": "Update Paid lead generation campaign",
+      "subtitle": "Create the campaign shell, then build the form, ad set, creative and ad.",
+      "detailsEyebrow": "CAMPAIGN DETAILS",
+      "shellHeading": "Build the campaign shell",
+      "editHeading": "Edit campaign details",
+      "shellSubtitle": "Set the campaign objective and compliance posture. Ad sets and creatives are added in the next steps.",
+      "platform": "Platform",
+      "platformTooltip": "The connected ad platform (e.g. Facebook, Instagram) this campaign will run on.",
+      "platformPlaceholder": "Select a connected platform",
+      "platformHelp": "Sent as platform with the campaign request.",
+      "fbAccountEyebrow": "FACEBOOK AD ACCOUNT",
+      "chooseAccount": "Choose an account",
+      "accountScope": "Campaigns and metrics are scoped to this account.",
+      "adAccount": "Ad account",
+      "adAccountTooltip": "The Meta ad account this campaign will be created and billed under.",
+      "adAccountPlaceholder": "Select an ad account",
+      "unnamedAccount": "Unnamed account",
+      "campaignName": "Campaign name",
+      "campaignNameTooltip": "Internal name to identify this campaign. Not shown to your audience.",
+      "campaignNamePlaceholder": "Q4 lead generation",
+      "charCount": "{{current}}/{{max}} characters",
+      "objective": "Objective",
+      "objectiveTooltip": "What you want this campaign to achieve — Meta optimizes delivery toward this goal.",
+      "objectives": {
+        "outcome_leads": "Lead Generation",
+        "outcome_traffic": "Traffic",
+        "outcome_awareness": "Brand Awareness"
+      },
+      "deliveryStatus": "Delivery status",
+      "deliveryStatusTooltip": "Controls whether the campaign starts running immediately or stays paused after creation.",
+      "delivery": {
+        "paused": {
+          "title": "Paused",
+          "description": "Review safely before launch"
+        },
+        "active": {
+          "title": "Active",
+          "description": "Eligible to deliver immediately"
+        }
+      },
+      "specialCategories": "Special ad categories",
+      "specialCategoriesTooltip": "Meta requires this declaration for ads related to housing, employment, credit, or similar regulated categories.",
+      "specialCategoriesHelp": "Choose None for a standard campaign, or select every special category that applies.",
+      "categories": {
+        "none": "None",
+        "housing": "Housing",
+        "financial": "Financial products and services",
+        "employment": "Employment",
+        "social": "Social issues, elections or politics"
+      },
+      "creating": "Creating…",
+      "updating": "Updating…",
+      "continue": "Continue",
+      "secureNote": "Sent securely to your connected CRM backend.",
+      "launchPosture": "LAUNCH POSTURE",
+      "deliveryEyebrow": "DELIVERY",
+      "pausedByDefault": "Paused by default",
+      "pausedByDefaultText": "A deliberate safety stop. Your campaign is created without beginning delivery, so you can review it in Meta Ads Manager.",
+      "notSelected": "Not selected",
+      "specialCategory": "Special category",
+      "reviewLocation": "Review location",
+      "whyPaused": "Why paused is recommended",
+      "whyPausedText": "Your campaign is paused by default so you can review the ad set, creative and lead form before beginning delivery.",
+      "errors": {
+        "selectAdAccount": "Please select a Facebook ad account.",
+        "enterName": "Please enter a campaign name.",
+        "noCampaignId": "Campaign was created but no campaign ID was returned.",
+        "saveFailed": "Failed to save the campaign. Please try again."
+      },
+      "success": {
+        "updated": "Campaign updated successfully.",
+        "saved": "Campaign saved successfully."
+      }
+    },
+    "step2": {
+      "stepOf": "Step {{current}} of {{total}}",
+      "heading": "Configure the Ad Set",
+      "subtitle": "Attach targeting, a daily budget, and campaign schedule.",
+      "campaignId": "Campaign ID",
+      "campaignIdTooltip": "The unique ID of the selected campaign.",
+      "campaignIdHelp": "Locked from the selected campaign.",
+      "adAccountId": "Ad account ID",
+      "adAccountIdTooltip": "The ID of the selected Facebook Ad Account used for this campaign.",
+      "adAccountIdHelp": "Autofilled from the selected account.",
+      "pageId": "Page ID",
+      "pageIdTooltip": "The ID of the Facebook Page associated with this campaign.",
+      "pageIdHelp": "Autofilled from the selected page.",
+      "adSetName": "Ad set name",
+      "adSetNameTooltip": "Internal name to identify this ad set. Not shown to your audience.",
+      "adSetNamePlaceholder": "e.g., Cardiology - Local Patients",
+      "dailyBudget": "Daily budget",
+      "dailyBudgetTooltip": "The daily spend limit in your ad account's currency.",
+      "dailyBudgetPlaceholder": "e.g., ₹100",
+      "dailyAmount": "Daily amount",
+      "countriesLabel": "Countries",
+      "countriesTooltip": "The countries where this ad set will be shown to people.",
+      "countriesPlaceholder": "Select countries",
+      "countriesSearch": "Search countries...",
+      "countriesHelp": "Select one or more countries.",
+      "countries": {
+        "IN": "India",
+        "SA": "Saudi Arabia",
+        "AE": "United Arab Emirates",
+        "PK": "Pakistan",
+        "GB": "United Kingdom"
+      },
+      "status": "Status",
+      "statusTooltip": "Controls whether this ad set is active or paused after creation.",
+      "statuses": {
+        "paused": "Paused",
+        "active": "Active"
+      },
+      "startDateTime": "Start date & time",
+      "startHelp": "Campaign will start at the selected date & time and appear as Scheduled.",
+      "endDateTime": "End date & time",
+      "endHelp": "Campaign will be marked as Completed after the selected date & time.",
+      "minAge": "Minimum age",
+      "minAgeTooltip": "The youngest age people must be to see this ad.",
+      "minAgePlaceholder": "e.g., 18",
+      "maxAge": "Maximum age",
+      "maxAgeTooltip": "The oldest age people can be to see this ad.",
+      "maxAgePlaceholder": "e.g., 65",
+      "bidStrategy": "Bid strategy",
+      "bidStrategyTooltip": "How Meta bids for your ads in auctions to control cost and results.",
+      "bid": {
+        "lowest_cost_without_cap": "Lowest cost (no cap)",
+        "lowest_cost_with_bid_cap": "Lowest cost with bid cap",
+        "cost_cap": "Cost cap",
+        "lowest_cost_with_min_roas": "Lowest cost with minimum ROAS"
+      },
+      "saveContinue": "Save & Continue",
+      "summaryTitle": "Targeting Summary",
+      "summaryLocation": "Location",
+      "summaryAge": "Age",
+      "summaryBudget": "Budget",
+      "perDay": "/ day",
+      "summaryStartDate": "Start date",
+      "summaryEndDate": "End date",
+      "errors": {
+        "ageEnter": "Please enter an age.",
+        "ageMin": "Age must be 18 or above.",
+        "ageWhole": "Please enter a valid whole-number age.",
+        "ageMax": "Age must be 65 or below.",
+        "ageOrder": "Maximum age must be greater than or equal to minimum age.",
+        "detailsUnavailable": "Campaign details are unavailable. Please reopen the campaign.",
+        "enterName": "Please enter an ad set name.",
+        "invalidBudget": "Please enter a valid daily budget greater than 0.",
+        "missingIds": "Ad set, connection or entity ID is missing. Please reopen the campaign.",
+        "updateFailed": "Failed to update the ad set. Please try again.",
+        "missingCampaign": "Campaign ID is missing. Please create the campaign again.",
+        "selectCountry": "Please select at least one country.",
+        "createFailed": "Failed to create the ad set. Please try again."
+      }
+    },
+    "step3": {
+      "stepOf": "Step {{current}} of {{total}}",
+      "heading": "Create the Ad Creative",
+      "subtitle": "Combine the lead form, copy and image into the customer-facing ad.",
+      "adAccountId": "Ad account ID",
+      "adAccountIdTooltip": "The ID of the selected Facebook Ad Account used for this campaign.",
+      "adAccountIdHelp": "Autofilled from the campaign shell.",
+      "notSet": "Not set",
+      "pageId": "Page ID",
+      "pageIdHelp": "Filled from step 2.",
+      "leadFormId": "Lead form ID",
+      "leadFormIdTooltip": "The unique ID of the lead form associated with this campaign.",
+      "leadFormIdHelp": "Returned by step 1 API response.",
+      "instagramActorId": "Instagram actor ID",
+      "instagramActorIdTooltip": "The ID of the Instagram account used to represent the ad.",
+      "instagramLoading": "Loading the linked Instagram account...",
+      "instagramError": "Could not load the linked Instagram account. Enter the actor ID manually.",
+      "instagramAutofilled": "Autofilled from the Instagram account linked to the selected page.",
+      "creativeName": "Creative name",
+      "creativeNameTooltip": "Enter a name to easily identify and manage the ad creative.",
+      "creativeNamePlaceholder": "e.g., Cardiology Consultation Ad",
+      "uploadImage": "Upload ad image",
+      "uploadImageTooltip": "Upload the image that will be displayed in your advertisement.",
+      "processing": "Processing...",
+      "replace": "Replace",
+      "upload": "Upload",
+      "imageHelp": "JPG, PNG or WEBP. Maximum 4 MB. Aspect ratio: 4:5 to 1.91:1.",
+      "imageHash": "Image hash",
+      "imageHashTooltip": "The unique identifier of the uploaded ad image used by Meta.",
+      "imageHashPlaceholder": "Generated after you upload an image",
+      "imageHashHelp": "Generated automatically from the selected image. Not editable.",
+      "primaryMessage": "Primary message",
+      "primaryMessageTooltip": "The main text displayed with your ad to engage your audience.",
+      "primaryMessagePlaceholder": "e.g., Book an appointment with our specialist today.",
+      "charCount": "{{current}}/{{max}} characters",
+      "headline": "Headline",
+      "headlineTooltip": "The main title displayed with your ad.",
+      "headlinePlaceholder": "e.g., Book Your Specialist Appointment",
+      "destinationLink": "Destination link",
+      "destinationLinkTooltip": "The URL where users are redirected after clicking the ad.",
+      "callToAction": "Call to action",
+      "callToActionTooltip": "The action button shown on the ad, such as Learn More, Sign Up, or Contact Us.",
+      "cta": {
+        "sign_up": "Sign up",
+        "learn_more": "Learn more",
+        "contact_us": "Contact us"
+      },
+      "saveDraft": "Save Draft",
+      "creating": "Creating...",
+      "createCreative": "Create ad creative",
+      "createdSuccess": "Ad creative created successfully.",
+      "previewTitle": "LIVE AD PREVIEW",
+      "yourPage": "Your Page",
+      "sponsored": "Sponsored",
+      "messagePlaceholder": "Your ad message will appear here.",
+      "previewAlt": "Ad creative preview",
+      "noImage": "No image uploaded",
+      "headlinePreview": "Your headline here",
+      "errors": {
+        "fileType": "Please upload a JPG, PNG or WEBP image.",
+        "fileSize": "Image exceeds 4 MB. Please upload a smaller image.",
+        "noDimensions": "Unable to determine image dimensions.",
+        "aspectRatio": "Unsupported aspect ratio. Please upload an image between 9:16 and 1.91:1. Current image: {{width}}×{{height}} ({{ratio}}:1).",
+        "readFailed": "Unable to read the selected image.",
+        "processFailed": "Unable to process the selected image.",
+        "compressFailed": "Unable to compress the selected image.",
+        "noHash": "Image upload did not return an image hash. Please try again.",
+        "uploadFailed": "Failed to upload the selected image. Please try again.",
+        "detailsUnavailable": "Campaign details are unavailable. Please reopen the campaign.",
+        "missingIds": "Creative, connection or entity ID is missing. Please reopen the campaign.",
+        "enterCreativeName": "Please enter a creative name.",
+        "replaceImage": "Please upload a replacement image before saving.",
+        "updateFailed": "Failed to update the creative. Please try again.",
+        "missingLeadForm": "Lead form ID is missing. Please return to Step 1 and create the instant form again.",
+        "fillRequired": "Please fill all required fields and upload an image.",
+        "createFailed": "Failed to create the ad creative. Please try again."
+      }
+    }
+  },
+  "hisAIB": {
+    "duration": {
+      "sec": "{{n}} sec",
+      "min": "{{n}} min",
+      "minSec": "{{min}} min {{sec}} sec"
+    },
+    "callStatus": {
+      "initiated": "Initiated",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "busy": "Busy",
+      "failed": "Failed",
+      "no_answer": "No Answer",
+      "cancelled": "Cancelled",
+      "canceled": "Canceled",
+      "rescheduled": "Rescheduled",
+      "reached_voicemail": "Voicemail",
+      "voicemail": "Voicemail",
+      "pending": "Pending",
+      "answered": "Answered",
+      "success": "Success",
+      "missed": "Missed",
+      "triggered": "Triggered",
+      "unknown": "Unknown"
+    },
+    "agentType": {
+      "inbound": "Inbound",
+      "outbound": "Outbound",
+      "voice_widget": "Voice Widget"
+    },
+    "queueType": {
+      "inbound": "Inbound",
+      "outbound": "Outbound",
+      "scheduled": "Scheduled",
+      "callback": "Callback",
+      "retry": "Retry"
+    },
+    "numberType": {
+      "local": "Local",
+      "toll_free": "Toll Free",
+      "mobile": "Mobile",
+      "national": "National"
+    },
+    "agentCards": {
+      "inbound": {
+        "title": "Inbound",
+        "description": "For incoming calls"
+      },
+      "outbound": {
+        "title": "Outbound",
+        "description": "For outcoming calls"
+      },
+      "voice_widget": {
+        "title": "Voice Widget",
+        "description": "Embeddable widget"
+      }
+    },
+    "agentTypeOptions": {
+      "all": "All Types",
+      "inbound": "Inbound",
+      "outbound": "Outbound"
+    },
+    "editingModes": {
+      "prompt_builder": {
+        "title": "Prompt Builder",
+        "description": "Write a single prompt to define your agent's behavior."
+      },
+      "flow_designer": {
+        "title": "Flow Designer",
+        "description": "Design structured dialogue path with nodes and conditions."
+      }
+    },
+    "settingsItems": {
+      "general": "General",
+      "voice": "Voice",
+      "end_call": "End-Call Reasons",
+      "security": "Security & Compliance",
+      "knowledge": "Knowledge & Memory",
+      "call": "Call Configuration"
+    },
+    "languages": {
+      "en": "English",
+      "hi": "Hindi",
+      "ar": "Arabic",
+      "de": "German",
+      "fr": "French",
+      "it": "Italian",
+      "ko": "Korean",
+      "ja": "Japanese",
+      "ru": "Russian",
+      "tr": "Turkish",
+      "th": "Thai",
+      "uk": "Ukrainian",
+      "sl": "Slovenian"
+    },
+    "agentsTable": {
+      "agentName": "Agent Name",
+      "phone": "Phone Number",
+      "language": "Language",
+      "type": "Type",
+      "timezone": "Timezone",
+      "createdOn": "Created On",
+      "action": "Action",
+      "editAgent": "Edit Agent",
+      "viewCallLogs": "View Call Logs",
+      "deleteAgent": "Delete Agent"
+    },
+    "availability": {
+      "editTitle": "Edit Availability",
+      "setTitle": "Set Availability",
+      "close": "Close availability",
+      "available": "Available",
+      "unavailable": "Unavailable",
+      "addFor": "Add availability for {{day}}",
+      "startTimeFor": "{{day}} start time",
+      "endTimeFor": "{{day}} end time",
+      "removeSlotFor": "Remove {{day}} time slot",
+      "addAnotherSlot": "Add another time slot",
+      "update": "Update Availability",
+      "save": "Save Availability",
+      "saved": "Availability saved successfully!",
+      "saveFailed": "Unable to save availability. Please try again.",
+      "deleteFailed": "Unable to delete this availability slot. Please try again.",
+      "assistantIdMissing": "Assistant ID is missing. Please save the assistant again.",
+      "noChanges": "No availability changes to update.",
+      "days": {
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday",
+        "sunday": "Sunday"
+      },
+      "dayInitials": {
+        "monday": "M",
+        "tuesday": "T",
+        "wednesday": "W",
+        "thursday": "T",
+        "friday": "F",
+        "saturday": "S",
+        "sunday": "S"
+      }
+    },
+    "scheduledTable": {
+      "callId": "Call Id",
+      "status": "Status",
+      "queuedAt": "Queued At",
+      "triggerAt": "Trigger At",
+      "scheduledAt": "Scheduled At",
+      "type": "Type",
+      "attempts": "Attempts",
+      "assistant": "Assistant",
+      "action": "Action",
+      "viewDetails": "View Details",
+      "cancelSchedule": "Cancel Schedule"
+    },
+    "executionTable": {
+      "callId": "Call Id",
+      "status": "Status",
+      "from": "From",
+      "to": "To",
+      "startedAt": "Started At",
+      "endedAt": "Ended At",
+      "duration": "Duration"
+    },
+    "scheduleView": {
+      "loading": "Loading schedule details...",
+      "loadFailed": "Unable to load schedule details.",
+      "title": "Schedule Details",
+      "cancelSchedule": "Cancel Schedule",
+      "scheduleInfo": "Schedule Information",
+      "assistantInfo": "Assistant Information",
+      "executionHistory": "Call Execution History",
+      "confirmTitle": "Are you sure?",
+      "confirmText": "This scheduled call will be deleted permanently!",
+      "confirmDelete": "Yes, delete it!",
+      "deletedTitle": "Deleted!",
+      "deletedText": "Scheduled call has been removed.",
+      "deleteFailedTitle": "Delete failed",
+      "deleteFailedText": "Unable to delete the scheduled call. Please try again.",
+      "fields": {
+        "scheduleId": "Schedule ID",
+        "status": "Status",
+        "queueType": "Queue Type",
+        "attempts": "Attempts",
+        "scheduledAt": "Scheduled At",
+        "queuedAt": "Queued At",
+        "triggeredAt": "Triggered At",
+        "assistantName": "Assistant Name",
+        "assistantType": "Assistant Type",
+        "assistantId": "Assistant ID"
+      }
+    },
+    "phoneCreate": {
+      "title": "Buy a Number",
+      "selectCountry": "Select Country",
+      "numberType": "Number Type",
+      "loadingNumbers": "Loading phone numbers...",
+      "continue": "Continue with Selected Number",
+      "selectOne": "Please select one phone number",
+      "purchased": "Phone number purchased successfully",
+      "confirmTitle": "Confirm Phone Number",
+      "confirmBody": "Please confirm the phone number you want to purchase.",
+      "selectedNumber": "Selected Phone Number",
+      "type": "Type",
+      "price": "Price",
+      "purchasing": "Purchasing...",
+      "confirmPurchase": "Confirm & Purchase"
+    },
+    "logs": {
+      "title": "Call Logs",
+      "selectDateRange": "Select date range",
+      "selectCallType": "Select Call Type",
+      "selectCallStatus": "Select Call Status",
+      "selectAgent": "Select Agent",
+      "unnamedAgent": "Unnamed Agent",
+      "confirmTitle": "Are you sure?",
+      "confirmText": "This call log will be deleted permanently!",
+      "confirmDelete": "Yes, delete it!",
+      "deleted": "Call Log has been removed.",
+      "deleteFailedTitle": "Delete failed",
+      "deleteFailedText": "Unable to delete the call log. Please try again."
+    },
+    "logsTable": {
+      "callId": "Call Id",
+      "date": "Date",
+      "agent": "Agent",
+      "callStatus": "Call Status",
+      "fromTo": "From -> To",
+      "duration": "Duration",
+      "action": "Action",
+      "viewCallLog": "View Call Log"
+    },
+    "callLog": {
+      "loading": "Loading call details...",
+      "errorTitle": "Unable to load call details",
+      "errorBody": "We couldn't retrieve this call record. Please try again or go back to the call logs.",
+      "backToLogs": "Back to Call Logs",
+      "tryAgain": "Try Again",
+      "title": "Call Details",
+      "exit": "Exit",
+      "sections": {
+        "info": "Call Information",
+        "recording": "Recording",
+        "transcript": "Transcript"
+      },
+      "fields": {
+        "callId": "Call ID",
+        "assistantName": "Assistant Name",
+        "assistantId": "Assistant ID",
+        "callStatus": "Call Status",
+        "callType": "Call Type",
+        "from": "From",
+        "to": "To",
+        "duration": "Duration",
+        "startTime": "Start Time",
+        "endTime": "End Time",
+        "endReason": "End Reason"
+      },
+      "audioUnsupported": "Your browser does not support the audio element.",
+      "recordingUnavailable": "Recording is not available",
+      "searchTranscript": "Search in transcript...",
+      "loadingTranscript": "Loading transcript...",
+      "transcriptLoadFailed": "Unable to load transcript.",
+      "noTranscript": "No transcript available.",
+      "caller": "Caller",
+      "aiAssistant": "AI Assistant"
+    }
+  },
+  "leadsB": {
+    "allLeads": {
+      "search": "Search...",
+      "cols": {
+        "name": "Name",
+        "platform": "Platform",
+        "leadType": "Lead Type",
+        "complaint": "Chief Complaint",
+        "specialty": "Specialty",
+        "status": "Status",
+        "score": "Score",
+        "action": "Action"
+      },
+      "converted": {
+        "aria": "Lead converted",
+        "tooltip": "This lead has been converted."
+      },
+      "filters": {
+        "title": "Filters",
+        "status": "Status",
+        "source": "Source",
+        "leadType": "Lead Type",
+        "specialty": "Specialty",
+        "referring": "Referring",
+        "insurance": "Insurance",
+        "gender": "Gender",
+        "lifecycle": "Lifecycle",
+        "score": "Score",
+        "created": "Created",
+        "min": "Min",
+        "max": "Max",
+        "to": "to",
+        "all": "All",
+        "clear": "Clear",
+        "apply": "Apply"
+      },
+      "leadTypes": {
+        "patient": "Patient",
+        "corporate": "Corporate",
+        "medical_tourism": "Medical Tourism",
+        "referral_partner": "Referral Partner",
+        "insurance": "Insurance",
+        "empanelment": "Empanelment"
+      },
+      "specialties": {
+        "cardiology": "Cardiology",
+        "orthopedics": "Orthopedics",
+        "neurology": "Neurology",
+        "oncology": "Oncology"
+      },
+      "genders": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      },
+      "lifecycle": {
+        "enquiry": "Enquiry",
+        "scheduled": "Scheduled",
+        "consulted": "Consulted",
+        "proposed": "Proposed",
+        "admitted": "Admitted",
+        "treated": "Treated",
+        "lost": "Lost"
+      },
+      "pagination": {
+        "showing": "Showing <strong>{{page}}</strong> of <strong>{{total}}</strong> page(s)",
+        "rows": "Rows:"
+      },
+      "delete": {
+        "title": "Delete Lead",
+        "confirm": "Are you sure you want to delete this lead?",
+        "lead": "Lead",
+        "warning": "This action cannot be undone.",
+        "deleting": "Deleting...",
+        "yes": "Yes, Delete it"
+      }
+    },
+    "detail": {
+      "title": "Lead Detail",
+      "scoreLabel": "Score",
+      "convertLead": "Convert Lead",
+      "converted": "Converted",
+      "patientInfo": "Patient information",
+      "side": {
+        "email": "Email",
+        "phone": "Phone",
+        "mobile": "Mobile",
+        "stage": "Stage",
+        "score": "Score",
+        "source": "Source",
+        "campaign": "Campaign",
+        "created": "Created",
+        "owner": "Owner",
+        "tags": "Tags:",
+        "noTags": "No tags"
+      },
+      "tabs": {
+        "overview": "Overview",
+        "notes": "Notes",
+        "activities": "Activities",
+        "customFields": "Custom Fields",
+        "tags": "Tags",
+        "appointment": "Appointment",
+        "clinicalTimeline": "Clinical Timeline",
+        "history": "History"
+      },
+      "overview": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "phone": "Phone",
+        "email": "Email",
+        "status": "Status",
+        "address": "Address",
+        "lifecycle": "Lifecycle",
+        "source": "Source",
+        "clinicalInfo": "Patient / Clinical Information",
+        "leadType": "Lead Type",
+        "chiefComplaint": "Chief Complaint",
+        "insuranceProvider": "Insurance Provider",
+        "preferredLanguage": "Preferred Language",
+        "gender": "Gender",
+        "specialtyInterest": "Specialty Interest",
+        "policyNumber": "Policy Number",
+        "estTreatmentValue": "Est. Treatment Value",
+        "dateOfBirth": "Date of Birth",
+        "referringDoctor": "Referring Doctor",
+        "nationality": "Nationality",
+        "age": "Age"
+      },
+      "convert": {
+        "createFrom": "Create from this lead:",
+        "contact": "Contact",
+        "account": "Account",
+        "deal": "Deal",
+        "createPatient": "Create Patient",
+        "scheduleAppointment": "Schedule Appointment",
+        "accountDetails": "Account Details",
+        "newAccountName": "New Account Name",
+        "newAccountPlaceholder": "e.g. Acme Corp",
+        "existingAccount": "Or use Existing Account",
+        "dealDetails": "Deal Details",
+        "dealName": "Deal Name",
+        "dealNamePlaceholder": "e.g. Knee Surgery – Patient",
+        "dealAmount": "Deal Amount",
+        "pipeline": "Pipeline *",
+        "dealStage": "Deal Stage *",
+        "converting": "Converting..."
+      },
+      "leadTypes": {
+        "patient": "Patient",
+        "corporate": "Corporate",
+        "medical_tourism": "Medical Tourism",
+        "referral_partner": "Referral Partner",
+        "insurance": "Insurance",
+        "empanelment": "Empanelment"
+      },
+      "specialties": {
+        "cardiology": "Cardiology",
+        "orthopedics": "Orthopedics",
+        "neurology": "Neurology",
+        "oncology": "Oncology"
+      },
+      "genders": {
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "prefer_not_to_say": "Prefer not to say"
+      },
+      "lifecycle": {
+        "enquiry": "Enquiry",
+        "scheduled": "Scheduled",
+        "consulted": "Consulted",
+        "proposed": "Proposed",
+        "admitted": "Admitted",
+        "treated": "Treated",
+        "lost": "Lost"
+      }
+    },
+    "appointment": {
+      "loading": "Loading appointments...",
+      "title": "Appointments",
+      "newAppointment": "New Appointment",
+      "empty": {
+        "title": "No appointments found",
+        "hint": "Click New Appointment to schedule one"
+      },
+      "schedule": "Schedule Appointment",
+      "scheduling": "Scheduling...",
+      "sections": {
+        "clinical": "Clinical Information",
+        "providerLocation": "Provider & Location",
+        "dateTime": "Select Date & Time"
+      },
+      "fields": {
+        "speciality": "Speciality",
+        "service": "Service",
+        "subService": "Sub-Service",
+        "provider": "Doctor / Provider",
+        "location": "Location",
+        "clinicType": "Clinic Type"
+      },
+      "placeholders": {
+        "speciality": "Select speciality",
+        "service": "Select service",
+        "subService": "Select sub-service",
+        "provider": "Select provider",
+        "location": "Select location",
+        "clinicType": "Select clinic type"
+      },
+      "duration": "Duration (minutes)",
+      "min": "min",
+      "available": "Available",
+      "notAvailable": "Not available",
+      "days": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      },
+      "slotsFor": "Available slots for",
+      "noSlots": "No available slots for this date",
+      "selectDateHint": "Select a date to see time slots",
+      "selected": "Selected",
+      "at": "at",
+      "selectProviderHint": "Select a Doctor / Provider to see the schedule",
+      "reasonForVisit": "Reason for Visit",
+      "reasonPlaceholder": "e.g. Follow-up consultation, Cardiac check-up...",
+      "notes": "Appointment Notes",
+      "notesPlaceholder": "Add any notes for the appointment...",
+      "noPatient": {
+        "label": "Note:",
+        "text": "No linked patient found for this lead. The appointment will be scheduled without a patient ID. Convert the lead first to link a patient."
+      },
+      "validation": {
+        "dateSlot": "Please select a date and time slot.",
+        "speciality": "Please select a speciality.",
+        "provider": "Please select a doctor / provider."
+      }
+    }
+  },
+  "leadsC": {
+    "activities": {
+      "loading": "Loading activities...",
+      "loadFailed": "Failed to load activities",
+      "title": "Activities",
+      "addActivity": "Add Activity",
+      "emptyTitle": "No activities yet",
+      "emptyHint": "Start by creating a new activity for this lead.",
+      "createActivity": "Create Activity",
+      "creating": "Creating...",
+      "sections": {
+        "info": "Activity Info",
+        "dates": "Dates",
+        "reminder": "Reminder"
+      },
+      "fields": {
+        "type": "Activity Type",
+        "subject": "Subject",
+        "priority": "Priority",
+        "status": "Status",
+        "duration": "Duration",
+        "durationUnit": "minutes",
+        "assignTo": "Assign To",
+        "startDate": "Start Date",
+        "dueDate": "Due Date",
+        "setReminder": "Set Reminder",
+        "reminderDateTime": "Reminder Date & Time",
+        "description": "Description",
+        "outcome": "Outcome"
+      },
+      "placeholders": {
+        "selectType": "Select type…",
+        "selectPriority": "Select priority…",
+        "selectStatus": "Select status…",
+        "selectAssignee": "Select assignee…",
+        "subject": "e.g. Follow-up call with patient",
+        "duration": "e.g. 30",
+        "description": "Add any additional notes or context about this activity…",
+        "outcome": "Enter activity outcome..."
+      },
+      "validation": {
+        "typeRequired": "Activity type is required",
+        "subjectRequired": "Subject is required",
+        "priorityRequired": "Priority is required",
+        "statusRequired": "Status is required",
+        "assigneeRequired": "Assignee is required",
+        "durationInvalid": "Only positive whole numbers are allowed",
+        "startRequired": "Start date is required",
+        "startFuture": "Start date & time must be in the future",
+        "startBeforeDue": "Start date must be before due date",
+        "dueAfterStart": "Due date must be after start date",
+        "duePast": "Due date cannot be in the past"
+      },
+      "delete": {
+        "title": "Delete Activity",
+        "confirm": "Are you sure you want to delete this activity?",
+        "warning": "Deleting this activity will remove it permanently.",
+        "yesDelete": "Yes, Delete",
+        "deleting": "Deleting..."
+      },
+      "complete": {
+        "title": "Complete Activity",
+        "completing": "Completing..."
+      },
+      "type": {
+        "call": "Call",
+        "email": "Email",
+        "meeting": "Meeting",
+        "task": "Task",
+        "note": "Note",
+        "appointment": "Appointment"
+      },
+      "priority": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      },
+      "status": {
+        "pending": "Pending",
+        "in_progress": "In Progress",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      }
+    },
+    "customFields": {
+      "title": "Custom Fields",
+      "fieldCount_one": "{{count}} field",
+      "fieldCount_other": "{{count}} fields",
+      "empty": "No custom field values yet",
+      "addTitle": "Add Custom Field Value",
+      "selectField": "Select Field",
+      "chooseField": "-- Choose a field --",
+      "existingFields": "Existing Fields",
+      "newFields": "New Fields",
+      "noneConfigured": "No active custom fields configured",
+      "value": "Value",
+      "valueLower": "value",
+      "enterValue": "Enter {{label}}…",
+      "type": {
+        "text": "text",
+        "number": "number",
+        "date": "date",
+        "boolean": "boolean",
+        "select": "select"
+      }
+    },
+    "detail": {
+      "leadFallback": "Lead",
+      "patientInfo": "Patient Information",
+      "clinicalInfo": "Patient / Clinical Information",
+      "noTags": "No tags",
+      "age": "Age: {{age}}",
+      "tabs": {
+        "overview": "Overview",
+        "notes": "Notes",
+        "activities": "Activities",
+        "customFields": "Custom Fields",
+        "tags": "Tags",
+        "appointment": "Appointment"
+      },
+      "fields": {
+        "email": "Email",
+        "phone": "Phone",
+        "mobile": "Mobile",
+        "score": "Score",
+        "source": "Source",
+        "created": "Created",
+        "owner": "Owner",
+        "tags": "Tags",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "status": "Status",
+        "address": "Address",
+        "lifecycle": "Lifecycle",
+        "leadType": "Lead Type",
+        "chiefComplaint": "Chief Complaint",
+        "insuranceProvider": "Insurance Provider",
+        "preferredLanguage": "Preferred Language",
+        "gender": "Gender",
+        "specialtyInterest": "Specialty Interest",
+        "policyNumber": "Policy Number",
+        "estTreatmentValue": "Est. Treatment Value",
+        "dateOfBirth": "Date of Birth",
+        "referringDoctor": "Referring Doctor",
+        "nationality": "Nationality"
+      }
+    },
+    "import": {
+      "title": "Import Leads",
+      "uploadingFile": "Uploading file...",
+      "dragDrop": "Drag & Drop CSV file",
+      "or": "or",
+      "browse": "Browse File",
+      "supported": "Supported: CSV only",
+      "maxSize": "Max Size:",
+      "csvOnlyAlert": "Only CSV file allowed",
+      "upload": "Upload",
+      "uploading": "Uploading...",
+      "completed": "Import Completed",
+      "totalRows": "Total Rows",
+      "success": "Success",
+      "duplicates": "Duplicates",
+      "failed": "Failed",
+      "viewDuplicates": "View Duplicates",
+      "hideDuplicates": "Hide Duplicates",
+      "duplicateRecords": "Duplicate Records",
+      "row": "Row",
+      "email": "Email",
+      "phone": "Phone",
+      "reason": "Reason",
+      "done": "Done"
+    },
+    "tags": {
+      "title": "Tags",
+      "assignedCount_one": "{{count}} assigned",
+      "assignedCount_other": "{{count}} assigned",
+      "empty": "No tags assigned yet",
+      "removeTag": "Remove tag",
+      "assignTitle": "Assign Tag",
+      "selectPlaceholder": "Select a tag…",
+      "assign": "Assign"
+    }
+  },
+  "settingsB": {
+    "referringDoctors": {
+      "pageTitle": "Referring Doctors",
+      "addBtn": "Add Referring Doctor",
+      "exit": "Exit",
+      "saveDoctor": "Save Doctor",
+      "updateDoctor": "Update Doctor",
+      "updating": "Updating...",
+      "yesDelete": "Yes, Delete it",
+      "deleting": "Deleting...",
+      "addTitle": "Add Referring Doctor",
+      "editTitle": "Edit Referring Doctor",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Enter full name.",
+      "specialty": "Specialty",
+      "specialtyPlaceholder": "Enter specialty.",
+      "clinicHospital": "Clinic / Hospital",
+      "clinicHospitalPlaceholder": "Enter clinic or hospital name.",
+      "phone": "Phone",
+      "email": "Email",
+      "emailPlaceholder": "Enter email.",
+      "regNumber": "Reg. Number",
+      "regNumberPlaceholder": "Enter registration number.",
+      "notesPlaceholder": "Enter notes.",
+      "activeStatus": "Active Status",
+      "colName": "Doctor Name",
+      "colSpecialty": "Specialty",
+      "colHospital": "Clinic / Hospital",
+      "colPhone": "Phone",
+      "colEmail": "Email",
+      "colRegNumber": "Reg. Number",
+      "colActive": "Active",
+      "colAction": "Action",
+      "active": "Active",
+      "inactive": "Inactive",
+      "showing": "Showing {{page}} of {{total}} pages",
+      "deleteTitle": "Delete Referring Doctor",
+      "deleteConfirm": "Are you sure you want to delete this doctor?",
+      "deleteDoctor": "Doctor",
+      "deleteWarning": "This action cannot be undone.",
+      "validation": {
+        "nameRequired": "Name is required",
+        "specialtyRequired": "Specialty is required",
+        "phoneRequired": "Phone is required",
+        "phoneDigits": "Phone must be 10 digits (numbers only)",
+        "emailInvalid": "Enter a valid email address"
+      }
+    },
+    "insuranceProviders": {
+      "pageTitle": "Insurance Providers",
+      "addBtn": "Add Provider",
+      "exit": "Exit",
+      "saveProvider": "Save Provider",
+      "updateProvider": "Update Provider",
+      "updating": "Updating...",
+      "yesDelete": "Yes, Delete it",
+      "deleting": "Deleting...",
+      "addTitle": "Add Insurance Provider",
+      "editTitle": "Edit Insurance Provider",
+      "providerName": "Provider Name",
+      "providerNamePlaceholder": "Enter provider name.",
+      "providerCode": "Provider Code",
+      "providerCodePlaceholder": "Enter provider code.",
+      "contactPerson": "Contact Person",
+      "contactPersonPlaceholder": "Enter contact person.",
+      "phone": "Phone",
+      "email": "Email",
+      "emailPlaceholder": "Enter email.",
+      "notesPlaceholder": "Enter notes.",
+      "activeStatus": "Active Status",
+      "colProviderName": "Provider Name",
+      "colCode": "Code",
+      "colContactPerson": "Contact Person",
+      "colPhone": "Phone",
+      "colEmail": "Email",
+      "colActive": "Active",
+      "colAction": "Action",
+      "active": "Active",
+      "inactive": "Inactive",
+      "showing": "Showing {{page}} of {{total}} pages",
+      "deleteTitle": "Delete Insurance Provider",
+      "deleteConfirm": "Are you sure you want to delete this provider?",
+      "deleteProvider": "Provider",
+      "deleteWarning": "This action cannot be undone.",
+      "validation": {
+        "providerNameRequired": "Provider Name is required",
+        "providerCodeRequired": "Provider Code is required",
+        "contactPersonRequired": "Contact Person is required",
+        "phoneRequired": "Phone is required",
+        "phoneDigits": "Phone must be exactly 10 digits",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Invalid email address"
+      }
+    },
+    "leadStatuses": {
+      "title": "Lead Status",
+      "addStatus": "Add Status",
+      "editStatus": "Edit Lead Status",
+      "createStatus": "Add Lead Status",
+      "statusName": "Status Name",
+      "statusCode": "Status Code",
+      "color": "Color",
+      "order": "Order",
+      "defaultStatus": "Default Status",
+      "activeStatus": "Active Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "exit": "Exit",
+      "save": "Save Status",
+      "update": "Update Status",
+      "updating": "Updating...",
+      "statusNamePlaceholder": "Enter Status Name.",
+      "statusCodePlaceholder": "Enter Status Code.",
+      "orderPlaceholder": "Enter Status Order.",
+      "deleteTitle": "Delete Lead Status",
+      "deleteDesc": "Are you sure you want to delete this lead status?",
+      "deleteConfirm": "Yes, Delete it",
+      "deleting": "Deleting...",
+      "warning": "This action cannot be undone.",
+      "statusLabel": "Status",
+      "showing": "Showing {{page}} of {{total}} pages",
+      "action": "Action",
+      "code": "Code",
+      "validation": {
+        "statusNameRequired": "Status Name is required",
+        "statusCodeRequired": "Status Code is required",
+        "colorRequired": "Color is required",
+        "colorInvalid": "Enter a valid hex color (e.g. #fff or #ffffff)",
+        "orderRequired": "Order is required"
+      }
+    }
+  },
+  "leadsA": {
+    "create": {
+      "title": {
+        "create": "Create Lead",
+        "update": "Update Lead"
+      },
+      "sections": {
+        "patientInfo": "Patient Info",
+        "contactInfo": "Contact Info",
+        "clinicalInfo": "Clinical Info",
+        "referralInsurance": "Referral & Insurance",
+        "corporateInfo": "Corporate Info",
+        "leadClassification": "Lead Classification",
+        "address": "Address (Optional)",
+        "description": "Description"
+      },
+      "fields": {
+        "leadType": "Lead Type",
+        "gender": "Gender",
+        "dob": "Date of Birth",
+        "age": "Age",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "phone": "Phone",
+        "mobile": "Mobile",
+        "jobTitle": "Job Title",
+        "website": "Website",
+        "chiefComplaint": "Chief Complaint",
+        "specialtyInterest": "Specialty Interest",
+        "estTreatmentValue": "Est. Treatment Value (SAR)",
+        "referringDoctor": "Referring Doctor",
+        "insuranceProvider": "Insurance Provider",
+        "policyNumber": "Policy Number",
+        "nationality": "Nationality",
+        "language": "Language",
+        "companyName": "Company Name",
+        "industry": "Industry",
+        "leadStatus": "Lead Status",
+        "leadSource": "Lead Source",
+        "lifecycle": "Lifecycle",
+        "score": "Score",
+        "statusColor": "Status Color",
+        "addressLine1": "Address Line 1",
+        "addressLine2": "Address Line 2",
+        "country": "Country",
+        "state": "State",
+        "city": "City",
+        "zip": "ZIP",
+        "notes": "Notes"
+      },
+      "placeholders": {
+        "age": "Enter age",
+        "firstName": "Ramesh",
+        "lastName": "Kumar",
+        "email": "Enter Email",
+        "jobTitle": "Manager",
+        "enter": "Enter",
+        "companyName": "Company Name",
+        "score": "0-100",
+        "notes": "Enter description (max 1000 characters)"
+      },
+      "errors": {
+        "dobRequired": "Date of Birth is required",
+        "firstNameRequired": "First Name is required",
+        "emailInvalid": "Please enter a valid email address",
+        "websiteInvalid": "Please enter a valid website URL",
+        "amountInvalid": "Enter a valid amount (max 2 decimal places)",
+        "scoreNumeric": "Only numbers are allowed",
+        "scoreRange": "Score must be between 0 and 100",
+        "zipInvalid": "ZIP code must be at least 5 digits",
+        "notesMax": "Notes cannot exceed 1000 characters"
+      },
+      "options": {
+        "leadType": {
+          "patient": "Patient",
+          "corporate": "Corporate",
+          "medical_tourism": "Medical Tourism",
+          "referral_partner": "Referral Partner",
+          "insurance": "Insurance",
+          "empanelment": "Empanelment"
+        },
+        "gender": {
+          "male": "Male",
+          "female": "Female",
+          "other": "Other"
+        },
+        "lifecycle": {
+          "enquiry": "Enquiry",
+          "scheduled": "Scheduled",
+          "consulted": "Consulted",
+          "proposed": "Proposed",
+          "admitted": "Admitted",
+          "treated": "Treated",
+          "cancelled": "Cancelled",
+          "noshow": "No Show",
+          "lost": "Lost"
+        },
+        "language": {
+          "english": "English",
+          "arabic": "Arabic",
+          "hindi": "Hindi"
+        },
+        "industry": {
+          "healthcare": "Healthcare",
+          "finance": "Finance",
+          "technology": "Technology",
+          "manufacturing": "Manufacturing"
+        }
+      },
+      "includeExternalDoctors": "Include External Doctors",
+      "duplicate": {
+        "title": "Duplicate Lead Detected",
+        "subtitle": "Similar lead information already exists in the system.",
+        "notice": "Please review the existing lead records before creating a new one.",
+        "createAnyway": "Create Anyway"
+      }
+    },
+    "convert": {
+      "title": "Convert Lead",
+      "converting": "Converting...",
+      "createFrom": "Create from this lead:",
+      "createPatient": "Create Patient",
+      "scheduleAppointment": "Schedule Appointment",
+      "patientDetails": "Patient Details",
+      "nationality": "Nationality",
+      "residency": "Residency",
+      "appointmentDetails": "Appointment Details",
+      "appointmentConfigured": "Appointment Configured",
+      "configureAppointment": "Configure Appointment",
+      "dateLabel": "Date:",
+      "timeLabel": "Time:",
+      "notesLabel": "Notes:",
+      "days": {
+        "sun": "Sun",
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat"
+      },
+      "modal": {
+        "title": "Schedule Appointment",
+        "clinicalInfo": "Clinical Information",
+        "speciality": "Speciality",
+        "selectSpeciality": "Select speciality",
+        "service": "Service",
+        "selectService": "Select service",
+        "subService": "Sub-Service",
+        "selectSubService": "Select sub-service",
+        "providerLocation": "Provider & Location",
+        "provider": "Doctor / Provider",
+        "selectProvider": "Select provider",
+        "location": "Location",
+        "selectLocation": "Select location",
+        "clinicType": "Clinic Type",
+        "selectClinicType": "Select clinic type",
+        "selectDateTime": "Select Date & Time",
+        "available": "Available",
+        "viewSlotsFor": "Click to view slots for {{day}}",
+        "notAvailable": "Not available",
+        "selected": "Selected:",
+        "selectedSummary": "{{date}} at <strong>{{time}}</strong>",
+        "selectProviderHint": "Select a Doctor / Provider to see the schedule",
+        "notes": "Appointment Notes",
+        "notesPlaceholder": "Add any notes for the appointment...",
+        "save": "Save Appointment Details"
+      },
+      "errors": {
+        "nationalityRequired": "Nationality is required",
+        "residencyRequired": "Residency is required",
+        "configureAppointment": "Please configure the appointment details",
+        "providerRequired": "Provider is required",
+        "specialityRequired": "Speciality is required",
+        "serviceRequired": "Service is required",
+        "subServiceRequired": "Sub-Service is required",
+        "doctorRequired": "Doctor / Provider is required",
+        "locationRequired": "Location is required",
+        "clinicTypeRequired": "Clinic type is required",
+        "selectDate": "Please select an appointment date",
+        "selectTimeSlot": "Please select a time slot",
+        "fillRequired": "Please fill all required fields"
+      }
+    }
+  },
+  "dashboardHome": {
+    "welcomeBack": "Welcome Back! Admin",
+    "newLead": "New Lead",
+    "addActivity": "Add Activity",
+    "stats": {
+      "activeCampaigns": "Active Campaigns",
+      "totalLeads": "Total Leads",
+      "connectedAccounts": "Connected Accounts",
+      "newThisMonth": "New This Month"
+    }
+  },
+  "hisAIA": {
+    "agents": {
+      "title": "My Agents",
+      "newAgent": "New Agent",
+      "exit": "Exit",
+      "pageName": "Agent",
+      "menu": {
+        "voice": {
+          "title": "Voice Agent",
+          "description": "Used for phone calls and voice interactions."
+        },
+        "chat": {
+          "title": "Chat Agent",
+          "description": "Used for messaging and live chats."
+        },
+        "import": {
+          "title": "Import from JSON",
+          "description": "Upload a JSON agent configuration file."
+        }
+      },
+      "typeFilter": {
+        "all": "All Types",
+        "inbound": "Inbound",
+        "outbound": "Outbound"
+      },
+      "agentTypes": {
+        "inbound": {
+          "title": "Inbound",
+          "description": "For incoming calls"
+        },
+        "outbound": {
+          "title": "Outbound",
+          "description": "For outcoming calls"
+        },
+        "voice_widget": {
+          "title": "Voice Widget",
+          "description": "Embeddable widget"
+        }
+      },
+      "editingModes": {
+        "prompt_builder": {
+          "title": "Prompt Builder",
+          "description": "Write a single prompt to define your agent's behavior."
+        },
+        "flow_designer": {
+          "title": "Flow Designer",
+          "description": "Design structured dialogue path with nodes and conditions."
+        }
+      },
+      "languageNames": {
+        "english": "English",
+        "arabic": "Arabic"
+      },
+      "chooseType": "Choose the type of agent",
+      "inboundOptions": {
+        "appointment": "Appointment",
+        "followup": "Followup",
+        "speciality": "Speciality",
+        "universal": "Universal"
+      },
+      "selectEditingMode": "Choose How to Build Your Agent",
+      "createAgent": "Create Agent",
+      "delete": {
+        "confirmTitle": "Are you sure?",
+        "confirmText": "This agent will be deleted permanently!",
+        "confirmButton": "Yes, delete it!",
+        "doneTitle": "Deleted!",
+        "doneText": "Agent has been removed.",
+        "failedTitle": "Delete failed",
+        "failedFallback": "Unable to delete the agent. Please try again."
+      }
+    },
+    "details": {
+      "header": {
+        "assistantNameAria": "Assistant name",
+        "editNameAria": "Edit assistant name",
+        "defaultInbound": "My Inbound Assistant",
+        "defaultOutbound": "My Outbound Assistant",
+        "noPhoneNumber": "No Phone Number",
+        "settings": "Settings",
+        "editAvailability": "Edit Availability",
+        "test": "Test",
+        "webCall": "Web Call",
+        "phoneCall": "Phone Call",
+        "chat": "Chat",
+        "update": "Update",
+        "moreActions": "More actions"
+      },
+      "alerts": {
+        "selectVoice": "Please select a voice.",
+        "selectPhone": "Please select a phone number.",
+        "noChanges": "No changes to update.",
+        "updated": "Assistant updated successfully!",
+        "missingId": "Assistant was created, but its ID was not returned by the API.",
+        "saved": "Assistant saved successfully!",
+        "saveFailed": "Unable to save assistant. Please try again.",
+        "saveFirst": "Please save the assistant first."
+      },
+      "greeting": {
+        "title": "Greeting Message",
+        "agentFirst": "Agent speaks first",
+        "humanFirst": "Human speaks first",
+        "autoGenerated": "Automatically generated greeting",
+        "configure": "Configure",
+        "agentDescription": "The agent will initiate the conversation with a friendly greeting message to manage user expectations.",
+        "humanDescription": "The agent will wait for the caller to speak before starting the conversation.",
+        "message": "Message",
+        "messageHelp": "The first message your agent will say",
+        "placeholder": "Hey, you've called to [company]. How may I assist you today?"
+      },
+      "prompt": {
+        "title": "Prompt",
+        "guidelines": "Prompting Guidelines",
+        "preCallVariables": "Pre-call variables",
+        "actionResults": "Action results",
+        "actions": "Actions",
+        "aria": "Agent prompt"
+      },
+      "settings": {
+        "title": "Global Settings",
+        "closeAria": "Close settings",
+        "items": {
+          "general": "General",
+          "voice": "Voice",
+          "end_call": "End-Call Reasons",
+          "security": "Security & Compliance",
+          "knowledge": "Knowledge & Memory",
+          "call": "Call Configuration"
+        }
+      },
+      "general": {
+        "attachPhoneNumber": "Attach Phone Number",
+        "selectPhoneNumber": "Select phone number",
+        "unnamedNumber": "Unnamed number",
+        "language": "Language",
+        "languageHelp": "The language your agent understands and speaks.",
+        "languagePlaceholder": "Select language",
+        "aiModel": "AI Model",
+        "aiModelHelp": "The AI model used to generate responses.",
+        "timezone": "Timezone"
+      },
+      "voice": {
+        "label": "Voice",
+        "select": "Select a voice",
+        "choose": "Choose a voice for your agent",
+        "idLabel": "ID",
+        "speed": "Speed",
+        "speedHelp": "Adjust the agent speed.",
+        "stability": "Stability",
+        "stabilityHelp": "Adjust the agent stability.",
+        "similarity": "Similarity",
+        "similarityHelp": "Adjust the agent similarity.",
+        "unnamed": "Unnamed voice",
+        "defaultDescription": "Natural conversational voice"
+      },
+      "security": {
+        "saveRecordings": "Save Recordings",
+        "saveRecordingsHelp": "Store recordings for later review.",
+        "saveTranscripts": "Save Transcripts",
+        "saveTranscriptsHelp": "Store written call transcripts."
+      },
+      "endCall": {
+        "description": "Define specific situations when the agent should end the call. These can be triggered at any point during a conversation.",
+        "removeAria": "Remove {{reason}}",
+        "placeholder": "e.g., “No response from customer”",
+        "enter": "Enter"
+      },
+      "webCall": {
+        "title": "Web Call",
+        "closeAria": "Close web call",
+        "transferNote": "Please note call transfer is not supported in Webcall.",
+        "start": "Start Web Call",
+        "connecting": "Connecting Web Call...",
+        "settingUp": "Setting up the live audio stream",
+        "toggleMic": "Toggle microphone",
+        "volumeAria": "Call volume",
+        "end": "End Call"
+      },
+      "voiceModal": {
+        "title": "Select Voice",
+        "filters": "Filters",
+        "language": "Language",
+        "accent": "Accent",
+        "gender": "Gender",
+        "allLanguages": "All languages",
+        "allAccents": "All accents",
+        "all": "All",
+        "female": "Female",
+        "male": "Male",
+        "searchPlaceholder": "Search voice name or ID...",
+        "clearSearchAria": "Clear voice search",
+        "noMatch": "No voices match these filters.",
+        "languageLabel": "Language: {{value}}",
+        "accentLabel": "Accent: {{value}}",
+        "previewAria": "Preview {{name}}"
+      },
+      "accents": {
+        "american": "American",
+        "british": "British",
+        "australian": "Australian",
+        "saudi": "Saudi",
+        "none": "None"
+      },
+      "genders": {
+        "female": "Female",
+        "male": "Male",
+        "not_specified": "Not specified"
+      },
+      "voiceLanguages": {
+        "english": "English",
+        "arabic": "Arabic"
+      },
+      "attach": {
+        "knowledgeTitle": "Attach Knowledge Base",
+        "memoryTitle": "Attach Memory Group",
+        "add": "Add",
+        "searchKnowledge": "Search knowledge base...",
+        "searchMemory": "Search memory group...",
+        "refreshAria": "Refresh list",
+        "insightEngine": "Insight engine",
+        "oneDocument": "1 Document",
+        "noMemory": "No memory groups found",
+        "noMemoryDesc": "Memory groups for your agents will be displayed here."
+      }
+    }
+  },
+  "settingsA": {
+    "pipelines": {
+      "title": "Pipelines",
+      "newPipeline": "New Pipeline",
+      "exit": "Exit",
+      "listTitle": "Pipelines",
+      "noPipelines": "No pipelines found.",
+      "defaultTag": "(Default)",
+      "defaultType": "Pipeline",
+      "stages": "Stages",
+      "addStage": "Add Stage",
+      "showing": "Showing {{from}} to {{to}} of {{total}} items",
+      "activeStatus": "Active Status",
+      "saveNow": "Save Now",
+      "columns": {
+        "stage": "Stage",
+        "code": "Code",
+        "order": "Order",
+        "winProbability": "Win Probability",
+        "status": "Status"
+      },
+      "stageStatus": {
+        "won": "Won",
+        "closed": "Closed",
+        "open": "Open"
+      },
+      "pipelineDialog": {
+        "addTitle": "Add Pipeline",
+        "editTitle": "Edit Pipeline",
+        "name": "Pipeline Name",
+        "namePlaceholder": "Enter Pipeline Name.",
+        "type": "Pipeline Type",
+        "typePlaceholder": "Enter Pipeline Type.",
+        "description": "Description",
+        "descriptionPlaceholder": "Enter Description.",
+        "setDefault": "Set as Default"
+      },
+      "stageDialog": {
+        "addTitle": "Add Stage",
+        "editTitle": "Edit Stage",
+        "name": "Stage Name",
+        "namePlaceholder": "Enter Stage Name.",
+        "code": "Stage Code",
+        "codePlaceholder": "Enter Stage Code.",
+        "order": "Stage Order",
+        "orderPlaceholder": "Enter Order.",
+        "winProbability": "Win Probability (%)",
+        "probabilityPlaceholder": "Enter Probability.",
+        "color": "Stage Color",
+        "isWon": "Is Won Stage",
+        "isClosed": "Is Closed Stage"
+      },
+      "errors": {
+        "pipelineName": "Pipeline name is required",
+        "stageName": "Stage name is required",
+        "stageCode": "Stage code is required",
+        "stageOrder": "Stage order is required",
+        "probability": "Enter value between 0-100",
+        "color": "Color is required"
+      }
+    },
+    "workflows": {
+      "title": "Workflows",
+      "addBtn": "Add Workflow",
+      "exit": "Exit",
+      "saveWorkflow": "Save Workflow",
+      "updateWorkflow": "Update Workflow",
+      "updating": "Updating...",
+      "yesDelete": "Yes, Delete it",
+      "deleting": "Deleting...",
+      "addTitle": "Create Workflow",
+      "editTitle": "Edit Workflow",
+      "workflowName": "Workflow Name",
+      "workflowNamePlaceholder": "Enter Workflow Name",
+      "triggerType": "Trigger Type",
+      "triggerTypePlaceholder": "Select Trigger Type",
+      "triggerCondition": "Trigger Condition",
+      "triggerConditionPlaceholder": "e.g. status == 'Hot'  (leave blank for none)",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter Description",
+      "activeStatus": "Active",
+      "actions": "Actions",
+      "addAction": "Add Action",
+      "noActions": "No actions added yet. Click \"Add Action\" to begin.",
+      "pagesInfo": "Showing {{page}} of {{total}} pages",
+      "actionCount_one": "{{count}} action",
+      "actionCount_other": "{{count}} actions",
+      "deleteTitle": "Delete Workflow",
+      "deleteConfirm": "Are you sure you want to delete this workflow?",
+      "deleteWorkflowName": "Workflow: {{name}}",
+      "deleteWarning": "This action cannot be undone.",
+      "columns": {
+        "workflowName": "Workflow Name",
+        "triggerType": "Trigger Type",
+        "condition": "Condition",
+        "actionsCount": "Actions Count",
+        "executions": "Executions",
+        "status": "Status"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "errors": {
+        "workflowName": "Workflow is required.",
+        "triggerType": "Trigger type is required.",
+        "actions": "Action is required."
+      },
+      "triggerTypes": {
+        "leadcreated": "Lead Created",
+        "statuschanged": "Status Changed",
+        "leadassigned": "Lead Assigned",
+        "leadupdated": "Lead Updated",
+        "datebased": "Date Based",
+        "followupdue": "Follow-up Due"
+      },
+      "actionTypes": {
+        "sendemail": "Send Email",
+        "sendsms": "Send SMS",
+        "assignlead": "Assign Lead",
+        "createactivity": "Create Activity",
+        "addnote": "Add Note",
+        "updatefield": "Update Field",
+        "sendnotification": "Send Notification"
+      },
+      "activityTypes": {
+        "call": "Call",
+        "meeting": "Meeting",
+        "task": "Task"
+      },
+      "params": {
+        "subject": "Subject",
+        "body": "Body",
+        "message": "Message",
+        "title": "Title",
+        "use": "— use",
+        "emailSubjectPlaceholder": "e.g. Welcome to Our Hospital",
+        "emailBodyPlaceholder": "Dear {{token}}, thank you for reaching out.",
+        "smsPlaceholder": "Hi {{token}}, we received your inquiry.",
+        "assignUserId": "Assign to User ID",
+        "userIdPlaceholder": "e.g. 3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "activitySubjectPlaceholder": "e.g. Follow-up call",
+        "activityType": "Activity Type",
+        "dueDays": "Due (days from now)",
+        "noteContent": "Note Content",
+        "notePlaceholder": "Automated note: lead created via web form.",
+        "fieldName": "Field Name",
+        "fieldNamePlaceholder": "e.g. status",
+        "value": "Value",
+        "valuePlaceholder": "e.g. Hot",
+        "notificationTitlePlaceholder": "e.g. New lead assigned",
+        "notificationMessagePlaceholder": "{{token}} needs a follow-up call within 24 hours"
+      }
+    }
+  },
+  "hisAIC": {
+    "callScheduled": {
+      "title": "Scheduled Calls",
+      "pageName": "Scheduled Call",
+      "unnamedAgent": "Unnamed Agent",
+      "cancelled": "Scheduled call cancelled successfully.",
+      "filters": {
+        "dateRange": "Select date range",
+        "status": "Select Call Status",
+        "agent": "Select Agent"
+      },
+      "confirm": {
+        "title": "Are you sure?",
+        "text": "Are you sure you want to cancel this scheduled call?",
+        "yes": "Yes, cancel it!"
+      },
+      "cancelFailed": {
+        "title": "Cancellation failed",
+        "text": "Unable to cancel this scheduled call. Please try again."
+      }
+    },
+    "phoneNumber": {
+      "title": "Active Numbers",
+      "addPhoneNumber": "Phone Number",
+      "exit": "Exit",
+      "delete": "Delete",
+      "selectNumber": "Select {{number}}",
+      "columns": {
+        "country": "Country",
+        "phoneNumber": "Phone Number",
+        "type": "Type",
+        "actions": "Actions",
+        "select": "Select",
+        "price": "Price"
+      },
+      "confirm": {
+        "title": "Are you sure?",
+        "text": "{{number}} will be deleted permanently!",
+        "textGeneric": "This phone number will be deleted permanently!",
+        "yes": "Yes, delete it!"
+      },
+      "deleted": {
+        "title": "Deleted!",
+        "text": "Phone number has been removed."
+      },
+      "deleteFailed": {
+        "title": "Delete failed",
+        "text": "Unable to delete the phone number. Please try again."
+      }
+    },
+    "overview": {
+      "title": "AI Agents Performance",
+      "subtitle": "Monitor call performance and conversion for your AI agents",
+      "selectDateRange": "Select date range",
+      "vsPrevious": "vs previous period",
+      "truncated": "Stats are based on the latest {{count}} calls in this range.",
+      "topPerformers": {
+        "title": "Top 3 Performing Agents",
+        "subtitle": "Based on appointments booked & conversion rate",
+        "empty": "No appointments booked yet"
+      },
+      "duration": {
+        "sec": "{{sec}}s",
+        "minSec": "{{min}}m {{sec}}s"
+      },
+      "kpi": {
+        "totalCalls": "Total Calls",
+        "answeredCalls": "Answered Calls",
+        "missedCalls": "Missed Calls",
+        "appointmentsBooked": "Appointments Booked",
+        "conversionRate": "Conversion Rate",
+        "avgDuration": "Avg. Call Duration"
+      },
+      "appointments": {
+        "title": "Appointment List",
+        "subtitle": "Total appointments booked in the selected date range",
+        "total": "Total Appointments",
+        "empty": "No appointments booked in this range"
+      },
+      "outcomes": {
+        "title": "Call Outcomes",
+        "totalCalls": "Total Calls",
+        "empty": "No calls in this range",
+        "appointment": "Appointment Booked",
+        "interested": "Interested / Follow-up",
+        "notInterested": "Not Interested",
+        "noAnswer": "No Answer",
+        "busy": "Busy",
+        "other": "Other"
+      },
+      "agents": {
+        "title": "Agents Performance",
+        "subtitle": "Overview of calls and appointments for each agent",
+        "unnamed": "Unnamed Agent",
+        "viewLogs": "View Call Logs",
+        "editAgent": "Edit Agent",
+        "columns": {
+          "index": "#",
+          "agentName": "Agent Name",
+          "specialty": "Specialty",
+          "totalCalls": "Total Calls",
+          "answered": "Answered",
+          "missed": "Missed",
+          "appointments": "Appointments",
+          "conversionRate": "Conversion Rate",
+          "avgDuration": "Avg. Duration",
+          "actions": "Actions",
+          "bookedAppointments": "Booked Appointments"
+        }
+      }
+    }
+  }
+}

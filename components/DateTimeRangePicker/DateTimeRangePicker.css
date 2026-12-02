@@ -1,0 +1,501 @@
+/* ═══════════════════════════════════════════════════════════════
+   DateTimeRangePicker — White & Red Theme
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── DayPicker CSS variable overrides (red/white, no browser blue) ── */
+.dtr-daypicker {
+  --rdp-accent-color: #dc2626;
+  --rdp-accent-background-color: #fee2e2;
+  --rdp-day-height: 36px;
+  --rdp-day-width: 36px;
+  --rdp-weekday-font-size: 0.75rem;
+  --rdp-outside-opacity: 0.35;
+  font-family: inherit;
+}
+
+/* Make the "range" span between start and end reddish */
+.dtr-daypicker .rdp-day_button:focus-visible {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}
+
+/* ── Trigger button ── */
+.dtr-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.dtr-required {
+  color: #dc2626;
+  margin-left: 2px;
+}
+
+.dtr-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  border: 1.5px solid #9e9fa0;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.8125rem;
+  color: #111827;
+  white-space: nowrap;
+  transition: border-color 0.18s, box-shadow 0.18s;
+  max-width: 280px;
+  width: 100%;
+}
+
+.dtr-trigger:hover:not(:disabled) {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.08);
+}
+
+.dtr-trigger:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dtr-trigger-text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+.dtr-placeholder {
+  color: #7d7f82;
+}
+
+.dtr-trigger-icon {
+  color: #dc2626;
+  flex-shrink: 0;
+}
+
+.dtr-error-text {
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: #dc2626;
+}
+
+.dtr-helper-text {
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* ── Overlay ── */
+.dtr-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  backdrop-filter: blur(2px);
+  animation: dtrOverlayIn 0.15s ease;
+}
+
+@keyframes dtrOverlayIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ── Dialog ── */
+.dtr-dialog {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.18),
+    0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  width: 100%;
+  max-width: 860px;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  animation: dtrDialogIn 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes dtrDialogIn {
+  from {
+    transform: scale(0.92) translateY(12px);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+.dtr-dialog-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.dtr-close-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.dtr-close-btn:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.dtr-summary-label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #dc2626;
+}
+
+.dtr-summary-value {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dtr-summary-time {
+  font-size: 0.75rem;
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.dtr-summary-arrow {
+  color: #dc2626;
+  flex-shrink: 0;
+}
+
+/* ── Dialog body ── */
+.dtr-dialog-body {
+  display: flex;
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+
+/* ── Presets sidebar ── */
+.dtr-presets {
+  width: 148px;
+  flex-shrink: 0;
+  padding: 16px 12px;
+  border-right: 1px solid #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-y: auto;
+}
+
+.dtr-presets-title {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #9ca3af;
+  margin-bottom: 6px;
+  padding: 0 4px;
+}
+
+.dtr-preset-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  font-size: 0.8125rem;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+
+.dtr-preset-btn:hover {
+  background: #fef2f2;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* ── Calendar wrap ── */
+.dtr-calendar-wrap {
+  flex: 1;
+  padding: 16px;
+  overflow-x: auto;
+}
+
+/* ── Time section ── */
+.dtr-time-section {
+  padding: 14px 20px;
+  border-top: 1px solid #f3f4f6;
+  background: #fafafa;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dtr-time-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  user-select: none;
+}
+
+/* Toggle switch */
+.dtr-toggle-switch {
+  width: 36px;
+  height: 20px;
+  border-radius: 20px;
+  background: #d1d5db;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.2s;
+  outline: none;
+}
+
+.dtr-toggle-switch.dtr-toggle-on {
+  background: #dc2626;
+}
+
+.dtr-toggle-switch:focus-visible {
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.3);
+}
+
+.dtr-toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.dtr-toggle-on .dtr-toggle-thumb {
+  transform: translateX(16px);
+}
+
+/* Time inputs row */
+.dtr-time-inputs {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dtr-time-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 140px;
+}
+
+.dtr-time-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.dtr-time-input {
+  height: 38px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0 10px;
+  font-size: 0.875rem;
+  color: #111827;
+  background: #fff;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  /* Remove browser blue accent */
+  accent-color: #dc2626;
+  color-scheme: light;
+}
+
+.dtr-time-input:focus {
+  outline: none;
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* ── Footer ── */
+.dtr-dialog-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-top: 1px solid #f3f4f6;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.dtr-footer-right {
+  display: flex;
+  gap: 8px;
+}
+
+.dtr-btn-clear {
+  height: 36px;
+  padding: 0 16px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.dtr-btn-clear:hover {
+  border-color: #dc2626;
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+.dtr-btn-cancel {
+  height: 36px;
+  padding: 0 18px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.dtr-btn-cancel:hover {
+  border-color: #9ca3af;
+  background: #f9fafb;
+}
+
+.dtr-btn-ok:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.dtr-btn-ok:active {
+  transform: translateY(0);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE — collapse to single-column on small screens
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  .dtr-dialog {
+    max-width: 100%;
+    max-height: 95vh;
+    border-radius: 16px 16px 0 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .dtr-overlay {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .dtr-dialog-body {
+    flex-direction: column;
+  }
+
+  .dtr-presets {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid #f3f4f6;
+    padding: 10px 12px;
+    gap: 6px;
+  }
+
+  .dtr-presets-title {
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  .dtr-preset-btn {
+    width: auto;
+    padding: 5px 10px;
+    background: #fff;
+    border: 1.5px solid #e5e7eb;
+  }
+
+  .dtr-preset-btn:hover {
+    border-color: #dc2626;
+  }
+
+  /* Force single-month calendar on mobile */
+  .dtr-daypicker {
+    --rdp-day-height: 34px;
+    --rdp-day-width: 34px;
+  }
+
+  .dtr-summary-arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .dtr-dialog-header {
+    padding: 14px 16px;
+  }
+
+  .dtr-calendar-wrap {
+    padding: 10px;
+  }
+
+  .dtr-time-section {
+    padding: 12px 16px;
+  }
+
+  .dtr-dialog-footer {
+    padding: 12px 16px;
+  }
+
+  .dtr-daypicker {
+    --rdp-day-height: 30px;
+    --rdp-day-width: 30px;
+  }
+}

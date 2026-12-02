@@ -1,0 +1,195 @@
+{
+  "common": {
+    "goBack": "رجوع",
+    "close": "إغلاق",
+    "cancel": "إلغاء"
+  },
+  "form": {
+    "title": "نموذج",
+    "required": "{{label}} مطلوب",
+    "thisField": "هذا الحقل",
+    "minChars": "{{label}} لازم ما يقل عن {{min}} أحرف",
+    "maxChars": "{{label}} لازم ما يزيد عن {{max}} حرف",
+    "minDigits": "{{label}} لازم ما يقل عن {{min}} أرقام",
+    "maxDigits": "{{label}} لازم ما يزيد عن {{max}} رقم",
+    "minimum": "الحد الأدنى: {{min}}",
+    "maximum": "الحد الأقصى: {{max}}",
+    "minValue": "{{label}} لازم ما يقل عن {{min}}",
+    "maxValue": "{{label}} لازم ما يزيد عن {{max}}",
+    "cannotBeLess": "ما يصير أقل من {{min}}",
+    "cannotExceed": "ما يصير أكثر من {{max}}",
+    "invalidDate": "صيغة التاريخ غير صحيحة",
+    "monthRange": "الشهر لازم يكون من 01 إلى 12",
+    "dayRange": "اليوم لازم يكون من 01 إلى {{max}}",
+    "notBefore": "{{label}} ما يصير قبل {{date}}",
+    "notAfter": "{{label}} ما يصير بعد {{date}}",
+    "invalidDateTime": "التاريخ والوقت غير صحيحين",
+    "notEarlier": "{{label}} ما يصير قبل {{date}}",
+    "notLater": "{{label}} ما يصير بعد {{date}}",
+    "decimalOnly": "يُسمح بالأرقام العشرية الصحيحة فقط",
+    "selectDays": "اختر الأيام...",
+    "enterHere": "اكتب هنا...",
+    "select": "اختر...",
+    "chooseFile": "اختر ملف...",
+    "viewDocument": "عرض المستند",
+    "preview": "معاينة",
+    "noImage": "ما تم رفع صورة",
+    "errorTitle": "خطأ",
+    "errorText": "صار خطأ، حاول مرة ثانية!"
+  },
+  "table": {
+    "search": "ابحث في {{name}}...",
+    "filter": "تصفية",
+    "filterSort": "التصفية والترتيب",
+    "sortBy": "ترتيب حسب",
+    "selectColumn": "اختر العمود",
+    "asc": "تصاعدي",
+    "desc": "تنازلي",
+    "filterColumns": "تصفية الأعمدة",
+    "all": "الكل",
+    "clearAll": "مسح الكل",
+    "searchBtn": "بحث",
+    "filterDataColumns": "تصفية أعمدة البيانات",
+    "enterSearchTerm": "اكتب كلمة البحث",
+    "apply": "تطبيق",
+    "noData": "ما لقينا بيانات",
+    "noDataHint": "ما لقينا سجلات تطابق البحث الحالي. جرّب تغيّر البحث أو التصفية.",
+    "noResults": "ما فيه نتائج تطابق بحثك أو التصفية."
+  },
+  "pagination": {
+    "showingNone": "عرض 0 من 0 سجل",
+    "showing": "عرض {{from}}–{{to}} من {{total}} سجل",
+    "rowsPerPage": "عدد الصفوف في الصفحة",
+    "rows": "الصفوف",
+    "previous": "السابق",
+    "next": "التالي",
+    "previousPage": "الصفحة السابقة",
+    "nextPage": "الصفحة التالية",
+    "label": "ترقيم الصفحات"
+  },
+  "filter": {
+    "title": "تصفية",
+    "apply": "بحث",
+    "reset": "مسح الكل"
+  },
+  "select": {
+    "placeholder": "اختر...",
+    "placeholderOption": "اختر خيار",
+    "noResults": "ما لقينا نتائج",
+    "noOptions": "ما لقينا خيارات",
+    "searchPlaceholder": "ابحث...",
+    "openDropdown": "فتح القائمة",
+    "closeDropdown": "إغلاق القائمة",
+    "loadFailed": "تعذّر تحميل الخيارات",
+    "remove": "إزالة {{label}}",
+    "clearSelected": "مسح كل المحدد",
+    "clearSelection": "مسح الاختيار",
+    "loading": "جارِ تحميل الخيارات...",
+    "loadingMore": "جارِ تحميل المزيد..."
+  },
+  "navbar": {
+    "dashboard": "لوحة التحكم",
+    "adminDashboard": "لوحة تحكم المسؤول",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "logoutTitle": "تسجيل الخروج؟",
+    "logoutConfirm": "متأكد إنك تبي تسجل خروج؟",
+    "logoutSuccess": "تم تسجيل الخروج بنجاح!",
+    "invalidDate": "تاريخ غير صحيح",
+    "autoLogout": "تسجيل خروج تلقائي بعد {{seconds}} ثانية",
+    "lastLogin": "آخر وقت دخول",
+    "entity": "المنشأة:",
+    "tenant": "الجهة:",
+    "role": "الدور:",
+    "avatarAlt": "صورة المستخدم"
+  },
+  "calendar": {
+    "previousMonth": "الشهر السابق",
+    "nextMonth": "الشهر التالي",
+    "selectedDate": "التاريخ المحدد:",
+    "availableSlots": "المواعيد المتاحة",
+    "noSlots": "ما فيه مواعيد متاحة لهذا اليوم",
+    "legend": {
+      "available": "متاح",
+      "selected": "محدد",
+      "unavailable": "غير متاح"
+    }
+  },
+  "dateRange": {
+    "placeholder": "اختر نطاق التاريخ",
+    "select": "اختيار نطاق التاريخ",
+    "from": "من",
+    "to": "إلى",
+    "quickSelect": "اختيار سريع",
+    "startTime": "وقت البداية",
+    "endTime": "وقت النهاية",
+    "clear": "مسح",
+    "apply": "تطبيق",
+    "endBeforeStart": "وقت النهاية ما يصير قبل وقت البداية.",
+    "presets": {
+      "today": "اليوم",
+      "yesterday": "أمس",
+      "last7": "آخر 7 أيام",
+      "last30": "آخر 30 يوم",
+      "thisMonth": "هذا الشهر",
+      "prevMonth": "الشهر السابق"
+    }
+  },
+  "alerts": {
+    "success": "نجح!",
+    "error": "خطأ!",
+    "warning": "تحذير!",
+    "info": "معلومات!",
+    "confirm": "هل أنت متأكد؟",
+    "cancel": "إلغاء",
+    "confirmAction": "نعم، تأكيد!",
+    "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا؟",
+    "deleteConfirmText": "هذا الإجراء لا يمكن التراجع عنه!",
+    "deleteSuccess": "تم الحذف بنجاح!",
+    "inactiveConfirm": "هل أنت متأكد أنك تريد إلغاء تفعيل هذا؟",
+    "inactiveConfirmText": "يمكنك إعادة التفعيل لاحقاً.",
+    "inactiveSuccess": "تم إلغاء التفعيل بنجاح!",
+    "activateSuccess": "تم التفعيل بنجاح!",
+    "addSuccess": "تمت الإضافة بنجاح!",
+    "invalidInput": "يرجى التحقق من الإدخال!",
+    "networkError": "خطأ في الشبكة. يرجى التحقق من الاتصال!",
+    "serverError": "خطأ في الخادم. يرجى المحاولة لاحقاً!",
+    "activateConfirm": "هل أنت متأكد أنك تريد تفعيل هذا المستخدم؟",
+    "activateConfirmText": "يمكنك إلغاء التفعيل لاحقاً."
+  },
+  "phoneInput": {
+    "label": "رقم الجوال",
+    "countryRequired": "رمز الدولة مطلوب",
+    "placeholder": "اكتب رقم من {{digits}} أرقام",
+    "mustBeExact": "{{label}} لازم يكون {{digits}} أرقام بالضبط لـ {{country}}",
+    "countries": {
+      "c91": "الهند",
+      "c966": "السعودية",
+      "c1": "الولايات المتحدة",
+      "c44": "المملكة المتحدة"
+    }
+  },
+  "datePicker": {
+    "placeholder": "اختر التاريخ",
+    "clear": "مسح",
+    "today": "اليوم",
+    "hours": "الساعات",
+    "minutes": "الدقائق"
+  },
+  "ui": {
+    "sidebar": "الشريط الجانبي",
+    "sidebarDescription": "يعرض الشريط الجانبي للجوال.",
+    "toggleSidebar": "تبديل الشريط الجانبي"
+  },
+  "editor": {
+    "placeholder": "اكتب المحتوى هنا..."
+  },
+  "voice": {
+    "toggle": "اضغط لبدء/إيقاف الأوامر الصوتية",
+    "stop": "إيقاف الاستماع",
+    "start": "بدء الأمر الصوتي",
+    "youSaid": "قلت:",
+    "error": "خطأ:",
+    "listening": "أستمع... قل أمرك"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "countryCreation": {
+    "list": {
+      "title": "إنشاء دولة",
+      "add": "إضافة دولة",
+      "exit": "خروج",
+      "tableName": "الدول"
+    },
+    "columns": {
+      "countryName": "اسم الدولة",
+      "countryDescription": "وصف الدولة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "countryName": "اسم الدولة",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يتراوح طول الوصف بين 10 و500 حرف.",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء دولة",
+      "updateTitle": "تعديل الدولة",
+      "description": "إعداد بيانات الدولة",
+      "saveButton": "حفظ الدولة",
+      "updateButton": "تحديث الدولة"
+    },
+    "messages": {
+      "created": "تم إنشاء الدولة بنجاح",
+      "updated": "تم تحديث الدولة بنجاح"
+    }
+  },
+  "stateCreation": {
+    "list": {
+      "title": "إنشاء منطقة",
+      "add": "إضافة منطقة",
+      "exit": "خروج",
+      "tableName": "المناطق"
+    },
+    "columns": {
+      "countryName": "اسم الدولة",
+      "stateName": "اسم المنطقة",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "country": "اختر الدولة",
+      "stateName": "اسم المنطقة",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يتراوح طول الوصف بين 10 و500 حرف.",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء منطقة",
+      "updateTitle": "تعديل المنطقة",
+      "description": "إعداد بيانات المنطقة",
+      "saveButton": "حفظ المنطقة",
+      "updateButton": "تحديث المنطقة"
+    },
+    "messages": {
+      "created": "تم إنشاء المنطقة بنجاح",
+      "updated": "تم تحديث المنطقة بنجاح"
+    }
+  },
+  "cityCreation": {
+    "list": {
+      "title": "إنشاء مدينة",
+      "add": "إضافة مدينة",
+      "exit": "خروج",
+      "tableName": "المدن"
+    },
+    "columns": {
+      "cityName": "اسم المدينة",
+      "stateName": "اسم المنطقة",
+      "countryName": "اسم الدولة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "country": "الدولة",
+      "state": "المنطقة",
+      "cityName": "اسم المدينة",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يتراوح طول الوصف بين 10 و500 حرف.",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء مدينة",
+      "updateTitle": "تعديل المدينة",
+      "description": "إعداد بيانات المدينة",
+      "saveButton": "حفظ المدينة",
+      "updateButton": "تحديث المدينة"
+    },
+    "messages": {
+      "created": "تم إنشاء المدينة بنجاح",
+      "updated": "تم تحديث المدينة بنجاح"
+    }
+  },
+  "areaCreation": {
+    "list": {
+      "title": "إنشاء حي",
+      "add": "إضافة حي",
+      "exit": "خروج",
+      "tableName": "الأحياء"
+    },
+    "columns": {
+      "areaName": "اسم الحي",
+      "cityName": "اسم المدينة",
+      "stateName": "اسم المنطقة",
+      "countryName": "اسم الدولة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "country": "الدولة",
+      "state": "المنطقة",
+      "city": "المدينة",
+      "areaName": "اسم الحي",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يتراوح طول الوصف بين 10 و500 حرف.",
+      "active": "الحالة"
+    },
+    "create": {
+      "createTitle": "إنشاء حي",
+      "updateTitle": "تعديل الحي",
+      "description": "إعداد بيانات الحي",
+      "saveButton": "حفظ الحي",
+      "updateButton": "تحديث الحي"
+    },
+    "messages": {
+      "created": "تم إنشاء الحي بنجاح",
+      "updated": "تم تحديث الحي بنجاح"
+    }
+  },
+  "residenceCreation": {
+    "list": {
+      "title": "إنشاء نوع إقامة",
+      "add": "إضافة نوع إقامة",
+      "exit": "خروج",
+      "tableName": "أنواع الإقامة"
+    },
+    "columns": {
+      "residenceName": "اسم الإقامة",
+      "description": "الوصف",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "residenceName": "اسم الإقامة",
+      "description": "الوصف",
+      "descriptionValidation": "يجب أن يتراوح طول الوصف بين 10 و500 حرف.",
+      "active": "الحالة",
+      "category": "فئة الإقامة",
+      "categoryPlaceholder": "اختر فئة (تحدد أنواع الهوية المتاحة)"
+    },
+    "create": {
+      "createTitle": "إنشاء نوع إقامة",
+      "updateTitle": "تعديل نوع الإقامة",
+      "description": "إعداد بيانات نوع الإقامة",
+      "saveButton": "حفظ نوع الإقامة",
+      "updateButton": "تحديث نوع الإقامة"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع الإقامة بنجاح",
+      "updated": "تم تحديث نوع الإقامة بنجاح"
+    },
+    "categories": {
+      "Citizen": "مواطن",
+      "Resident": "مقيم (إقامة)",
+      "GccNational": "مواطن خليجي",
+      "Visitor": "زائر",
+      "Pilgrim": "حاج / معتمر",
+      "Unknown": "غير معروف"
+    }
+  }
+}

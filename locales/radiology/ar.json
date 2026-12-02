@@ -1,0 +1,120 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "reporting": {
+    "title": "قائمة كتابة تقارير الأشعة",
+    "pageName": "قائمة الأشعة",
+    "allStatuses": "جميع الحالات",
+    "exit": "خروج",
+    "contrast": "مادة تباين",
+    "columns": {
+      "priority": "الأولوية",
+      "patient": "المريض",
+      "study": "الدراسة",
+      "orderedBy": "طلب بواسطة",
+      "status": "الحالة"
+    },
+    "status": {
+      "ordered": "مطلوب",
+      "scheduled": "مجدول",
+      "arrived": "وصل المريض",
+      "inprogress": "قيد التنفيذ",
+      "preliminaryreport": "تقرير مبدئي",
+      "finalreport": "تقرير نهائي",
+      "cancelled": "ملغي"
+    },
+    "priority": {
+      "stat": "فوري (STAT)",
+      "urgent": "عاجل",
+      "routine": "روتيني"
+    },
+    "laterality": {
+      "na": "لا ينطبق",
+      "left": "يسار",
+      "right": "يمين",
+      "bilateral": "الجهتان"
+    },
+    "advance": {
+      "ordered": "تحديد كمجدول",
+      "scheduled": "تأكيد وصول المريض",
+      "arrived": "بدء الدراسة"
+    },
+    "actions": {
+      "enterReport": "إدخال التقرير",
+      "verifyReport": "اعتماد التقرير",
+      "viewReport": "عرض التقرير"
+    },
+    "toast": {
+      "marked": "تم تحديث الحالة إلى: {{status}}",
+      "updateFailed": "ما قدرنا نحدّث الحالة"
+    }
+  },
+  "reportModal": {
+    "title": {
+      "enter": "إدخال التقرير",
+      "verify": "اعتماد التقرير",
+      "view": "التقرير"
+    },
+    "findings": "الموجودات",
+    "findingsPlaceholder": "صِف ما يظهر في الدراسة التصويرية...",
+    "impression": "الانطباع التشخيصي",
+    "impressionPlaceholder": "الخلاصة / التشخيص...",
+    "criticalFinding": "موجودات حرجة / تستدعي إجراءً",
+    "criticalNotice": "موجودات تستدعي إجراءً (ACR) — لازم يتم إبلاغها مباشرة للطبيب الطالب، وما يكفي ذكرها في التقرير فقط.",
+    "communicatedTo": "تم إبلاغ...",
+    "communicatedAtEntry": "تم الإبلاغ عند إدخال التقرير.",
+    "notCommunicated": "لم يتم الإبلاغ بعد.",
+    "status": "الحالة",
+    "reportedBy": "كتبه {{name}}",
+    "reportStatus": {
+      "preliminary": "مبدئي",
+      "final": "نهائي",
+      "draft": "مسودة",
+      "amended": "معدّل",
+      "addended": "مُلحق"
+    },
+    "savePreliminary": "حفظ التقرير المبدئي",
+    "verifying": "جارٍ الاعتماد...",
+    "verifyFinalize": "اعتماد وإنهاء",
+    "validation": {
+      "findingsOrImpression": "أدخل الموجودات أو الانطباع التشخيصي قبل الحفظ"
+    },
+    "toast": {
+      "entered": "تم إدخال التقرير — مبدئي.",
+      "enterFailed": "ما قدرنا نحفظ التقرير",
+      "verified": "تم اعتماد التقرير — نهائي.",
+      "verifyFailed": "ما قدرنا نعتمد التقرير"
+    }
+  },
+  "radiologist": {
+    "title": "الصفحة قريباً!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. تابعنا وارجع لنا قريباً!",
+    "backHome": "العودة للرئيسية"
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving...",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "reset": "Reset",
+    "next": "Next",
+    "previous": "Previous",
+    "print": "Print",
+    "select": "Select",
+    "loading": "Loading...",
+    "none": "—",
+    "actions": "Actions",
+    "notes": "Notes",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "users": {
+    "list": {
+      "title": "User List",
+      "add": "Add User",
+      "exit": "Exit",
+      "tableName": "User",
+      "searchPlaceholder": "Search user...",
+      "dateRangePlaceholder": "Select date range",
+      "clearFilter": "Clear Filter"
+    },
+    "columns": {
+      "userName": "UserName",
+      "fullName": "Full Name",
+      "email": "Email",
+      "phoneNumber": "Phone Number",
+      "lastLogin": "Last Login",
+      "createdOn": "Created On",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "values": {
+      "never": "Never",
+      "na": "N/A"
+    },
+    "salutation": {
+      "mr": "Mr.",
+      "mrs": "Mrs.",
+      "miss": "Miss"
+    },
+    "form": {
+      "salutation": "Salutation",
+      "salutationPlaceholder": "Select salutation",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter First Name",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter Last Name",
+      "email": "Email",
+      "emailPlaceholder": "Enter Email",
+      "phoneNumber": "Phone Number",
+      "phoneNumberPlaceholder": "Enter Phone Number",
+      "username": "Username",
+      "usernamePlaceholder": "Enter Username",
+      "password": "Password",
+      "passwordPlaceholder": "Enter Password",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "User Creation",
+      "updateTitle": "Update User",
+      "description": "Set up user information",
+      "saveButton": "Save User",
+      "updateButton": "Update User",
+      "creating": "Creating...",
+      "updating": "Updating..."
+    },
+    "messages": {
+      "created": "User created successfully",
+      "updated": "User updated successfully",
+      "passwordRequired": "Password is required",
+      "error": "Something went wrong"
+    }
+  },
+  "roles": {
+    "list": {
+      "title": "Role List",
+      "add": "Add Role",
+      "exit": "Exit",
+      "tableName": "Role"
+    },
+    "columns": {
+      "entity": "Entity",
+      "roleType": "Role Type",
+      "roleName": "Role Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "roleName": "Role Name",
+      "roleType": "Role Type",
+      "roleTypePlaceholder": "Select role type",
+      "active": "Active"
+    },
+    "roleTypes": {
+      "systemAdmin": "System Admin",
+      "systemApplication": "System Application",
+      "doctor": "Doctor",
+      "nurse": "Nurse",
+      "pharmacist": "Pharmacist",
+      "labStaff": "Lab Staff",
+      "radiologyStaff": "Radiology Staff",
+      "alliedHealth": "Allied Health",
+      "frontOffice": "Front Office",
+      "billing": "Billing",
+      "medicalRecords": "Medical Records",
+      "inventory": "Inventory",
+      "crm": "CRM",
+      "backOffice": "Back Office",
+      "management": "Management",
+      "patient": "Patient",
+      "other": "Other"
+    },
+    "create": {
+      "createTitle": "Role Creation",
+      "updateTitle": "Update Role",
+      "description": "Set up role information",
+      "saveButton": "Save Role",
+      "updateButton": "Update Role"
+    }
+  },
+  "userRoleMapping": {
+    "list": {
+      "title": "User Role Mapping",
+      "add": "Add Mapping",
+      "exit": "Exit",
+      "tableName": "User or Role"
+    },
+    "columns": {
+      "userName": "User Name",
+      "roleName": "Role Name",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "user": "Select User",
+      "userPlaceholder": "Select User",
+      "role": "Select Role",
+      "rolePlaceholder": "Select Role",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "User Role Mapping Creation",
+      "updateTitle": "Update User Role Mapping",
+      "description": "Set up user role mapping information",
+      "saveButton": "Save User Role Mapping",
+      "updateButton": "Update User Role Mapping",
+      "loading": "Loading user role mapping...",
+      "exit": "Exit"
+    }
+  },
+  "menus": {
+    "list": {
+      "title": "Menu List",
+      "add": "Add Menu"
+    },
+    "columns": {
+      "menuName": "Menu Name",
+      "parentMenu": "Parent Menu",
+      "displayOrder": "Display Order",
+      "url": "URL",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "menuName": "Menu Name",
+      "code": "Code",
+      "displayOrder": "Display Order",
+      "url": "Url",
+      "icon": "Icon",
+      "parentMenu": "Parent Menu",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Menu Creation",
+      "updateTitle": "Update Menu",
+      "description": "Set up menu information",
+      "saveButton": "Save Menu",
+      "updateButton": "Update Menu"
+    }
+  },
+  "menuRoleMapping": {
+    "list": {
+      "title": "Menu Role Mapping",
+      "add": "Add Role",
+      "tableName": "role or menu"
+    },
+    "columns": {
+      "srNo": "Sr No",
+      "role": "Role",
+      "menus": "Menus",
+      "action": "Action"
+    },
+    "create": {
+      "createTitle": "Add New Role Menu Mapping",
+      "updateTitle": "Edit Role Menu Mapping",
+      "updateButton": "Update"
+    },
+    "form": {
+      "roleName": "Role Name",
+      "read": "Read",
+      "write": "Write",
+      "delete": "Delete"
+    },
+    "tree": {
+      "selectMenus": "Select Menus",
+      "selectedCount": "{{n}} selected",
+      "selectAll": "Select All",
+      "unselectAll": "Unselect All",
+      "noMenus": "No menus available"
+    },
+    "view": {
+      "title": "Menu View",
+      "items_one": "{{count}} item",
+      "items_other": "{{count}} items",
+      "emptyTitle": "No menus selected",
+      "emptyHint": "Select menus from the left to preview",
+      "columns": {
+        "masterMenu": "Master Menu",
+        "parentMenu": "Parent Menu",
+        "subMenu": "Sub Menu",
+        "childMenu": "Child Menu"
+      }
+    },
+    "messages": {
+      "saveFailed": "Failed to save role menu mapping"
+    }
+  },
+  "userMenuRoleMapping": {
+    "list": {
+      "title": "User Role Menu Mapping",
+      "add": "Add User Role Menu Mapping",
+      "tableName": "Menu"
+    },
+    "columns": {
+      "srNo": "Sr.No.",
+      "userName": "User Name",
+      "role": "Role",
+      "menus": "Menus",
+      "action": "Action"
+    },
+    "create": {
+      "heading": "User Role Menu Mapping",
+      "createTitle": "User Role Menu Mapping Creation",
+      "updateTitle": "Update User Role Menu Mapping",
+      "updateButton": "Update",
+      "existingFound": "✓ Found <strong>{{n}}</strong> existing menu assignment(s) for this user + role combination — pre-selected below.",
+      "loadingAccess": "Loading access data..."
+    },
+    "form": {
+      "userName": "User Name",
+      "roleName": "Role Name",
+      "readPermission": "Read Permission",
+      "writePermission": "Write Permission",
+      "deletePermission": "Delete Permission"
+    },
+    "tree": {
+      "selectMenus": "Select Menus",
+      "assignedMenus": "Assigned Menus",
+      "selectedCount": "{{n}} selected",
+      "selectAll": "Select All",
+      "unselectAll": "Unselect All",
+      "loadingAssigned": "Loading assigned menus…",
+      "noneAssigned": "No menus assigned to this user + role",
+      "noMenus": "No menus available"
+    },
+    "view": {
+      "title": "Menu View",
+      "items_one": "{{count}} item",
+      "items_other": "{{count}} items",
+      "emptyTitle": "No menus selected",
+      "emptyHint": "Select menus from the left to preview",
+      "columns": {
+        "masterMenu": "Master Menu",
+        "parentMenu": "Parent Menu",
+        "subMenu": "Sub Menu",
+        "childMenu": "Child Menu"
+      }
+    }
+  },
+  "workflow": {
+    "common": {
+      "exit": "Exit",
+      "searchPlaceholder": "Search...",
+      "active": "Active",
+      "inactive": "Inactive",
+      "status": "Status",
+      "createdOn": "Created On",
+      "tableName": "Table Name",
+      "user": "User",
+      "role": "Role",
+      "levelNo": "Level No",
+      "error": "Something went wrong"
+    },
+    "delegation": {
+      "list": {
+        "title": "Delegation Management",
+        "add": "Add Delegation",
+        "tableName": "Delegation"
+      },
+      "columns": {
+        "fromUser": "From User",
+        "toUser": "To User",
+        "startDate": "Start Date",
+        "endDate": "End Date"
+      },
+      "form": {
+        "fromUser": "From User",
+        "toUser": "To User",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "active": "Active",
+        "selectFromUser": "Select From User",
+        "selectToUser": "Select To User"
+      },
+      "validation": {
+        "fromUserRequired": "From User is required",
+        "toUserRequired": "To User is required",
+        "startDateRequired": "Start Date is required",
+        "endDateRequired": "End Date is required",
+        "endAfterStart": "End Date must be after Start Date"
+      },
+      "create": {
+        "createTitle": "Delegation Creation",
+        "updateTitle": "Update Delegation",
+        "description": "Set up delegation information",
+        "saveButton": "Save Delegation",
+        "updateButton": "Update Delegation",
+        "loading": "Loading delegation..."
+      }
+    },
+    "matrix": {
+      "list": {
+        "title": "Data Approval Matrix Master",
+        "add": "Add Matrix",
+        "tableName": "Approval Matrix"
+      },
+      "columns": {
+        "level": "Level",
+        "levelValue": "Level {{level}}"
+      },
+      "form": {
+        "levelNo": "Level No",
+        "active": "Active"
+      },
+      "create": {
+        "createTitle": "Create Approval Level",
+        "updateTitle": "Update Approval Level",
+        "description": "Configure approval level information",
+        "saveButton": "Save Approval Level",
+        "updateButton": "Update Approval Level",
+        "loading": "Loading approval matrix..."
+      },
+      "messages": {
+        "created": "Data Approval Matrix created successfully",
+        "updated": "Data Approval Matrix updated successfully"
+      }
+    },
+    "request": {
+      "list": {
+        "title": "Data Approval Request Master",
+        "searchPlaceholder": "Search requests...",
+        "tableName": "Data Approval Request"
+      },
+      "columns": {
+        "requestType": "Request Type",
+        "approvalLevel": "Approval Level",
+        "levelOf": "Level {{current}} of {{total}}",
+        "requestedBy": "Requested By",
+        "requestedOn": "Requested On",
+        "action": "Action",
+        "approve": "Approve",
+        "reject": "Reject"
+      },
+      "status": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "requestType": {
+        "create": "Create",
+        "update": "Update",
+        "delete": "Delete"
+      },
+      "confirm": {
+        "approveTitle": "Approve request?",
+        "rejectTitle": "Reject request?",
+        "approveText": "Are you sure you want to approve this request?",
+        "rejectText": "Are you sure you want to reject this request?"
+      },
+      "messages": {
+        "approved": "Request approved successfully.",
+        "rejected": "Request rejected successfully.",
+        "processingError": "An error occurred while processing the request."
+      }
+    },
+    "triaging": {
+      "list": {
+        "title": "Data Approval Triaging Master",
+        "tableName": "Data Approval Triaging"
+      },
+      "columns": {
+        "approvedBy": "Approved By",
+        "delegatedFrom": "Delegated From",
+        "approvedOn": "Approved On",
+        "active": "Active"
+      },
+      "status": {
+        "approved": "Approved",
+        "autoapproved": "Auto Approved",
+        "rejected": "Rejected",
+        "pending": "Pending"
+      }
+    },
+    "configMapping": {
+      "list": {
+        "title": "Delegation Config Master",
+        "add": "Add Delegation Config",
+        "tableName": "Delegation Config"
+      },
+      "columns": {
+        "delegationModule": "Delegation Module",
+        "configMaster": "Config Master",
+        "delegation": "Delegation"
+      },
+      "form": {
+        "delegationModule": "Delegation Module",
+        "configMaster": "Config Master",
+        "delegation": "Delegation",
+        "active": "Active"
+      },
+      "create": {
+        "createTitle": "Create Delegation Config",
+        "updateTitle": "Update Delegation Config",
+        "description": "Configure delegation and config master mapping",
+        "saveButton": "Save Delegation Config",
+        "updateButton": "Update Delegation Config",
+        "loading": "Loading delegation config..."
+      },
+      "messages": {
+        "created": "Delegation config created successfully",
+        "updated": "Delegation config updated successfully"
+      }
+    },
+    "module": {
+      "list": {
+        "title": "Delegation Module Master",
+        "add": "Add Delegation Module",
+        "tableName": "Delegation Module"
+      },
+      "columns": {
+        "delegationName": "Delegation Name",
+        "delegationCode": "Delegation Code"
+      },
+      "form": {
+        "delegationName": "Delegation Name",
+        "delegationCode": "Delegation Code",
+        "active": "Active"
+      },
+      "create": {
+        "createTitle": "Create Delegation Module",
+        "updateTitle": "Update Delegation Module",
+        "description": "Configure delegation module information",
+        "saveButton": "Save Delegation Module",
+        "updateButton": "Update Delegation Module",
+        "loading": "Loading delegation module..."
+      },
+      "messages": {
+        "created": "Delegation module created successfully",
+        "updated": "Delegation module updated successfully"
+      }
+    }
+  },
+  "configCreation": {
+    "list": {
+      "title": "Config Creation",
+      "add": "Add Config",
+      "exit": "Exit",
+      "tableName": "Config",
+      "notAvailable": "N/A"
+    },
+    "columns": {
+      "configName": "Config Name",
+      "configType": "Config Type",
+      "configDescription": "Config Description",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "configName": "Config Name",
+      "configType": "Config Type",
+      "isMaster": "Is Master",
+      "isAccount": "Is Account",
+      "isTran": "Is Tran",
+      "isPolicy": "Is Policy",
+      "isInventory": "Is Inventory",
+      "isReport": "Is Report",
+      "active": "Active",
+      "description": "Description",
+      "descriptionError": "Description must be between 0 and 500 characters."
+    },
+    "create": {
+      "createTitle": "Add Configuration",
+      "updateTitle": "Update Configuration",
+      "description": "Set up config information",
+      "saveButton": "Save Config",
+      "updateButton": "Update Config"
+    },
+    "messages": {
+      "created": "Config created successfully",
+      "updated": "Config updated successfully"
+    }
+  },
+  "configTypeCreation": {
+    "list": {
+      "title": "Config Type Creation",
+      "add": "Add Config Type",
+      "exit": "Exit",
+      "tableName": "Config Type"
+    },
+    "columns": {
+      "configType": "Config Type",
+      "configDescription": "Config Description",
+      "isDelegation": "Is Delegation",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "configTypeName": "Config Type Name",
+      "displayName": "Display Name",
+      "description": "Description",
+      "descriptionInvalid": "Description must be between 10 and 500 characters.",
+      "delegation": "Delegation",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Create Config Type",
+      "updateTitle": "Update Config Type",
+      "addTitle": "Add Config Type",
+      "description": "Enter config type details below",
+      "saveButton": "Save Config Type",
+      "updateButton": "Update Config Type"
+    },
+    "messages": {
+      "created": "Config Type created successfully",
+      "updated": "Config Type updated successfully"
+    }
+  },
+  "configSettingCreation": {
+    "list": {
+      "title": "Config Settings",
+      "add": "Add Config Settings",
+      "exit": "Exit",
+      "tableName": "Config Settings",
+      "notAvailable": "N/A"
+    },
+    "columns": {
+      "configMaster": "Config Master",
+      "prefix": "Prefix",
+      "suffix": "Suffix",
+      "beginFrom": "Begin From",
+      "codeLength": "Code Length",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "configMaster": "Config Master",
+      "prefix": "Prefix",
+      "suffix": "Suffix",
+      "beginFrom": "Begin From",
+      "codeLength": "Code Length",
+      "prefillZero": "Prefill Zero",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "active": "Active"
+    },
+    "create": {
+      "createTitle": "Create Config Settings",
+      "updateTitle": "Update Config Settings",
+      "addTitle": "Add Config Settings",
+      "description": "Fill config settings details",
+      "saveButton": "Save Config Settings",
+      "updateButton": "Update Config Settings"
+    },
+    "messages": {
+      "created": "Config Settings created successfully",
+      "updated": "Config Settings updated successfully"
+    }
+  }
+}

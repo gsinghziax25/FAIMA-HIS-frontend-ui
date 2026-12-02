@@ -1,0 +1,506 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "edit": "Edit",
+    "none": "—"
+  },
+  "status": {
+    "scheduled": "Scheduled",
+    "confirmed": "Confirmed",
+    "checked_in": "Checked In",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "rescheduled": "Rescheduled",
+    "cancelled": "Cancelled",
+    "no_show": "No Show",
+    "vitals_recorded": "Vitals Recorded",
+    "triaged": "Triaged",
+    "roomed": "Roomed",
+    "on_hold": "On Hold",
+    "in_consultation": "In Consultation",
+    "consultation_completed": "Consultation Completed",
+    "left_without_being_seen": "Left Without Being Seen",
+    "left_before_completion": "Left Before Completion",
+    "unknown": "Unknown"
+  },
+  "list": {
+    "title": "Visit List / Appointment Management",
+    "subtitle": "View, manage and track all scheduled, checked-in and completed appointments",
+    "viewList": "List",
+    "viewListTitle": "List view",
+    "viewCalendar": "Calendar",
+    "viewCalendarTitle": "Calendar view",
+    "cancelSelected": "Cancel Selected ({{total}})",
+    "clearSelection": "Clear Selection",
+    "walkIn": "Walk-In Appointment",
+    "add": "Add Appointment",
+    "searchPlaceholder": "Search by patient name, MRN, phone or appointment no.",
+    "tableName": "Appointments",
+    "noAppointments": "No appointments found",
+    "loadError": "Error loading appointments. Please try again later.",
+    "tabs": {
+      "all": "All Appointments",
+      "today": "Today",
+      "upcoming": "Upcoming",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "walkin": "Walk-in"
+    },
+    "filters": {
+      "dateRange": "Appointment Date Range",
+      "allStatuses": "All Statuses",
+      "allLocations": "All Locations",
+      "allProviders": "All Doctors",
+      "reset": "Reset",
+      "clearSearch": "Clear search"
+    },
+    "stats": {
+      "total": "Total Appointments",
+      "checkedIn": "Checked In",
+      "inProgress": "In Progress",
+      "waiting": "Waiting",
+      "cancelled": "Cancelled",
+      "completed": "Completed",
+      "today": "Today",
+      "ofToday": "{{percent}}% of today"
+    },
+    "toast": {
+      "selectAtLeastOne": "Please select at least one appointment",
+      "invoiceNotFound": "Invoice id not found.",
+      "cancelledSuccess_one": "Successfully cancelled {{count}} appointment",
+      "cancelledSuccess_other": "Successfully cancelled {{count}} appointments",
+      "cancelFailed": "Failed to cancel appointments"
+    },
+    "walkInResult": {
+      "success": "Walk-In Checked In — Token #{{token}}",
+      "failedTitle": "Check-in Failed",
+      "failedFallback": "Walk-in check-in failed."
+    },
+    "bulkCancel": {
+      "title": "Cancel Multiple Appointments?",
+      "body_one": "You are about to cancel <strong>{{count}}</strong> appointment.",
+      "body_other": "You are about to cancel <strong>{{count}}</strong> appointments.",
+      "reasonLabel": "Cancellation Reason",
+      "reasonPlaceholder": "Enter reason for cancelling these appointments...",
+      "confirm": "Yes, cancel them",
+      "keep": "No, keep them",
+      "reasonRequired": "Please provide a cancellation reason"
+    }
+  },
+  "columns": {
+    "appointmentId": "Appointment ID",
+    "patientName": "Patient Name",
+    "dateTime": "Appointment Date & Time",
+    "department": "Department",
+    "service": "Service",
+    "doctor": "Doctor",
+    "status": "Status",
+    "action": "Action",
+    "lead": "Lead",
+    "leadTitle": "Created from a lead",
+    "na": "N/A",
+    "time": "Time:",
+    "to": "to",
+    "actions": {
+      "viewDetails": "View Details",
+      "checkIn": "Check In",
+      "downloadInvoice": "Download Invoice",
+      "generateInvoice": "Generate Invoice",
+      "reschedule": "Reschedule",
+      "opdAppointment": "OPD Appointment",
+      "markNoShow": "Mark No Show"
+    }
+  },
+  "calendar": {
+    "today": "Today",
+    "previous": "Back",
+    "next": "Next",
+    "month": "Month",
+    "week": "Week",
+    "workWeek": "Work Week",
+    "day": "Day",
+    "agenda": "Agenda",
+    "date": "Date",
+    "time": "Time",
+    "event": "Event",
+    "allDay": "All Day",
+    "noEventsInRange": "There are no appointments in this range.",
+    "yesterday": "Yesterday",
+    "tomorrow": "Tomorrow",
+    "showMore": "+{{total}} more",
+    "patientFallback": "Patient"
+  },
+  "detail": {
+    "loading": "Loading appointment details...",
+    "title": "Appointment Details",
+    "subtitle": "View appointment information, patient details, and visit summary.",
+    "viewProfile": "View Profile",
+    "viewProfileTitle": "View patient profile",
+    "statusUnknown": "Unknown",
+    "basicInfo": "Basic Information",
+    "addressInfo": "Address Information",
+    "correspondenceAddress": "Correspondence Address",
+    "permanentAddress": "Permanent Address",
+    "addressNotAvailable": "Address not available",
+    "appointment": "Appointment",
+    "appointmentInfo": "Appointment Information",
+    "basic": {
+      "mrn": "MRN",
+      "dob": "DOB",
+      "gender": "Gender",
+      "bloodGroup": "Blood Group",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "fields": {
+      "doctor": "Doctor",
+      "department": "Department",
+      "service": "Service",
+      "location": "Location",
+      "walkIn": "Walk In",
+      "priority": "Priority",
+      "notes": "Notes"
+    }
+  },
+  "info": {
+    "date": "Date",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "patientPhone": "Patient Phone",
+    "doctor": "Doctor",
+    "department": "Department",
+    "appointmentId": "Appointment ID"
+  },
+  "notes": {
+    "createTitle": "Create Appointment Notes",
+    "editTitle": "Edit Appointment Note",
+    "subtitle": "Manage appointment notes professionally",
+    "noteType": "Note Type",
+    "noteTypePlaceholder": "Select Note Type",
+    "types": {
+      "general": "General",
+      "nursing": "Nursing",
+      "doctor": "Doctor",
+      "admin": "Admin"
+    },
+    "noteDetails": "Note Details",
+    "noteDetailsPlaceholder": "Write detailed appointment note...",
+    "hint": "Keep notes concise and meaningful",
+    "characters_one": "{{count}} character",
+    "characters_other": "{{count}} characters",
+    "update": "Update Note",
+    "updating": "Updating...",
+    "add": "Add Note",
+    "addedNotes": "Added Notes",
+    "reviewHint": "Review notes before final submission",
+    "count_one": "{{count}} Note",
+    "count_other": "{{count}} Notes",
+    "columns": {
+      "type": "Type",
+      "note": "Note",
+      "action": "Action"
+    },
+    "removeNote": "Remove note",
+    "submitAll": "Submit All Notes",
+    "saving": "Saving Notes..."
+  },
+  "action": {
+    "processing": "Processing...",
+    "cancel": {
+      "title": "Cancel Appointment",
+      "confirmLabel": "Cancel Appointment",
+      "question": "Are you sure you want to cancel the appointment for <strong>{{name}}</strong>? This action cannot be undone.",
+      "reason": "Cancellation Reason",
+      "reasonPlaceholder": "Enter cancellation reason"
+    },
+    "confirm": {
+      "title": "Confirm Appointment",
+      "confirmLabel": "Confirm",
+      "confirmedBy": "Confirmed By",
+      "confirmedByPlaceholder": "User ID or name",
+      "notes": "Confirmation Notes",
+      "notesPlaceholder": "Add any confirmation notes..."
+    },
+    "checkIn": {
+      "title": "Check In Patient",
+      "confirmLabel": "Check In",
+      "time": "Check-In Time",
+      "notes": "Check-In Notes",
+      "notesPlaceholder": "Add any check-in notes..."
+    },
+    "noShow": {
+      "title": "Mark as No Show",
+      "confirmLabel": "Mark No Show",
+      "question": "Are you sure you want to mark the appointment for <strong>{{name}}</strong> as No Show?"
+    },
+    "opd": {
+      "title": "Book OPD Appointment",
+      "confirmLabel": "Book OPD",
+      "appointmentType": "Appointment Type",
+      "appointmentTypePlaceholder": "Select Appointment Type",
+      "reason": "Reason",
+      "reasonPlaceholder": "Enter reason"
+    },
+    "toast": {
+      "cancelReasonRequired": "Please provide cancellation reason.",
+      "cancelled": "Appointment cancelled successfully.",
+      "cancelFailed": "Failed to cancel appointment.",
+      "confirmed": "Appointment confirmed successfully.",
+      "confirmFailed": "Failed to confirm appointment.",
+      "checkedIn": "Patient checked in successfully.",
+      "checkInFailed": "Failed to check in patient.",
+      "noShowMarked": "Appointment marked as No Show.",
+      "noShowFailed": "Failed to mark as no show.",
+      "selectAppointmentType": "Please select appointment type",
+      "opdBooked": "OPD Appointment booked successfully",
+      "opdFailed": "Failed to book OPD appointment"
+    }
+  },
+  "reschedule": {
+    "title": "Reschedule Appointment",
+    "doctor": "Doctor",
+    "doctorPlaceholder": "Select Doctor",
+    "location": "Location",
+    "locationPlaceholder": "Select Location",
+    "noLocation": "No Location Available",
+    "selectDay": "Select Available Day",
+    "selectDayHint": "Choose a day to view available appointment dates and slots",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "reason": "Reschedule Reason",
+    "reasonPlaceholder": "Write something..",
+    "submit": "Reschedule",
+    "submitting": "Rescheduling...",
+    "invalidSlot": "Please select a valid slot",
+    "success": "Appointment rescheduled successfully",
+    "failed": "Failed to reschedule appointment"
+  },
+  "booking": {
+    "start": {
+      "title": "Book Consultation",
+      "subtitle": "Consult with top doctors across specialities",
+      "searchSpeciality": "Search speciality by name or code...",
+      "searchDoctor": "Search doctor...",
+      "tabs": {
+        "specialities": "Specialities",
+        "doctors": "Doctors"
+      }
+    },
+    "service": {
+      "title": "{{name}} Services",
+      "subtitle": "Select a service to see available doctors",
+      "searchPlaceholder": "Search service by name or code...",
+      "defaultDescription": "Consultation service",
+      "minutes": "{{value}} min"
+    },
+    "subService": {
+      "subtitle": "Choose a sub-service to continue booking the appointment",
+      "searchPlaceholder": "Search sub-service by name or code...",
+      "defaultDescription": "Professional healthcare consultation service",
+      "price": "Price:",
+      "duration": "Duration:",
+      "priceValue": "{{value}} SAR",
+      "minutes": "{{value}} min",
+      "emptyTitle": "No sub-services found",
+      "emptyNoMatch": "We couldn't find any sub-service matching \"{{query}}\". Try a different keyword.",
+      "emptyNone": "There are no sub-services available for this service yet."
+    },
+    "create": {
+      "title": "{{name}} Doctors",
+      "service": "Service:",
+      "searchPlaceholder": "Search doctor by name or code...",
+      "consultType": "Consult Type",
+      "consultTypes": {
+        "all": "All",
+        "virtual": "Virtual",
+        "inPerson": "In-person"
+      },
+      "legend": {
+        "available": "Available",
+        "booked": "Booked",
+        "selected": "Selected"
+      },
+      "empty": "No doctors found for this speciality",
+      "emptyVirtual": "Virtual consultation is not available yet. This feature will be enabled in an upcoming release."
+    },
+    "availability": {
+      "loading": "Loading...",
+      "emptyTitle": "No Doctors Available",
+      "emptyText": "We couldn't find any doctors matching your search or availability criteria. Try changing your search or selecting another speciality.",
+      "from": "From:",
+      "to": "To:",
+      "available": "Available",
+      "unavailableTitle": "Unavailable",
+      "unavailableText": "{{name}} is not available on {{day}}.",
+      "days": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      }
+    },
+    "error": {
+      "title": "Error",
+      "fallback": "Something went wrong",
+      "goBack": "Go Back",
+      "noMappedProviders": "No providers are mapped to this service. Please choose another service.",
+      "noProvidersTitle": "No providers available",
+      "noProviders": "No providers are available for {{specialty}}. Please choose another specialty.",
+      "selectedSpecialty": "the selected specialty"
+    }
+  },
+  "slots": {
+    "profile": {
+      "heading": "Profile",
+      "defaultSummary": "{{name}} is a highly experienced {{specialty}} specialist dedicated to providing excellent patient care.",
+      "generalSpecialty": "General",
+      "qualification": "Qualification",
+      "specialties": "Specialties",
+      "notFound": "Doctor not found",
+      "available": "Available",
+      "viewSlotsFor": "Click to view slots for {{day}}",
+      "notAvailable": "Not available"
+    },
+    "calendar": {
+      "title": "Select Date & Time",
+      "legend": {
+        "available": "Available",
+        "booked": "Booked",
+        "selected": "Selected"
+      }
+    },
+    "form": {
+      "consultType": "Consult Type",
+      "virtual": "Virtual",
+      "inPerson": "In-Person",
+      "registerTitle": "Register Appointment",
+      "patientName": "Patient Name",
+      "patientPlaceholder": "Select patient",
+      "createPatient": "Create New Patient",
+      "phone": "Phone",
+      "phoneRequired": "Phone is required",
+      "speciality": "Speciality",
+      "specialityPlaceholder": "Select speciality",
+      "service": "Service",
+      "servicePlaceholder": "Select service",
+      "servicePlaceholderFirst": "Select speciality first",
+      "servicePlaceholderNone": "No services for this speciality",
+      "subService": "Sub Service",
+      "subServicePlaceholder": "Select sub service",
+      "subServicePlaceholderFirst": "Select service first",
+      "subServicePlaceholderNone": "No sub-services available",
+      "doctor": "Doctor",
+      "doctorPlaceholder": "Select doctor",
+      "doctorPlaceholderFirst": "Select sub service first",
+      "doctorPlaceholderNone": "No doctors available",
+      "location": "Location",
+      "locationPlaceholder": "Select location",
+      "clinicType": "Clinic Type",
+      "clinicTypePlaceholder": "Select clinic type",
+      "appointmentType": "Appointment Type",
+      "appointmentTypePlaceholder": "Select appointment type",
+      "appointmentTypes": {
+        "newPatient": "New Patient",
+        "followUp": "Follow Up",
+        "emergency": "Emergency",
+        "routine": "Routine",
+        "specialist": "Specialist",
+        "teleconsultation": "Teleconsultation"
+      },
+      "date": "Date",
+      "datePlaceholder": "Select from calendar →",
+      "lead": "Select Lead",
+      "leadPlaceholder": "Select lead",
+      "leadPlaceholderNone": "No consultation scheduled leads",
+      "followUp": "Follow-up?",
+      "notes": "Notes",
+      "notesHint": "(max 200 characters)",
+      "notesPlaceholder": "Add any special notes or requirements",
+      "book": "Book Appointment",
+      "update": "Update Appointment",
+      "booking": "Booking...",
+      "updating": "Updating..."
+    },
+    "toast": {
+      "selectDate": "Please select a date",
+      "selectTimeSlot": "Please select a time slot",
+      "selectLocation": "Please select a location",
+      "selectClinicType": "Please select a clinic type",
+      "slotUnresolved": "Could not resolve the selected time slot. Please re-select.",
+      "loadDoctorsFailed": "Failed to load doctors for the selected sub-service",
+      "updatedTitle": "Appointment Updated!",
+      "updatedText": "Appointment has been updated successfully.",
+      "bookedTitle": "Appointment Booked!",
+      "bookedText": "Appointment has been scheduled successfully.",
+      "updateFailed": "Update Failed",
+      "bookedInvoiceFailed": "Appointment Booked, Invoice Failed",
+      "bookingFailed": "Booking Failed",
+      "somethingWentWrong": "Something went wrong",
+      "appointmentIdMissing": "Appointment was created but its ID was not returned.",
+      "invoiceConfigIncomplete": "Appointment was booked, but invoice configuration is incomplete.",
+      "serviceDetailsMissing": "Appointment was booked, but the selected service details could not be loaded.",
+      "invoiceIdMissing": "Invoice was created but its ID was not returned."
+    }
+  },
+  "cards": {
+    "doctor": {
+      "bookedTitle": "Booked",
+      "bookedText": "{{day}} is already booked.",
+      "available": "Available:",
+      "bookedHint": "Already booked, scroll to view more",
+      "selectHint": "Click to select, scroll to view more"
+    },
+    "service": {
+      "defaultDescription": "Professional healthcare consultation service",
+      "estDuration": "Est. Duration:"
+    },
+    "action": {
+      "doctors": "Doctors"
+    }
+  },
+  "appointmentType": {
+    "list": {
+      "title": "Appointment Type Creation",
+      "add": "Add Appointment Type",
+      "exit": "Exit"
+    },
+    "fields": {
+      "code": "Code",
+      "name": "Name",
+      "colorCode": "Color Code",
+      "duration": "Duration",
+      "active": "Active",
+      "action": "Action"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "form": {
+      "createTitle": "Appointment Type Creation",
+      "updateTitle": "Update Appointment Type",
+      "description": "Set up Appointment Type information",
+      "reset": "Reset",
+      "save": "Save Appointment Type",
+      "update": "Update Appointment Type"
+    },
+    "messages": {
+      "created": "Appointment Type created successfully",
+      "updated": "Appointment Type updated successfully"
+    }
+  }
+}

@@ -1,0 +1,2276 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "financeVouchersA": {
+    "recFlag": {
+      "payment": "صرف",
+      "receipt": "قبض"
+    },
+    "drCr": {
+      "dr": "مدين",
+      "cr": "دائن"
+    },
+    "category": {
+      "cashbank": "نقدية/بنك",
+      "purchase": "مشتريات",
+      "sales": "مبيعات",
+      "journal": "قيود يومية",
+      "creditnote": "إشعار دائن",
+      "debitnote": "إشعار مدين"
+    },
+    "detail": {
+      "title": "تفاصيل القيد",
+      "autoPostedFrom": "مُرحَّل تلقائياً من {{module}}",
+      "viewSourceInvoice": "عرض الفاتورة المصدر",
+      "reversedNote": "تم عكس هذا القيد.",
+      "reversalNote": "هذا قيد عكسي، تم إنشاؤه وترحيله تلقائياً.",
+      "fields": {
+        "controlNumber": "رقم التحكم",
+        "voucherNumber": "رقم القيد",
+        "dayBookType": "نوع دفتر اليومية",
+        "category": "الفئة",
+        "accountingPeriod": "الفترة المحاسبية",
+        "voucherDate": "تاريخ القيد",
+        "paymentReceipt": "صرف / قبض",
+        "partyAccount": "حساب الطرف",
+        "payTo": "الدفع إلى",
+        "billNo": "رقم الفاتورة",
+        "billDate": "تاريخ الفاتورة",
+        "billAmount": "مبلغ الفاتورة",
+        "totalDebit": "إجمالي المدين",
+        "totalCredit": "إجمالي الدائن",
+        "amount": "المبلغ",
+        "narration": "البيان"
+      },
+      "lines": {
+        "title": "البنود",
+        "cols": {
+          "account": "الحساب",
+          "drCr": "مدين/دائن",
+          "amount": "المبلغ",
+          "narration": "البيان",
+          "costCentre": "مركز التكلفة",
+          "analysisCode": "الرمز التحليلي",
+          "cashAllocation": "تخصيص النقد",
+          "otherDimensions": "أبعاد أخرى"
+        }
+      },
+      "cheques": {
+        "title": "الشيكات",
+        "note": "تسوية البنك مستقلة عن سير عمل القيد، ويمكن تأكيد مقاصة الشيك في أي وقت بعد تسجيله.",
+        "cols": {
+          "line": "البند",
+          "type": "النوع",
+          "number": "الرقم",
+          "date": "التاريخ",
+          "drawnOn": "مسحوب على",
+          "amount": "المبلغ",
+          "status": "الحالة"
+        },
+        "cleared": "تمت المقاصة {{date}} ({{reconNo}})",
+        "pending": "قيد الانتظار",
+        "markCleared": "تأكيد المقاصة"
+      },
+      "audit": {
+        "title": "سجل التدقيق",
+        "submittedOn": "تاريخ الإرسال",
+        "approvedOn": "تاريخ الاعتماد",
+        "postedOn": "تاريخ الترحيل",
+        "returnedOn": "تاريخ الإرجاع",
+        "returnReason": "سبب الإرجاع",
+        "cancelledOn": "تاريخ الإلغاء",
+        "cancelReason": "سبب الإلغاء"
+      },
+      "actions": {
+        "return": "إرجاع",
+        "approve": "اعتماد",
+        "post": "ترحيل",
+        "cancelReverse": "إلغاء (عكس القيد)"
+      },
+      "prompts": {
+        "reasonPlaceholder": "السبب...",
+        "reasonRequired": "السبب مطلوب",
+        "returnTitle": "إرجاع القيد",
+        "cancelTitle": "إلغاء القيد (ينشئ قيداً عكسياً)",
+        "clearChequeTitle": "تأكيد مقاصة الشيك",
+        "clearedOn": "تاريخ المقاصة",
+        "reconciliationNo": "رقم التسوية",
+        "reconciliationPlaceholder": "رقم تسوية كشف حساب البنك",
+        "clearChequeRequired": "تاريخ المقاصة ورقم التسوية مطلوبان"
+      },
+      "messages": {
+        "submitted": "تم إرسال القيد للاعتماد",
+        "approved": "تم اعتماد القيد",
+        "posted": "تم ترحيل القيد",
+        "returned": "تم إرجاع القيد",
+        "cancelled": "تم إلغاء القيد وترحيل القيد العكسي",
+        "chequeCleared": "تم تأكيد مقاصة الشيك"
+      }
+    },
+    "print": {
+      "voucher": "قيد",
+      "titleByFlag": {
+        "payment": "سند صرف",
+        "receipt": "سند قبض"
+      },
+      "controlNo": "رقم التحكم",
+      "voucherNo": "رقم القيد",
+      "date": "التاريخ",
+      "payee": "المستفيد",
+      "book": "الدفتر",
+      "chequeNo": "رقم الشيك / الأداة",
+      "billNo": "رقم الفاتورة",
+      "billAmount": "مبلغ الفاتورة",
+      "narration": "البيان",
+      "account": "الحساب",
+      "lineNarration": "البيان",
+      "debit": "مدين",
+      "credit": "دائن",
+      "total": "الإجمالي",
+      "preparedBy": "أعدّه",
+      "approvedBy": "اعتمده",
+      "receivedBy": "استلمه",
+      "printedOn": "طُبع في"
+    },
+    "drawer": {
+      "none": "بدون",
+      "lineDetails": "تفاصيل البند",
+      "amount": "المبلغ",
+      "done": "تم",
+      "tabs": {
+        "costCentre": "مركز التكلفة",
+        "analysisCode": "الرمز التحليلي",
+        "cashAllocation": "تخصيص النقد",
+        "cheque": "الشيكات",
+        "vat": "الضريبة",
+        "other": "أخرى"
+      },
+      "vat": {
+        "note": "حدّده فقط على بند الضريبة نفسه، أي البند الذي يُرحَّل إلى حساب ضريبة المدخلات أو المخرجات لهذا الرمز.",
+        "code": "رمز الضريبة",
+        "noVat": "بدون ضريبة",
+        "taxableBase": "الوعاء الضريبي (المبلغ الصافي الذي احتُسبت عليه الضريبة)",
+        "rate": "النسبة",
+        "expected": "الضريبة المتوقعة بهذه النسبة",
+        "thisLineAmount": "مبلغ هذا البند",
+        "drift": "يختلف عن الرقم المتوقع بمقدار <bdi>{{drift}}</bdi>. هذا مسموح، فالمبلغ المُعلن هو الذي يُقدَّم في الإقرار، لكنه يستحق المراجعة."
+      },
+      "budget": {
+        "title": "الميزانية التقديرية",
+        "yearToDate": "(منذ بداية السنة حتى تاريخه)",
+        "wholeYear": "(السنة كاملة)",
+        "alreadySpent": "المصروف حتى الآن",
+        "over": "هذا البند يتجاوز الميزانية بمقدار <bdi>{{amount}}</bdi>.",
+        "refused": "سيتم رفض الإرسال.",
+        "recorded": "سيتم تمريره وتسجيل تجاوز الميزانية.",
+        "leftAfter": "المتبقي بعد هذا البند"
+      },
+      "breakup": {
+        "single": "فردي",
+        "split": "تقسيم",
+        "addRow": "+ إضافة صف"
+      },
+      "cheque": {
+        "type": "النوع",
+        "number": "الرقم",
+        "drawnOnBank": "مسحوب على بنك",
+        "addCheque": "+ إضافة شيك"
+      }
+    },
+    "edit": {
+      "none": "بدون",
+      "title": "تعديل القيد",
+      "saveChanges": "حفظ التعديلات",
+      "additionalDetails": "تفاصيل إضافية",
+      "additionalHint": "(الطرف / الدفع إلى / الفاتورة)",
+      "lines": "البنود",
+      "cashBankHint": "نقدية/بنك: جانب النقدية/البنك يُحتسب تلقائياً عبر حساب التحكم في دفتر اليومية، فأدخل الجانب الآخر فقط.",
+      "balanceHint": "يجب أن يتساوى إجمالي المدين مع إجمالي الدائن.",
+      "form": {
+        "dayBookType": "نوع دفتر اليومية",
+        "voucherDate": "تاريخ القيد",
+        "paymentReceipt": "صرف / قبض",
+        "narration": "البيان",
+        "partyAccount": "حساب الطرف",
+        "payTo": "الدفع إلى",
+        "billNo": "رقم الفاتورة",
+        "billDate": "تاريخ الفاتورة",
+        "billAmount": "مبلغ الفاتورة"
+      },
+      "messages": {
+        "addLine": "أضف بنداً واحداً على الأقل يحتوي على حساب ومبلغ.",
+        "updated": "تم تحديث القيد بنجاح"
+      }
+    }
+  },
+  "financeDayBookTypes": {
+    "list": {
+      "title": "أنواع دفتر اليومية",
+      "add": "إضافة نوع دفتر يومية",
+      "exit": "خروج",
+      "tableName": "نوع دفتر اليومية"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "controlAccount": "حساب التحكم",
+      "numbering": "الترقيم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "category": {
+      "cashbank": "نقدية/بنك",
+      "purchase": "مشتريات",
+      "sales": "مبيعات",
+      "journal": "قيود يومية",
+      "creditnote": "إشعار دائن",
+      "debitnote": "إشعار مدين"
+    },
+    "numbering": {
+      "manual": "يدوي",
+      "daily": "يومي",
+      "monthly": "شهري",
+      "periodwise": "حسب الفترة",
+      "yearly": "سنوي"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "category": "الفئة",
+      "numberingPattern": "نمط الترقيم",
+      "controlAccount": "حساب التحكم",
+      "isCashBook": "دفتر نقدية",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "نوع دفتر اليومية",
+      "createTitle": "إنشاء نوع دفتر يومية",
+      "updateTitle": "تحديث نوع دفتر اليومية",
+      "description": "لا يمكن الترحيل مباشرةً إلى حساب التحكم من أي بند في القيد.",
+      "updateButton": "تحديث",
+      "saveButton": "حفظ"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع دفتر اليومية بنجاح",
+      "updated": "تم تحديث نوع دفتر اليومية بنجاح"
+    }
+  },
+  "financeVouchersB": {
+    "list": {
+      "title": "القيود",
+      "new": "قيد جديد",
+      "exit": "خروج",
+      "tableName": "قيد"
+    },
+    "columns": {
+      "controlNo": "رقم التحكم",
+      "voucherNo": "رقم القيد",
+      "dayBook": "دفتر اليومية",
+      "date": "التاريخ",
+      "narration": "البيان",
+      "amount": "المبلغ",
+      "source": "المصدر",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "source": {
+      "auto": "تلقائي",
+      "manual": "يدوي"
+    },
+    "status": {
+      "draft": "مسودة",
+      "submitted": "مُرسل",
+      "approved": "معتمد",
+      "posted": "مرحَّل",
+      "returned": "مُعاد",
+      "cancelled": "ملغي"
+    },
+    "create": {
+      "title": "قيد جديد",
+      "saveVoucher": "حفظ القيد",
+      "none": "بدون",
+      "dayBookType": "نوع دفتر اليومية",
+      "voucherDate": "تاريخ القيد",
+      "paymentReceipt": "صرف / قبض",
+      "payment": "صرف",
+      "receipt": "قبض",
+      "narration": "البيان",
+      "partyAccount": "حساب الطرف",
+      "payTo": "الدفع إلى",
+      "billNo": "رقم الفاتورة",
+      "billDate": "تاريخ الفاتورة",
+      "billAmount": "مبلغ الفاتورة",
+      "additionalDetails": "تفاصيل إضافية",
+      "additionalDetailsHint": "الطرف / الدفع إلى / الفاتورة",
+      "lines": "البنود",
+      "hintCashBank": "نقد/بنك: جانب النقد أو البنك يُحتسب تلقائياً عبر حساب الرقابة الخاص بدفتر اليومية، أدخل الجانب الآخر فقط.",
+      "hintBalanced": "يجب أن يتساوى إجمالي المدين مع إجمالي الدائن.",
+      "messages": {
+        "noLines": "أضف بنداً واحداً على الأقل يحتوي على حساب ومبلغ.",
+        "created": "تم إنشاء القيد بنجاح"
+      }
+    },
+    "grid": {
+      "account": "الحساب",
+      "drCr": "مدين/دائن",
+      "dr": "مدين",
+      "cr": "دائن",
+      "amount": "المبلغ",
+      "narration": "البيان",
+      "details": "التفاصيل",
+      "selectAccount": "اختر الحساب",
+      "searchAccount": "ابحث بالرمز أو الاسم...",
+      "optionalPlaceholder": "(اختياري)",
+      "detailsTitle": "مركز التكلفة / الرمز التحليلي / تخصيص النقد / الشيكات",
+      "removeLine": "إزالة البند",
+      "addLine": "إضافة بند",
+      "debit": "المدين",
+      "credit": "الدائن",
+      "balance": "الرصيد",
+      "lineN": "بند {{n}}"
+    },
+    "attachments": {
+      "title": "المستندات الداعمة",
+      "empty": "لا توجد مرفقات بعد.",
+      "download": "تنزيل",
+      "descriptionPlaceholder": "الوصف (اختياري)",
+      "attach": "إرفاق",
+      "uploading": "جارٍ الرفع…",
+      "fileHint": "ملفات PDF أو صور أو Office أو ملفات نصية بحجم أقصى 10 MB.",
+      "postedLocked": "لا يمكن إزالة المستندات الخاصة بقيد مرحَّل.",
+      "chooseFile": "اختر ملفاً أولاً.",
+      "attached": "تم إرفاق المستند",
+      "removed": "تمت إزالة المستند",
+      "downloadFailed": "ما قدرنا ننزّل هذا المستند."
+    }
+  },
+  "financeAccountGroups": {
+    "list": {
+      "title": "مجموعات الحسابات",
+      "add": "إضافة مجموعة حسابات",
+      "exit": "خروج",
+      "tableName": "مجموعة حسابات"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "classification": "التصنيف",
+      "subGroups": "المجموعات الفرعية",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "classification": {
+      "asset": "أصول",
+      "liability": "التزامات",
+      "equity": "حقوق الملكية",
+      "income": "إيرادات",
+      "expense": "مصروفات"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "classification": "التصنيف",
+      "active": "نشط"
+    },
+    "messages": {
+      "created": "تم إنشاء مجموعة الحسابات بنجاح",
+      "updated": "تم تحديث مجموعة الحسابات بنجاح"
+    },
+    "create": {
+      "heading": "مجموعة الحسابات",
+      "createTitle": "إنشاء مجموعة حسابات",
+      "updateTitle": "تحديث مجموعة الحسابات",
+      "description": "قمة هرم دليل الحسابات — كل مجموعة فرعية تتبع إحدى هذه المجموعات.",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "subGroups": {
+      "backToGroups": "العودة إلى مجموعات الحسابات",
+      "list": {
+        "title": "المجموعات الفرعية",
+        "add": "إضافة مجموعة فرعية",
+        "tableName": "مجموعة فرعية"
+      },
+      "create": {
+        "heading": "مجموعة فرعية",
+        "headingUnder": "مجموعة فرعية — ضمن <bdi>{{code}}</bdi> {{name}}",
+        "createTitle": "إنشاء مجموعة فرعية",
+        "updateTitle": "تحديث المجموعة الفرعية",
+        "description": "تتبع مجموعة الحسابات أعلاه.",
+        "saveButton": "حفظ",
+        "updateButton": "تحديث"
+      },
+      "messages": {
+        "created": "تم إنشاء المجموعة الفرعية بنجاح",
+        "updated": "تم تحديث المجموعة الفرعية بنجاح"
+      }
+    }
+  },
+  "financeBudgets": {
+    "list": {
+      "title": "الميزانيات التقديرية",
+      "importFromExcel": "استيراد من Excel",
+      "newBudget": "ميزانية تقديرية جديدة",
+      "exit": "خروج",
+      "tableName": "الميزانيات التقديرية"
+    },
+    "columns": {
+      "account": "الحساب",
+      "accountingPeriod": "الفترة المحاسبية",
+      "annualAmount": "المبلغ السنوي",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "draft": "مسودة",
+      "approved": "معتمدة"
+    },
+    "months": {
+      "full": {
+        "jan": "يناير",
+        "feb": "فبراير",
+        "mar": "مارس",
+        "apr": "أبريل",
+        "may": "مايو",
+        "jun": "يونيو",
+        "jul": "يوليو",
+        "aug": "أغسطس",
+        "sep": "سبتمبر",
+        "oct": "أكتوبر",
+        "nov": "نوفمبر",
+        "dec": "ديسمبر"
+      },
+      "short": {
+        "jan": "يناير",
+        "feb": "فبراير",
+        "mar": "مارس",
+        "apr": "أبريل",
+        "may": "مايو",
+        "jun": "يونيو",
+        "jul": "يوليو",
+        "aug": "أغسطس",
+        "sep": "سبتمبر",
+        "oct": "أكتوبر",
+        "nov": "نوفمبر",
+        "dec": "ديسمبر"
+      }
+    },
+    "importDialog": {
+      "title": "استيراد الميزانيات التقديرية من Excel",
+      "accountingPeriod": "الفترة المحاسبية",
+      "selectPeriod": "اختر الفترة...",
+      "selectPeriodShort": "اختر الفترة",
+      "downloadTemplate": "تنزيل القالب",
+      "filledTemplate": "القالب المعبأ",
+      "created": "تم إنشاء {{n}}",
+      "updated": "تم تحديث {{n}}",
+      "skipped": "تم تخطي {{n}}",
+      "row": "الصف",
+      "importing": "جارٍ الاستيراد...",
+      "import": "استيراد",
+      "selectPeriodFirst": "اختر الفترة المحاسبية أولاً.",
+      "chooseFile": "اختر ملفاً للاستيراد.",
+      "importSuccess": "تم الاستيراد بنجاح: تم إنشاء {{created}} وتحديث {{updated}}."
+    },
+    "create": {
+      "title": "ميزانية تقديرية جديدة",
+      "save": "حفظ الميزانية التقديرية",
+      "form": {
+        "account": "الحساب",
+        "accountingPeriod": "الفترة المحاسبية",
+        "annualAmount": "مبلغ الميزانية التقديرية السنوي"
+      },
+      "monthlyBreakdown": "التوزيع الشهري",
+      "monthlyBreakdownTitle": "التوزيع الشهري",
+      "resetSpread": "إعادة التوزيع بالتساوي",
+      "total": "الإجمالي",
+      "matchesAnnual": "يطابق المبلغ السنوي",
+      "mustMatchAnnual": "يجب أن يطابق المبلغ السنوي",
+      "matchesAllocated": "يطابق المبلغ المخصص",
+      "mustMatchAllocated": "يجب أن يطابق المبلغ المخصص",
+      "allocationTitle": "التوزيع حسب البُعد التحليلي",
+      "allocationHint": "اختياري — وزّع المبلغ السنوي على القسم أو الفرع أو مركز التكلفة أو وحدة الأعمال أو الإدارة وغيرها.",
+      "addRow": "إضافة صف",
+      "selectDimension": "اختر البُعد التحليلي...",
+      "selectValue": "اختر القيمة...",
+      "amount": "المبلغ",
+      "messages": {
+        "monthsMustSum": "يجب أن يساوي مجموع التوزيع الشهري ({{total}}) المبلغ السنوي ({{annual}}).",
+        "selectDimensionType": "اختر نوع البُعد التحليلي لكل صف توزيع.",
+        "selectValue": "اختر قيمة لصف التوزيع «{{dimension}}».",
+        "enterAmount": "أدخل مبلغاً أكبر من صفر لصف التوزيع «{{dimension}}».",
+        "allocationMonthsMustSum": "يجب أن يساوي مجموع التوزيع الشهري لـ «{{dimension}}» ({{total}}) المبلغ المخصص له ({{amount}}).",
+        "allocationMustSum": "يجب أن يساوي مجموع التوزيع على الأبعاد ({{total}}) المبلغ السنوي ({{annual}}).",
+        "created": "تم إنشاء الميزانية التقديرية بنجاح"
+      }
+    },
+    "detail": {
+      "approve": "اعتماد",
+      "approved": "تم اعتماد الميزانية التقديرية",
+      "budgetDetails": "تفاصيل الميزانية التقديرية",
+      "account": "الحساب",
+      "accountingPeriod": "الفترة المحاسبية",
+      "annualAmount": "المبلغ السنوي",
+      "approvedOn": "تاريخ الاعتماد",
+      "monthlyBreakdown": "التوزيع الشهري",
+      "allocationTitle": "التوزيع حسب البُعد التحليلي",
+      "dimension": "البُعد التحليلي",
+      "value": "القيمة",
+      "amount": "المبلغ"
+    }
+  },
+  "financeRecurringJournals": {
+    "list": {
+      "title": "القيود الدورية",
+      "subtitle": "قوالب قيود محفوظة تُنشأ حسب جدول زمني. لا يتم ترحيل أي قيد تلقائياً — أنت تنشئ القيد ثم تراجعه ثم ترحّله.",
+      "asOf": "كما في تاريخ",
+      "newTemplate": "قالب جديد",
+      "exit": "خروج",
+      "templates": "القوالب",
+      "generateDue": "إنشاء المستحق",
+      "empty": "لا توجد قوالب بعد. أنشئ قالباً للقيد الذي تدخله كل شهر.",
+      "due": "مستحق",
+      "afterDays_zero": "بعد {{count}} يوم",
+      "afterDays_one": "بعد يوم",
+      "afterDays_two": "بعد يومين",
+      "afterDays_few": "بعد {{count}} أيام",
+      "afterDays_many": "بعد {{count}} يوماً",
+      "afterDays_other": "بعد {{count}} يوم",
+      "generateNow": "إنشاء الآن",
+      "accruals": "قيود الاستحقاق المطلوب عكسها",
+      "accrualsHint": "قيود مرحَّلة حان تاريخ عكسها التلقائي ولم تُعكس بعد.",
+      "runReversals": "تنفيذ العكس التلقائي",
+      "nothingToReverse": "لا يوجد ما يستحق العكس."
+    },
+    "columns": {
+      "name": "الاسم",
+      "dayBook": "دفتر اليومية",
+      "frequency": "التكرار",
+      "nextRun": "التنفيذ التالي",
+      "amount": "المبلغ",
+      "autoReverse": "العكس التلقائي",
+      "generated": "المُنشأ",
+      "voucher": "القيد",
+      "dated": "بتاريخ",
+      "reversesOn": "يُعكس في",
+      "narration": "البيان"
+    },
+    "frequency": {
+      "daily": "يومي",
+      "weekly": "أسبوعي",
+      "monthly": "شهري",
+      "quarterly": "ربع سنوي",
+      "yearly": "سنوي"
+    },
+    "generateDueConfirm": {
+      "title_zero": "إنشاء {{count}} قيد دوري مستحق؟",
+      "title_one": "إنشاء قيد دوري مستحق واحد؟",
+      "title_two": "إنشاء قيدين دوريين مستحقين؟",
+      "title_few": "إنشاء {{count}} قيود دورية مستحقة؟",
+      "title_many": "إنشاء {{count}} قيداً دورياً مستحقاً؟",
+      "title_other": "إنشاء {{count}} قيد دوري مستحق؟",
+      "text": "يصبح كل منها قيداً بحالة مسودة لتراجعه وتعتمده وترحّله.",
+      "confirm": "إنشاء"
+    },
+    "reverseConfirm": {
+      "title_zero": "عكس {{count}} قيد استحقاق؟",
+      "title_one": "عكس قيد استحقاق واحد؟",
+      "title_two": "عكس قيدي استحقاق؟",
+      "title_few": "عكس {{count}} قيود استحقاق؟",
+      "title_many": "عكس {{count}} قيد استحقاق؟",
+      "title_other": "عكس {{count}} قيد استحقاق؟",
+      "text": "يتم إنشاء قيد مسودة معاكس لكل منها. لا يتم ترحيل أي شيء تلقائياً.",
+      "confirm": "إنشاء قيود العكس"
+    },
+    "deleteConfirm": {
+      "title": "حذف \"{{name}}\"؟",
+      "text": "القيود التي أُنشئت منه سابقاً لا تتأثر."
+    },
+    "run": {
+      "created": "تم الإنشاء",
+      "failed": "فشل",
+      "nothingDue": "لا يوجد شيء مستحق.",
+      "generationComplete": "اكتمل الإنشاء",
+      "reversalsComplete": "اكتمل العكس التلقائي"
+    },
+    "messages": {
+      "generatedDraft": "تم إنشاء {{voucher}} بحالة مسودة",
+      "generationFailed": "ما قدرنا ننشئ القيد.",
+      "deleted": "تم حذف القالب"
+    },
+    "create": {
+      "newTitle": "قيد دوري جديد",
+      "editTitle": "تعديل القيد الدوري",
+      "save": "حفظ القالب",
+      "form": {
+        "name": "الاسم",
+        "namePlaceholder": "مثال: استحقاق الإيجار الشهري",
+        "dayBook": "دفتر اليومية",
+        "select": "اختر…",
+        "frequency": "التكرار",
+        "nextRunDate": "تاريخ التنفيذ التالي",
+        "endDate": "تاريخ الانتهاء (اختياري)",
+        "autoReverseAfterDays": "العكس التلقائي بعد (أيام)",
+        "autoReversePlaceholder": "اتركه فارغاً = بدون عكس",
+        "narration": "البيان"
+      },
+      "lines": "البنود",
+      "addLine": "إضافة بند",
+      "selectAccount": "اختر الحساب…",
+      "dr": "مدين",
+      "cr": "دائن",
+      "amount": "المبلغ",
+      "costCentre": "مركز التكلفة…",
+      "analysis": "الرمز التحليلي…",
+      "minLines": "يحتاج القيد إلى بندين على الأقل",
+      "removeLine": "إزالة البند",
+      "balanced": "متوازن",
+      "mustBalance": "يجب أن يتوازن",
+      "messages": {
+        "nameRequired": "أدخل اسماً للقالب.",
+        "dayBookRequired": "اختر دفتر اليومية.",
+        "nextRunRequired": "اختر تاريخ التنفيذ التالي.",
+        "lineAccountRequired": "كل بند يحتاج إلى حساب.",
+        "lineAmountRequired": "كل بند يحتاج إلى مبلغ أكبر من صفر.",
+        "mustBalance": "يجب أن يكون القالب متوازناً — المدين {{debit}} مقابل الدائن {{credit}}.",
+        "created": "تم إنشاء القالب",
+        "updated": "تم تحديث القالب"
+      }
+    }
+  },
+  "financePostingTriggerSettings": {
+    "title": "إعدادات مُشغِّل الترحيل",
+    "subtitle": "تحتوي كل شاشة مصدر دائماً على زر \"إنشاء قيد\" بغض النظر عن هذا الإعداد. لا تفعّل التشغيل التلقائي إلا بعد ضبط قواعد الترحيل / ربط الفئة بالحساب للوحدة — فلا ينبغي لفاتورة أُنشئت بالخطأ أن تُنشئ قيداً من تلقاء نفسها.",
+    "exit": "خروج",
+    "sourceModules": "الوحدات المصدر",
+    "sourceModulesHint": "الإعداد الافتراضي \"يدوي فقط\" لكل وحدة إلى أن يتم تغييره هنا.",
+    "modules": {
+      "invoice": {
+        "label": "الفاتورة",
+        "description": "فوترة المرضى / الفواتير"
+      },
+      "invoicereturn": {
+        "label": "مرتجع الفاتورة",
+        "description": "إلغاء الفواتير / مرتجعات الأصناف"
+      },
+      "purchaseorder": {
+        "label": "أمر الشراء",
+        "description": "أوامر الشراء من الموردين"
+      },
+      "purchasereturn": {
+        "label": "مرتجع المشتريات",
+        "description": "البضائع المرتجعة إلى المورّد"
+      }
+    },
+    "triggerModes": {
+      "manual": "يدوي فقط — زر إنشاء قيد",
+      "onconfirm": "تلقائي عند التأكيد",
+      "onpaid": "تلقائي عند السداد"
+    },
+    "messages": {
+      "updated": "تم ضبط مُشغِّل الترحيل لـ {{module}} على \"{{mode}}\""
+    }
+  },
+  "financeTargets": {
+    "list": {
+      "title": "المستهدفات",
+      "add": "مستهدف جديد",
+      "exit": "خروج",
+      "tableName": "مستهدف"
+    },
+    "columns": {
+      "account": "الحساب",
+      "accountingPeriod": "الفترة المحاسبية",
+      "annualAmount": "المبلغ السنوي",
+      "annualQuantity": "الكمية السنوية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "draft": "مسودة",
+      "approved": "معتمد"
+    },
+    "create": {
+      "title": "مستهدف جديد",
+      "save": "حفظ المستهدف",
+      "monthlyBreakdown": "التوزيع الشهري",
+      "resetSpread": "إعادة التوزيع بالتساوي",
+      "month": "الشهر",
+      "amount": "المبلغ",
+      "quantity": "الكمية",
+      "amountTotal": "إجمالي المبلغ",
+      "quantityTotal": "إجمالي الكمية",
+      "notAnnual": "≠ السنوي",
+      "fields": {
+        "account": "الحساب",
+        "accountingPeriod": "الفترة المحاسبية",
+        "annualAmount": "المبلغ المستهدف السنوي",
+        "annualQuantity": "الكمية المستهدفة السنوية"
+      },
+      "errors": {
+        "amountMismatch": "يجب أن يساوي مجموع توزيع المبلغ على 12 شهراً ({{breakdown}}) المبلغ السنوي ({{annual}}).",
+        "quantityMismatch": "يجب أن يساوي مجموع توزيع الكمية على 12 شهراً ({{breakdown}}) الكمية السنوية ({{annual}})."
+      },
+      "messages": {
+        "created": "تم إنشاء المستهدف بنجاح"
+      }
+    },
+    "detail": {
+      "approve": "اعتماد",
+      "details": "تفاصيل المستهدف",
+      "breakdownAmount": "التوزيع الشهري — المبلغ",
+      "breakdownQuantity": "التوزيع الشهري — الكمية",
+      "fields": {
+        "account": "الحساب",
+        "accountingPeriod": "الفترة المحاسبية",
+        "annualAmount": "المبلغ السنوي",
+        "annualQuantity": "الكمية السنوية",
+        "approvedOn": "تاريخ الاعتماد"
+      },
+      "messages": {
+        "approved": "تم اعتماد المستهدف"
+      }
+    },
+    "months": {
+      "long": {
+        "january": "يناير",
+        "february": "فبراير",
+        "march": "مارس",
+        "april": "أبريل",
+        "may": "مايو",
+        "june": "يونيو",
+        "july": "يوليو",
+        "august": "أغسطس",
+        "september": "سبتمبر",
+        "october": "أكتوبر",
+        "november": "نوفمبر",
+        "december": "ديسمبر"
+      },
+      "short": {
+        "jan": "يناير",
+        "feb": "فبراير",
+        "mar": "مارس",
+        "apr": "أبريل",
+        "may": "مايو",
+        "jun": "يونيو",
+        "jul": "يوليو",
+        "aug": "أغسطس",
+        "sep": "سبتمبر",
+        "oct": "أكتوبر",
+        "nov": "نوفمبر",
+        "dec": "ديسمبر"
+      }
+    }
+  },
+  "financeFixedAssets": {
+    "list": {
+      "title": "الأصول الثابتة",
+      "showDisposed": "عرض الأصول المستبعدة",
+      "add": "إضافة أصل ثابت",
+      "exit": "خروج",
+      "tableName": "أصل ثابت"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "assetClass": "فئة الأصول",
+      "costCentre": "مركز التكلفة",
+      "capitalizationDate": "تاريخ الرسملة",
+      "cost": "التكلفة",
+      "accumulatedDepreciation": "مجمع الإهلاك",
+      "netBookValue": "صافي القيمة الدفترية",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "fullydepreciated": "مهلك بالكامل",
+      "disposed": "مستبعد"
+    },
+    "form": {
+      "name": "الاسم",
+      "assetClass": "فئة الأصول",
+      "costCentre": "مركز التكلفة",
+      "purchaseDate": "تاريخ الشراء",
+      "capitalizationDate": "تاريخ الرسملة",
+      "cost": "التكلفة",
+      "residualValue": "القيمة التخريدية",
+      "usefulLifeMonths": "العمر الإنتاجي (بالأشهر) — اتركه فارغاً لاستخدام الافتراضي للفئة"
+    },
+    "create": {
+      "heading": "أصل ثابت",
+      "title": "إنشاء أصل ثابت",
+      "description": "يبدأ الإهلاك في شهر تاريخ الرسملة ويُحتسب شهرياً بطريقة القسط الثابت.",
+      "messages": {
+        "created": "تم إنشاء الأصل الثابت بنجاح"
+      }
+    },
+    "detail": {
+      "requestDisposal": "طلب استبعاد",
+      "approveDisposal": "اعتماد الاستبعاد",
+      "disposalPending": "تم طلب استبعاد الأصل بتاريخ <bdi>{{date}}</bdi> بقيمة <bdi>{{amount}}</bdi> — بانتظار اعتماد المالية.",
+      "assetDetails": "تفاصيل الأصل",
+      "disposal": "الاستبعاد",
+      "fields": {
+        "assetClass": "فئة الأصول",
+        "costCentre": "مركز التكلفة",
+        "purchaseDate": "تاريخ الشراء",
+        "capitalizationDate": "تاريخ الرسملة",
+        "cost": "التكلفة",
+        "residualValue": "القيمة التخريدية",
+        "usefulLifeMonths": "العمر الإنتاجي (بالأشهر)",
+        "accumulatedDepreciation": "مجمع الإهلاك",
+        "netBookValue": "صافي القيمة الدفترية",
+        "lastReviewed": "آخر مراجعة",
+        "disposalDate": "تاريخ الاستبعاد",
+        "disposalValue": "قيمة الاستبعاد",
+        "reason": "السبب",
+        "requestedOn": "تاريخ الطلب",
+        "approvedOn": "تاريخ الاعتماد"
+      },
+      "messages": {
+        "disposalRequested": "تم تقديم طلب الاستبعاد",
+        "disposalApproved": "تم اعتماد الاستبعاد"
+      },
+      "disposalPrompt": {
+        "title": "طلب استبعاد",
+        "disposalDate": "تاريخ الاستبعاد",
+        "disposalValue": "قيمة الاستبعاد",
+        "reason": "السبب",
+        "reasonPlaceholder": "اكتب السبب...",
+        "allRequired": "جميع الحقول مطلوبة"
+      },
+      "proceedsPrompt": {
+        "title": "دفتر اليومية للمتحصلات",
+        "question": "قيمة هذا الاستبعاد {{amount}} — أي دفتر نقد/بنك استلم المتحصلات؟",
+        "select": "اختر...",
+        "required": "دفتر اليومية مطلوب"
+      },
+      "approveConfirm": {
+        "title": "اعتماد الاستبعاد؟",
+        "text": "سيتم إزالة الأصل من سجل الأصول النشطة."
+      }
+    }
+  },
+  "financeBankReconciliation": {
+    "title": "تسوية البنك",
+    "selectAccount": "اختر حساب بنك / نقد",
+    "searchAccount": "ابحث بالرمز أو الاسم...",
+    "till": "حتى تاريخ",
+    "load": "تحميل",
+    "exit": "خروج",
+    "print": {
+      "bankStatement": "كشف حساب البنك",
+      "asOn": "كما في"
+    },
+    "emptyState": "اختر حساب بنك / نقد ثم اضغط <strong>تحميل</strong> لعرض القيود المطابقة وغير المطابقة.",
+    "addStatementLine": "إضافة بند كشف حساب",
+    "autoMatch": "مطابقة تلقائية",
+    "matchSelected": "مطابقة المحدد",
+    "form": {
+      "statementDate": "تاريخ الكشف",
+      "instrumentType": "نوع الأداة",
+      "instrumentNumber": "رقم الأداة / المرجع",
+      "amount": "المبلغ",
+      "type": "النوع",
+      "description": "الوصف"
+    },
+    "entryType": {
+      "payment": "دفعة",
+      "deposit": "إيداع"
+    },
+    "sections": {
+      "unmatchedBook": "غير مطابق — الدفاتر (القيود)",
+      "unmatchedStatement": "غير مطابق — كشف الحساب",
+      "matched": "مطابق"
+    },
+    "unmatch": "إلغاء المطابقة",
+    "noEntries": "لا توجد قيود.",
+    "table": {
+      "date": "التاريخ",
+      "type": "النوع",
+      "refVoucherNo": "المرجع / رقم القيد",
+      "description": "الوصف",
+      "amount": "المبلغ"
+    },
+    "messages": {
+      "lineRequired": "رقم الأداة/المرجع والمبلغ مطلوبان.",
+      "lineAdded": "تمت إضافة بند كشف الحساب",
+      "autoMatchComplete": "اكتملت المطابقة التلقائية",
+      "matched": "تمت المطابقة بنجاح",
+      "unmatched": "تم إلغاء المطابقة بنجاح"
+    }
+  },
+  "financeAccountingPeriods": {
+    "list": {
+      "title": "الفترات المحاسبية",
+      "add": "إضافة فترة محاسبية",
+      "exit": "خروج",
+      "tableName": "فترة محاسبية"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "startDate": "تاريخ البداية",
+      "endDate": "تاريخ النهاية",
+      "locked": "مقفولة",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "locked": "مقفولة",
+      "unlocked": "غير مقفولة",
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "startDate": "تاريخ البداية",
+      "endDate": "تاريخ النهاية",
+      "locked": "مقفولة",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "الفترة المحاسبية",
+      "createTitle": "إنشاء فترة محاسبية",
+      "updateTitle": "تعديل فترة محاسبية",
+      "description": "تحدد النطاق الزمني الذي تُرحَّل فيه القيود، وما إذا كانت الفترة مقفولة أمام أي تعديلات.",
+      "update": "تحديث",
+      "messages": {
+        "created": "تم إنشاء الفترة المحاسبية بنجاح",
+        "updated": "تم تحديث الفترة المحاسبية بنجاح"
+      }
+    }
+  },
+  "financeCategoryAccountMappings": {
+    "list": {
+      "title": "ربط الفئات بالحسابات",
+      "subtitle": "تحديد حساب دفتر الأستاذ الذي تُرحَّل إليه فئة الخدمة أو الصنف، فمثلاً الاستشارات والصيدلية والأشعة يحتاج كل منها إلى حساب إيرادات خاص به.",
+      "add": "إضافة ربط",
+      "exit": "خروج",
+      "tableName": "ربط الفئة بالحساب"
+    },
+    "columns": {
+      "sourceModule": "الوحدة المصدر",
+      "category": "الفئة",
+      "glAccount": "حساب دفتر الأستاذ",
+      "costCentre": "مركز التكلفة",
+      "analysisCode": "الرمز التحليلي",
+      "fallback": "افتراضي؟",
+      "fallbackDefault": "افتراضي",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "sourceModule": {
+      "invoice": "الفاتورة",
+      "invoicereturn": "مرتجع الفاتورة",
+      "purchaseorder": "أمر الشراء",
+      "purchasereturn": "مرتجع المشتريات"
+    },
+    "mappingType": {
+      "specific": "فئة محددة",
+      "fallback": "افتراضي احتياطي (يُستخدم إذا لم يكن للفئة ربط بعد)"
+    },
+    "form": {
+      "sourceModule": "الوحدة المصدر",
+      "mappingType": "نوع الربط",
+      "service": "الخدمة",
+      "servicePlaceholder": "ابحث عن خدمة بالاسم أو الرمز… (اتركه فارغاً للصف الافتراضي الاحتياطي)",
+      "categoryId": "معرّف الفئة (من الوحدة المصدر، مثل معرّف فئة الصنف)",
+      "categoryIdPlaceholder": "اتركه فارغاً للصف الافتراضي الاحتياطي",
+      "categoryIdPlaceholderPurchase": "ما فيه بيانات رئيسية فعلية لفئات المشتريات حالياً، الصق المعرّف يدوياً أو اتركه فارغاً للصف الافتراضي الاحتياطي",
+      "categoryName": "اسم الفئة (للعرض فقط)",
+      "glAccount": "حساب دفتر الأستاذ",
+      "costCentre": "مركز التكلفة الافتراضي (اختياري)",
+      "analysisCode": "الرمز التحليلي الافتراضي (اختياري)",
+      "none": "بدون",
+      "active": "نشط"
+    },
+    "create": {
+      "pageTitle": "ربط الفئة بالحساب",
+      "createTitle": "إنشاء ربط",
+      "updateTitle": "تعديل الربط",
+      "description": "حدّد صفاً واحداً فقط لكل وحدة مصدر كصف افتراضي احتياطي، يُستخدم إذا لم يكن للفئة ربط محدد بعد.",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء الربط بنجاح",
+      "updated": "تم تحديث الربط بنجاح"
+    }
+  },
+  "financeChartOfAccounts": {
+    "list": {
+      "title": "دليل الحسابات",
+      "add": "إضافة حساب",
+      "exit": "خروج",
+      "tableName": "الحساب"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "group": "المجموعة",
+      "subGroup": "المجموعة الفرعية",
+      "balance": "الرصيد",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "balance": {
+      "debit": "مدين",
+      "credit": "دائن",
+      "dr": "مدين",
+      "cr": "دائن"
+    },
+    "form": {
+      "prefix": "بادئة الرمز",
+      "name": "الاسم",
+      "shortName": "الاسم المختصر",
+      "fullName": "الاسم الكامل",
+      "accountGroup": "مجموعة الحسابات",
+      "accountSubGroup": "المجموعة الفرعية للحسابات",
+      "subLedgerType": "نوع دفتر الأستاذ المساعد (اختياري)",
+      "costCentre": "مركز التكلفة (اختياري)",
+      "normalBalance": "الرصيد الطبيعي",
+      "relatedAccountCode": "رمز الحساب المرتبط (اختياري)",
+      "notes": "ملاحظات (اختياري)",
+      "requiresAnalysisCode": "يتطلب رمزاً تحليلياً عند الترحيل؟",
+      "requiresCostCentre": "يتطلب مركز تكلفة عند الترحيل؟",
+      "isExpenseAccount": "حساب مصروفات؟",
+      "allowInterUnit": "السماح بالمعاملات بين الوحدات؟",
+      "isDisplayInReports": "عرضه في التقارير؟",
+      "isTransactionLocked": "المعاملات مقفلة؟",
+      "isPaymentStopped": "الدفع موقوف؟",
+      "active": "نشط",
+      "none": "بدون"
+    },
+    "create": {
+      "pageTitle": "الحساب",
+      "createTitle": "إنشاء حساب",
+      "updateTitle": "تعديل الحساب",
+      "codeHint": "يتم توليد الرمز تلقائياً من البادئة التي تختارها.",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء الحساب بنجاح",
+      "updated": "تم تحديث الحساب بنجاح",
+      "selectSubGroup": "اختر المجموعة الفرعية للحساب."
+    }
+  },
+  "financeBudgetControl": {
+    "title": "الرقابة على الميزانية",
+    "subtitle": "تفحص القيد مقابل ميزانيته المعتمدة عند إرساله، إما بالتحذير أو بالرفض.",
+    "newRule": "قاعدة جديدة",
+    "budgets": "الميزانيات",
+    "exit": "خروج",
+    "mode": {
+      "warn": {
+        "label": "تحذير",
+        "help": "يمر القيد، ويُسجَّل تجاوز الميزانية على من أرسله."
+      },
+      "block": {
+        "label": "منع",
+        "help": "يُرفض الإرسال مباشرة مع رسالة توضح المتبقي من الميزانية."
+      }
+    },
+    "basis": {
+      "annual": {
+        "label": "السنة كاملة",
+        "help": "الفعلي للسنة كاملة مقابل الميزانية السنوية. مناسب عندما تكون الميزانية مبلغاً سنوياً ولا يهم توزيعها خلال السنة."
+      },
+      "cumulative": {
+        "label": "منذ بداية السنة",
+        "help": "من يناير حتى شهر القيد، للميزانية والفعلي معاً. الشهر الذي لم يُستهلك كامله يترك مجالاً للشهر التالي، فلا يمنع شهر يوليو الضيق قيداً مشروعاً في أغسطس."
+      }
+    },
+    "form": {
+      "newTitle": "قاعدة جديدة",
+      "editTitle": "تعديل القاعدة",
+      "account": "الحساب",
+      "selectAccount": "اختر الحساب…",
+      "noApprovedBudgetWarning": "هذا الحساب ما له ميزانية معتمدة للفترة الحالية، فالقاعدة ما راح تفحص شيئاً إلى أن تُعتمد ميزانية.",
+      "whenOverBudget": "عند تجاوز الميزانية",
+      "measuredOver": "تُقاس على",
+      "tolerance": "نسبة السماح (%)",
+      "toleranceHelp": "مقدار التجاوز المسموح به قبل أن تُطبَّق القاعدة. القيمة 0 تجعل الميزانية حداً صارماً."
+    },
+    "rules": {
+      "title": "الحسابات الخاضعة للرقابة",
+      "empty": "لا توجد حسابات خاضعة للرقابة. تُعرض تقارير الميزانيات لكن لا يُطبَّق أي شيء إلى أن تضيف قاعدة.",
+      "columns": {
+        "account": "الحساب",
+        "whenOver": "عند التجاوز",
+        "measuredOver": "تُقاس على",
+        "tolerance": "نسبة السماح",
+        "actions": "الإجراءات"
+      },
+      "limitedTo": "مقصورة على قيمة واحدة من {{dimension}}",
+      "noApprovedBudget": "لا توجد ميزانية معتمدة، القاعدة غير مفعّلة",
+      "toleranceNone": "بدون"
+    },
+    "overrides": {
+      "title": "التجاوزات التي سُمح بها",
+      "subtitle": "كل قيد مرّرته قاعدة التحذير رغم تجاوز الميزانية، مع الأرقام كما كانت وقتها.",
+      "empty": "لم يحدث أي تجاوز للميزانية.",
+      "columns": {
+        "date": "التاريخ",
+        "voucher": "القيد",
+        "account": "الحساب",
+        "budget": "الميزانية",
+        "spentBefore": "المصروف سابقاً",
+        "thisVoucher": "هذا القيد",
+        "overBy": "التجاوز"
+      }
+    },
+    "confirmDelete": {
+      "title": "إيقاف الرقابة على {{code}}؟",
+      "text": "القيود التي أُرسلت سابقاً لن تتأثر، وسجل التجاوزات السابقة محفوظ. القيود الجديدة على هذا الحساب لن تُفحص بعد الآن.",
+      "confirm": "إزالة القاعدة"
+    },
+    "messages": {
+      "chooseAccount": "اختر الحساب المراد ضبطه.",
+      "created": "تم إنشاء قاعدة الرقابة",
+      "updated": "تم تحديث قاعدة الرقابة",
+      "removed": "تمت إزالة قاعدة الرقابة"
+    }
+  },
+  "financeReceivables": {
+    "title": "الذمم المدينة",
+    "subtitle": "ما لا يزال مستحقاً على كل جهة دفع، مبني على القيود المدينة المرحَّلة إلى حسابات ضبط الذمم المدينة.",
+    "showSettled": "عرض المسددة",
+    "syncOpenItems": "مزامنة البنود المفتوحة",
+    "aging": "الأعمار",
+    "exit": "خروج",
+    "daysShort": "{{days}} ي",
+    "openItems": {
+      "title": "البنود المفتوحة",
+      "outstanding": "المستحق",
+      "empty": "لا توجد مبالغ مستحقة. اضغط <strong>مزامنة البنود المفتوحة</strong> لجلب الذمم المدينة المرحَّلة حديثاً."
+    },
+    "columns": {
+      "document": "المستند",
+      "payer": "جهة الدفع",
+      "date": "التاريخ",
+      "original": "الأصلي",
+      "received": "المستلم",
+      "balance": "الرصيد",
+      "overdue": "متأخر",
+      "status": "الحالة",
+      "apply": "التخصيص"
+    },
+    "status": {
+      "open": "مفتوح",
+      "partiallypaid": "مسدد جزئياً",
+      "settled": "مسدد"
+    },
+    "sourceModule": {
+      "invoice": "الفاتورة",
+      "invoicereturn": "مرتجع الفاتورة"
+    },
+    "record": {
+      "title": "تسجيل سند قبض",
+      "book": "دفتر النقدية / البنك",
+      "selectBook": "اختر…",
+      "bookHelp": "يأتي مدين النقدية من جانب القبض في هذا الدفتر.",
+      "receiptDate": "تاريخ السند",
+      "narration": "البيان",
+      "selected_zero": "لم تُحدَّد أي فاتورة",
+      "selected_one": "تم تحديد فاتورة واحدة",
+      "selected_two": "تم تحديد فاتورتين",
+      "selected_few": "تم تحديد {{count}} فواتير",
+      "selected_many": "تم تحديد {{count}} فاتورة",
+      "selected_other": "تم تحديد {{count}} فاتورة",
+      "button": "تسجيل سند القبض",
+      "footnote": "ينشئ هذا سند قبض بحالة مسودة بانتظار الاعتماد. تظهر الفواتير مسددة فوراً، وإذا أُلغي السند أو حُذف لاحقاً تعيد المزامنة الأرصدة كما كانت."
+    },
+    "sync": {
+      "created_zero": "لا بنود مفتوحة جديدة",
+      "created_one": "بند مفتوح جديد",
+      "created_two": "بندان مفتوحان جديدان",
+      "created_few": "{{count}} بنود مفتوحة جديدة",
+      "created_many": "{{count}} بنداً مفتوحاً جديداً",
+      "created_other": "{{count}} بند مفتوح جديد",
+      "alreadyPresent_zero": "لا بنود مُتتبَّعة مسبقاً",
+      "alreadyPresent_one": "بند واحد مُتتبَّع مسبقاً",
+      "alreadyPresent_two": "بندان مُتتبَّعان مسبقاً",
+      "alreadyPresent_few": "{{count}} بنود مُتتبَّعة مسبقاً",
+      "alreadyPresent_many": "{{count}} بنداً مُتتبَّعاً مسبقاً",
+      "alreadyPresent_other": "{{count}} بند مُتتبَّع مسبقاً",
+      "reopened_zero": "لا بنود أُعيد فتحها",
+      "reopened_one": "أُعيد فتح بند واحد بعد إلغاء سند قبض",
+      "reopened_two": "أُعيد فتح بندين بعد إلغاء سند قبض",
+      "reopened_few": "أُعيد فتح {{count}} بنود بعد إلغاء سند قبض",
+      "reopened_many": "أُعيد فتح {{count}} بنداً بعد إلغاء سند قبض",
+      "reopened_other": "أُعيد فتح {{count}} بند بعد إلغاء سند قبض",
+      "joiner": "، "
+    },
+    "confirm": {
+      "title": "تسجيل سند قبض بمبلغ {{amount}}؟",
+      "text_zero": "سيُخصَّص على {{count}} فاتورة ويُنشأ كقيد بحالة مسودة بانتظار الاعتماد.",
+      "text_one": "سيُخصَّص على فاتورة واحدة ويُنشأ كقيد بحالة مسودة بانتظار الاعتماد.",
+      "text_two": "سيُخصَّص على فاتورتين ويُنشأ كقيد بحالة مسودة بانتظار الاعتماد.",
+      "text_few": "سيُخصَّص على {{count}} فواتير ويُنشأ كقيد بحالة مسودة بانتظار الاعتماد.",
+      "text_many": "سيُخصَّص على {{count}} فاتورة ويُنشأ كقيد بحالة مسودة بانتظار الاعتماد.",
+      "text_other": "سيُخصَّص على {{count}} فاتورة ويُنشأ كقيد بحالة مسودة بانتظار الاعتماد.",
+      "confirm": "تسجيل سند القبض"
+    },
+    "messages": {
+      "chooseBook": "اختر دفتر النقدية أو البنك الذي دخل فيه المبلغ.",
+      "selectInvoice": "حدّد فاتورة واحدة على الأقل لتخصيص سند القبض عليها.",
+      "receiptCreated_zero": "تم إنشاء سند القبض {{voucher}} بمبلغ {{amount}}، ولم تُسدَّد أي فاتورة. يبقى مسودة إلى أن يُعتمد ويُرحَّل.",
+      "receiptCreated_one": "تم إنشاء سند القبض {{voucher}} بمبلغ {{amount}}، وتم تسديد فاتورة واحدة. يبقى مسودة إلى أن يُعتمد ويُرحَّل.",
+      "receiptCreated_two": "تم إنشاء سند القبض {{voucher}} بمبلغ {{amount}}، وتم تسديد فاتورتين. يبقى مسودة إلى أن يُعتمد ويُرحَّل.",
+      "receiptCreated_few": "تم إنشاء سند القبض {{voucher}} بمبلغ {{amount}}، وتم تسديد {{count}} فواتير. يبقى مسودة إلى أن يُعتمد ويُرحَّل.",
+      "receiptCreated_many": "تم إنشاء سند القبض {{voucher}} بمبلغ {{amount}}، وتم تسديد {{count}} فاتورة. يبقى مسودة إلى أن يُعتمد ويُرحَّل.",
+      "receiptCreated_other": "تم إنشاء سند القبض {{voucher}} بمبلغ {{amount}}، وتم تسديد {{count}} فاتورة. يبقى مسودة إلى أن يُعتمد ويُرحَّل."
+    }
+  },
+  "financePayerRules": {
+    "list": {
+      "title": "قواعد جهات الدفع للذمم المدينة",
+      "subtitle": "في أي حساب رقابة تُسجَّل فواتير كل جهة دفع، وما المدة الممنوحة لها للسداد.",
+      "newRule": "قاعدة جديدة",
+      "receivables": "الذمم المدينة",
+      "exit": "خروج",
+      "noDefaultWarning": "ما في قاعدة محددة كقاعدة افتراضية. أي فاتورة من جهة دفع لا تطابق أي قاعدة تُسجَّل في حساب قاعدة الترحيل العامة.",
+      "empty": "لا توجد قواعد لجهات الدفع بعد. بدون قاعدة، تُسجَّل كل الفواتير في حساب قاعدة الترحيل العامة وتستحق في يوم إصدارها."
+    },
+    "payerType": {
+      "selfpay": {
+        "label": "المرضى الدافعون على حسابهم",
+        "help": "المريض يسدد فاتورته بنفسه، غالباً عند الكاونتر، لذلك تكون مدة السداد عادةً 0 يوم."
+      },
+      "insurance": {
+        "label": "شركة التأمين",
+        "help": "تُفوتر على البوليصة وتُسدَّد وفق شروط متفق عليها، عادةً من 30 إلى 90 يوماً."
+      },
+      "corporate": {
+        "label": "شركة / جهة عمل",
+        "help": "جهة تُفوتر بموجب عقد."
+      }
+    },
+    "form": {
+      "newTitle": "قاعدة جديدة",
+      "editTitle": "تعديل القاعدة",
+      "payerType": "نوع جهة الدفع",
+      "select": "اختر…",
+      "label": "التسمية",
+      "labelPlaceholder": "مثال: المرضى الدافعون على حسابهم",
+      "labelHelp": "تظهر في هذه الشاشة فقط ولا تؤثر على الترحيل.",
+      "controlAccount": "حساب رقابة الذمم المدينة",
+      "selectAccount": "اختر الحساب…",
+      "controlAccountHelp": "يجب أن يكون حساباً طبيعة نوع دفتر الأستاذ المساعد فيه «ذمم مدينة»، وإلا لن تظهر فواتيره في الذمم المدينة.",
+      "creditTerms": "مدة الائتمان (بالأيام)",
+      "creditTermsHelp": "عدد الأيام من تاريخ الفاتورة إلى تاريخ الاستحقاق. فئات الأعمار تُحسب من تاريخ الاستحقاق، لذلك 0 يعني أن الفاتورة تصير متأخرة في اليوم التالي لإصدارها.",
+      "useAsDefault": "استخدامها كقاعدة افتراضية",
+      "useAsDefaultHelp": "تُطبَّق عندما لا تطابق جهة الدفع أي قاعدة أخرى. يمكن أن تكون قاعدة واحدة فقط افتراضية؛ وتحديد هذه القاعدة يلغي أي قاعدة افتراضية أخرى."
+    },
+    "columns": {
+      "payer": "جهة الدفع",
+      "controlAccount": "حساب الرقابة",
+      "terms": "المدة",
+      "default": "افتراضية",
+      "specificPayer": "جهة دفع محددة",
+      "dueOnIssue": "مستحقة عند الإصدار",
+      "days_zero": "{{count}} يوم",
+      "days_one": "يوم واحد",
+      "days_two": "يومان",
+      "days_few": "{{count}} أيام",
+      "days_many": "{{count}} يوماً",
+      "days_other": "{{count}} يوم"
+    },
+    "delete": {
+      "title": "حذف قاعدة {{type}}؟",
+      "text": "الفواتير الصادرة مسبقاً تحتفظ بالحساب وتاريخ الاستحقاق اللذين رُحّلت بهما. أما الفواتير الجديدة فتنتقل إلى القاعدة المطابقة التالية."
+    },
+    "messages": {
+      "choosePayerType": "اختر نوع جهة الدفع.",
+      "chooseAccount": "اختر حساب رقابة الذمم المدينة.",
+      "created": "تم إنشاء قاعدة جهة الدفع",
+      "updated": "تم تحديث قاعدة جهة الدفع",
+      "deleted": "تم حذف قاعدة جهة الدفع"
+    }
+  },
+  "financeYearEndClose": {
+    "title": "إقفال نهاية السنة",
+    "subtitle": "تصفير حسابات الإيرادات والمصروفات للسنة إلى الأرباح المحتجزة، ثم قفل الفترة.",
+    "fiscalYear": "السنة المالية",
+    "exit": "خروج",
+    "pickYear": "اختر السنة المالية للبدء.",
+    "dateRange": "من {{from}} إلى {{to}}",
+    "state": {
+      "closed": "مقفلة",
+      "locked": "مقفولة",
+      "open": "مفتوحة"
+    },
+    "stats": {
+      "totalIncome": "إجمالي الإيرادات",
+      "totalExpense": "إجمالي المصروفات",
+      "netProfit": "صافي الربح",
+      "netLoss": "صافي الخسارة",
+      "unpostedVouchers": "القيود غير المرحَّلة"
+    },
+    "retainedEarnings": {
+      "label": "حساب الأرباح المحتجزة",
+      "notConfigured": "غير مضبوط",
+      "setUp": "اضبطه الحين"
+    },
+    "checklist": {
+      "title": "قائمة التحقق قبل الإقفال",
+      "ready": "كل شيء جاهز — يمكن إقفال السنة."
+    },
+    "closingEntry": {
+      "title": "قيد الإقفال",
+      "viewVoucher": "عرض القيد",
+      "status": "الحالة",
+      "prepared": "تم التجهيز في {{date}}",
+      "closedOn": "تم الإقفال في {{date}}",
+      "approveHint": "اعتمد هذا القيد ورحّله، ثم ارجع هنا لإنهاء الإقفال."
+    },
+    "voucherStatus": {
+      "draft": "مسودة",
+      "pending": "قيد الانتظار",
+      "pending_approval": "بانتظار الاعتماد",
+      "approved": "معتمد",
+      "posted": "مرحَّل",
+      "reversed": "معكوس",
+      "rejected": "مرفوض",
+      "cancelled": "ملغي"
+    },
+    "dayBook": {
+      "label": "دفتر يومية قيد الإقفال",
+      "none": "ما لقينا دفتر يومية من نوع قيود اليومية"
+    },
+    "prepare": {
+      "title": "إقفال {{period}}؟",
+      "htmlProfit": "سيتم إنشاء قيد الإقفال — تُصفَّر كل حسابات الإيرادات والمصروفات، ويُرحَّل صافي الربح <b><bdi>{{amount}}</bdi></b> إلى الأرباح المحتجزة.<br/><br/>ولازم اعتماد القيد وترحيله قبل قفل السنة.",
+      "htmlLoss": "سيتم إنشاء قيد الإقفال — تُصفَّر كل حسابات الإيرادات والمصروفات، ويُرحَّل صافي الخسارة <b><bdi>{{amount}}</bdi></b> إلى الأرباح المحتجزة.<br/><br/>ولازم اعتماد القيد وترحيله قبل قفل السنة.",
+      "confirm": "تجهيز قيد الإقفال"
+    },
+    "finalize": {
+      "title": "إنهاء إقفال {{period}}؟",
+      "text": "سيتم قفل الفترة، ولا يمكن ترحيل أي قيود جديدة فيها.",
+      "confirm": "قفل السنة",
+      "button": "إنهاء وقفل السنة"
+    },
+    "cancelClose": {
+      "title": "إلغاء الإقفال المجهَّز؟",
+      "text": "سيتم تجاهل قيد الإقفال، ويمكنك تجهيزه من جديد بعد ذلك.",
+      "confirm": "تجاهله",
+      "button": "إلغاء الإقفال المجهَّز"
+    },
+    "messages": {
+      "pickDayBook": "اختر دفتر يومية من نوع قيود اليومية لقيد الإقفال.",
+      "prepared": "تم تجهيز قيد الإقفال وإرساله للاعتماد",
+      "closed": "تم إقفال السنة المالية",
+      "cancelled": "تم إلغاء الإقفال المجهَّز"
+    }
+  },
+  "financeOpeningBalances": {
+    "list": {
+      "title": "الأرصدة الافتتاحية",
+      "add": "رصيد افتتاحي جديد",
+      "exit": "خروج",
+      "tableName": "الرصيد الافتتاحي"
+    },
+    "columns": {
+      "account": "الحساب",
+      "period": "الفترة",
+      "amount": "المبلغ",
+      "active": "نشط",
+      "action": "إجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "drCr": {
+      "dr": "مدين",
+      "cr": "دائن",
+      "debit": "مدين",
+      "credit": "دائن"
+    },
+    "form": {
+      "account": "الحساب",
+      "period": "الفترة المحاسبية",
+      "type": "النوع",
+      "amount": "المبلغ",
+      "active": "نشط"
+    },
+    "create": {
+      "createTitle": "رصيد افتتاحي جديد",
+      "updateTitle": "تحديث الرصيد الافتتاحي",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء الرصيد الافتتاحي بنجاح",
+      "updated": "تم تحديث الرصيد الافتتاحي بنجاح"
+    }
+  },
+  "financeAssetClasses": {
+    "list": {
+      "title": "فئات الأصول",
+      "add": "إضافة فئة أصول",
+      "exit": "خروج",
+      "tableName": "فئة الأصول"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "usefulLife": "العمر الإنتاجي (بالأشهر)",
+      "assetAccount": "حساب الأصل",
+      "accumDepAccount": "حساب مجمع الإهلاك",
+      "depExpenseAccount": "حساب مصروف الإهلاك",
+      "active": "نشط",
+      "action": "إجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "usefulLife": "العمر الإنتاجي الافتراضي (بالأشهر)",
+      "assetAccount": "حساب الأصل",
+      "accumDepAccount": "حساب مجمع الإهلاك",
+      "depExpenseAccount": "حساب مصروف الإهلاك",
+      "gainAccount": "حساب أرباح الاستبعاد (مطلوب قبل أي استبعاد)",
+      "lossAccount": "حساب خسائر الاستبعاد (مطلوب قبل أي استبعاد)",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "فئة الأصول",
+      "createTitle": "إنشاء فئة أصول",
+      "updateTitle": "تحديث فئة الأصول",
+      "description": "تحدد العمر الإنتاجي الافتراضي وحسابات دفتر الأستاذ العام المستخدمة عند إهلاك مجموعة من الأصول الثابتة.",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء فئة الأصول بنجاح",
+      "updated": "تم تحديث فئة الأصول بنجاح"
+    }
+  },
+  "financeVatMasters": {
+    "list": {
+      "title": "بيانات ضريبة القيمة المضافة",
+      "add": "إضافة ضريبة قيمة مضافة",
+      "exit": "خروج",
+      "tableName": "ضريبة القيمة المضافة"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "rate": "النسبة (%)",
+      "active": "نشط",
+      "action": "إجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "rate": "النسبة (%)",
+      "inputAccount": "حساب ضريبة المدخلات (المشتريات)",
+      "outputAccount": "حساب ضريبة المخرجات (المبيعات)",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "ضريبة القيمة المضافة",
+      "createTitle": "إنشاء ضريبة قيمة مضافة",
+      "updateTitle": "تحديث ضريبة القيمة المضافة",
+      "description": "النسبة المطبّقة على كل بند مصروف/فاتورة عند إدخال الفاتورة.",
+      "saveButton": "حفظ",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء ضريبة القيمة المضافة بنجاح",
+      "updated": "تم تحديث ضريبة القيمة المضافة بنجاح"
+    }
+  },
+  "financeApprovalRoutes": {
+    "list": {
+      "title": "مسارات الاعتماد",
+      "add": "إضافة مسار اعتماد",
+      "exit": "خروج",
+      "tableName": "مسار اعتماد"
+    },
+    "columns": {
+      "dayBookType": "نوع دفتر اليومية",
+      "sequence": "التسلسل",
+      "ceilingAmount": "الحد الأقصى للمبلغ",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "dayBookType": "نوع دفتر اليومية",
+      "sequenceNo": "رقم التسلسل",
+      "approver": "المعتمِد",
+      "ceilingAmount": "الحد الأقصى للمبلغ",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "مسار الاعتماد",
+      "createTitle": "إنشاء مسار اعتماد",
+      "updateTitle": "تعديل مسار اعتماد",
+      "description": "عند الإرسال، يُوجَّه القيد إلى أول تسلسل يغطي حدّه الأقصى مبلغ القيد، وإلا فإلى أعلى تسلسل.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء مسار الاعتماد بنجاح",
+      "updated": "تم تحديث مسار الاعتماد بنجاح"
+    }
+  },
+  "financeDimensionTypes": {
+    "list": {
+      "title": "أنواع الأبعاد التحليلية",
+      "add": "إضافة نوع بُعد",
+      "exit": "خروج",
+      "tableName": "نوع بُعد"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "valueSource": "مصدر القيم",
+      "split": "التقسيم؟",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "codePlaceholder": "مثال: BRANCH أو PATIENT أو DOCTOR",
+      "name": "الاسم",
+      "valueSource": "مصدر القيم",
+      "splitBehaviour": "سلوك التقسيم",
+      "sourceModule": "الوحدة المصدر (للعلم فقط، مثل الفاتورة أو العيادات الخارجية — للأنواع الخارجية فقط)",
+      "active": "نشط"
+    },
+    "valueSourceOptions": {
+      "v0": "تملكه المالية (قائمة القيم تُدار هنا)",
+      "v1": "خارجي (تأتي القيمة من الوحدة المصدر وقت الترحيل)"
+    },
+    "splitOptions": {
+      "v0": "قيمة واحدة لكل بند",
+      "v1": "قابل للتقسيم على عدة قيم في البند الواحد"
+    },
+    "table": {
+      "external": "خارجي ({{source}})",
+      "sourceModuleFallback": "الوحدة المصدر",
+      "financeOwned": "تملكه المالية",
+      "splittable": "قابل للتقسيم",
+      "singleValue": "قيمة واحدة"
+    },
+    "create": {
+      "heading": "نوع البُعد",
+      "createTitle": "إنشاء نوع بُعد",
+      "updateTitle": "تعديل نوع بُعد",
+      "description": "يحدد بُعداً تحليلياً واحداً في دفتر الأستاذ العام (مثل مركز التكلفة أو الفرع أو المريض) يمكن وسم بنود القيد به — يتوافق مع مقاطع الأبعاد المالية في Oracle/D365.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع البُعد بنجاح",
+      "updated": "تم تحديث نوع البُعد بنجاح"
+    }
+  },
+  "financePostingRules": {
+    "list": {
+      "title": "قواعد الترحيل",
+      "subtitle": "بنود دفتر الأستاذ العام الثابتة التي يتضمنها دائماً كل قيد يُرحَّل تلقائياً من وحدة أخرى (الفاتورة، أمر الشراء، ...) — مثلاً الفاتورة تُدين دائماً حساب الذمم المدينة.",
+      "add": "إضافة قاعدة ترحيل",
+      "exit": "خروج",
+      "tableName": "قاعدة ترحيل"
+    },
+    "columns": {
+      "sourceModule": "الوحدة المصدر",
+      "lineRole": "دور البند",
+      "drCr": "مدين/دائن",
+      "glAccount": "حساب الأستاذ العام",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "sourceModule": "الوحدة المصدر",
+      "lineRole": "دور البند",
+      "lineRolePlaceholder": "مثال: ذمم مدينة، ضريبة، ذمم دائنة",
+      "drCr": "مدين / دائن",
+      "glAccount": "حساب الأستاذ العام",
+      "active": "نشط"
+    },
+    "sourceModule": {
+      "invoice": "الفاتورة",
+      "invoicereturn": "مرتجع الفاتورة",
+      "purchaseorder": "أمر الشراء",
+      "purchasereturn": "مرتجع الشراء"
+    },
+    "drCrOptions": {
+      "dr": "مدين",
+      "cr": "دائن"
+    },
+    "drCrShort": {
+      "dr": "مدين",
+      "cr": "دائن"
+    },
+    "create": {
+      "heading": "قاعدة الترحيل",
+      "createTitle": "إنشاء قاعدة ترحيل",
+      "updateTitle": "تعديل قاعدة ترحيل",
+      "description": "صف واحد لكل (وحدة مصدر، دور البند) — مثلاً الفاتورة / الذمم المدينة تُدين دائماً حساب الذمم المدينة.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء قاعدة الترحيل بنجاح",
+      "updated": "تم تحديث قاعدة الترحيل بنجاح"
+    }
+  },
+  "financeSystemAccounts": {
+    "title": "الحسابات النظامية",
+    "subtitle": "تربط الحسابات التي يرحّل إليها محرك المالية تلقائياً بحسابات دليل حساباتك.",
+    "exit": "خروج",
+    "empty": "لا توجد حسابات نظامية معرّفة.",
+    "configured": "تم الضبط",
+    "notConfigured": "غير مضبوط",
+    "selectAccount": "اختر الحساب…",
+    "keys": {
+      "retained_earnings": {
+        "label": "الأرباح المبقاة",
+        "help": "الحساب الذي يُرحَّل إليه صافي ربح أو خسارة كل سنة مالية عند إقفالها."
+      }
+    },
+    "messages": {
+      "pickAccount": "اختر حساباً أولاً.",
+      "saved": "تم حفظ حساب {{name}}"
+    }
+  },
+  "financeLedger": {
+    "title": "دفتر الأستاذ",
+    "selectAccount": "اختر الحساب",
+    "searchAccount": "ابحث بالرمز أو الاسم...",
+    "from": "من",
+    "till": "إلى",
+    "getReport": "عرض التقرير",
+    "exit": "خروج",
+    "prompt": "اختر الحساب ونطاق التاريخ، ثم اضغط <strong>عرض التقرير</strong> لإنشاء دفتر الأستاذ.",
+    "dateRange": "من {{from}} إلى {{to}}",
+    "columns": {
+      "date": "التاريخ",
+      "voucherNo": "رقم القيد",
+      "type": "النوع",
+      "narration": "البيان",
+      "debit": "مدين",
+      "credit": "دائن",
+      "balance": "الرصيد"
+    },
+    "openingBalance": "الرصيد الافتتاحي",
+    "closingBalance": "الرصيد الختامي",
+    "periodTotal": "إجمالي الفترة",
+    "noTransactions": "لا توجد حركات مرحَّلة في هذه الفترة.",
+    "printedOn": "طُبع في",
+    "dr": "مدين",
+    "cr": "دائن"
+  },
+  "financeVatReturn": {
+    "title": "إقرار ضريبة القيمة المضافة",
+    "subtitle": "ضريبة المخرجات المحصّلة مقابل ضريبة المدخلات القابلة للاسترداد، من القيود المرحَّلة فقط.",
+    "from": "من",
+    "to": "إلى",
+    "getReport": "عرض التقرير",
+    "exit": "خروج",
+    "prompt": "اختر فترة التقديم ثم اضغط <strong>عرض التقرير</strong>.",
+    "forPeriod": "عن الفترة من {{from}} إلى {{to}}",
+    "noTransactions": "لا توجد معاملات موسومة بضريبة القيمة المضافة في هذه الفترة.",
+    "columns": {
+      "vatCode": "رمز الضريبة",
+      "rate": "النسبة",
+      "salesNet": "المبيعات (الصافي)",
+      "outputVat": "ضريبة المخرجات",
+      "purchasesNet": "المشتريات (الصافي)",
+      "inputVat": "ضريبة المدخلات"
+    },
+    "total": "الإجمالي",
+    "netPayable": "صافي ضريبة القيمة المضافة المستحقة للهيئة",
+    "netRefundable": "صافي ضريبة القيمة المضافة المستردة",
+    "supportingTransactions": "المعاملات المؤيِّدة",
+    "details": {
+      "date": "التاريخ",
+      "voucher": "القيد",
+      "source": "المصدر",
+      "vatCode": "رمز الضريبة",
+      "direction": "الاتجاه",
+      "account": "الحساب",
+      "net": "الصافي",
+      "vat": "الضريبة"
+    },
+    "manual": "يدوي",
+    "direction": {
+      "output": "مخرجات",
+      "input": "مدخلات"
+    },
+    "printedOn": "طُبع في"
+  },
+  "financeGLByDimension": {
+    "title": "الأستاذ العام حسب البُعد التحليلي",
+    "dimensions": {
+      "costCentre": "مركز التكلفة",
+      "analysisCode": "الرمز التحليلي",
+      "cashAllocation": "تخصيص النقد"
+    },
+    "dimension": "البُعد التحليلي",
+    "selectDimension": "اختر {{dimension}}",
+    "from": "من",
+    "till": "إلى",
+    "getReport": "عرض التقرير",
+    "exit": "خروج",
+    "prompt": "اختر البُعد التحليلي والقيمة، ثم اضغط <strong>عرض التقرير</strong> لإنشاء تفصيل الأستاذ العام.",
+    "reportTitle": "الأستاذ العام حسب {{dimension}}",
+    "dateRange": "من {{from}} إلى {{to}}",
+    "noTransactions": "لا توجد حركات مرحَّلة لهذا الاختيار.",
+    "columns": {
+      "accountCode": "رمز الحساب",
+      "accountName": "اسم الحساب",
+      "debit": "مدين",
+      "credit": "دائن"
+    },
+    "total": "الإجمالي",
+    "balanced": "متوازن",
+    "outOfBalance": "غير متوازن",
+    "printedOn": "طُبع في"
+  },
+  "financeBanks": {
+    "list": {
+      "title": "البنوك",
+      "add": "إضافة بنك",
+      "exit": "خروج",
+      "tableName": "بنك"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "branch": "الفرع",
+      "accountNumber": "رقم الحساب",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "اسم البنك",
+      "branchName": "اسم الفرع",
+      "accountNumber": "رقم الحساب",
+      "ifscCode": "رمز IFSC / رمز التوجيه",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "البنك",
+      "createTitle": "إنشاء بنك",
+      "updateTitle": "تعديل بنك",
+      "description": "يُستخدم في تسوية البنك وسندات الصرف والقبض.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء البنك بنجاح",
+      "updated": "تم تحديث البنك بنجاح"
+    }
+  },
+  "financeSubLedgerTypes": {
+    "list": {
+      "title": "أنواع دفتر الأستاذ المساعد",
+      "add": "إضافة نوع دفتر أستاذ مساعد",
+      "exit": "خروج",
+      "tableName": "نوع دفتر الأستاذ المساعد"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "normalBalance": "الرصيد الطبيعي",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "crDrType": {
+      "dr": "مدين",
+      "cr": "دائن"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "normalBalance": "الرصيد الطبيعي",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "نوع دفتر الأستاذ المساعد",
+      "createTitle": "إنشاء نوع دفتر أستاذ مساعد",
+      "updateTitle": "تعديل نوع دفتر أستاذ مساعد",
+      "description": "يحدد ما إذا كان دفتر الأستاذ المساعد هذا يحمل عادةً رصيداً مدينًا أو دائنًا.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء نوع دفتر الأستاذ المساعد بنجاح",
+      "updated": "تم تحديث نوع دفتر الأستاذ المساعد بنجاح"
+    }
+  },
+  "financeTdsMasters": {
+    "list": {
+      "title": "بيانات ضريبة الاستقطاع (TDS)",
+      "add": "إضافة ضريبة استقطاع",
+      "exit": "خروج",
+      "tableName": "ضريبة استقطاع"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "rate": "النسبة (%)",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "rate": "النسبة (%)",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "ضريبة الاستقطاع (TDS)",
+      "createTitle": "إنشاء ضريبة استقطاع",
+      "updateTitle": "تعديل ضريبة استقطاع",
+      "description": "نسبة ضريبة الاستقطاع المطبقة عند إدخال فاتورة المورّد.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء ضريبة الاستقطاع بنجاح",
+      "updated": "تم تحديث ضريبة الاستقطاع بنجاح"
+    }
+  },
+  "financeDimensionValues": {
+    "list": {
+      "title": "قيم الأبعاد التحليلية",
+      "add": "إضافة قيمة بُعد",
+      "exit": "خروج",
+      "tableName": "قيمة بُعد"
+    },
+    "columns": {
+      "dimensionType": "نوع البُعد",
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "dimensionType": "نوع البُعد",
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "قيمة البُعد",
+      "createTitle": "إنشاء قيمة بُعد",
+      "updateTitle": "تعديل قيمة بُعد",
+      "description": "قيمة قابلة للاختيار لبُعد تملكه المالية (مثل رمز مركز تكلفة أو فرع محدد).",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء قيمة البُعد بنجاح",
+      "updated": "تم تحديث قيمة البُعد بنجاح"
+    }
+  },
+  "financeCashAllocationCodes": {
+    "list": {
+      "title": "رموز تخصيص النقد",
+      "add": "إضافة رمز تخصيص نقد",
+      "exit": "خروج",
+      "tableName": "رمز تخصيص النقد"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "رمز تخصيص النقد",
+      "createTitle": "إنشاء رمز تخصيص نقد",
+      "updateTitle": "تعديل رمز تخصيص نقد",
+      "description": "يُستخدم لتوزيع مبلغ بند النقد/البنك حسب التصنيف (مثل صندوق المصروفات النثرية أو الدرج أو الخزنة).",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء رمز تخصيص النقد بنجاح",
+      "updated": "تم تحديث رمز تخصيص النقد بنجاح"
+    }
+  },
+  "financeCostCentres": {
+    "list": {
+      "title": "مراكز التكلفة",
+      "add": "إضافة مركز تكلفة",
+      "exit": "خروج",
+      "tableName": "مركز التكلفة"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "مركز التكلفة",
+      "createTitle": "إنشاء مركز تكلفة",
+      "updateTitle": "تعديل مركز تكلفة",
+      "description": "يُستخدم لتتبع المصروفات والإيرادات حسب القسم أو الوحدة.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء مركز التكلفة بنجاح",
+      "updated": "تم تحديث مركز التكلفة بنجاح"
+    }
+  },
+  "financeAnalysisCodes": {
+    "list": {
+      "title": "الرموز التحليلية",
+      "add": "إضافة رمز تحليلي",
+      "exit": "خروج",
+      "tableName": "رمز تحليلي"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "الرمز التحليلي",
+      "createTitle": "إنشاء رمز تحليلي",
+      "updateTitle": "تعديل رمز تحليلي",
+      "description": "يُستخدم لوسم المعاملات وتحليلها عبر بُعد إضافي.",
+      "updateButton": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء الرمز التحليلي بنجاح",
+      "updated": "تم تحديث الرمز التحليلي بنجاح"
+    }
+  },
+  "financeUnitOfMeasures": {
+    "list": {
+      "title": "وحدات القياس",
+      "add": "إضافة وحدة قياس",
+      "exit": "خروج",
+      "tableName": "وحدة القياس"
+    },
+    "columns": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط",
+      "action": "الإجراء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "form": {
+      "code": "الرمز",
+      "name": "الاسم",
+      "active": "نشط"
+    },
+    "create": {
+      "heading": "وحدة القياس",
+      "createTitle": "إنشاء وحدة قياس",
+      "updateTitle": "تعديل وحدة القياس",
+      "description": "بيانات مرجعية تُستخدم في القيود المالية المعتمدة على الكميات.",
+      "update": "تحديث"
+    },
+    "messages": {
+      "created": "تم إنشاء وحدة القياس بنجاح",
+      "updated": "تم تحديث وحدة القياس بنجاح"
+    }
+  },
+  "financeBudgetVariance": {
+    "title": "انحراف الميزانية",
+    "selectAccount": "اختر الحساب",
+    "searchAccount": "ابحث بالرمز أو الاسم...",
+    "selectPeriod": "اختر الفترة المحاسبية",
+    "getReport": "عرض التقرير",
+    "exit": "خروج",
+    "prompt": "اختر الحساب والفترة المحاسبية، ثم اضغط <b>عرض التقرير</b> لإنشاء تقرير الانحراف.",
+    "noBudget": "ما فيه ميزانية مدخلة لهذا الحساب/الفترة — يتم عرض الفعلي فقط.",
+    "columns": {
+      "month": "الشهر",
+      "budget": "الميزانية",
+      "actual": "الفعلي",
+      "variance": "الانحراف",
+      "consumption": "الاستهلاك"
+    },
+    "annualTotal": "الإجمالي السنوي",
+    "printedOn": "تاريخ الطباعة:"
+  },
+  "financeTrialBalance": {
+    "title": "ميزان المراجعة",
+    "asOf": "كما في تاريخ",
+    "getReport": "عرض التقرير",
+    "exit": "خروج",
+    "prompt": "حدد تاريخ \"كما في\" ثم اضغط <b>عرض التقرير</b> لإنشاء ميزان المراجعة.",
+    "asOn": "كما في",
+    "empty": "ما فيه قيود مرحَّلة حتى هذا التاريخ.",
+    "ungrouped": "بدون مجموعة",
+    "columns": {
+      "accountCode": "رمز الحساب",
+      "accountName": "اسم الحساب",
+      "debit": "مدين",
+      "credit": "دائن"
+    },
+    "subtotal": "المجموع الفرعي",
+    "grandTotal": "الإجمالي العام",
+    "balanced": "متوازن",
+    "outOfBalance": "غير متوازن",
+    "printedOn": "تاريخ الطباعة:"
+  },
+  "financeArAging": {
+    "title": "أعمار الذمم المدينة",
+    "subtitle": "الأرصدة المستحقة لكل جهة دفع، مصنفة حسب مدة التأخر عن موعد الاستحقاق.",
+    "asOf": "كما في تاريخ",
+    "getReport": "عرض التقرير",
+    "openItems": "البنود المفتوحة",
+    "exit": "خروج",
+    "prompt": "اختر تاريخ \"كما في\" ثم اضغط <b>عرض التقرير</b>.",
+    "reportTitle": "أعمار الذمم المدينة",
+    "asOfLabel": "كما في",
+    "empty": "ما فيه مبالغ مستحقة حتى هذا التاريخ.",
+    "columns": {
+      "payer": "جهة الدفع",
+      "total": "الإجمالي"
+    },
+    "buckets": {
+      "current": "لم يحن موعد استحقاقها",
+      "days1To30": "1-30 يوماً",
+      "days31To60": "31-60 يوماً",
+      "days61To90": "61-90 يوماً",
+      "over90": "أكثر من 90 يوماً"
+    },
+    "printedOn": "تاريخ الطباعة:"
+  },
+  "financeJournalImport": {
+    "title": "استيراد القيود",
+    "subtitle": "أدخل قيود الشهر في جدول بيانات وحمّلها كلها دفعة واحدة.",
+    "exit": "خروج",
+    "steps": {
+      "download": "نزّل القالب — يأتي معبأً بمثال توضيحي مع رموز دفاتر اليومية والحسابات الخاصة بك.",
+      "rows": "صف واحد لكل <b>بند</b> في القيد. الصفوف التي تشترك في نفس <b>Voucher Ref</b> (مرجع القيد) تُدمج في قيد واحد.",
+      "firstRow": "اكتب التاريخ ودفتر اليومية والبيان في <b>الصف الأول من كل مجموعة</b> فقط.",
+      "balance": "يجب أن تكون كل مجموعة متوازنة — إجمالي المدين يساوي إجمالي الدائن.",
+      "draft": "تدخل كل القيود بحالة <b>مسودة</b>؛ بعدها أرسلها واعتمدها ورحّلها كالمعتاد."
+    },
+    "downloadTemplate": "تنزيل القالب",
+    "import": "استيراد",
+    "importing": "جارٍ الاستيراد…",
+    "result": {
+      "created": "تم إنشاء",
+      "skipped": "تم تخطي"
+    },
+    "columns": {
+      "voucherRef": "مرجع القيد (Voucher Ref)",
+      "lines": "البنود",
+      "result": "النتيجة"
+    },
+    "blank": "(فارغ)",
+    "messages": {
+      "downloadFailed": "ما قدرنا ننزّل القالب.",
+      "chooseFile": "اختر ملفاً أولاً.",
+      "created_zero": "تم إنشاء {{count}} قيد بحالة مسودة",
+      "created_one": "تم إنشاء قيد واحد بحالة مسودة",
+      "created_two": "تم إنشاء قيدين بحالة مسودة",
+      "created_few": "تم إنشاء {{count}} قيود بحالة مسودة",
+      "created_many": "تم إنشاء {{count}} قيداً بحالة مسودة",
+      "created_other": "تم إنشاء {{count}} قيد بحالة مسودة",
+      "nothingImported": "ما تم استيراد أي شيء — راجع النتائج أدناه."
+    }
+  },
+  "financeProfitLoss": {
+    "title": "قائمة الدخل",
+    "from": "من تاريخ",
+    "to": "إلى تاريخ",
+    "getReport": "عرض التقرير",
+    "exit": "خروج",
+    "prompt": "حدد نطاق التاريخ ثم اضغط <b>عرض التقرير</b> لإنشاء قائمة الدخل.",
+    "periodFrom": "عن الفترة من",
+    "periodTo": "إلى",
+    "sections": {
+      "income": {
+        "title": "الإيرادات",
+        "empty": "ما فيه إيرادات في هذه الفترة.",
+        "total": "إجمالي الإيرادات"
+      },
+      "expense": {
+        "title": "المصروفات",
+        "empty": "ما فيه مصروفات في هذه الفترة.",
+        "total": "إجمالي المصروفات"
+      }
+    },
+    "groupTotal": "إجمالي {{name}}",
+    "netProfit": "صافي الربح للفترة",
+    "netLoss": "صافي الخسارة للفترة",
+    "printedOn": "تاريخ الطباعة:"
+  },
+  "financeBalanceSheet": {
+    "title": "الميزانية العمومية",
+    "asOf": "كما في تاريخ",
+    "getReport": "عرض التقرير",
+    "exit": "خروج",
+    "prompt": "حدد تاريخ \"كما في\" ثم اضغط <b>عرض التقرير</b> لإنشاء الميزانية العمومية.",
+    "asOn": "كما في",
+    "noAccounts": "لا توجد حسابات.",
+    "sections": {
+      "assets": {
+        "title": "الأصول",
+        "total": "إجمالي الأصول"
+      },
+      "liabilities": {
+        "title": "الالتزامات",
+        "total": "إجمالي الالتزامات"
+      },
+      "equity": {
+        "title": "حقوق الملكية",
+        "total": "إجمالي حقوق الملكية"
+      }
+    },
+    "currentEarnings": "أرباح الفترة الحالية",
+    "balanced": "متوازنة",
+    "outOfBalanceBy": "غير متوازنة بفارق",
+    "printedOn": "تاريخ الطباعة:"
+  },
+  "financeDepreciation": {
+    "title": "تشغيل الإهلاك",
+    "monthlyRun": "التشغيل الشهري",
+    "year": "السنة",
+    "month": "الشهر",
+    "running": "جارٍ التشغيل...",
+    "financeOnly": "تشغيل الإهلاك متاح لمستخدمي المالية فقط.",
+    "noEligibleFor": "ما لقينا أصولاً مؤهلة للإهلاك في {{month}} {{year}}.",
+    "assetsProcessed": "الأصول المعالَجة",
+    "totalDepreciation": "إجمالي الإهلاك",
+    "history": "سجل الإهلاك",
+    "historyEmpty": "ما فيه قيود إهلاك حتى الحين.",
+    "columns": {
+      "asset": "الأصل",
+      "period": "الفترة",
+      "openingNbv": "صافي القيمة الدفترية الافتتاحي",
+      "depreciation": "الإهلاك",
+      "closingNbv": "صافي القيمة الدفترية الختامي",
+      "voucher": "القيد"
+    },
+    "voucherStatus": {
+      "draft": "مسودة",
+      "submitted": "مُرسَل",
+      "approved": "معتمد",
+      "posted": "مرحَّل",
+      "returned": "مُعاد",
+      "cancelled": "ملغي"
+    },
+    "messages": {
+      "noEligible": "ما فيه أصول مؤهلة للإهلاك هذا الشهر.",
+      "runComplete_zero": "اكتمل تشغيل الإهلاك — {{count}} أصل، بإجمالي {{total}}.",
+      "runComplete_one": "اكتمل تشغيل الإهلاك — أصل واحد، بإجمالي {{total}}.",
+      "runComplete_two": "اكتمل تشغيل الإهلاك — أصلان، بإجمالي {{total}}.",
+      "runComplete_few": "اكتمل تشغيل الإهلاك — {{count}} أصول، بإجمالي {{total}}.",
+      "runComplete_many": "اكتمل تشغيل الإهلاك — {{count}} أصلاً، بإجمالي {{total}}.",
+      "runComplete_other": "اكتمل تشغيل الإهلاك — {{count}} أصل، بإجمالي {{total}}."
+    }
+  }
+}

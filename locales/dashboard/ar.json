@@ -1,0 +1,1885 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "saving": "جارِ الحفظ...",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "view": "عرض",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "search": "بحث",
+    "reset": "إعادة تعيين",
+    "next": "التالي",
+    "previous": "السابق",
+    "print": "طباعة",
+    "select": "اختر",
+    "loading": "جارِ التحميل...",
+    "none": "—",
+    "actions": "الإجراءات",
+    "notes": "ملاحظات",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "receptionist": {
+    "list": {
+      "title": "المواعيد",
+      "add": "إضافة موعد",
+      "tabs": {
+        "today": "مواعيد اليوم",
+        "upcoming": "المواعيد القادمة",
+        "completed": "المكتملة"
+      },
+      "columns": {
+        "patientName": "اسم المريض",
+        "dateTime": "تاريخ ووقت الموعد",
+        "department": "القسم",
+        "doctor": "الطبيب",
+        "status": "الحالة",
+        "action": "الإجراء"
+      },
+      "ends": "ينتهي:",
+      "notFound": "ما لقينا مواعيد",
+      "status": {
+        "confirmed": "مؤكد",
+        "pending": "قيد الانتظار",
+        "completed": "مكتمل",
+        "cancelled": "ملغي"
+      },
+      "pageOf": "صفحة <strong>{{page}}</strong> من <strong>{{total}}</strong>",
+      "rows": "عدد الصفوف:",
+      "rowsPlaceholder": "عدد الصفوف في الصفحة",
+      "createAppointment": "إنشاء موعد",
+      "editAppointment": "تعديل الموعد",
+      "saveChanges": "حفظ التغييرات",
+      "slotRange": "⁦{{start}} - {{end}}⁩ ({{duration}})",
+      "slot": {
+        "selectFirst": "اختر التاريخ والطبيب أولاً",
+        "none": "ما فيه فترات متاحة",
+        "noneForSelection": "ما فيه فترات متاحة للتاريخ والطبيب المختارين",
+        "choose": "اختر فترة زمنية"
+      },
+      "form": {
+        "patientName": "اسم المريض",
+        "phone": "رقم الهاتف",
+        "speciality": "التخصص",
+        "service": "الخدمة",
+        "serviceType": "نوع الخدمة",
+        "location": "الموقع",
+        "doctor": "الطبيب",
+        "date": "التاريخ",
+        "duration": "المدة",
+        "slot": "الفترة الزمنية المتاحة",
+        "walkIn": "زيارة بدون موعد"
+      },
+      "validation": {
+        "patientName": "اسم المريض مطلوب",
+        "doctor": "الرجاء اختيار الطبيب",
+        "date": "الرجاء اختيار التاريخ",
+        "slot": "الرجاء اختيار فترة زمنية متاحة"
+      },
+      "toast": {
+        "updated": "تم تحديث الموعد!",
+        "created": "تم إنشاء الموعد!"
+      },
+      "confirmDelete": {
+        "title": "هل أنت متأكد؟",
+        "text": "سيتم حذف الموعد نهائياً.",
+        "confirm": "نعم، احذف",
+        "success": "تم حذف الموعد بنجاح."
+      },
+      "minutes_zero": "{{count}} دقيقة",
+      "minutes_one": "دقيقة واحدة",
+      "minutes_two": "دقيقتان",
+      "minutes_few": "{{count}} دقائق",
+      "minutes_many": "{{count}} دقيقة",
+      "minutes_other": "{{count}} دقيقة"
+    },
+    "detail": {
+      "title": "عرض التفاصيل",
+      "notFound": "ما لقينا المريض",
+      "photoAlt": "صورة المريض",
+      "guardianName": "اسم ولي الأمر:",
+      "gender": "الجنس:",
+      "phone": "رقم الهاتف:",
+      "maritalStatus": "الحالة الاجتماعية:",
+      "bloodGroup": "فصيلة الدم:",
+      "dob": "تاريخ الميلاد:",
+      "email": "البريد الإلكتروني:",
+      "address": "العنوان:",
+      "allergies": "الحساسيات المعروفة:",
+      "remark": "ملاحظات إضافية:",
+      "tap": "TAP:",
+      "tpaId": "معرّف TPA:",
+      "tapValidity": "صلاحية TAP:",
+      "nationalId": "الهوية الوطنية:",
+      "reasonForVisit": "سبب الزيارة",
+      "appointmentNotes": "ملاحظات الموعد"
+    },
+    "entity": {
+      "exit": "خروج",
+      "title": "إعداد المنشأة",
+      "cardTitle": "إنشاء منشأة",
+      "cardDescription": "إعداد بيانات المنشأة",
+      "fields": {
+        "name": "اسم المنشأة",
+        "namePlaceholder": "أدخل اسم المنشأة",
+        "type": "نوع المنشأة",
+        "typePlaceholder": "أدخل نوع المنشأة",
+        "tenant": "اسم الجهة (Tenant)",
+        "tenantPlaceholder": "اختر الجهة (Tenant)",
+        "isActive": "نشط"
+      },
+      "validation": "الرجاء تعبئة جميع الحقول المطلوبة في إنشاء المنشأة",
+      "created": "تم إنشاء المنشأة!",
+      "save": "حفظ المنشأة"
+    },
+    "tenant": {
+      "exit": "خروج",
+      "title": "إعداد الجهة (Tenant)",
+      "cardTitle": "إنشاء جهة (Tenant)",
+      "cardDescription": "إعداد بيانات الجهة (Tenant)",
+      "fields": {
+        "name": "اسم الجهة (Tenant)",
+        "namePlaceholder": "أدخل اسم الجهة (Tenant)",
+        "isActive": "نشط"
+      },
+      "validation": "الرجاء تعبئة جميع الحقول المطلوبة في إنشاء الجهة",
+      "created": "تم إنشاء الجهة!",
+      "save": "حفظ الجهة"
+    },
+    "register": {
+      "title": "تسجيل مريض",
+      "subtitle": "أدخل بيانات المريض لإنشاء ملف جديد.",
+      "tabs": {
+        "info": "بيانات المريض",
+        "address": "التواصل والعنوان"
+      },
+      "resetAll": "إعادة تعيين الكل",
+      "save": "حفظ المريض",
+      "validation": "الرجاء تعبئة جميع الحقول المطلوبة في التبويبين.",
+      "success": "تم تسجيل المريض بنجاح!",
+      "fields": {
+        "salutation": "اللقب",
+        "firstName": "الاسم الأول",
+        "middleName": "الاسم الأوسط",
+        "photo": "صورة المريض",
+        "lastName": "اسم العائلة",
+        "dob": "تاريخ الميلاد",
+        "age": "العمر",
+        "gender": "الجنس",
+        "maritalStatus": "الحالة الاجتماعية",
+        "nationality": "الجنسية",
+        "employmentType": "نوع العمل",
+        "workingStatus": "حالة العمل",
+        "emergencyContact": "جهة الاتصال في الطوارئ",
+        "emergencyPhone": "رقم الاتصال في الطوارئ",
+        "bloodGroup": "فصيلة الدم",
+        "religion": "الديانة",
+        "documentType": "نوع المستند",
+        "documentNumber": "رقم المستند",
+        "residencyType": "نوع الإقامة",
+        "notes": "ملاحظات",
+        "mobile": "رقم الجوال",
+        "landline": "رقم الهاتف الأرضي",
+        "email": "البريد الإلكتروني",
+        "building": "رقم المبنى / رقم الشقة",
+        "street": "اسم / رقم الشارع",
+        "city": "المدينة",
+        "area": "الحي",
+        "county": "المقاطعة",
+        "state": "المنطقة",
+        "pin": "الرمز البريدي"
+      },
+      "placeholders": {
+        "selectSalutation": "اختر اللقب",
+        "enterFirstName": "أدخل الاسم الأول",
+        "enterMiddleName": "أدخل الاسم الأوسط",
+        "uploadPhoto": "ارفع صورة المريض",
+        "enterLastName": "أدخل اسم العائلة",
+        "enterDob": "أدخل تاريخ الميلاد",
+        "enterAge": "أدخل العمر",
+        "selectGender": "اختر الجنس",
+        "selectMaritalStatus": "اختر الحالة الاجتماعية",
+        "enterNationality": "أدخل الجنسية",
+        "selectWorkingStatus": "اختر حالة العمل",
+        "enterEmergencyContact": "أدخل اسم جهة الاتصال في الطوارئ",
+        "enterEmergencyPhone": "أدخل رقم الاتصال في الطوارئ",
+        "enterBloodGroup": "أدخل فصيلة الدم",
+        "enterReligion": "أدخل الديانة",
+        "selectDocumentType": "اختر نوع المستند",
+        "enterDocumentNumber": "أدخل رقم المستند",
+        "enterResidencyType": "أدخل نوع الإقامة",
+        "enterNotes": "أدخل الملاحظات",
+        "enterMobile": "أدخل رقم الجوال",
+        "enterLandline": "أدخل رقم الهاتف الأرضي",
+        "enterEmail": "أدخل البريد الإلكتروني",
+        "enterBuilding": "أدخل رقم المبنى",
+        "enterStreet": "أدخل اسم / رقم الشارع",
+        "selectCity": "اختر المدينة",
+        "selectArea": "اختر الحي",
+        "selectCounty": "اختر المقاطعة",
+        "selectState": "اختر المنطقة",
+        "enterPin": "أدخل الرمز البريدي"
+      },
+      "options": {
+        "salutation": {
+          "mr": "السيد",
+          "mrs": "السيدة"
+        },
+        "gender": {
+          "male": "ذكر",
+          "female": "أنثى",
+          "other": "آخر",
+          "na": "أفضّل عدم الإفصاح"
+        },
+        "marital": {
+          "married": "متزوج",
+          "unmarried": "غير متزوج",
+          "divorced": "مطلق",
+          "widowed": "أرمل"
+        },
+        "employment": {
+          "employed": "موظف",
+          "unemployed": "عاطل عن العمل",
+          "self_employed": "يعمل لحسابه الخاص",
+          "business_owner": "صاحب عمل",
+          "student": "طالب",
+          "retired": "متقاعد",
+          "homemaker": "ربة منزل",
+          "freelancer": "عمل حر",
+          "daily_wage": "عامل بأجر يومي",
+          "contract_worker": "عامل بعقد",
+          "govt_employee": "موظف حكومي",
+          "private_employee": "موظف قطاع خاص",
+          "other": "أخرى"
+        },
+        "working": {
+          "active": "نشط",
+          "not_working": "لا يعمل",
+          "on_leave": "في إجازة",
+          "sick_leave": "إجازة مرضية",
+          "maternity_leave": "إجازة وضع",
+          "part_time": "دوام جزئي",
+          "full_time": "دوام كامل",
+          "contract": "بعقد",
+          "seasonal": "موسمي",
+          "temporary": "مؤقت",
+          "terminated": "منتهي الخدمة",
+          "retired": "متقاعد",
+          "other": "أخرى"
+        },
+        "document": {
+          "aadhar": "بطاقة آدهار",
+          "passport": "جواز السفر",
+          "driving_license": "رخصة القيادة",
+          "national_id": "الهوية الوطنية",
+          "other": "أخرى"
+        },
+        "sample": {
+          "city": "مدينة {{n}}",
+          "area": "حي {{n}}",
+          "country": "دولة {{n}}",
+          "state": "منطقة {{n}}"
+        }
+      }
+    }
+  },
+  "dashboardComponentsC": {
+    "shared": {
+      "welcomeBack": "أهلاً بعودتك!",
+      "seeAll": "عرض الكل",
+      "viewAll": "عرض الكل",
+      "refresh": "تحديث",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "months": {
+      "jan": "يناير",
+      "feb": "فبراير",
+      "mar": "مارس",
+      "apr": "أبريل",
+      "may": "مايو",
+      "jun": "يونيو",
+      "jul": "يوليو",
+      "aug": "أغسطس",
+      "sep": "سبتمبر",
+      "oct": "أكتوبر",
+      "nov": "نوفمبر",
+      "dec": "ديسمبر"
+    },
+    "days": {
+      "sun": "الأحد",
+      "mon": "الاثنين",
+      "tue": "الثلاثاء",
+      "wed": "الأربعاء",
+      "thu": "الخميس",
+      "fri": "الجمعة",
+      "sat": "السبت"
+    },
+    "claims": {
+      "status": {
+        "approved": "موافق عليها",
+        "pending": "قيد الانتظار",
+        "rejected": "مرفوضة"
+      },
+      "remaining": "المتبقي",
+      "cols": {
+        "claimNo": "رقم المطالبة",
+        "patientName": "اسم المريض",
+        "provider": "شركة التأمين",
+        "amount": "مبلغ المطالبة"
+      },
+      "details": "التفاصيل",
+      "verify": "تحقق",
+      "stats": {
+        "total": "إجمالي المطالبات",
+        "pending": "المطالبات قيد الانتظار",
+        "approved": "المطالبات الموافق عليها",
+        "rejected": "المطالبات المرفوضة",
+        "totalValue": "إجمالي قيمة المطالبات"
+      },
+      "activeClaims": "المطالبات النشطة",
+      "insuranceAnalytics": "تحليلات التأمين",
+      "claimsByStatus": "المطالبات حسب الحالة",
+      "valueOverTime": "قيمة المطالبات عبر الزمن",
+      "claimsSeries": "المطالبات",
+      "topDepartments": "أعلى 5 أقسام من حيث قيمة المطالبات"
+    },
+    "pharmacist": {
+      "cols": {
+        "prescriptionId": "رقم الوصفة",
+        "patient": "المريض",
+        "doctor": "الطبيب",
+        "date": "التاريخ",
+        "drug": "الدواء",
+        "currentStock": "المخزون الحالي",
+        "minLevel": "الحد الأدنى"
+      },
+      "status": {
+        "delivered": "تم الصرف",
+        "pending": "قيد الانتظار",
+        "ok": "جيد",
+        "low": "منخفض"
+      },
+      "record": "تسجيل",
+      "stats": {
+        "prescriptionsToday": "إجمالي الوصفات اليوم",
+        "pendingDispenses": "عمليات صرف معلّقة",
+        "lowStock": "أدوية منخفضة المخزون",
+        "expired": "أدوية منتهية الصلاحية",
+        "ordersAwaiting": "طلبات بانتظار الاعتماد"
+      },
+      "recentPrescriptions": "أحدث الوصفات الطبية",
+      "lowStockAlerts": "تنبيهات انخفاض المخزون",
+      "analytics": "التحليلات والاتجاهات",
+      "dispensedMedicines": "الأدوية المصروفة",
+      "prescriptionStatus": "حالة الوصفات",
+      "monthlyDrugUsage": "الاستهلاك الشهري للأدوية",
+      "total": "الإجمالي"
+    },
+    "admin": {
+      "totalPatients": "إجمالي المرضى",
+      "todaysAppointments": "مواعيد اليوم",
+      "activeDoctors": "الأطباء النشطون"
+    },
+    "icu": {
+      "admitNew": "تنويم مريض عناية مركزة جديد",
+      "assignStaff": "إسناد الكادر",
+      "generateReport": "إنشاء تقرير",
+      "stats": {
+        "totalBeds": "إجمالي أسرّة العناية المركزة",
+        "occupiedBeds": "الأسرّة المشغولة",
+        "critical": "المرضى الحرجون",
+        "ventilator": "المرضى على جهاز التنفس",
+        "staffOnDuty": "الكادر المناوب"
+      },
+      "patientStatus": "حالة المرضى",
+      "cols": {
+        "patientId": "رقم المريض",
+        "name": "الاسم",
+        "bedNo": "رقم السرير",
+        "condition": "الحالة السريرية",
+        "assignedDoctor": "الطبيب المسؤول",
+        "staffName": "اسم الموظف",
+        "role": "الدور الوظيفي",
+        "shift": "المناوبة"
+      },
+      "status": {
+        "stable": "مستقر",
+        "critical": "حرج",
+        "on_ventilator": "على جهاز التنفس",
+        "active": "نشط",
+        "busy": "مشغول",
+        "on_call": "تحت الطلب"
+      },
+      "roles": {
+        "icu_doctor": "طبيب عناية مركزة",
+        "icu_nurse": "ممرض عناية مركزة"
+      },
+      "shifts": {
+        "morning": "صباحية",
+        "evening": "مسائية",
+        "night": "ليلية"
+      },
+      "staffRoster": "جدول مناوبات الكادر",
+      "bedAvailability": "توفر الأسرّة",
+      "beds": {
+        "available": "متاح",
+        "occupied": "مشغول",
+        "isolation": "عزل"
+      },
+      "totalBedsLabel_zero": "{{count}} سرير",
+      "totalBedsLabel_one": "سرير واحد",
+      "totalBedsLabel_two": "سريران",
+      "totalBedsLabel_few": "{{count}} أسرّة",
+      "totalBedsLabel_many": "{{count}} سريرًا",
+      "totalBedsLabel_other": "{{count}} سرير"
+    },
+    "emergency": {
+      "addCase": "إضافة حالة طارئة",
+      "viewAllCases": "عرض جميع الحالات",
+      "stats": {
+        "activeCases": "الحالات الطارئة النشطة",
+        "critical": "المرضى الحرجون",
+        "ambulances": "سيارات إسعاف في الطريق",
+        "erBeds": "أسرّة الطوارئ المتاحة"
+      },
+      "triageOverview": "نظرة عامة على حالة الفرز",
+      "cols": {
+        "triageLevel": "مستوى الفرز",
+        "patient": "المريض",
+        "avgWait": "متوسط وقت الانتظار",
+        "caseId": "رقم الحالة",
+        "patientName": "اسم المريض",
+        "age": "العمر",
+        "condition": "الحالة السريرية",
+        "assignedDoctor": "الطبيب المسؤول",
+        "doctor": "الطبيب",
+        "department": "القسم",
+        "currentStatus": "الحالة الحالية",
+        "assignedPatients": "المرضى المسندون"
+      },
+      "levels": {
+        "critical": "حرج",
+        "urgent": "عاجل",
+        "normal": "عادي"
+      },
+      "caseStatus": {
+        "in_treatment": "قيد العلاج",
+        "critical": "حرج",
+        "awaiting_x_ray": "بانتظار الأشعة"
+      },
+      "staffStatus": {
+        "available": "متاح",
+        "busy": "مشغول",
+        "on_call": "تحت الطلب"
+      },
+      "currentCases": "حالات الطوارئ الحالية",
+      "staffPanel": "الأطباء والكادر المناوب",
+      "resourceAvailability": "توفر الموارد",
+      "resources": {
+        "er_beds_in_progress": "أسرّة الطوارئ قيد الاستخدام",
+        "ventilators": "أجهزة التنفس",
+        "ambulances_on_duty": "سيارات الإسعاف المناوبة",
+        "lab_slots_available": "مواعيد المختبر المتاحة"
+      },
+      "alerts": "التنبيهات والإشعارات"
+    },
+    "nurse": {
+      "cols": {
+        "tokenNo": "رقم الدور",
+        "patientName": "اسم المريض",
+        "visitNumber": "رقم الزيارة",
+        "appointmentTime": "وقت الموعد",
+        "checkInTime": "وقت تسجيل الوصول",
+        "priority": "الأولوية",
+        "waitTime": "وقت الانتظار"
+      },
+      "status": {
+        "waiting": "في الانتظار",
+        "in_consultation": "في المعاينة",
+        "roomed": "في الغرفة",
+        "completed": "مكتمل",
+        "on_hold": "معلّق"
+      },
+      "priority": {
+        "urgent": "عاجل",
+        "high": "مرتفعة",
+        "normal": "عادية"
+      },
+      "welcome": "أهلاً بعودتك! {{name}}",
+      "defaultName": "الممرض",
+      "stats": {
+        "total": "إجمالي المرضى",
+        "waiting": "في الانتظار",
+        "inConsultation": "في المعاينة",
+        "completed": "مكتمل",
+        "roomed": "في الغرفة",
+        "onHold": "معلّق"
+      },
+      "todaysQueue": "قائمة انتظار اليوم"
+    },
+    "appointmentsCard": {
+      "status": {
+        "scheduled": "مجدول",
+        "confirmed": "مؤكد",
+        "checked_in": "تم تسجيل الوصول",
+        "in_progress": "قيد التنفيذ",
+        "completed": "مكتمل",
+        "cancelled": "ملغي",
+        "rescheduled": "أُعيدت جدولته",
+        "no_show": "لم يحضر",
+        "unknown": "غير معروف"
+      },
+      "cols": {
+        "appointmentId": "رقم الموعد",
+        "patientName": "اسم المريض",
+        "doctor": "الطبيب",
+        "dateTime": "تاريخ الموعد ووقته",
+        "department": "القسم",
+        "service": "الخدمة"
+      },
+      "time": "الوقت",
+      "title": "مواعيد اليوم",
+      "subtitle": "إدارة ومتابعة المواعيد المجدولة لليوم"
+    },
+    "doctorAvailability": {
+      "title": "توفر الأطباء",
+      "subtitle": "جدول الأطباء المتاحين",
+      "manage": "إدارة",
+      "searchPlaceholder": "ابحث عن طبيب أو تخصص...",
+      "available": "متاح :",
+      "workingDays": "أيام العمل",
+      "noDoctors": "ما لقينا أطباء."
+    },
+    "frontDesk": {
+      "earnings": "الإيرادات",
+      "expenses": "المصروفات",
+      "stats": {
+        "department": "الأقسام",
+        "doctor": "الأطباء",
+        "patient": "المرضى",
+        "patientAppointment": "مواعيد المرضى",
+        "caseStudies": "دراسات حالات المرضى",
+        "invoice": "الفواتير",
+        "prescription": "الوصفات الطبية",
+        "payment": "المدفوعات"
+      },
+      "monthlyUsers": "المستخدمون المسجلون شهرياً",
+      "registeredUsers": "المستخدمون المسجلون",
+      "earningsTitle": "الإيرادات",
+      "tabs": {
+        "weekly": "أسبوعي",
+        "monthly": "شهري"
+      },
+      "lastMonthEarning": "إجمالي إيرادات الشهر الماضي",
+      "lastWeekEarning": "إجمالي إيرادات الأسبوع الماضي"
+    },
+    "doctorConstants": {
+      "cols": {
+        "appointmentNo": "رقم الموعد",
+        "patientName": "اسم المريض",
+        "scheduledTime": "الوقت المجدول",
+        "reason": "السبب",
+        "status": "الحالة",
+        "firstVisit": "أول زيارة",
+        "tokenNo": "رقم الدور",
+        "checkInTime": "وقت تسجيل الوصول",
+        "priority": "الأولوية",
+        "chiefComplaint": "الشكوى الرئيسية",
+        "waitTime": "وقت الانتظار",
+        "call": "نداء"
+      },
+      "cards": {
+        "totalAppointments": "إجمالي المواعيد",
+        "inProgress": "قيد التنفيذ",
+        "waiting": "في الانتظار",
+        "completed": "مكتمل",
+        "noShow": "لم يحضر",
+        "cancelled": "ملغي"
+      }
+    },
+    "quickLinks": {
+      "title": "روابط سريعة",
+      "subtitle": "العمليات الأكثر استخداماً في المستشفى",
+      "quickAccess": "وصول سريع",
+      "open": "فتح",
+      "patientRegistration": "تسجيل المرضى",
+      "patientRegistrationDesc": "تسجيل مريض جديد",
+      "appointments": "المواعيد",
+      "appointmentsDesc": "حجز المواعيد وإدارتها",
+      "serviceManagement": "إدارة الخدمات",
+      "serviceManagementDesc": "إدارة الخدمات المتاحة",
+      "doctorManagement": "إدارة الأطباء",
+      "doctorManagementDesc": "الأطباء وجداولهم",
+      "invoicing": "الفوترة",
+      "invoicingDesc": "إنشاء فواتير المرضى"
+    },
+    "doctorPerformance": {
+      "title": "أداء الأطباء",
+      "mostBookings": "الأكثر حجزاً",
+      "leastBookings": "الأقل حجزاً",
+      "unknown": "غير معروف",
+      "bookings_zero": "{{count}} حجز",
+      "bookings_one": "حجز واحد",
+      "bookings_two": "حجزان",
+      "bookings_few": "{{count}} حجوزات",
+      "bookings_many": "{{count}} حجزًا",
+      "bookings_other": "{{count}} حجز",
+      "noData": "لا توجد بيانات حجوزات"
+    },
+    "billingSummary": {
+      "totalBilling": "إجمالي الفواتير",
+      "totalPaid": "إجمالي المدفوع",
+      "outstanding": "المبالغ المستحقة"
+    },
+    "topServices": {
+      "title": "الخدمات الأكثر استخداماً",
+      "noData": "لا توجد بيانات خدمات"
+    }
+  },
+  "ConfirmationModal": {
+    "pleaseWait": "الرجاء الانتظار..."
+  },
+  "dashboardComponentsB": {
+    "patient": {
+      "welcome": "أهلاً بعودتك!",
+      "cards": {
+        "upcomingAppointments": "المواعيد القادمة",
+        "reportsReady": "تقارير جاهزة للتنزيل",
+        "pendingBills": "فواتير معلّقة",
+        "newMessages": "رسائل / تنبيهات جديدة"
+      },
+      "myAppointments": "مواعيدي",
+      "filter": "تصفية",
+      "columns": {
+        "date": "التاريخ",
+        "time": "الوقت",
+        "doctor": "الطبيب",
+        "department": "القسم",
+        "status": "الحالة",
+        "action": "الإجراء"
+      },
+      "status": {
+        "pending": "قيد الانتظار",
+        "confirmed": "مؤكد"
+      },
+      "scheduleNew": "حجز موعد جديد",
+      "healthOverview": "نظرة عامة على الصحة",
+      "bmiProgress": "تطور مؤشر كتلة الجسم (BMI) خلال آخر 7 أيام",
+      "healthComparison": "مقارنة المؤشرات الصحية",
+      "cholesterolVsHba1c": "الكوليسترول مقابل HbA1c (آخر 7 أيام)",
+      "day": "اليوم {{n}}",
+      "cholesterol": "الكوليسترول",
+      "hba1c": "HbA1c"
+    },
+    "visitor": {
+      "welcome": "أهلاً بعودتك!",
+      "cards": {
+        "registeredVisitors": "الزوار المسجلون",
+        "parkingSpaces": "مواقف السيارات",
+        "ongoingVisits": "الزيارات الجارية",
+        "todaysReservations": "حجوزات اليوم"
+      },
+      "visitors": {
+        "title": "الزوار",
+        "columns": {
+          "name": "الاسم",
+          "purpose": "غرض الزيارة",
+          "department": "القسم",
+          "host": "المضيف",
+          "checkIn": "وقت تسجيل الوصول",
+          "checkOut": "تسجيل المغادرة",
+          "status": "الحالة"
+        },
+        "status": {
+          "waiting": "في الانتظار",
+          "checked_in": "تم تسجيل الوصول",
+          "completed": "مكتملة"
+        }
+      },
+      "reservations": {
+        "title": "لوحة الحجوزات",
+        "columns": {
+          "id": "رقم الحجز",
+          "visitor": "الزائر",
+          "vehicle": "رقم المركبة",
+          "date": "التاريخ",
+          "time": "الوقت",
+          "status": "الحالة"
+        },
+        "status": {
+          "active": "نشط",
+          "upcoming": "قادم",
+          "expired": "منتهي"
+        }
+      },
+      "passes": {
+        "title": "التصاريح الصادرة حسب الوقت",
+        "today": "اليوم",
+        "week": "الأسبوع",
+        "todayEntry": "دخول اليوم",
+        "weekEntry": "دخول الأسبوع",
+        "remaining": "المتبقي"
+      },
+      "parking": {
+        "title": "معلومات المواقف",
+        "zone": "المنطقة {{zone}}"
+      },
+      "alerts": {
+        "title": "التنبيهات والإشعارات",
+        "accessExpiring": "صلاحية دخول الزائر {{name}} تنتهي خلال 10 دقائق.",
+        "zoneNearlyFull": "مواقف المنطقة {{zone}} شارفت على الامتلاء.",
+        "unauthorizedVehicle": "تنبيه أمني: تم رصد مركبة غير مصرّح لها."
+      }
+    },
+    "doctor": {
+      "dashboard": "لوحة المتابعة",
+      "welcomeBack": "أهلاً بعودتك!",
+      "doctorFallback": "الطبيب",
+      "queue": {
+        "title": "قائمة انتظار اليوم",
+        "autoRefresh": "(تحديث تلقائي خلال {{seconds}} ثانية)",
+        "viewAll": "عرض الكل",
+        "call": "نداء",
+        "done": "تم"
+      },
+      "upcomingAppointments": "المواعيد القادمة",
+      "pendingTasks": {
+        "title": "المهام المعلّقة",
+        "task": "مهمة",
+        "pending": "قيد الانتظار"
+      },
+      "callModal": {
+        "title": "نداء المريض",
+        "providerName": "اسم مقدم الخدمة",
+        "providerPlaceholder": "اسم مقدم الخدمة",
+        "room": "الغرفة",
+        "roomPlaceholder": "أدخل رقم الغرفة"
+      }
+    },
+    "labManagement": {
+      "welcome": "أهلاً بعودتك!",
+      "actions": {
+        "addTestOrder": "إضافة طلب فحص",
+        "generateReport": "إنشاء تقرير",
+        "refresh": "تحديث"
+      },
+      "cards": {
+        "totalTestsToday": "إجمالي الفحوصات اليوم",
+        "testsInProgress": "الفحوصات قيد التنفيذ",
+        "patientsAwaitingResults": "مرضى بانتظار النتائج",
+        "reportsReady": "التقارير الجاهزة"
+      },
+      "recentOrders": {
+        "title": "أحدث طلبات الفحوصات",
+        "filter": "تصفية",
+        "columns": {
+          "testId": "رقم الفحص",
+          "patientName": "اسم المريض",
+          "testType": "نوع الفحص",
+          "technician": "فني المختبر",
+          "status": "الحالة",
+          "priority": "الأولوية",
+          "action": "الإجراء"
+        }
+      },
+      "status": {
+        "complete": "مكتمل",
+        "pending": "قيد الانتظار",
+        "in_progress": "قيد التنفيذ"
+      },
+      "priority": {
+        "high": "مرتفعة",
+        "medium": "متوسطة",
+        "low": "منخفضة"
+      },
+      "technicianPerformance": {
+        "title": "ملخص أداء الفنيين",
+        "columns": {
+          "technician": "فني المختبر",
+          "completed": "الفحوصات المكتملة",
+          "avgTime": "متوسط الوقت"
+        }
+      },
+      "statusOverview": {
+        "title": "نظرة عامة على حالة الفحوصات",
+        "totalTests": "إجمالي الفحوصات",
+        "testsCount_zero": "{{count}} فحص",
+        "testsCount_one": "فحص واحد",
+        "testsCount_two": "فحصان",
+        "testsCount_few": "{{count}} فحوصات",
+        "testsCount_many": "{{count}} فحصاً",
+        "testsCount_other": "{{count}} فحص"
+      },
+      "alerts": {
+        "title": "التنبيهات والإشعارات",
+        "resultDelayed": {
+          "title": "تأخر نتيجة الفحص",
+          "message": "تأخرت نتيجة فحص الدم للمريض {{name}}."
+        },
+        "lowStock": {
+          "title": "تنبيه انخفاض المخزون",
+          "message": "الكواشف الخاصة بفحص البول شارفت على النفاد."
+        },
+        "newRequest": {
+          "title": "طلب فحص جديد",
+          "message": "طلب {{name}} إجراء فحص أشعة سينية."
+        },
+        "minutesAgo_zero": "منذ {{count}} دقيقة",
+        "minutesAgo_one": "منذ دقيقة",
+        "minutesAgo_two": "منذ دقيقتين",
+        "minutesAgo_few": "منذ {{count}} دقائق",
+        "minutesAgo_many": "منذ {{count}} دقيقة",
+        "minutesAgo_other": "منذ {{count}} دقيقة",
+        "hoursAgo_zero": "منذ {{count}} ساعة",
+        "hoursAgo_one": "منذ ساعة",
+        "hoursAgo_two": "منذ ساعتين",
+        "hoursAgo_few": "منذ {{count}} ساعات",
+        "hoursAgo_many": "منذ {{count}} ساعة",
+        "hoursAgo_other": "منذ {{count}} ساعة"
+      }
+    },
+    "insurance": {
+      "welcome": "أهلاً بعودتك!",
+      "cards": {
+        "pendingClaims": "المطالبات المعلّقة",
+        "approvedToday": "المطالبات المعتمدة (اليوم)",
+        "rejectedClaims": "المطالبات المرفوضة",
+        "totalClaimValue": "إجمالي قيمة المطالبات (هذا الشهر)"
+      },
+      "activeClaims": "المطالبات النشطة",
+      "columns": {
+        "claimNo": "رقم المطالبة",
+        "patientName": "اسم المريض",
+        "provider": "شركة التأمين",
+        "amount": "مبلغ المطالبة",
+        "status": "الحالة",
+        "action": "الإجراء"
+      },
+      "status": {
+        "approved": "معتمدة",
+        "pending": "قيد الانتظار",
+        "rejected": "مرفوضة",
+        "remaining": "المتبقي"
+      },
+      "actions": {
+        "details": "التفاصيل",
+        "verify": "تحقق"
+      },
+      "analytics": {
+        "title": "تحليلات التأمين",
+        "claimsByStatus": "المطالبات حسب الحالة"
+      },
+      "topProviders": "أعلى 5 شركات تأمين",
+      "monthlyTrends": "اتجاهات المطالبات الشهرية",
+      "claimsSeries": "المطالبات"
+    },
+    "hr": {
+      "welcome": "أهلاً بعودتك!",
+      "cards": {
+        "totalEmployees": "إجمالي الموظفين",
+        "attendanceToday": "الحضور اليوم",
+        "payrollProcessed": "الرواتب المعالجة",
+        "leaveRequestsPending": "طلبات الإجازة المعلّقة"
+      },
+      "departments": {
+        "doctors": "الأطباء",
+        "nursing": "التمريض",
+        "lab": "المختبر",
+        "admin": "الإدارة",
+        "other": "أخرى"
+      },
+      "shifts": {
+        "morning": "صباحية",
+        "evening": "مسائية",
+        "night": "ليلية"
+      },
+      "overview": {
+        "title": "نظرة عامة على الموظفين",
+        "columns": {
+          "department": "القسم",
+          "total": "الإجمالي",
+          "present": "الحاضرون",
+          "absent": "الغائبون"
+        }
+      },
+      "staffByDepartment": "الموظفون حسب القسم",
+      "directory": {
+        "title": "دليل الموظفين (قائمة وصول سريع)",
+        "columns": {
+          "name": "الاسم",
+          "role": "الدور",
+          "department": "القسم",
+          "status": "الحالة",
+          "action": "الإجراء"
+        },
+        "status": {
+          "active": "نشط",
+          "leave_request": "طلب إجازة"
+        }
+      },
+      "attendance": {
+        "title": "نظرة عامة على الحضور",
+        "onTime": "في الموعد",
+        "late": "متأخر",
+        "absent": "غائب"
+      },
+      "shiftOverview": {
+        "title": "نظرة عامة على المناوبات",
+        "columns": {
+          "shift": "المناوبة",
+          "time": "الوقت",
+          "assigned": "الموظفون المسندون",
+          "vacancies": "الشواغر"
+        }
+      },
+      "payroll": {
+        "title": "ملخص الرواتب",
+        "pendingDeductions": "الخصومات المعلّقة",
+        "upcomingPayments": "المدفوعات القادمة",
+        "incentives": "الحوافز",
+        "remaining": "المتبقي"
+      }
+    },
+    "pathologist": {
+      "welcome": "أهلاً بعودتك!",
+      "cards": {
+        "totalTestsToday": "إجمالي الفحوصات اليوم",
+        "pendingSamples": "عينات قيد الانتظار",
+        "reportsPendingApproval": "تقارير بانتظار الاعتماد",
+        "approvedReports": "التقارير المعتمدة"
+      },
+      "queue": {
+        "title": "قائمة الفحوصات النشطة",
+        "columns": {
+          "testId": "رقم الفحص",
+          "patientName": "اسم المريض",
+          "testType": "نوع الفحص",
+          "priority": "الأولوية",
+          "status": "الحالة",
+          "action": "الإجراء"
+        },
+        "actions": {
+          "update": "تحديث",
+          "review": "مراجعة",
+          "notAvailable": "غير متاح"
+        }
+      },
+      "priority": {
+        "urgent": "عاجل",
+        "normal": "عادي",
+        "routine": "روتيني"
+      },
+      "status": {
+        "processing": "قيد المعالجة",
+        "completed": "مكتمل",
+        "pending": "قيد الانتظار"
+      },
+      "workflow": {
+        "title": "الجدول الزمني لسير العمل اليومي",
+        "inProgress": "(قيد التنفيذ)",
+        "steps": {
+          "sampleCollecting": "سحب العينة",
+          "labReached": "وصول العينة للمختبر",
+          "testing": "إجراء الفحص",
+          "verification": "الاعتماد",
+          "reportSent": "إرسال التقرير"
+        }
+      },
+      "analytics": {
+        "title": "التحليلات والوصول السريع",
+        "weeklyComparison": "المقارنة الأسبوعية بين الأقسام",
+        "sampleDistribution": "توزيع سحب العينات",
+        "weekN": "الأسبوع {{n}}",
+        "categories": {
+          "blood": "الدم",
+          "microbiology": "الأحياء الدقيقة",
+          "pathology": "علم الأمراض"
+        }
+      }
+    }
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "description": "خصّص تفضيلاتك وأدر إعدادات حسابك من هنا. يمكنك تحديث ملفك الشخصي أو تغيير كلمة المرور أو ضبط تفضيلات التطبيق.",
+    "profile": {
+      "title": "إعدادات الملف الشخصي",
+      "description": "حدّث بياناتك الشخصية وصورة ملفك الشخصي."
+    },
+    "security": {
+      "title": "أمان الحساب",
+      "description": "غيّر كلمة المرور، وفعّل المصادقة الثنائية، وأدر الأجهزة المسجّل دخولها."
+    },
+    "notifications": {
+      "title": "الإشعارات",
+      "description": "أدر تفضيلات الإشعارات عبر البريد الإلكتروني والرسائل النصية والإشعارات الفورية."
+    },
+    "preferences": {
+      "title": "التفضيلات",
+      "description": "اختر اللغة والمظهر وتفضيلات الواجهة الأخرى."
+    }
+  },
+  "dashboardComponentsA": {
+    "shared": {
+      "welcome": "مرحباً بعودتك!",
+      "patientName": "اسم المريض",
+      "patientId": "رقم المريض",
+      "doctor": "الطبيب",
+      "department": "القسم",
+      "status": "الحالة",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "action": "الإجراء",
+      "amount": "المبلغ",
+      "total": "الإجمالي",
+      "priority": "الأولوية",
+      "other": "أخرى",
+      "period": {
+        "day": "اليوم",
+        "week": "الأسبوع",
+        "month": "الشهر"
+      },
+      "axis": {
+        "Mon": "الإثنين",
+        "Tue": "الثلاثاء",
+        "Wed": "الأربعاء",
+        "Thu": "الخميس",
+        "Fri": "الجمعة",
+        "Sat": "السبت",
+        "Sun": "الأحد",
+        "Jan": "يناير",
+        "Feb": "فبراير",
+        "Mar": "مارس",
+        "Apr": "أبريل",
+        "May": "مايو",
+        "Jun": "يونيو",
+        "Jul": "يوليو",
+        "Aug": "أغسطس",
+        "Sep": "سبتمبر",
+        "Oct": "أكتوبر",
+        "Nov": "نوفمبر",
+        "Dec": "ديسمبر",
+        "12AM": "12 ص",
+        "4AM": "4 ص",
+        "8AM": "8 ص",
+        "10AM": "10 ص",
+        "12PM": "12 م",
+        "2PM": "2 م",
+        "4PM": "4 م",
+        "8PM": "8 م"
+      }
+    },
+    "billing": {
+      "actions": {
+        "admitIcu": "تنويم مريض جديد في العناية المركزة",
+        "assignStaff": "إسناد الموظفين",
+        "generateReport": "إنشاء تقرير",
+        "refresh": "تحديث"
+      },
+      "stats": {
+        "totalRevenue": "إجمالي الإيرادات",
+        "totalClaims": "إجمالي المطالبات المقدّمة",
+        "pendingClaims": "المطالبات قيد الانتظار",
+        "rejectedClaims": "المطالبات المرفوضة",
+        "outstanding": "المدفوعات المستحقة"
+      },
+      "revenueOverview": "نظرة عامة على الإيرادات",
+      "claimsStatus": "حالة المطالبات",
+      "recentTransactions": "أحدث المعاملات",
+      "claimsActivity": "ملخص نشاط المطالبات",
+      "allStatus": "كل الحالات",
+      "columns": {
+        "invoiceId": "رقم الفاتورة",
+        "mode": "طريقة الدفع",
+        "claimType": "نوع المطالبة"
+      },
+      "status": {
+        "paid": "مدفوعة",
+        "pending": "قيد الانتظار",
+        "claim": "مطالبة",
+        "approved": "موافق عليها",
+        "rejected": "مرفوضة",
+        "other": "أخرى"
+      },
+      "mode": {
+        "cash": "نقداً",
+        "insurance": "تأمين"
+      },
+      "claimType": {
+        "hospitalization": "التنويم",
+        "opd": "العيادات الخارجية"
+      }
+    },
+    "ipd": {
+      "stats": {
+        "totalAdmitted": "إجمالي المرضى المنوَّمين",
+        "newAdmissions": "حالات التنويم الجديدة اليوم",
+        "discharges": "حالات الخروج اليوم",
+        "critical": "المرضى في حالة حرجة"
+      },
+      "patientAdmission": "تنويم المرضى",
+      "doctorRounds": "جدول جولات الأطباء",
+      "wardDistribution": "توزيع المرضى حسب الجناح",
+      "bedOccupancy": "نظرة عامة على إشغال الأسرّة",
+      "totalBeds": "إجمالي الأسرّة",
+      "billingSummary": "ملخص الفوترة والمدفوعات",
+      "columns": {
+        "wardRoom": "الجناح/الغرفة",
+        "nextRound": "الجولة القادمة",
+        "currentWard": "الجناح الحالي"
+      },
+      "status": {
+        "recovering": "في فترة التعافي",
+        "admitting": "قيد التنويم",
+        "critical": "حرج",
+        "ongoing": "جارية",
+        "scheduled": "مجدولة",
+        "completed": "مكتملة"
+      },
+      "bed": {
+        "occupied": "مشغول",
+        "available": "متاح",
+        "maintenance": "قيد الصيانة"
+      },
+      "billing": {
+        "collected": "المحصَّل",
+        "pending": "قيد الانتظار",
+        "insurance_claims": "مطالبات التأمين"
+      },
+      "alerts": {
+        "title": "التنبيهات والإشعارات",
+        "criticalPatient": "يوجد مريض في حالة حرجة في الجناح",
+        "pendingDischarge_zero": "لا توجد موافقات خروج قيد الانتظار",
+        "pendingDischarge_one": "موافقة خروج واحدة قيد الانتظار",
+        "pendingDischarge_two": "موافقتا خروج قيد الانتظار",
+        "pendingDischarge_few": "{{count}} موافقات خروج قيد الانتظار",
+        "pendingDischarge_many": "{{count}} موافقة خروج قيد الانتظار",
+        "pendingDischarge_other": "{{count}} موافقة خروج قيد الانتظار",
+        "insuranceClaim": "مطالبة تأمين بانتظار الإجراء",
+        "bedsMaintenance_zero": "لا توجد أسرّة قيد الصيانة",
+        "bedsMaintenance_one": "سرير واحد قيد الصيانة",
+        "bedsMaintenance_two": "سريران قيد الصيانة",
+        "bedsMaintenance_few": "{{count}} أسرّة قيد الصيانة",
+        "bedsMaintenance_many": "{{count}} سريراً قيد الصيانة",
+        "bedsMaintenance_other": "{{count}} سرير قيد الصيانة"
+      }
+    },
+    "opd": {
+      "stats": {
+        "totalToday": "إجمالي مرضى العيادات الخارجية اليوم",
+        "upcoming": "المواعيد القادمة",
+        "completed": "المعاينات المكتملة",
+        "doctorsOnDuty": "الأطباء المناوبون"
+      },
+      "patientQueue": "قائمة انتظار المرضى",
+      "deptDistribution": "توزيع المرضى حسب القسم",
+      "doctorAvailability": "توفّر الأطباء",
+      "billingOverview": "نظرة عامة على الفوترة والمدفوعات",
+      "columns": {
+        "availability": "التوفّر",
+        "currentStatus": "الحالة الحالية"
+      },
+      "status": {
+        "in_consultation": "في المعاينة",
+        "completed": "مكتملة",
+        "waiting": "في الانتظار",
+        "available": "متاح",
+        "busy": "مشغول"
+      },
+      "billing": {
+        "collected": "المحصَّل",
+        "pending": "قيد الانتظار",
+        "claims": "المطالبات"
+      }
+    },
+    "radiology": {
+      "stats": {
+        "pendingStudies": "دراسات التصوير قيد الانتظار",
+        "reportsReview": "تقارير بانتظار المراجعة",
+        "urgentCases": "الحالات العاجلة",
+        "completedToday": "التقارير المكتملة اليوم"
+      },
+      "employeeOverview": "نظرة عامة على الموظفين",
+      "reportPanel": "لوحة كتابة التقرير",
+      "upcomingAppointments": "المواعيد القادمة",
+      "performance": "الأداء والتحليلات",
+      "columns": {
+        "testType": "نوع الفحص",
+        "requestedBy": "طلب بواسطة"
+      },
+      "priority": {
+        "high": "مرتفعة",
+        "urgent": "عاجل",
+        "normal": "عادية"
+      },
+      "status": {
+        "in_progress": "قيد التنفيذ",
+        "awaiting": "في الانتظار"
+      },
+      "actions": {
+        "start": "بدء",
+        "open": "فتح"
+      },
+      "modality": {
+        "ct": "الأشعة المقطعية (CT)",
+        "mri": "الرنين المغناطيسي (MRI)",
+        "xray": "الأشعة السينية (X-Ray)"
+      },
+      "form": {
+        "enterPatientName": "أدخل اسم المريض",
+        "age": "العمر",
+        "enterAge": "أدخل العمر",
+        "reasonForExam": "سبب الفحص",
+        "selectReason": "اختر السبب",
+        "headache": "صداع",
+        "fracture": "كسر",
+        "finding": "الموجودات",
+        "selectFinding": "اختر الموجودات",
+        "normal": "طبيعي",
+        "abnormal": "غير طبيعي",
+        "saveDraft": "حفظ كمسودة",
+        "sendToDoctor": "إرسال إلى الطبيب"
+      },
+      "calendar": {
+        "today": "اليوم",
+        "previous": "السابق",
+        "next": "التالي",
+        "agenda": "جدول الأعمال",
+        "event": "الموعد",
+        "allDay": "طوال اليوم",
+        "noEvents": "ما في مواعيد في هذي الفترة.",
+        "showMore": "+{{count}} أخرى"
+      }
+    },
+    "receptionist": {
+      "stats": {
+        "totalToday": "إجمالي المرضى اليوم",
+        "scheduled": "المواعيد المجدولة",
+        "admissions": "حالات التنويم",
+        "emergency": "حالات الطوارئ"
+      },
+      "todaysAppointments": "مواعيد اليوم",
+      "viewAll": "عرض الكل",
+      "registrationForm": "نموذج تسجيل مريض",
+      "register": "تسجيل",
+      "currentAdmissions": "ملخص حالات التنويم الحالية",
+      "patientsByDept": "المرضى حسب القسم",
+      "columns": {
+        "taskStatus": "حالة المهمة",
+        "ward": "الجناح",
+        "totalBeds": "إجمالي الأسرّة",
+        "occupied": "مشغول",
+        "available": "متاح"
+      },
+      "status": {
+        "checked_in": "تم تسجيل الوصول",
+        "waiting": "في الانتظار",
+        "cancelled": "ملغي"
+      },
+      "menu": {
+        "checkIn": "تسجيل الوصول",
+        "reschedule": "إعادة جدولة"
+      },
+      "form": {
+        "name": "الاسم",
+        "enterName": "أدخل الاسم",
+        "age": "العمر",
+        "enterAge": "أدخل العمر",
+        "gender": "الجنس",
+        "male": "ذكر",
+        "female": "أنثى",
+        "contact": "رقم التواصل",
+        "enterNumber": "أدخل الرقم",
+        "medicine": "الطب الباطني",
+        "surgery": "الجراحة",
+        "pediatrics": "طب الأطفال",
+        "lab": "المختبر",
+        "dob": "تاريخ الميلاد",
+        "purpose": "الغرض",
+        "consultation": "استشارة",
+        "followUp": "متابعة",
+        "treatment": "علاج"
+      }
+    },
+    "accountant": {
+      "stats": {
+        "totalRevenue": "إجمالي الإيرادات",
+        "pendingInvoices": "الفواتير قيد الانتظار",
+        "deptExpenses": "مصروفات الأقسام",
+        "profit": "الربح"
+      },
+      "monthlyTrends": "اتجاهات الإيرادات الشهرية",
+      "filter": "تصفية",
+      "revenueSources": "مصادر الإيرادات حسب القسم",
+      "recentTransactions": "أحدث المعاملات",
+      "seeAll": "عرض الكل",
+      "expenseAnalytics": "تحليل المصروفات",
+      "columns": {
+        "description": "الوصف",
+        "type": "النوع"
+      },
+      "type": {
+        "revenue": "إيراد",
+        "expense": "مصروف"
+      },
+      "status": {
+        "completed": "مكتملة",
+        "pending": "قيد الانتظار"
+      },
+      "series": {
+        "opd": "العيادات الخارجية",
+        "lpd": "LPD",
+        "pharmacy": "الصيدلية",
+        "lab": "المختبر",
+        "insurance": "التأمين",
+        "salaries": "الرواتب",
+        "equipment": "المعدات",
+        "medicine": "الأدوية",
+        "utilities": "المرافق والخدمات",
+        "maintenance": "الصيانة"
+      }
+    }
+  },
+  "followUps": {
+    "title": "المتابعات",
+    "columns": {
+      "date": "التاريخ",
+      "slot": "الفترة",
+      "reason": "السبب"
+    }
+  },
+  "liveQueue": {},
+  "allAppointments": {
+    "title": "المواعيد",
+    "tabs": {
+      "today": "مواعيد اليوم",
+      "upcoming": "المواعيد القادمة",
+      "old": "المواعيد السابقة"
+    },
+    "addAppointment": "إضافة موعد",
+    "columns": {
+      "patientName": "اسم المريض",
+      "dateTime": "تاريخ ووقت الموعد",
+      "department": "القسم",
+      "doctor": "الطبيب",
+      "status": "الحالة",
+      "action": "الإجراء"
+    },
+    "status": {
+      "confirmed": "مؤكد",
+      "pending": "قيد الانتظار",
+      "cancelled": "ملغي"
+    },
+    "empty": "ما لقينا مرضى.",
+    "pagination": {
+      "prev": "السابق",
+      "next": "التالي",
+      "pageOf": "صفحة <strong>{{current}}</strong> من <strong>{{total}}</strong>"
+    },
+    "detail": {
+      "title": "عرض التفاصيل",
+      "notFound": "ما لقينا المريض",
+      "photoAlt": "صورة المريض",
+      "labels": {
+        "guardianName": "اسم ولي الأمر",
+        "gender": "الجنس",
+        "phone": "رقم الجوال",
+        "maritalStatus": "الحالة الاجتماعية",
+        "bloodGroup": "فصيلة الدم",
+        "dob": "تاريخ الميلاد",
+        "email": "البريد الإلكتروني",
+        "address": "العنوان",
+        "allergies": "الحساسيات المعروفة (إن وجدت)",
+        "remark": "ملاحظات إضافية",
+        "tap": "TAP",
+        "tpaId": "معرّف TPA",
+        "tapValidity": "صلاحية TAP",
+        "nationalId": "رقم الهوية الوطنية"
+      },
+      "reasonForVisit": "سبب الزيارة",
+      "appointmentNotes": "ملاحظات الموعد"
+    }
+  },
+  "nurse": {
+    "title": "المرضى المسندون",
+    "searchPlaceholder": "بحث...",
+    "addPatient": "إضافة مريض",
+    "columns": {
+      "patientName": "اسم المريض",
+      "roomNo": "رقم الغرفة",
+      "gender": "الجنس",
+      "dateTime": "التاريخ والوقت",
+      "diagnose": "التشخيص",
+      "consultDoctor": "الطبيب المعاين",
+      "taskStatus": "حالة المهمة",
+      "action": "الإجراء"
+    },
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "complete": "مكتمل",
+      "completed": "مكتمل"
+    },
+    "delete": {
+      "confirm_zero": "ما تم تحديد أي مريض للحذف.",
+      "confirm_one": "أنت على وشك حذف مريض واحد. لا يمكن التراجع عن هذا الإجراء!",
+      "confirm_two": "أنت على وشك حذف مريضين. لا يمكن التراجع عن هذا الإجراء!",
+      "confirm_few": "أنت على وشك حذف {{count}} مرضى. لا يمكن التراجع عن هذا الإجراء!",
+      "confirm_many": "أنت على وشك حذف {{count}} مريضاً. لا يمكن التراجع عن هذا الإجراء!",
+      "confirm_other": "أنت على وشك حذف {{count}} مريض. لا يمكن التراجع عن هذا الإجراء!",
+      "confirmButton": "نعم، احذف!",
+      "doneTitle": "تم الحذف!",
+      "doneText": "تم حذف المرضى المحددين.",
+      "ok": "موافق"
+    },
+    "pagination": {
+      "prev": "السابق",
+      "next": "التالي",
+      "pageOf": "صفحة <strong>{{current}}</strong> من <strong>{{total}}</strong>"
+    },
+    "detail": {
+      "title": "تفاصيل المريض المسند",
+      "notFound": "ما لقينا المريض",
+      "photoAlt": "صورة المريض",
+      "labels": {
+        "age": "العمر",
+        "gender": "الجنس",
+        "roomNo": "رقم الغرفة",
+        "consultantDoctor": "الطبيب المعاين",
+        "date": "التاريخ",
+        "diagnose": "التشخيص",
+        "allergies": "الحساسيات المعروفة (إن وجدت)",
+        "remark": "ملاحظات إضافية",
+        "tap": "TAP",
+        "tpaId": "معرّف TPA",
+        "tapValidity": "صلاحية TAP",
+        "nationalId": "رقم الهوية الوطنية"
+      },
+      "patientInfo": "معلومات المريض",
+      "symptoms": "الأعراض",
+      "diagnosis": "التشخيص",
+      "medicines": "الأدوية / العلاجات",
+      "status": "الحالة"
+    }
+  },
+  "social": {
+    "callback": {
+      "title": {
+        "working": "لحظة من فضلك",
+        "success": "تم الربط بنجاح",
+        "error": "الربط يحتاج إلى مراجعة"
+      },
+      "backToConnections": "العودة إلى صفحة الربط",
+      "cardLabel": {
+        "facebook_connection": "ربط Facebook",
+        "instagram_connection": "ربط Instagram"
+      },
+      "facebook": {
+        "verifying": "جارٍ التحقق من تفويض Facebook…",
+        "connecting": "جارٍ ربط صفحاتك ونماذج العملاء المحتملين بشكل آمن…",
+        "successNamed": "تم ربط Facebook باسم \"{{name}}\". صفحاتك جاهزة للإعداد.",
+        "success": "تم ربط Facebook. صفحاتك جاهزة للإعداد."
+      },
+      "instagram": {
+        "verifying": "جارٍ التحقق من تفويض Instagram…",
+        "connecting": "جارٍ ربط حساب Instagram بشكل آمن…",
+        "successNamed": "تم ربط حساب Instagram الخاص بك ({{name}}) وهو جاهز للاستخدام",
+        "success": "تم ربط Instagram."
+      },
+      "errors": {
+        "cancelled": "تم إلغاء تسجيل الدخول إلى {{platform}}. لم يتم ربط أي حساب.",
+        "notApproved": "لم تتم الموافقة على الوصول إلى {{platform}}.",
+        "verifyFailed": "ما قدرنا نتحقق من هذا الطلب. ارجع وابدأ عملية الربط من جديد.",
+        "noCode": "لم يُرجع {{platform}} رمز التفويض.",
+        "sessionExpired": "جلسة تسجيل الدخول غير مكتملة أو منتهية. المفقود: {{missing}}. سجّل الدخول من جديد ثم أعد ربط {{platform}}.",
+        "connectFailed": "ما قدرنا نكمل عملية الربط."
+      }
+    },
+    "accounts": {
+      "placeholder": {
+        "facebook": "صفحة Facebook",
+        "instagram": "حساب Instagram",
+        "tiktok": "حساب TikTok",
+        "x": "حساب X",
+        "youtube": "قناة YouTube"
+      }
+    }
+  },
+  "allPatients": {
+    "title": "قائمة المرضى",
+    "addPatient": "إضافة مريض",
+    "disabledList": "قائمة المرضى المعطّلين",
+    "searchName": "الاسم أو الهاتف",
+    "columns": {
+      "name": "اسم المريض",
+      "age": "العمر",
+      "gender": "الجنس",
+      "phone": "الهاتف",
+      "guardian": "اسم ولي الأمر",
+      "address": "العنوان",
+      "dead": "متوفى",
+      "action": "الإجراء"
+    },
+    "deleteConfirm_zero": "أنت على وشك حذف {{count}} مريض. لا يمكن التراجع عن هذا الإجراء!",
+    "deleteConfirm_one": "أنت على وشك حذف {{count}} مريض. لا يمكن التراجع عن هذا الإجراء!",
+    "deleteConfirm_two": "أنت على وشك حذف {{count}} مريضين. لا يمكن التراجع عن هذا الإجراء!",
+    "deleteConfirm_few": "أنت على وشك حذف {{count}} مرضى. لا يمكن التراجع عن هذا الإجراء!",
+    "deleteConfirm_many": "أنت على وشك حذف {{count}} مريضاً. لا يمكن التراجع عن هذا الإجراء!",
+    "deleteConfirm_other": "أنت على وشك حذف {{count}} مريض. لا يمكن التراجع عن هذا الإجراء!",
+    "confirmDelete": "نعم، احذف!",
+    "deletedTitle": "تم الحذف!",
+    "deletedText": "تم حذف المرضى المحددين.",
+    "ok": "حسناً",
+    "showing": "عرض <strong>{{from}}</strong> إلى <strong>{{to}}</strong> من <strong>{{total}}</strong> سجل",
+    "detail": {
+      "title": "تفاصيل المريض",
+      "notFound": "ما لقينا المريض",
+      "photoAlt": "صورة المريض",
+      "visitReport": "تقرير زيارات المريض",
+      "fields": {
+        "age": "العمر",
+        "gender": "الجنس",
+        "phone": "الهاتف",
+        "guardian": "ولي الأمر",
+        "address": "العنوان",
+        "dead": "متوفى",
+        "allergies": "الحساسيات المعروفة",
+        "remark": "ملاحظات إضافية",
+        "tap": "TAP",
+        "tpaId": "رقم TPA",
+        "tapValidity": "صلاحية TAP",
+        "nationalId": "الهوية الوطنية"
+      },
+      "sections": {
+        "opd": "تفاصيل العيادات الخارجية",
+        "ipd": "تفاصيل التنويم",
+        "radiology": "تفاصيل الأشعة",
+        "pathology": "تفاصيل المختبر",
+        "pharmacy": "تفاصيل الصيدلية"
+      },
+      "columns": {
+        "opdNo": "رقم العيادة الخارجية",
+        "ipdNo": "رقم التنويم",
+        "caseId": "رقم الحالة",
+        "date": "التاريخ",
+        "opdCheckupId": "رقم الكشف",
+        "doctorName": "اسم الطبيب",
+        "symptoms": "الأعراض",
+        "findings": "الموجودات",
+        "billNo": "رقم الفاتورة",
+        "amount": "المبلغ ($)",
+        "discount": "الخصم ($)",
+        "tax": "الضريبة ($)",
+        "netAmount": "صافي المبلغ ($)",
+        "paidAmount": "المبلغ المدفوع ($)",
+        "balanceAmount": "المبلغ المتبقي ($)"
+      }
+    }
+  },
+  "patientMaster": {
+    "list": {
+      "title": "بيانات المرضى الرئيسية",
+      "addPatient": "إضافة مريض",
+      "searchName": "المرضى",
+      "rows": "عدد الصفوف:",
+      "na": "غير متوفر",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "gender": {
+        "male": "ذكر",
+        "female": "أنثى",
+        "other": "آخر"
+      },
+      "columns": {
+        "name": "اسم المريض",
+        "contact": "رقم الاتصال",
+        "email": "البريد الإلكتروني",
+        "gender": "الجنس",
+        "age": "العمر",
+        "active": "نشط"
+      }
+    },
+    "create": {
+      "addTitle": "إضافة مريض",
+      "editTitle": "تعديل المريض",
+      "addSubtitle": "إنشاء سجل مريض جديد",
+      "editSubtitle": "تحديث بيانات المريض",
+      "tabs": {
+        "info": "بيانات المريض",
+        "address": "تفاصيل العنوان"
+      },
+      "correspondenceAddress": "عنوان المراسلة",
+      "permanentAddress": "العنوان الدائم",
+      "sameAsCorrespondence": "العنوان الدائم هو نفسه عنوان المراسلة",
+      "save": "حفظ المريض",
+      "update": "تحديث المريض",
+      "created": "تم إنشاء المريض بنجاح!",
+      "updated": "تم تحديث المريض بنجاح!",
+      "requiredFieldsMissing": "فضلاً عبّئ جميع الحقول المطلوبة في تبويب بيانات المريض."
+    },
+    "fields": {
+      "title": {
+        "label": "اللقب",
+        "placeholder": "أدخل اللقب (السيد/السيدة/الآنسة)"
+      },
+      "patientName": {
+        "label": "الاسم الأول",
+        "placeholder": "أدخل الاسم الأول"
+      },
+      "patientMiddleName": {
+        "label": "الاسم الأوسط",
+        "placeholder": "أدخل الاسم الأوسط"
+      },
+      "patientLastName": {
+        "label": "اسم العائلة",
+        "placeholder": "أدخل اسم العائلة"
+      },
+      "dob": {
+        "label": "تاريخ الميلاد",
+        "placeholder": "أدخل تاريخ الميلاد"
+      },
+      "age": {
+        "label": "العمر",
+        "placeholder": "أدخل العمر"
+      },
+      "gender": {
+        "label": "الجنس",
+        "placeholder": "اختر الجنس",
+        "options": {
+          "male": "ذكر",
+          "female": "أنثى",
+          "other": "آخر"
+        }
+      },
+      "maritalStatus": {
+        "label": "الحالة الاجتماعية",
+        "placeholder": "اختر الحالة الاجتماعية",
+        "options": {
+          "single": "أعزب",
+          "married": "متزوج",
+          "divorced": "مطلّق",
+          "widowed": "أرمل"
+        }
+      },
+      "contactNumber": {
+        "label": "رقم الاتصال",
+        "placeholder": "أدخل رقم الاتصال"
+      },
+      "emailId": {
+        "label": "البريد الإلكتروني",
+        "placeholder": "أدخل البريد الإلكتروني"
+      },
+      "religion": {
+        "label": "الديانة",
+        "placeholder": "أدخل الديانة"
+      },
+      "cityLocal": {
+        "label": "المدينة",
+        "placeholder": "أدخل المدينة"
+      }
+    },
+    "address": {
+      "address1": {
+        "label": "العنوان - السطر 1",
+        "placeholder": "أدخل العنوان"
+      },
+      "address2": {
+        "label": "العنوان - السطر 2",
+        "placeholder": "أدخل العنوان"
+      },
+      "postCode": {
+        "label": "الرمز البريدي",
+        "placeholder": "أدخل الرمز البريدي"
+      },
+      "contactNumber1": {
+        "label": "رقم الاتصال",
+        "placeholder": "أدخل رقم الاتصال"
+      },
+      "emailId1": {
+        "label": "البريد الإلكتروني",
+        "placeholder": "أدخل البريد الإلكتروني"
+      }
+    }
+  },
+  "todayQueue": {
+    "title": "قائمة انتظار اليوم",
+    "call": "نداء",
+    "done": "تم",
+    "rows": "عدد الصفوف:",
+    "rowsPerPage": "عدد الصفوف في الصفحة",
+    "showing": "عرض <strong>{{range}}</strong> من <strong>{{total}}</strong> سجل",
+    "columns": {
+      "token_no": "رقم الدور",
+      "patient_name": "اسم المريض",
+      "check_in_time": "وقت تسجيل الوصول",
+      "status": "الحالة",
+      "priority": "الأولوية",
+      "chief_complaint": "الشكوى الرئيسية",
+      "wait_time": "مدة الانتظار",
+      "call": "نداء"
+    },
+    "modal": {
+      "title": "نداء المريض",
+      "providerName": "اسم مقدم الخدمة",
+      "providerPlaceholder": "اسم مقدم الخدمة",
+      "room": "الغرفة",
+      "roomPlaceholder": "أدخل رقم الغرفة"
+    }
+  },
+  "opsInsights": {
+    "title": "مؤشرات التشغيل",
+    "minutes": "{{value}} دقيقة",
+    "columns": {
+      "patient": "المريض",
+      "provider": "مقدم الخدمة",
+      "status": "الحالة"
+    },
+    "sla": {
+      "title": "تجاوزات وقت الانتظار (SLA) — اليوم",
+      "targetLabel": "الهدف:",
+      "target": "انتظار {{wait}} دقيقة، ومعاينة {{consultation}} دقيقة",
+      "breachedSummary": "تم تجاوز الهدف في {{breaches}} من {{visits}} زيارة اليوم",
+      "empty": "ما سُجّلت أي تجاوزات اليوم.",
+      "notStarted": "لم تبدأ",
+      "columns": {
+        "visit": "الزيارة",
+        "wait": "الانتظار",
+        "consultation": "المعاينة"
+      }
+    },
+    "alerts": {
+      "title": "تنبيهات تأخر مقدمي الخدمة",
+      "subtitle": "مقدمو الخدمة الذين تجاوزت نسبة تجاوز وقت الانتظار لديهم اليوم حد التنبيه",
+      "empty": "ما فيه بيانات لمقدمي الخدمة اليوم.",
+      "delayed": "متأخر",
+      "onTrack": "ضمن الوقت المحدد",
+      "columns": {
+        "patientsToday": "مرضى اليوم",
+        "breached": "المتجاوزة",
+        "breachRate": "نسبة التجاوز",
+        "avgWait": "متوسط الانتظار",
+        "alert": "التنبيه"
+      }
+    },
+    "due": {
+      "title": "تذكيرات الفحص / التطعيم",
+      "subtitle": "المستحقة أو المتأخرة خلال الـ 30 يوماً القادمة",
+      "empty": "ما فيه شيء مستحق خلال الـ 30 يوماً القادمة.",
+      "overdue": "متأخر",
+      "dueIn": "مستحق خلال {{days}} يوم",
+      "columns": {
+        "phone": "الهاتف",
+        "vaccine": "اللقاح",
+        "dose": "الجرعة",
+        "dueDate": "تاريخ الاستحقاق"
+      }
+    }
+  },
+  "managementDashboard": {
+    "title": "لوحة الإدارة",
+    "minutes": "{{value}} دقيقة",
+    "stats": {
+      "scheduledToday": "المجدولون اليوم",
+      "checkedIn": "تم تسجيل الوصول",
+      "noShows": "لم يحضروا",
+      "cancelled": "ملغاة",
+      "slaBreaches": "تجاوزات SLA اليوم"
+    },
+    "status": {
+      "title": "توزيع حالات الزيارات — اليوم، جميع مقدمي الخدمة",
+      "subtitle": "وضع كل مريض سجّل وصوله الحين في جميع العيادات الخارجية، وليس قائمة طبيب واحد فقط",
+      "empty": "ما سُجّل وصول أي زيارة اليوم."
+    },
+    "providers": {
+      "title": "ملخص مقدمي الخدمة — اليوم",
+      "subtitle": "عدد المرضى والأداء مقابل SLA لكل طبيب. راجع مؤشرات التشغيل لتفاصيل كل زيارة.",
+      "empty": "ما فيه نشاط لمقدمي الخدمة اليوم.",
+      "delayed": "متأخر",
+      "onTrack": "ضمن الوقت المحدد",
+      "columns": {
+        "provider": "مقدم الخدمة",
+        "patientsToday": "مرضى اليوم",
+        "breachRate": "نسبة التجاوز",
+        "avgWait": "متوسط الانتظار",
+        "status": "الحالة"
+      }
+    }
+  },
+  "patients": {
+    "title": "المرضى المسندون",
+    "columns": {
+      "tokenNo": "رقم الدور",
+      "patientName": "اسم المريض",
+      "waitTime": "مدة الانتظار",
+      "priority": "الأولوية",
+      "chiefComplaint": "الشكوى الرئيسية",
+      "action": "الإجراء"
+    }
+  },
+  "accountant": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "claims": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "emergencyManagemant": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "employees": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "frontDesk": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "IcuManagement": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "insurance": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "pathologist": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "patient": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "pharmacist": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  },
+  "visitor": {
+    "title": "الصفحة قريبًا!",
+    "description": "نشتغل الحين على إطلاق هذه الصفحة. ترقّبوها وراجعونا لاحقًا!",
+    "backHome": "العودة إلى الرئيسية"
+  }
+}
