@@ -30,20 +30,83 @@ import { showAlert } from "@/utils/sweetalert";
 import { savePendingPayment } from "@/lib/billing/paymentConfirmation";
 import PaymentSuccessDialog from "./PaymentSuccessDialog";
 
-const fullCardYear = (year) => Number(year.length === 2 ? "20" + year : year);
-const maxCardNumberLength = 19;
+const fullCardYear = (year) => 2000 + Number(year);
+const isAmex = (number) => /^3[47]/.test(number);
+const securityCodeLength = (number) => (isAmex(number) ? 4 : 3);
+
+function cardBrand(value) {
+  const digits = value.replace(/\D/g, "");
+  if (isAmex(digits)) return "AMEX";
+  if (digits.startsWith("4")) return "Visa";
+  const prefix = Number(digits.slice(0, 4));
+  if (
+    /^5[1-5]/.test(digits) ||
+    (digits.length >= 4 && prefix >= 2221 && prefix <= 2720)
+  ) {
+    return "Mastercard";
+  }
+  return "";
+}
+
+function passesLuhn(number) {
+  let sum = 0;
+  for (let index = number.length - 1; index >= 0; index--) {
+    const digit = Number(number[index]);
+    const doubled = digit * 2;
+    sum +=
+      (number.length - index) % 2 === 0
+        ? doubled - (doubled > 9 ? 9 : 0)
+        : digit;
+  }
+  return sum % 10 === 0;
+}
+
+function formatCardNumber(value) {
+  const digits = value.replace(/\D/g, "");
+  if (isAmex(digits)) {
+    return [digits.slice(0, 4), digits.slice(4, 10), digits.slice(10, 15)]
+      .filter(Boolean)
+      .join(" ");
+  }
+  return (
+    digits
+      .slice(0, 16)
+      .match(/\d{1,4}/g)
+      ?.join(" ") ?? ""
+  );
+}
 
 const cardSchema = object({
   number: string()
     .transform((value) => value.replace(/[\s-]/g, ""))
-    .matches(/^\d{12,19}$/, "number")
-    .required("number"),
-  name: string().trim().max(100, "name").required("name"),
+    .required("number")
+    .test("card-number", "number", (number, context) => {
+      if (!number) return true;
+      const amex = isAmex(number);
+      if (
+        !/^\d+$/.test(number) ||
+        number.length !== (amex ? 15 : 16) ||
+        !passesLuhn(number)
+      ) {
+        return false;
+      }
+      return amex ? context.createError({ message: "amexUnsupported" }) : true;
+    }),
+  name: string()
+    .transform((value) => value.trim().replace(/\s+/g, " "))
+    .required("name")
+    .min(2, "name")
+    .max(255, "name")
+    .matches(
+      /^[A-Za-z]+(?:[.'-][A-Za-z]+|\.)*(?: [A-Za-z]+(?:[.'-][A-Za-z]+|\.)*)+$/,
+      "name"
+    )
+    .test("gateway-name", "nameApostrophe", (value) => !value?.includes("'")),
   expiry: string()
     .trim()
     .required("expiry")
     .test("current-expiry", "expiry", (value) => {
-      const match = /^(0[1-9]|1[0-2])\s*\/\s*(\d{2}|\d{4})$/.exec(value ?? "");
+      const match = /^(0[1-9]|1[0-2])\/(\d{2})$/.exec(value ?? "");
       if (!match) return false;
       const month = Number(match[1]);
       const year = fullCardYear(match[2]);
@@ -54,9 +117,16 @@ const cardSchema = object({
       );
     }),
   cvc: string()
-    .trim()
     .matches(/^\d{3,4}$/, "cvc")
-    .required("cvc"),
+    .required("cvc")
+    .test("security-code-length", "cvc", (value, context) => {
+      if (!value) return true;
+      const length = securityCodeLength(context.parent.number ?? "");
+      return (
+        value.length === length ||
+        context.createError({ message: length === 4 ? "cvcFour" : "cvcThree" })
+      );
+    }),
 });
 
 function paymentUrl(value) {
@@ -101,6 +171,7 @@ export default function CardPayment({
   const [confirmedPayment, setConfirmedPayment] = useState(null);
   const [gatewayCreated, setGatewayCreated] = useState(false);
   const [fieldErrors, setFieldErrors] = useState({});
+  const [detectedBrand, setDetectedBrand] = useState("");
   const [paymentError, setPaymentError] = useState("");
   const inFlight = useRef(false);
   const attemptRef = useRef(null);
@@ -110,12 +181,33 @@ export default function CardPayment({
     "aria-invalid": Boolean(fieldErrors[name]),
     "aria-describedby": fieldErrors[name] ? `card-${name}-error` : undefined,
     onChange: (event) => {
+      const input = event.currentTarget;
+      const cvc = input.form?.elements.namedItem("cvc");
       if (name === "number") {
-        const input = event.currentTarget;
-        const digits = input.value.replace(/\D/g, "").slice(0, maxCardNumberLength);
-        if (input.value !== digits) input.value = digits;
+        input.value = formatCardNumber(input.value);
+        setDetectedBrand(cardBrand(input.value));
       }
-      setFieldErrors((errors) => ({ ...errors, [name]: false }));
+      if (name === "name")
+        input.value = input.value
+          .replace(/[^A-Za-z .'’-]/g, "")
+          .replace(/’/g, "'")
+          .slice(0, 255);
+      if (name === "expiry") {
+        const digits = input.value.replace(/\D/g, "").slice(0, 4);
+        input.value = [digits.slice(0, 2), digits.slice(2)]
+          .filter(Boolean)
+          .join("/");
+      }
+      if (cvc && (name === "number" || name === "cvc")) {
+        const number = input.form.elements.namedItem("number").value;
+        const length = securityCodeLength(number);
+        cvc.value = cvc.value.replace(/\D/g, "").slice(0, length);
+      }
+      setFieldErrors((errors) => ({
+        ...errors,
+        [name]: undefined,
+        ...(name === "number" && { cvc: undefined }),
+      }));
     },
   });
 
@@ -126,7 +218,7 @@ export default function CardPayment({
         className="mt-1 block text-xs text-red-700"
         role="alert"
       >
-        {t(`payments.card.validation.${name}`)}
+        {t(`payments.card.validation.${fieldErrors[name]}`)}
       </span>
     );
 
@@ -281,7 +373,9 @@ export default function CardPayment({
     } catch (error) {
       if (error instanceof ValidationError) {
         setFieldErrors(
-          Object.fromEntries(error.inner.map(({ path }) => [path, true]))
+          Object.fromEntries(
+            error.inner.map(({ path, message }) => [path, message])
+          )
         );
       } else {
         const errorKey = attemptRef.current?.gateway
@@ -289,9 +383,12 @@ export default function CardPayment({
           : "gatewayFailed";
         const message = error?.data?.message ?? error?.message;
         setPaymentError(errorKey);
-        showAlert("error", typeof message === "string" && message.trim()
-          ? message
-          : t(`payments.card.errors.${errorKey}`));
+        showAlert(
+          "error",
+          typeof message === "string" && message.trim()
+            ? message
+            : t(`payments.card.errors.${errorKey}`)
+        );
       }
     } finally {
       inFlight.current = false;
@@ -503,6 +600,11 @@ export default function CardPayment({
                               aria-hidden="true"
                             />
                           </span>
+                          {detectedBrand && (
+                            <span className="text-xs text-slate-500">
+                              {detectedBrand}
+                            </span>
+                          )}
                           {fieldError("number")}
                         </label>
                         <label className="block">
@@ -525,7 +627,7 @@ export default function CardPayment({
                               {...cardInput("expiry")}
                               autoComplete="off"
                               inputMode="numeric"
-                              placeholder="MM / YY"
+                              placeholder="MM/YY"
                               dir="ltr"
                             />
                             {fieldError("expiry")}
@@ -547,14 +649,14 @@ export default function CardPayment({
                             {fieldError("cvc")}
                           </label>
                         </div>
-                        <label className="flex items-center gap-2 text-xs text-slate-700">
+                        {/* <label className="flex items-center gap-2 text-xs text-slate-700">
                           <input
                             type="checkbox"
                             disabled
                             className="size-4 accent-red-600"
                           />
                           {t("payments.card.save")}
-                        </label>
+                        </label> */}
                       </fieldset>
                       <div className="mt-5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-t border-slate-100 pt-2">
                         <p className="flex items-start gap-2 rounded-lg p-2.5 text-xs text-700">
@@ -565,14 +667,6 @@ export default function CardPayment({
 
                           {t("payments.card.gatewayNotice")}
                         </p>
-                        <Button
-                          variant="link"
-                          className="h-auto p-0 text-xs text-[#446986]"
-                          disabled={paying || gatewayCreated}
-                          onClick={() => setUseTerminal(true)}
-                        >
-                          {t("payments.card.useTerminal")}
-                        </Button>
                       </div>
                       {paymentError && (
                         <p role="alert" className="mt-3 text-sm text-red-700">
