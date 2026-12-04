@@ -3,6 +3,7 @@ import { Slot } from "@radix-ui/react-slot"
 import { cva } from "class-variance-authority";
 
 import { cn } from "@/lib/utils"
+import { showPermissionDenied } from "@/utils/alertServices";
 
 // button.tsx (replace your existing variant definitions here)
 
@@ -64,17 +65,42 @@ function Button({
   loading = false,
   icon = null,
   type = "button",
+  disabled = false,
+  onClick,
+  // 🔐 Permission props (all allowed by default)
+  permission = null, // "read" | "write" | "delete" | null (no check)
+  canRead = true,
+  canWrite = true,
+  canDelete = true,
   ...props
 }) {
   const Comp = asChild ? Slot : "button"
+  const allowed = { read: canRead, write: canWrite, delete: canDelete };
+  const denied = permission ? !allowed[permission] : false;
+
+  const handleClick = (e) => {
+    if (denied) {
+      e.preventDefault();   // blocks form submit / Link navigation
+      e.stopPropagation();
+      showPermissionDenied(permission);
+      return;
+    }
+    onClick?.(e);
+  };
 
   return (
     <Comp
       data-slot="button"
       type={asChild ? undefined : type}
       aria-busy={loading || undefined}
+      disabled={asChild ? undefined : disabled || loading}
+      aria-disabled={denied || disabled || undefined}
+      data-permission-denied={denied || undefined}
+      onClick={handleClick}
       className={cn(
-        buttonVariants({ variant, size, fullWidth, className })
+        buttonVariants({ variant, size, fullWidth, className }),
+        denied && "opacity-50 cursor-not-allowed hover:scale-100 hover:shadow-none",
+        className
       )}
       {...props}
     >
