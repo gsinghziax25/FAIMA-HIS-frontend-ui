@@ -54,6 +54,19 @@ const t = {
   },
 };
 
+const permissionMessages = {
+  en: {
+    read: "You don't have permission to view this.",
+    write: "You don't have write permission.",
+    delete: "You don't have permission to delete.",
+  },
+  ar: {
+    read: "ليس لديك صلاحية العرض.",
+    write: "ليس لديك صلاحية الإضافة أو التعديل.",
+    delete: "ليس لديك صلاحية الحذف.",
+  },
+};
+
 /**
  * ✅ Extract message from any backend error format
  */
@@ -366,4 +379,11 @@ export const showValidationError = (message) => {
   }
 
   showError(msg);
+};
+
+
+
+export const showPermissionDenied = (permission = "write") => {
+  const lang = getLanguage();
+  showWarning(permissionMessages[lang][permission] || permissionMessages[lang].write);
 };
