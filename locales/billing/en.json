@@ -471,7 +471,6 @@
       "holderPlaceholder": "Name on card",
       "expiry": "Expiry Date",
       "securityCode": "CVV",
-      "save": "Save this card for future payments",
       "gatewayUnavailable": "Online card payments are unavailable. Use the card terminal to collect payment.",
       "useTerminal": "Record terminal payment",
       "payAmount": "Pay {{amount}}",
@@ -489,10 +488,14 @@
       "processing": "Processing…",
       "submitted": "Payment submitted. Check the invoice for the final payment status.",
       "validation": {
-        "number": "Enter a valid card number.",
-        "name": "Enter the name shown on the card.",
-        "expiry": "Enter a valid, current expiry date (MM / YY).",
-        "cvc": "Enter the 3- or 4-digit security code."
+        "number": "Enter a valid 16-digit card number.",
+        "amexUnsupported": "This payment method cannot process 15-digit American Express cards. Use a different card.",
+        "name": "Enter at least two names using English letters, up to 255 characters.",
+        "nameApostrophe": "Enter the cardholder name without apostrophes for this payment method.",
+        "expiry": "Enter a valid, current expiry date (MM/YY).",
+        "cvc": "Enter the security code shown on the card.",
+        "cvcThree": "Enter the 3-digit security code.",
+        "cvcFour": "Enter the 4-digit security code."
       },
       "errors": {
         "missingContext": "The invoice or billing session is missing. Reopen the invoice and try again.",
